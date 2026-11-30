@@ -1,18 +1,104 @@
 {
   "success": true,
   "today": "2026-11-30",
-  "updatedAt": "2026-11-30T02:39:53.402Z",
+  "updatedAt": "2026-11-30T13:24:14.597Z",
   "events": [
+    {
+      "date": "2026-11-30",
+      "articles": [
+        {
+          "title": "Omar Sy jugé aujourd'hui pour violences sur des agents de la SNCF",
+          "source": "TF1 Info",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEJ4OW92UVpoMHZqZHk0aUZ6Qkx6bElIS1hLbGlOdVFmV2xHdlVMZmdaUXZnbWFzZTk2SmF4VnE0Tm5LYVJmT0ktMmRXdm93U1RHbFpfRVRIWktpbzEwOTNwaklXdURYc0pTNXdhaWdZcTMyT0dPYWttbjhWZ0xRVlR2ZGJGd1hQdGVrbU9iWTNkbmV6ZU1DNlpUTkNrdTNYUl9iMko3RXk2MmhkV1ZjTlFFd1VoX3U0UVliTVNFang?oc=5",
+          "publishedAt": "2026-11-30T12:53:21.000Z",
+          "severity": "high",
+          "titleZh": "奥马尔·赛 (Omar Sy) 今天因针对 SNCF 特工的暴力行为受审",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 1,
+      "status": "recent"
+    },
     {
       "date": "2026-12-01",
       "articles": [
         {
-          "title": "Nouvel appel à la grève du privé et du public mardi pour les salaires",
-          "source": "20 Minutes",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOanhuTWFVLWxtYkptbWpHdWxvTUpKS3VQX1lEallaN2dwMkdyWXBsbGdWNnFvbGtMQzBjVEpwLVZ1M1N1b2RVWmtQc2VtelBUR0dnMG1RY25HeXRxamctai1zYW9BYWV5T1VuZnhEcDBMRXk3aDBfeEtLWV9aSl94OTROVm9VXzV3VGxic1BBQmNuV1paaXhKZXhfUExTUVFndFlOS3cxempPTWFuT2ppVFd6TVFnUHBZSTloVTRUM3N3Y0l6VnllRzVOM3NnRk5LRkJ5dw?oc=5",
-          "publishedAt": "2026-11-29T09:47:00.000Z",
+          "title": "Grève du 1er décembre : SNCF, RATP, manifestation à Paris… À quoi faut-il s’attendre ce mardi",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd09lb24wOHlycUNERjQ2SjQ4MzBtZVFMMTdxRTJVeERHdkpqMWFQRE5MbS1jTmxPUFA4bTVucUlHNW9WQ1NGRzVtQ2cyQ3FBNzFoZTExakh4ZWFVb0VBQ3liTmY0ZVRRWmVZZWFYVkVUbnp2UlZCbUk4ZjJQN3ZTSE01YV9uOGlndkktYURQYmZRb3VuMktCZzcyVHRpeFNNbUttU1B4d1lLbGR3dkNGeGxYZmljRUtfVWhEcHBxV25xMHdZenBpV3RVZlRnZVo5ZWJMSEF0Zm4xWEVIUE5wZTlUclNVQ21vMTFrQXdmekpoc1lscVE?oc=5",
+          "publishedAt": "2026-11-30T11:46:54.000Z",
           "severity": "medium",
-          "titleZh": "新呼吁周二举行私人和公共罢工以索取工资",
+          "titleZh": "12 月 1 日罢工：SNCF、RATP、巴黎示威……周二会发生什么",
+          "content": null
+        },
+        {
+          "title": "Grève du 1er décembre : fonctionnaires, rassemblements, étudiants, transports… À quoi faut-il s’attendre ce mardi ?",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcWUxaTM3VUhYbkxPaHFiaDhSYjEzZjk0SXRFRVpRREhiNTRFVjRJS3RzSGJsZ2Jxd0RPdVktSFZpUU13Rm11VS1PaW82TVRERHBCUmR4SWpDX3EtMjhLZ09BdElXbEZoZ3V0MFBoRGNKNjg0SXQweFItWHVCZlZZNzEzNDNnZk8xNlozMFk1VjFrQVl1d1ljSHZpcTVuSFRDYnhOWnB3ZEl3ZzBjRWNIR1E4TTdUeTN0RFZtZGYwMl9YWGF3bjBNQnRjMVJ3TmZSZHZIX0w1WExRd1Npa0FCb1dIc2ZxcWhyUDVZZGg5cHhHSFQyQUhaRUFmRnNHSlFINGJNQjVQNUFkVEJiWlJwYmhvVV8?oc=5",
+          "publishedAt": "2026-11-30T11:23:48.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 1 日罢工：公务员、集会、学生、交通……本周二我们应该期待什么？",
+          "content": null
+        },
+        {
+          "title": "Manifestation du 1er décembre : grève, transports, écoles… À quoi faut-il s’attendre ce mardi",
+          "source": "Charente Libre",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNFhyN3d0a19Jb0Z0UllOa2VNZXpfZklmUEQxX25MWXFNZkIxMlllcTJBSHNheG1UanVEdmdIR1ptazhmMHlSYU5KUkJka3o0TXpPS01lQThJYVdqTEc3T284c2RpOUZkMVFJUURzWDNKSGpKVkFqb3BvLTZlbFNsSnRhVFFSUDJLcktURTJjb0p4c24zZzRCWVlVaVBDZGEzdHVJa1YxMDJXbUgzUURMS1lEcERiMG5LMEdzZ2xIOWFpUnd0Y25kMWx4SW9mUHRtWEFqQw?oc=5",
+          "publishedAt": "2026-11-30T09:32:02.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 1 日示威：罢工、交通、学校……本周二会发生什么",
+          "content": null
+        },
+        {
+          "title": "Grève du 1er décembre : quel impact demain à la SNCF ?",
+          "source": "mesinfos",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY2VUazF6OVJNNFp6MjhmZUlnd05BT19BWWY0YWo0REJDNVo0NEpPelBfTkJaZkNJU1Jwd0lTa1doaVQ0RkdudjA4ZU01MHhUdklIblBpWk9DUU9Dd0VGU2FYNk90M1ZTbi1QcFk1T2J0UXkxeFMxRzV4cjNIaGVCT3ZrRFhJX2wzS2c?oc=5",
+          "publishedAt": "2026-11-30T09:03:00.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 1 日罢工：明天对 SNCF 有何影响？",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [
+        1
+      ],
+      "articleCount": 4,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2026-12-02",
+      "articles": [
+        {
+          "title": "BHV Marais : réouverture possible ce mercredi 2 décembre 2026",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdE44dEtJbXBDZC11TDl3UGhBVlZtbF9VSGlIM013NlBvMUFIX0tJM2tRNkFlUkEtWWJNR29mb29oOEZ6bGNYcktYV2hva0YxSGd0cUJiNEhTN1F6MFcwMGRQZHNWdGNGYU1QVm13eHBibVZJRk1qRVNLLVFYMXBCLVpaT3Y2cEsyRlVvU3U3WGl3dmloLXFxSnZRZXRRc1h5RFZDVndfMmZGRmNhNXFpT0RqR2c4UlVpbTJXanE5ZXE?oc=5",
+          "publishedAt": "2026-11-30T11:55:05.000Z",
+          "severity": "info",
+          "titleZh": "BHV Marais：可能于 2026 年 12 月 2 日星期三重新开放",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2026-12-03",
+      "articles": [
+        {
+          "title": "Concours : Findom au POPUP! à Paris le 3 décembre",
+          "source": "Sound Of Violence",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2JtN1hLVVY4TGFEa0ZBOW13eUhvZGRPWnE0YjlubnNtVkNHYURSaWZ4ZDdOOHpwbV8tV2JiMVRvUUpIbzZ0OWo5eHVBV1FmclE1bEE4Y1B1bVQxZmVFaW5tVG9tRUtHbW1CRUp0eE54ekNmWlozbjNaWjVnMjdKQzZNdDNpVE1OTmZNVDROQ0ZHMndkRzRsR2hB?oc=5",
+          "publishedAt": "2026-11-29T23:40:07.000Z",
+          "severity": "info",
+          "titleZh": "竞赛：Findom at POPUP! 12月3日在巴黎",
           "content": null
         }
       ],
@@ -26,6 +112,15 @@
       "date": "2026-12-07",
       "articles": [
         {
+          "title": "L’acteur Omar Sy jugé ce lundi à Paris pour « violence, menace et outrage » sur des agents SNCF en 2025",
+          "source": "maville.com",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTmdiY0lLYmR6N3VmZ3NYMnFGVTQtNWo1endLM25jYTMxV0I0VGtaaWNNRFVOQ2wzS2thVHo1Z2lQbGY0RUkzUEhUTWp4SVFmZkViZ3FELWZNNGlvcXNIdkZjR3hnM1VSVFpKbEs2d1ZnUzhGUHZpNkZvRmZMU1d3dDRyYUwydWdUdllIbTZ3blRMU2IxeFpqNV9ydmQwUWxRbGt6WG9kcFgxQW1Fa2lXWGlsSmFwNHBDRk9CWEpwc203VGo3NVVDVXJkQTdNSFBFNEpFdF8zak9zU1J3Y2NkYks3OUE4NnNoU0ZrZG1Cb0UxUUl6TFE?oc=5",
+          "publishedAt": "2026-11-30T10:04:00.000Z",
+          "severity": "high",
+          "titleZh": "演员 Omar Sy 本周一在巴黎受审，罪名是 2025 年针对 SNCF 特工的“暴力、威胁和愤怒”",
+          "content": null
+        },
+        {
           "title": "Omar Sy comparaît lundi à Paris pour des violences présumées sur des agents SNCF",
           "source": "Stéphane Larue News",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmZrRV94cHprRnAzbld3UV9xXzAzemFxeEF3WXB6N01lUzZYZG01c3hiUjBad00tYlVlTmtxbkdqSmpNaVNHeExiWjJONE0tTUNObjB1RHVFcVJJcW1vMW5HRFNqNHludENHVUpxNTNyR0xVaUV5VGQ4d2RvUzFTX0JkS2xvX011Rm90UnhvUTg1T1JTQUFaME9fck9wM0EwUjViOTRXQ29YOFk?oc=5",
@@ -37,8 +132,8 @@
       ],
       "places": [],
       "districts": [],
-      "articleCount": 1,
-      "clashCount": 1,
+      "articleCount": 2,
+      "clashCount": 2,
       "status": "recent"
     },
     {
@@ -52,61 +147,6 @@
           "severity": "medium",
           "titleZh": "法国：12月17日至20日鲁瓦西和奥利发生罢工，圣诞节出发受到威胁",
           "content": null
-        },
-        {
-          "title": "Grève à Paris-CDG et Paris-Orly : préavis déposés par la CGT et FO du 17 au 20 décembre 2026",
-          "source": "AeroWeb-fr.net",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS09Vb2hWWVRZdFN4ZkdsWVl3dGlRRmtWeDJVdTBsaTd1Q2xKdDQzc1YtLXFNM3FGU29hcGRtSWctRUVLY1g2OVE1eTJqMmZpeWYzci16bU42N0JRX2k3SVMzWDlXc0JieWEtaUZ6ZTFVdTBucVJZREExbHd2cVdVTG1kT0lzdkFRM09ZTUhjUkhWUHZDODMwYkN6SjAxQWRtQ05icXJEc29yeXRiRlYzU09lVFV3ek9EX2hwdk8xTWNiYjJXYVhWLXZETzg5ckZUdUE?oc=5",
-          "publishedAt": "2026-11-29T15:04:52.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎戴高乐机场和巴黎奥利机场罢工：CGT 和 FO 于 2026 年 12 月 17 日至 20 日提交的通知",
-          "content": null
-        },
-        {
-          "title": "Grève dans les aéroports de Paris du 17 au 20 décembre : l’inquiétude monte pour les Réunionnais qui partiront en métropole pour Noël",
-          "source": "Free Dom",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb0VRcTZYbVNhQlZnTnZ1Q2V1ck4xTTFySFFkdUZ4bWdkcGNhSGh5Q0Y4U1BCbENRczVXYVJ4VE1ZUmNVZ1FxZGxnV19kT0VMTFZhSDcxTG41Zl92VU01dXdxZlIzbkk5WnloWHRjZVhYX3pJOUs4N2NWTmdWWC1RUTVGVUJmbWxERml5SHJPMUUxbW9HS29fUUJuaHpqR2FEdW9MVXZBVHROcXlBM25EOVE0dUFZQ0lrLVkxLV9sd19zdUNSQ3paaENseVVmWmNORWx1clhtTjVCZENjLS11SUVYNkY?oc=5",
-          "publishedAt": "2026-11-29T14:39:27.000Z",
-          "severity": "medium",
-          "titleZh": "12月17日至20日巴黎机场罢工：前往法国大陆过圣诞节的留尼汪岛居民的担忧日益加剧",
-          "content": null
-        },
-        {
-          "title": "Vos vacances de Noël menacées, une grève se prépare à Roissy et Orly du 17 au 20 décembre",
-          "source": "Capital.fr",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWTBkbjRmVnBIME93VHF5eS1xWlVpQnBGb1Nsb1BNZDk4RjlGZ1ZYZDV4aEZjbGxDV1oxa2xqX281MGJWMEF6SV9iLWJwemJYbFFZbmt4d1ZBdWlqaHV3MGlaU2JPMmhiUzVrUFFUU1ZyREZwekp3aXBHbFdpTFhRRXhXSVh3MjRTV0IzVEFqYzQ0TFR6NVFKWUtiUXpyTHR4N2RLczRmc2dqa0NpNE5vdXFkTDV0VjRpM1FfRnNNaTE0YVpUb1gwMFpLbzVwYTluMk95dA?oc=5",
-          "publishedAt": "2026-11-29T08:25:16.000Z",
-          "severity": "medium",
-          "titleZh": "圣诞节假期受到威胁，鲁瓦西和奥利正准备于 12 月 17 日至 20 日举行罢工",
-          "content": null
-        },
-        {
-          "title": "Grève à Roissy et Orly du 17 au 20 décembre 2026 : un préavis pour Noël",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUFZtb0JEUk9HWU96VGtxczVndDBFeGs0WE5FWTNHd2xJU0s1emU4Ni0zTW5HQ3gwUng4V2ZhUHlwekwtNjRiRU1xeFVzWERDWlRvVDNJYUp2dVkxYnNGWjRtQlJjWWdRdWVIaG9qV2RqUndZLVlnNDNGdVFTbWczaE0zM2RqTVFvazZkdDNyUko1OUVPckVVWk9lREdIM0dIVEdIUEhoZWtxUEViR2djR3Fsc2cyeF94YnZVYkJYYm42WHdEZUtCUDFla3pDdw?oc=5",
-          "publishedAt": "2026-11-29T08:06:44.000Z",
-          "severity": "medium",
-          "titleZh": "2026 年 12 月 17 日至 20 日鲁瓦西和奥利罢工：圣诞节提前通知",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 5,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-02-28",
-      "articles": [
-        {
-          "title": "France's protest wave shrinks to 44,500 marchers in its seventh weekend",
-          "source": "MLQ.ai",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMmZjNEhFcDFhM1A3RGdDYVN6NWZLMVVuSTdrM0RYTEFXUmxSX25vb29ISmZHb3d2WXJrS3hRSVJ0UzI0ZmNpZTNxWlBHdUxyUEhmVmlFNVJDSXpySkMxMk9EeWR1T1V2aHBYQUxtX2pfeFBOOVZ2V2JEeDA5U1FRQ2R3MlpYYWZaa1g4UWVMSEk4OFpD?oc=5",
-          "publishedAt": "2026-11-29T14:26:36.000Z",
-          "severity": "medium",
-          "titleZh": "法国抗议浪潮在第七个周末缩减至44,500人",
-          "content": null
         }
       ],
       "places": [],
@@ -116,73 +156,179 @@
       "status": "recent"
     },
     {
-      "date": "2027-11-11",
+      "date": "2027-02-09",
       "articles": [
         {
-          "title": "Commémoration du 11 novembre à Paris : les étudiants parisiens à l'honneur sous l'Arc de Triomphe",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWp2WS1HazI0ZlVSOHFEdXN4RzFHV3ZZeGM0eW5DekZRLWUyRGMzdTBKU0hITnJzOEg3SFdzdmNadmEwc01sOTlGOXFwZUljYmJ6RFhVRDgxdkRIS0tFMERad0tOREw0Uzl2LTZpTmxMZFl4WnBlek1XQktlZ1lvNWowQjVvYldoRXc5d1M5Z0I2Q21CcktiOEU1OWFtR21CeUpLcQ?oc=5",
-          "publishedAt": "2026-11-29T10:34:57.000Z",
-          "severity": "info",
-          "titleZh": "巴黎 11 月 11 日纪念活动：巴黎学生在凯旋门下成为众人瞩目的焦点",
+          "title": "Jean-Michel Baylet porte plainte pour agression : le couple jugé le 9 février 2027 pour violence sur élu, que risque-t-il ? Ce que dit la loi",
+          "source": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcjdlQ1B1WnhuR1NQcE56dWVVNnh2aDNPSUZ2RE15bURDbU51UDZlTGZPS0U0aHo3cEpCYzllaG9TTjFGZ2tTYkJOWGNaa3ZoeEJtcXd6UU85dzNOc29vcFRFaVpGVktreTlmVnNQbmpSQTVnWDUxNDdMU05QcVN6Ymota2hHRmUyNWszRmFMbmNFMjZpLTB3NnZCVzZubVdLNmdCUEZ2X2p6VGlIZzFSbzloNW1ZQmJDLUVrVFYyUWhKSU9GUE9BVDJMV0UtN01TODJvTVYzMA?oc=5",
+          "publishedAt": "2026-11-30T00:46:00.000Z",
+          "severity": "high",
+          "titleZh": "让-米歇尔·贝莱特 (Jean-Michel Baylet) 提出殴打投诉：这对夫妇于 2027 年 2 月 9 日因对民选官员施暴而受审，他面临什么风险？法律怎么说",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
       "articleCount": 1,
-      "clashCount": 0,
+      "clashCount": 1,
       "status": "recent"
     },
     {
       "date": "2027-11-30",
       "articles": [
         {
-          "title": "L’acteur Omar Sy jugé lundi 30 novembre pour « violence, menace et outrage » sur des agents SNCF en 2025",
-          "source": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUWVGTkNQY2xQRzU2N1RxTWZzZnZ3WjRwSzh4c2dsdkZEZVUzbHdyejFITHl6TTRLelpBQlAtSWwta1FBbm9tcVo4SzIxUGcwWEJKa0E4cTlhV1k3elVxVWtqYXhqemR2bFhxM21Wcy1UMEJWdDktakcxWVpMNjRUeXZORzltb01faS1LMnpZV1pMMEJlb1dHbnlmM3pwRDR2YVhDVTdTLWkxa19xZ2pOUFB2anFuMndXMUh3Z2dlNVZnVlR0S2NvQVIzWERHR3M4MVUxbWVRRDgxRlRLcVMwWlpFNm5XaE5HbWsxUUM1M2pwVWs?oc=5",
-          "publishedAt": "2026-11-29T14:47:21.000Z",
-          "severity": "high",
-          "titleZh": "演员 Omar Sy 于 11 月 30 日星期一因 2025 年针对 SNCF 特工的“暴力、威胁和愤怒”而受审",
-          "content": null
-        },
-        {
-          "title": "Semaine du 30 novembre au 6 décembre : grève le 1er en France, l’Italie en grève le 4",
-          "source": "MisterTravel",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkhpdVQtd3h6TnJRSXUzNU1FZVJua19rMlQwc3ZfT09CMGI0MlFGUXZRYl9zRm5fYjFYR3RfenEycDFwSTNobFB3RmJUcHd6cHh1RUJZemV4R0c5RGdsSHRPVHFTT29Lcm5XSlZ1V25UczBlOXhfemhyeW9leUxVdUFlUmR1Tmk2cUtLVkIzdm1VOGstenNQdU9wWUhpQWlGYl9lNkI3OUhTMzhENTFDbHBBZlNManNWWDJZ?oc=5",
-          "publishedAt": "2026-11-29T14:00:00.000Z",
-          "severity": "medium",
-          "titleZh": "11月30日至12月6日一周：法国1日罢工，意大利4日罢工",
+          "title": "Métro, RER : les perturbations cette semaine du 30 novembre au 6 décembre 2026",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa0JHamJKeVJpYXNDNnh2VUFYbU1IRnd0aTludTZXUkNEbk83RUpRZmVtZ3FSZnA3WlMzbjl2RTFMajAyNnQxZ3MxdWpJc1JmYTdxbnRFQlM3SzkyaTlhbllzNnFpVVdVVm93S0NuaEFmRnNTX1pWSy03WnFIdzlDSE0tZDVKdkhsTzBGTmpoVXJITHhSalNCWnZEMWtDTUNkOUtUTmd3YXhaVEpadHMwTXpuUE03aU5LLTdpQjVwclRTMW5rM1BFZDQ0RXdxSkVkc3FHWGVR?oc=5",
+          "publishedAt": "2026-11-30T07:53:00.000Z",
+          "severity": "info",
+          "titleZh": "地铁、RER：2026 年 11 月 30 日至 12 月 6 日本周发生中断",
           "content": null
         }
       ],
       "places": [],
-      "districts": [
-        1
-      ],
-      "articleCount": 2,
-      "clashCount": 1,
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
       "status": "recent"
     },
     {
       "date": "unknown",
       "articles": [
         {
-          "title": "Deuxième journée consécutive d'affrontements entre police et manifestants en Albanie",
+          "title": "Les grèves et restrictions budgétaires entraînent une vague d'annulations dans les opéras français",
+          "source": "Radio Classique",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbFFTdDh6N2JwUElkUnpnZFZXYVE5TjBKRFY5MEx2bmZmOG1UVk1DVFlPUzJOQ2tHZzlPbzZCT18td2lkOXAyekkxSElaS3BYRFppZWpYVEhiQlNMR3J5amZDbExnVUhLTTlkTndFMmZQWFJnVkszbzhheTFsRnNicTdCQi1zVWkyNGRnRUItZXVLRVl1bmNzU1FHcTFFVlhrcklpSl9STVBMQjcxTm9hWTNoU1FUak15cVRIeGQydjBMRWMzVlpsOHBRMmFUdjFBSWZVTjNOUU1oOEs4OWpJQlRSd1FQY2FKRS1lNHln?oc=5",
+          "publishedAt": "2026-11-30T13:01:00.000Z",
+          "severity": "medium",
+          "titleZh": "罢工和预算限制导致法国歌剧取消浪潮",
+          "content": null
+        },
+        {
+          "title": "Groupe ADP : Roissy et Orly sous la menace d’une grève pour les départs de Noël",
+          "source": "L'Echo touristique",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFhJaDFSMGNiblhoZ1REYmM0ek5SMS14OW03WXgtT2ZLMjB5V250enJpQ1lvWnV5bk9xYU5QQUYtLVdrNlpQRFY3VVlCR2paM2lCeXJHY3cxS2pWazlLcFZNYmlPTi1MMjNOOUZDTzQyOWdlSVF6c3phVkh3Sm1NTl9tVWVFT3d1V3Z3YXE1TVpISFktMzJjZXRjS2IwWXdKeFA4anNBd0xVQktjVTA5T05ETHpjWk5iUjVncg?oc=5",
+          "publishedAt": "2026-11-30T12:00:07.000Z",
+          "severity": "medium",
+          "titleZh": "Groupe ADP：鲁瓦西和奥利机场因圣诞节出发而面临罢工威胁",
+          "content": null
+        },
+        {
+          "title": "Roissy et Orly : deux syndicats déposent un préavis de grève juste avant Noël",
+          "source": "mesinfos",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVWcwWmVNdGZsSjROVFNxNURpTFp2NTRXLXlQZnlkUWE4N3J4bEpiTGU1cWZyc29FYkdFejRvYVdFcllWUmJqSEtYaDliNUpIYnpmUWxoVXFFRFMwVF81OHNkUXBSNGxHb3dpanMwbjdzdEtsTWFsUk40VF9ScU12MzBwaWtjSlgyZzlOZmVMUzJ4WVlNR04tZEMyNkc5WTJKT3E0ZWEzNGRsZThFcjlKbFhYVER0d0E4VXYtZTVB?oc=5",
+          "publishedAt": "2026-11-30T08:54:00.000Z",
+          "severity": "medium",
+          "titleZh": "鲁瓦西和奥利：两个工会在圣诞节前提交罢工通知",
+          "content": null
+        },
+        {
+          "title": "Paris : une manifestation tonique pour la journée internationale de solidarité avec la Palestine",
+          "source": "CAPJPO EuroPalestine",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYmlOU0hMN0I2Vk05dmwtODEwbUd4T3EycHNJbjlYNURNVDJGckY4QWlLNnhTcFd0RHB3aUFLSmJnc05ucnpPNmFLWUdsNDFZb3lVQVp3VHVMWjBwTlZjYlhkM1padVlMNWFIcS02S1FPN1Z2cWxieFhwbzYxSVdzWEdKOVRHUVZIWnRSY3Z5T3lJWV9lUk56WVhWdEE3N2FtTFo5am5YQ1FYMzhleTJyUlJRTXg2eGRINWRHUXdCOWNOR1NBdFRsYVd5a3A?oc=5",
+          "publishedAt": "2026-11-30T08:37:07.000Z",
+          "severity": "medium",
+          "titleZh": "巴黎：声援巴勒斯坦国际日的振奋人心的示威活动",
+          "content": null
+        },
+        {
+          "title": "December 1 strike in Paris: demonstrations, schools, transport—what to expect?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTThtRkxUdUtqY0xoY21qallTTVlQU25JVVA2QnZLaC1rR0kyZGhmUE1xeXVVTk9UMVg3RmloZkdNTWZFRGdxYndhS1JNRHJoSzlnV0t0UVIwU2NwbW5RSnlDRmN3aG9PUUhoRVcwdXJtNHpmcEYyTVBsLVRVNEJXVVYzNWlyeDFfSHo2aWtCYXU3eHc0UXV1WGp2NEVaWmdBVHM0YVVCQU1EQ19QdHh3OWVTd2RlODlJajFUMDR5Ql9fb1lrMEMzWmhnblg5Mm5JbHc?oc=5",
+          "publishedAt": "2026-11-30T08:34:47.000Z",
+          "severity": "medium",
+          "titleZh": "巴黎 12 月 1 日罢工：示威、学校、交通——会发生什么？",
+          "content": null
+        },
+        {
+          "title": "Manifestation du 1er décembre à Paris : quel parcours ?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEtiaTNCTkh4RVI0NWhiaHZQSURGQTgwM0duV1VZMWdlZ094ZTRIX1NGdU1VMUJCTEQwNUxHcXpkUlRLeTVYZlcxOW40ajJXTVFDOE1mU0RJVlFObEVBQzNlVnlUa0V4VnFqVE9FUmtDWHNSM2VwcFBrVDBwSXlsc3ZTXzZwNlhWU3ExMzQ1MFZURS1IVGQ0QXBtQ1FvUy0tZFlGY25WM0tfdjVUcVFXcjN2YWh0UQ?oc=5",
+          "publishedAt": "2026-11-30T08:17:37.000Z",
+          "severity": "medium",
+          "titleZh": "12月1日巴黎示威：什么路线？",
+          "content": null
+        },
+        {
+          "title": "December 1 demonstration in Paris: What is the route?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHljVjZDTU1tdFJmRHZ0a3RCWFBCbTNFUVlCdDZMZ3E1N3J4Q1pBSWJPRkdheGRDVHhGWFYyV3FpT2JsclNmYjNHN3Eyc3loMkJiRXRSeEFQWFFpMnlzeUJBX1Y1QzNuRDMxekxNbGVjMXBwSG5vZzdyMmJoNWg4M2x0cmFFOXotVVU5UnRMUVFoelQyWi1TN2pwaWpwb3lUdVVkejdBSWJ3LXpYcVNxcWhEMA?oc=5",
+          "publishedAt": "2026-11-30T08:17:37.000Z",
+          "severity": "medium",
+          "titleZh": "12月1日巴黎示威：路线是什么？",
+          "content": null
+        },
+        {
+          "title": "Grève du 1er décembre à Paris : manif, écoles, transports, à quoi s'attendre ?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOejZuUWxwWnRMSDJzVEtldFdrTlhoNUgzT21kZm1IbEhsV2dZWWVhaUxJdjd2QUZxOFNvbTRMRk8wZnVqeWJqOHo2WDBzWXJvaG5jbGtTOUx5NGRQRU1iN2ZCZ3g2aDRzdDNpM0xDNlpLWEE1VkVEM01obU5wVHFwaE1nakRRLUFaMG9UaElFNUx1YnFuTi15dmt5OG5VNHB1YWhSWHROQzN3VFBHM1ZoRG9LWmtuOVVDUHlxNEU3Q2tvU0NVeHZPQjRFS0Y3UzFX?oc=5",
+          "publishedAt": "2026-11-30T08:06:00.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 1 日巴黎罢工：示威、学校、交通，接下来会发生什么？",
+          "content": null
+        },
+        {
+          "title": "Salaires : le 1er décembre, pour la revalorisation des grilles indiciaires et du point d’indice",
+          "source": "Paris-luttes.info",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scW50a0VyakJOZXkxYVpHMmRESWlaMjA0cWNVMlNPM0lqcUJGRkp2YWpwODBNZkI0ZmktVGhKLWE3WFBnWmxNc0gxdTN1X3d1VFZvSVhUeFloaW96QmFjajBubGQ2aVh3ZUlRSlFWOVJFUQ?oc=5",
+          "publishedAt": "2026-11-30T07:00:00.000Z",
+          "severity": "info",
+          "titleZh": "工资：12月1日，用于指数尺度和指数点的重估",
+          "content": null
+        },
+        {
+          "title": "Hanouka 2026 : où ont lieu les allumages publics à Paris et en Île-de-France ?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTmNZVGdxWUVxNzNlWDcySWNIeXZzaGE2RnpKbHhuMHNKdXF6ci1tS1NCcktqWGh6VzBPNnJXSmhweWpHVmRWTTUyNEN4MVJlUmFNZ2w3VmVtNlJObmdpQ3E3T1Y4Zm94UWZJdWM5cXAxbGJZbTBkNzlwTHNyZVl1dHB1Nmw0NmljM0NFamY4QzY1aWgzY0lyZEdhbUdBWGw1WGV2ZFBsVnVnWXdpMGpPMHRuaTNYZlphOG5Fa3lYWE5zSGE1dlNaUk9RSnM2OGVOT3c?oc=5",
+          "publishedAt": "2026-11-30T06:52:22.000Z",
+          "severity": "info",
+          "titleZh": "哈努卡 2026：巴黎和法兰西岛的公共照明地点在哪里？",
+          "content": null
+        },
+        {
+          "title": "Violences sur des agents SNCF : le procès de l'acteur Omar Sy s'ouvre à Paris",
+          "source": "CNews",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUpTNVo0RUE5LWptaGpLbkR6dmE4aU9KSy1Uc0EwMjJHMUN1ZEZVUGwwNE55SjZyQ0tIN2VlQko4Q015Q2tBVUlBc2ZPWXRTZlZxSjdDRmxLLWlxSThvd2lmRk1SZWQ1NkFBVEdJX2dPRTBQTi0xS09mQzhDc3lmdUQwcnhLbEh0eEZOYmp3SjdUdUYxdkRUdlpsaVMtWVJUdERoVXY4VlhTWktjampxcFhzMlY2WEU3REHSAb8BQVVfeXFMUFFQSEpKYTlESDNrNEFxX1NMM25QRjhTNV95WUlUb0dNMWxVMXIzV0YtVVZZTUhwUVVSRUhIWWZKRm41VGh2T2Q0MGcyeDFocGFTLUZId0FZbDYtZE1VMzd3S2U4TEYyWnVrM05feXRPcWtKWjV6aUgxU193WXNiS0hpc0lzZ1ZnaFQ4MTRsQTlRS0dKM3NkX1BubWpVM2tIaFhwVnQtQldfdS1LMk5wQXNCY0NWNTVPR2dCMDkxcVE?oc=5",
+          "publishedAt": "2026-11-30T05:50:33.000Z",
+          "severity": "high",
+          "titleZh": "针对 SNCF 特工的暴力行为：演员奥马尔·西 (Omar Sy) 的审判在巴黎开庭",
+          "content": null
+        },
+        {
+          "title": "Albanie : émeute le jour de la fête nationale",
+          "source": "Contre Attaque",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeXZNc1BlazkycDNoeHFJMWNzZ3FSVE4yWW16aUhMYzlsNEhjZTd6X29WaGpJV1hCcG1EdjA4X3RtZVdMbEJYbGJLTDJyZndoZ0dKa0E5dklxQmdPVGxhVU9QdnRUM3ltQjdSaFFaUmdQSGJLRmtGamJ0QWgtVUcxR1pxdmFQem45WVE?oc=5",
+          "publishedAt": "2026-11-30T05:26:20.000Z",
+          "severity": "info",
+          "titleZh": "阿尔巴尼亚：国庆节骚乱",
+          "content": null
+        },
+        {
+          "title": "Police ban protests near some Paris schools and universities",
+          "source": "The Daily Star",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0JnYVhld0JkSUFQOHViV2tsVzVfTXYzNEJVNTZqclB3OVRqMzZuQlhzZC1BYTMtVjQ1d2xSalROaFBzMy1lYl9aTU10V0ZSN2VDV1RsOENJMWFydHdXa1IzQy0wYmszbi1QLTNkQnVsR2ZXd09GUDlHd3A4b2VYcVAwTFVOQ09vN3pxeWp4dFdPVktTN25mSWlBR29TM0h5YTVTUkNlZW9OS05VRUVuLXNVQQ?oc=5",
+          "publishedAt": "2026-11-29T23:57:44.000Z",
+          "severity": "medium",
+          "titleZh": "警方禁止巴黎部分学校和大学附近举行抗议活动",
+          "content": null
+        },
+        {
+          "title": "Pour la deuxième journée consécutive, la police et les manifestants s'affrontent en Albanie",
           "source": "France 24",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTVVSSDRnUDBHb2hZYTJXVThCZUp2SnpXMFVUY09QVVlRbzFlNHRxVG8zNVhDa3h3RTNXWjZETVYxOFVwVXFmRVZRV1IzU2E0azJrazdHWURWRzRld2RlWHdCRERMUDVqazNFeVlzNDVwYXd5dS1zNWNRNjhmU2dJN0N1bVNSYVRYWHQ5Q3Q4YkY2bFp6b1hiT0FPdmhSN2NpdXF5RG1NenF0eFc5ZUk2UzZDdTNhdVRiX1BaMGlLZnppZEIycnhNZFdOWHJDLVNYQmVrdWlsV3dubFRzZEg3ZmFic3dzb1cwNEhWOGk3OA?oc=5",
           "publishedAt": "2026-11-29T22:42:39.000Z",
           "severity": "info",
-          "titleZh": "阿尔巴尼亚警察与示威者连续第二天发生冲突",
+          "titleZh": "阿尔巴尼亚警察和抗议者连续第二天发生冲突",
           "content": null
         },
         {
-          "title": "\"Sale gauchiste\" : un militant de la campagne de Raphaël Glucksmann agressé à Amboise, l'équipe du candidat dénonce \"un climat de violence\"",
-          "source": "RTL",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQV9TU1NQZHQwcTZEd1ByN3hpck55TWo5OWdjNy1QYlQzRW5sWHRMc3JiV2lwUnBDTTRHWmZYRktiaktXWFNNRGJrMXZLREM5Vm9LRmYtMUJKeXlHcWp6MGZZRUxFVnhZQlJTRnlqbmd6LWNUbnlfS2pVMFZWR3gyN05jUEF4NmVhdHBmOXYzUW1zMGV4Ti1XUFpsSWdWWUVjYUZOdHFfNERjZXBOUXJYMjFUeXVlOVJmUGlTaGNaeEtVUmJ4cVFQSFhCOUJxVy0zT2o3eTFqeU1FaWFkUGYzc2gxRXZ4ZjUxMEYzSzdJYTR0d3ZmVTUxUnpDbmctTDRCMW5ZN3BYOVBpbE81bGk2VnpiSGFScGs?oc=5",
-          "publishedAt": "2026-11-29T20:52:51.000Z",
-          "severity": "high",
-          "titleZh": "“肮脏的左派”：拉斐尔·格鲁克斯曼竞选活动的一名活动人士在昂布瓦斯遭到袭击，候选人团队谴责“暴力气氛”",
+          "title": "Weekend of fiery protests in France raises questions, costs millions",
+          "source": "DW.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
+          "publishedAt": "2026-11-29T21:46:29.000Z",
+          "severity": "medium",
+          "titleZh": "法国周末激烈抗议引发问题，造成数百万美元损失",
           "content": null
         },
         {
@@ -195,12 +341,12 @@
           "content": null
         },
         {
-          "title": "Le collectif \"Nous vivrons\" porte plainte contre le service d'ordre de la CGT pour des \"violences en réunion\"",
-          "source": "Yahoo Actualités",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaWs4eFgtRHBNRzhqQUNvcnNWSl83SmNRbUdGaWVhbEE4ZmliUUF3UjBGSzFSdUV5NnRHTVpPdWl2ZDBjanZ0dU5TVU5ZbExkQjVsVUlIM0RsUlZOQUMwdlJKbEdFUzNBT3ZiWnI2Y2dxbTd4c3lPZXpKa2E5RldTMzNVcmZjdw?oc=5",
-          "publishedAt": "2026-11-29T17:22:51.000Z",
-          "severity": "high",
-          "titleZh": "“我们将活下去”团体对 CGT 安全部门提出“会议暴力”投诉",
+          "title": "Protests erupt over ‘hard-right’ French banquet",
+          "source": "The Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmhIaHhXcEotZS03clVuV1NZbnZEcWhwNk8wX1YyMGo4QlI1aERiTkdMZU9oS0pnVWVzSzk3b1MtQUc5ajc3YmR6WkJ4QldWbzd5bzB2VzdST0lJdG5hQ1lPaWlEMnNZSUpaTlBBTjVyQWduc2dvbF90UWR1Z1djZk8zWVpaeEp6U09xbTNKSlpLc0owQUxYRQ?oc=5",
+          "publishedAt": "2026-11-29T17:50:00.000Z",
+          "severity": "medium",
+          "titleZh": "法国“极右翼”宴会引发抗议",
           "content": null
         },
         {
@@ -249,12 +395,21 @@
           "content": null
         },
         {
-          "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPQ2d6cmpNTDh0STVpTEQ0N2NZV2ZZRjh5SS1vVk1UdlJob2lLQnJxaHIxb2syeG8zUDg5SWlwVFlXOFN5bzBwNmNZTTNOb3U4VDRJYmx1Tm5XV3lObHpEdUhoNGlzU3RmdGNZWHh2Q21sSmg5WktLR0ZFWUpBU0lRUFMxRkwwNmIxSmlkM1hYYlV5TE1kQmFKOGt4Ujd4dGxzT1drLUZDbTB1b2pwaFU2VEUxRThFY3piWVFjLXd6aE9rYW16LVhFNjF1V3dYMThRR0N2bW5Dd2dyT21acDVVcmFfYnFScS1JUFd3YVQybFVmRThta3J2Z09HalAxWXlWeFV4Z1Y4R19kY1c0X2xPT3Q5OHhRWjhCYlpwYUFkVUZJdw?oc=5",
-          "publishedAt": "2026-11-29T15:51:34.000Z",
+          "title": "Malentendu, grève des encouragements, mauvais résultats : entre Angers Sco et ses supporters, un besoin d’aplanir des incompréhensions",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRTZFMFJkVVZ6R0pFbHpvUWIxRGFMd09kNC1fV3FJVEljQkZIWGJmN29ySS1QcTBXY3o5dlVMTEVqRGo1Z3dNeFR6ckkwcHlPNUJoVHJkdWZLOG8tdTJTcXpUOTRsTlhBaTJfSWdRTC11S1lBX1NvSHZRNGZBMzh4VkcxblBlb2Y4TVM5ZHF3RENlNi1hUlEydHhINUhvQ3FzUjVSQUtrV2FkQk5SSTJZX3BvQ3FwR3MxSXNocFpmQ0ZmTnl6MFNPQk1ucXpqb190TUhibkt2ejZIQ0swTHEzRFZTc2wzdlc3c0lmREplb3ZpZnhjQmdtQ3M0WnNNU1M0QjJ4cnZwamJIdUdQNFE5ckVIT043OXlnQVFrRnFaRkUwNGxnbFcyNXNVZ0RRelVEME1iSEhabV9QMUhUaXZjSg?oc=5",
+          "publishedAt": "2026-11-29T15:56:06.000Z",
           "severity": "medium",
-          "titleZh": "“我们永远不会接受”：巴黎示威后第二天，Nous viverons 集体向 CGT 提出投诉",
+          "titleZh": "误会、鼓励罢工、糟糕的结果：昂热斯科及其支持者之间，需要解决误会",
+          "content": null
+        },
+        {
+          "title": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
+          "source": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNM29mNDhaUXhQemJXUVQyeHpSNGVLWk8zYnJEWGQxeWE5OHBFOVBaUFpvQm9EZi1YNzg1MENTTFlSOXBBa1NTT094Qm9UaExoOWI5YldGUjRZc2diYUpjcUlOZ1Y0RG14aHAtNmh6ampuR2Z5V2ZmSlBRb3dtQ3k4RXB4bHNTM2x1U1d1LWpWbGVqWmVVQVdieC1VYXhmUG1XR1hIWklYbjNTamVXMjJyZGdDMUtxWXc5SGk1X1RQa19qSTNya3pnaXRMRm83VU5HMEJCYkZtb1dWakU3S0JvQzNWczl3MjBsVEZNVEt1VVVyWmNyUDgxV042ZkZiNE1ia3RNQjk1LTdNSzRuMVF4UVRzcnVkTUVQMDcyX1NKb25udw?oc=5",
+          "publishedAt": "2026-11-29T15:46:15.000Z",
+          "severity": "high",
+          "titleZh": "反对暴力侵害妇女行为的示威：反对反犹太主义的 Nous viverons 集体对 CGT 安全部门提出投诉",
           "content": null
         },
         {
@@ -276,190 +431,265 @@
           "content": null
         },
         {
-          "title": "Grève du 1er décembre : SNCF, RATP… Les prévisions de trafic dans les transports",
-          "source": "Le Figaro",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzViUmdlekRQWjc0bkp6THg5WnVRZnZ5cHJBU0cxWmJXVlhXQ0x4TkI4YWpoX0JQSmEwYjNLajhTMjU5aUd4ZTVKUkQ1SnFHX3VWZV9VdGJpc2Q3VnZmR2VZdnFGRGpXS0xtbG9kQUx4ZVZsczZrbkhKNVQ5dVUzTmZCRTBQb0JvcTI3cUpXZlZfUWJ1QW9HRm42c0VGTE84WHZnTm5CelIzZFEwcHZzOGNxZUVNb0U?oc=5",
-          "publishedAt": "2026-11-29T14:53:38.000Z",
+          "title": "Paris Charles de Gaulle and Orly Airports Face Four-Day Strike Before Christmas",
+          "source": "Rus Tourism News",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY1VudzFBNG1yN2xhbm5RTWNXYVVVN2Jfc1F6NmNiNkdLRENkS3c5eG51WTdXSDNOZ2czTkxiMENXWTdYMUJxeEV3R0dudFRsd1VXSEpIQms1ZGF3WmtDT1luMm5PaHJuaFFBUlhhaVVpSVdpMXI2SFJOS1Z3UDNpbFQ1N25GdDZZR1d2MEpiSDZvMkY2bFRVendWWUhHWnFLSmdaNnlQTC1YMHVJM3EwR3ZZOFFyc3o0WnZsYVJscw?oc=5",
+          "publishedAt": "2026-11-29T15:30:14.000Z",
           "severity": "medium",
-          "titleZh": "12 月 1 日罢工：SNCF、RATP……交通运输交通预测",
+          "titleZh": "巴黎戴高乐机场和奥利机场圣诞节前面临四天罢工",
           "content": null
         },
         {
-          "title": "Grève du 1er décembre : la RATP et la SNCF dévoilent leurs prévisions de trafic à Paris et en Île-de-France",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3VzUkFhTUpQN0Y4NmRiMFBra2tCN3BnY3JKZngxOTFGTjNLdGNmR21kdmpiSG1iTHVjSmxmWER0bFoyMEVtd1Fyc0VyVmtCYzlpamdCdXBfb0RQV0dWTnFLWWp6NnVaYlRxdjBvS0stM1JMcXBMSHVmVzFqMmZ0Y1FiSy1hVTlfaDIxd2w4cWNIaHhTZElLRDctVWNTSXJHeFVKa0tIYmNLaUZjVU1kY1JLS2VYclFQaDJSdkV5ekRzSC1SOWtOVld6aHJfaGFPVWFLckVDVDFhQ28?oc=5",
-          "publishedAt": "2026-11-29T14:51:51.000Z",
-          "severity": "medium",
-          "titleZh": "12 月 1 日罢工：RATP 和 SNCF 公布巴黎和法兰西岛的交通预测",
-          "content": null
-        },
-        {
-          "title": "Street medic en manifestation : le préfet peut-il interdire casque, lunettes et masque à gaz ? Ce qu'ont jugé le Conseil d'État et les tribunaux",
-          "source": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlWVXNnekZjTVlDeE9TQkZWem5zcmRlb2JuWUxkZXFxQUVOWENieEZvYmdXbUlsN0NQZUpueVBiM2lEZTFHeDk1RkhFRmNMVXk3R2RETDdESXlRdHdGcWhBMFpOZE1kRnAyc2NDY21GRVJ5WXJoNl9zdW9ONzBCV2h0TXVGQUNnZS0waXZHd3N1enByWUk4b1RVcjd4VGlsaHlSX2ZaLTJoYzcyRkRUUA?oc=5",
-          "publishedAt": "2026-11-29T14:43:00.000Z",
-          "severity": "medium",
-          "titleZh": "街头医护示威：省长可以禁止戴头盔、眼镜和防毒面具吗？国务委员会和法院的裁决",
-          "content": null
-        },
-        {
-          "title": "Assurance habitation en cas de guerre : sabotage, attentat, émeute, ce que couvre le contrat et qui indemnise",
-          "source": "Reda KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdGJpNlAxaDR2eHI5QzB3OXJMVnptaXZfTlZiSVM0ZzlHN1Rxb3JDYUVQVXV1c0pOVjlEWVhTTVBQWUZ5dEZjNU5vU2FDMTZ0dzVyX1A4aFRVRmV2Y0xONnBFQ0tLMFU5amZMbUVaVmgwc0ppV0NPTXA1RXRKbDFDaFdXN0x0d0tRY19iYk5MOTgtRVFnV1ltWnpkc3JGQS14UDhYRmRtZWgwbkxDQnZHMmpRdDVMRFpOc3JFR2hGTXo?oc=5",
-          "publishedAt": "2026-11-29T12:55:00.000Z",
+          "title": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT",
+          "source": "Bourse Direct",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSjFzRzZWdXdPcU1vc08zeDcySXFleHA2OWZGb2hfUmRqSkpRZDUzeVI5R3RyVFdvVldxeHNIQzQtM0pBWVVXVVBKcUtrLUdZQ1IxUVRBNl9yUWVQbGhNMTRmWGZKemRVZGZxdEtWekVCRGpnZDBvZW1wWUlTNFY4eXhoTERzQi1Zb2RSdkp4N0lsdnNacXJhZW9YMTdacDd3UFpBZUFIOC1INmFGem90NHBVQjF1Zkh2N3dLTGtBX29zQ3c1NjYyZkhfSzdTNWdrQXlFTHF2WDIzbkJ0bm51MVVaRzk2cV9QU3VIeG13eGJyZnBxSVdBWVlYZHRWVkJ6XzIwTFhR?oc=5",
+          "publishedAt": "2026-11-29T15:16:00.000Z",
           "severity": "info",
-          "titleZh": "发生战争时的家庭保险：破坏、袭击、骚乱、合同涵盖范围以及赔偿对象",
-          "content": null
-        },
-        {
-          "title": "Convention des jeunes du RN à Paris : plusieurs blessés et 12 interpellations lors de heurts",
-          "source": "TF1 Info",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1NTNERoMk9JSWcwcmtZbUQ2VGRUVjRDZ1VQMUdMeUlkVmp3RHZ1NEZpcHRLa0FjTG4tSEFFUUpsalVQbjFWLVgxZXptNXVGQjVwNHlxNDJaMHQtdmlWWHRtM01TaGNudnlwdE5CcUVxbjUtcFBUUnlqaUtfSzg2WERRTmxuWDFuN09QVXZDVmpNQTdvRHpOU2pNWVExQXd1dFN0QngtTjhFX1NWUVoxZkxUU3ByZVJoT3otNDkxN2xVLWFQb3gydlI1SkJmUUw3RUo4Y2hHUlBjQXph?oc=5",
-          "publishedAt": "2026-11-29T11:33:12.000Z",
-          "severity": "high",
-          "titleZh": "巴黎 RN 青年大会：冲突中造成数人受伤、12 人被捕",
-          "content": null
-        },
-        {
-          "title": "Aéroports de Paris : une grève de quatre jours annoncée avant Noël",
-          "source": "Tuniscope",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeDctdW5WUXUtUFhvbVRxUlRYeUdEWVpGeVZmRzA0ay1uR3BaOFo1cFFlU1k3ZGRlZk5SLW1OMjViVEVFVEJaNDEwYzJ0QkhaZDFUUkw3d2ZEeTI0QlFmVnNRcUIydmpoU29LR3Y3YThnMkNYMFoyZWEtWE9BcXhTUFRyVnRkbThjeV9zcVkzdDMxOFJXeEE?oc=5",
-          "publishedAt": "2026-11-29T11:04:37.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎机场：圣诞节前宣布为期四天的罢工",
-          "content": null
-        },
-        {
-          "title": "Convention des jeunes du RN à Paris : des affrontements font plusieurs blessés, douze personnes interpellées",
-          "source": "France 3 Régions",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONW1ta3VmZjNMb3ExTDJDYjBxZzVzS2FwRHdwVGZUTGlGdHR0RTNKV29pUEx5QmJsbEdCU2s0alhOaFIzM3BVc1RhWk1iTGE5cjV6UHdrM0VSNXFSc3hQUWRtVDVQZTFmOUd4YjBqUFdEZEdmelktNWlPM0w5Tkh5NHBjcGE1cGpZZ3ZPU3ViYlFLbHgwWExrVXd1ZEdXbXVmdFdTQXA3Smhmblo5SDZCaF9XbkVod0dyZDhKV3ZCYUtQUU8tQ2FMVExsRGktckJvb2NYLWpwbnFqT1gyMGVuSzZERGViNDFxSl9QVFJ4Z1ZxZnJuTkRwMllNaEFIeTNfSjhDYnJwU2V2LWNOb05N?oc=5",
-          "publishedAt": "2026-11-29T11:04:28.000Z",
-          "severity": "info",
-          "titleZh": "巴黎 RN 青年大会：冲突导致多人受伤，十二人被捕",
-          "content": null
-        },
-        {
-          "title": "« Le cauchemar des vacances de Noël commence avant même le décollage » une grève de 4 jours menace Roissy et Orly en plein grand départ",
-          "source": "Ulysse Travel",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWUQ0b2ZXZGhKM3N0bk5kYVM0QVdDeFpVaEtVZEhSZzRLanJfcVh0WTgyZkJpSkpBVDJqNXh3YUNJRHRzelJuT3VCRjZOdDRkSnJlN3VhQVJpSWNKcHJtWW04WDdHYndLRm5pekpEOGxidEU5UUhQNzB3MDdFcE1lOFFmTXRXWEVQZDgzb254SEpESTdiX3hmMDlnYjRXSTRqU01Va20yMzR2Znozc3lPeWRoMUVBUnVkdUZwamwtLXkxUlRaR3pvRWxOQ2FfWlQ3OVhpN2VXNldZM2xhajJxQ3l4QkcydFVWckNV?oc=5",
-          "publishedAt": "2026-11-29T11:00:00.000Z",
-          "severity": "medium",
-          "titleZh": "“圣诞节假期的噩梦甚至在起飞前就开始了”，为期 4 天的罢工威胁着鲁瓦西和���利的大出发",
-          "content": null
-        },
-        {
-          "title": "La convention des jeunes du RN à Paris perturbée : plusieurs blessés, 12 interpellations",
-          "source": "Le Figaro",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUzdSSm9nV21ONXVhMEFmb1M4bEtNc0FaR2E4WmpmOWthRkItZnJwM0ozM0Z0RFRkWHZwUy1EZTRwOWJMTS1wSU9hN05PaHQ4UXUtTDV6WFVVNEllekNjSjJXUWZfNVpGR0Q1S2M4S01VV0lvUzZuc19DamZoWVBqYU9TMzdtby1hcS1jUGxLWmhGVkVxUU9sX0dIb2FZM0l0SXg1QmJ2Qm0tNEFndVd5UUFidHZqWFlvUWNWdG5iNVI2X0J3M21EMHljdlZ2NTQ?oc=5",
-          "publishedAt": "2026-11-29T10:38:50.000Z",
-          "severity": "high",
-          "titleZh": "巴黎 RN 青年大会中断：多人受伤、12 人被捕",
-          "content": null
-        },
-        {
-          "title": "Grève à Aéroports de Paris le premier week-end des vacances de Noël : si vous rejoignez vos petits-enfants en avion, ce que la compagnie vous devra",
-          "source": "SeniorActu",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWDdGY2hIdnBxQ01oVkl2cy1hd3pOLTNFM3JCNjhZa0dnN0xMckROMFFPdF9JSGtWek9FZEIwM3pjd2NzQTE3UjlSTFg5RWVXNnQxTVFUbHcwLVRYWTNiT1FBa2tpNmo1OEdTcFpWcmthal8zd2g3Y0lrNkp0MW10U3ZraUVITXB5eDhLY25UdzMtX1k3czJRYXd5UE1NZThVYUktOFpyME16bFFFSm9QTW1BdXhaNklFT2V0UmFCM3pWWXJDb0JYTkdiczVyUy1sMzZXX0lkWkFuVk44NkljSDViWlBqMWowUUhVVUFKbzdPZVlWTmlwX251b2EtWGs?oc=5",
-          "publishedAt": "2026-11-29T10:26:00.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎机场圣诞假期第一个周末罢工：如果你乘飞机与孙子团聚，公司将欠你什么",
-          "content": null
-        },
-        {
-          "title": "Après les violences contre le Canon Français hier midi, les participants à la réunion de Marine Le Pen ...",
-          "source": "Jean-Marc Morandini",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSGdKMlRRUTdxMjdGcXNXdV9qQllEaDZmNG12eVFycU1mNlh0RkFfeVkyQkwxbU1KZjBsd21qYTVWa0dWTy1ScGhPeDJlWXp6SzVjTWc2aGhEa0I1OGpjbEhBNDJkZlZyMVRNVGhCbWM0WFdJU2ZqTXh1TktsU2tnU1Q1VnZhQ3ZnYnhQbFl2aXJJcFdhYWt4RzhWemduX3F0V3lXMUg0NUZvM0Qwa0dWZTNndHo1bmFMNXVGNnZQcXFNWXhJV0pVYmpHend1QUtqemJlblNUZThWZmVtNTlhRlpQWE1JUlRhdEF3ZXFfZEg5UVFzUzZ0RGlxME8yb3pQM3ZOTXU4N0lEbmsycU5kYmN4bUFIbWY1cDd5X0dWRHBXQ0pmMndNdGtvTHplUzRsalJV0gG4AkFVX3lxTE10blVQeHJIVmR3bGNkR1d6ek5XWWUwb3NKcUg4VG5KNUk0SGk4dXc1OWthSFkwVjVqRGMxamg4NkZ1V0xfRHY0aENXX2Y3TkxtN3EwS2hPNXlhbEZHaEdCQUwxdGxaNFBBMnZjdTZLeE5uc280OWcyZGxjampPTnVfa2h6SklBbGxtS1RERDhBZjdlTi1sM3N3dTBia3RCaW1GZkdWOUdIUVhXcHRWQ3BlVUo2XzR3RmIzZnkzZUhxUHp5SHF2TjFJUnQ5Uk5YN1RRVjJ2VF9ZQmJRY0ZaYzRSdFJ6cjZUT0hjdWhhSEhpZDlRcG5SUUhaYU9hand5ekY1RmJ6eDRGS1JRcUlsSk1hMURrVkxPY3NodGp3S084VnlwNld2aHNWaUd0UWV4bVJvRV94S3VDbw?oc=5",
-          "publishedAt": "2026-11-29T10:07:30.000Z",
-          "severity": "high",
-          "titleZh": "昨天中午针对法国佳能的暴力事件发生后，马琳·勒庞会议的参与者......",
-          "content": null
-        },
-        {
-          "title": "Panneaux directionnels : la mairie de Paris se lance dans un nouveau chantier inutile",
-          "source": "Boulevard Voltaire",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblp3eHBxZ3QzaG9BcFRjTUlvRmlQVEZrRENTMUtRMjFqUGF4Nlo1TVNnbUtXaWt4bTA5dV93MFVIbmxseGtidThkZk1CSGhkc2tBeENFXzA1U3R0R3YyQkRjc2dBdXRfRHFBOTVBRm50RjctSGpucWdSNEplNTBqUUxXMFB1WDlJWjhTUm9kelJsRHVDZVFIeHhncjA0U0xuUXo0NDFWRlpRLWc2NUE?oc=5",
-          "publishedAt": "2026-11-29T09:45:00.000Z",
-          "severity": "info",
-          "titleZh": "方向标志：巴黎市政厅正在着手一项新的无用项目",
-          "content": null
-        },
-        {
-          "title": "Four-day strike announced at Paris-Charles de Gaulle and Orly airports before Christmas",
-          "source": "connexionfrance",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXB1QnBvQUNqcHYtbWxGTXo3RDc0YnNjLXctXzRPSk5HUUVySG1yM2FfcUlnNVJOTml6WDRHZ0xRbGM3d19qQ3QtdVdwMEV0eGQ1V3pyaDVVSzJVazZHWnRmQ2pKU3IwUUVaVU8wQWVTWHhDd3RkeFlpMGlLVGcwOHVac05IYnJZNC1CSlBOOWxaaklabi02X2RNYVN0LUhuOHpJTzFtTHZpTWF3N1BQTEY5c2NsTjl5S0JuSENmbDFHVnYtZkdycHkteXVadUJkVEE?oc=5",
-          "publishedAt": "2026-11-29T09:42:57.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎戴高乐机场和奥利机场宣布圣诞节前举行为期四天的罢工",
-          "content": null
-        },
-        {
-          "title": "Thousands march to denounce violence against women, high living costs in Paris",
-          "source": "TheStarTV.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2J1dmRQR0ZLT21EUUV1LW5ZZDlLZ0JJcGM2US0tTEI4OUpuTW8zb2VyVWJEb3o3aW1MM3AwS3NDMWl3XzV6Zmo2YThKN29tUlVkTy01czBDRXlkQWQyc19oWGw0aXY5ZGJwcDFpS2Fzd1Y3QThKLXZPNnU5UzEwTlpYZmZPMjB1Q3Y2VEdfNER1ZWoyelY0aThjU1o1eFNaNEJRUmJxek8?oc=5",
-          "publishedAt": "2026-11-29T09:29:53.000Z",
-          "severity": "high",
-          "titleZh": "巴黎数千人游行谴责暴力侵害妇女行为和高昂的生活成本",
-          "content": null
-        },
-        {
-          "title": "Mort d'un jeune homme de 20 ans frappé après le sacre du PSG : cinq personnes mises en examen et écroué",
-          "source": "TF1 Info",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY0ZOaVAxcmJHa3JteGkzUG55Vy1JZUxtYWNESkVub2YxLWpFUlpVWVFsSVZVem1vN1ZRX1Zrdm5yM2F4dUhiTXFCLWMwVEhPZXJySGFxbzVFWk5iMkFVaHpfamVYSVc2RzN1ZlBVUEdBeXV3bEVpOUZPdWRnSHZ1Mnk0UzNUN1lBdlg5ckJ3d2tSSHlEckx2U1JaWDNXUy1XaWVCdjhSdExHeFdQeHdQZG90RXVnX3pPSl9LMERGdTJQUjNYWWdlNGJub0dpTFBHYmp5VFpkbEx0NFFmNTZtcXJvM0FjSXQzMUFqd2RGbw?oc=5",
-          "publishedAt": "2026-11-29T09:19:15.000Z",
-          "severity": "info",
-          "titleZh": "巴黎圣日尔曼加冕后一名20岁年轻人被殴打致死：五人被起诉并入狱",
-          "content": null
-        },
-        {
-          "title": "Weekend of fiery protests in France raises questions, costs millions",
-          "source": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
-          "publishedAt": "2026-11-29T09:02:34.000Z",
-          "severity": "medium",
-          "titleZh": "法国周末激烈抗议引发问题，造成数百万美元损失",
-          "content": null
-        },
-        {
-          "title": "France: Anti-fascists protest the Rassemblement National's first national youth convention in Paris.",
-          "source": "Agenzia Nova",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeTkxRU1SWFNKM1hqMGl5ZnR4Mmo0Q0hkX2wwdHo1SnpnYTMtNHhwTGVsZ1pZXzBjVm9tZmNFRnk3ZU11cTg3QjAxSEo3Tzc0UXZVMzVlUDR5R0c0NlJKVjRaeHhza01GQTF4RmhvM1hydjh2ZksxdG1qV19yU28wNU0zcHgwVFNubFkyMFdvWU9zQ3dKWnlBeE9HUTZSYjhtUmFKV0xWRDBUeE9YOGVfZ3cyRktUdS1lbU40RmxFSzQ1WUVXQ2JqUzBta1E4ODZvdHY0SWVBTU4?oc=5",
-          "publishedAt": "2026-11-29T08:27:27.000Z",
-          "severity": "medium",
-          "titleZh": "法国：反法西斯分子抗议国民联盟在巴黎举行的第一次全国青年大会。",
+          "titleZh": "Nous viverons 集体对 CGT 安全部门提出投诉",
           "content": null
         }
       ],
       "places": [
+        "歌剧院 Opéra",
         "民族广场 Nation"
       ],
       "districts": [
         1,
+        2,
         3,
+        9,
         11,
         12
       ],
-      "articleCount": 29,
-      "clashCount": 11,
+      "articleCount": 28,
+      "clashCount": 7,
       "status": "unknown"
     }
   ],
   "latest": [
     {
-      "title": "Deuxième journée consécutive d'affrontements entre police et manifestants en Albanie",
+      "title": "Les grèves et restrictions budgétaires entraînent une vague d'annulations dans les opéras français",
+      "source": "Radio Classique",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbFFTdDh6N2JwUElkUnpnZFZXYVE5TjBKRFY5MEx2bmZmOG1UVk1DVFlPUzJOQ2tHZzlPbzZCT18td2lkOXAyekkxSElaS3BYRFppZWpYVEhiQlNMR3J5amZDbExnVUhLTTlkTndFMmZQWFJnVkszbzhheTFsRnNicTdCQi1zVWkyNGRnRUItZXVLRVl1bmNzU1FHcTFFVlhrcklpSl9STVBMQjcxTm9hWTNoU1FUak15cVRIeGQydjBMRWMzVlpsOHBRMmFUdjFBSWZVTjNOUU1oOEs4OWpJQlRSd1FQY2FKRS1lNHln?oc=5",
+      "publishedAt": "2026-11-30T13:01:00.000Z",
+      "severity": "medium",
+      "titleZh": "罢工和预算限制导致法国歌剧取消浪潮",
+      "content": null
+    },
+    {
+      "title": "Omar Sy jugé aujourd'hui pour violences sur des agents de la SNCF",
+      "source": "TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEJ4OW92UVpoMHZqZHk0aUZ6Qkx6bElIS1hLbGlOdVFmV2xHdlVMZmdaUXZnbWFzZTk2SmF4VnE0Tm5LYVJmT0ktMmRXdm93U1RHbFpfRVRIWktpbzEwOTNwaklXdURYc0pTNXdhaWdZcTMyT0dPYWttbjhWZ0xRVlR2ZGJGd1hQdGVrbU9iWTNkbmV6ZU1DNlpUTkNrdTNYUl9iMko3RXk2MmhkV1ZjTlFFd1VoX3U0UVliTVNFang?oc=5",
+      "publishedAt": "2026-11-30T12:53:21.000Z",
+      "severity": "high",
+      "titleZh": "奥马尔·赛 (Omar Sy) 今天因针对 SNCF 特工的暴力行为受审",
+      "content": null
+    },
+    {
+      "title": "Groupe ADP : Roissy et Orly sous la menace d’une grève pour les départs de Noël",
+      "source": "L'Echo touristique",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFhJaDFSMGNiblhoZ1REYmM0ek5SMS14OW03WXgtT2ZLMjB5V250enJpQ1lvWnV5bk9xYU5QQUYtLVdrNlpQRFY3VVlCR2paM2lCeXJHY3cxS2pWazlLcFZNYmlPTi1MMjNOOUZDTzQyOWdlSVF6c3phVkh3Sm1NTl9tVWVFT3d1V3Z3YXE1TVpISFktMzJjZXRjS2IwWXdKeFA4anNBd0xVQktjVTA5T05ETHpjWk5iUjVncg?oc=5",
+      "publishedAt": "2026-11-30T12:00:07.000Z",
+      "severity": "medium",
+      "titleZh": "Groupe ADP：鲁瓦西和奥利机场因圣诞节出发而面临罢工威胁",
+      "content": null
+    },
+    {
+      "title": "BHV Marais : réouverture possible ce mercredi 2 décembre 2026",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdE44dEtJbXBDZC11TDl3UGhBVlZtbF9VSGlIM013NlBvMUFIX0tJM2tRNkFlUkEtWWJNR29mb29oOEZ6bGNYcktYV2hva0YxSGd0cUJiNEhTN1F6MFcwMGRQZHNWdGNGYU1QVm13eHBibVZJRk1qRVNLLVFYMXBCLVpaT3Y2cEsyRlVvU3U3WGl3dmloLXFxSnZRZXRRc1h5RFZDVndfMmZGRmNhNXFpT0RqR2c4UlVpbTJXanE5ZXE?oc=5",
+      "publishedAt": "2026-11-30T11:55:05.000Z",
+      "severity": "info",
+      "titleZh": "BHV Marais：可能于 2026 年 12 月 2 日星期三重新开放",
+      "content": null
+    },
+    {
+      "title": "Grève du 1er décembre : SNCF, RATP, manifestation à Paris… À quoi faut-il s’attendre ce mardi",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd09lb24wOHlycUNERjQ2SjQ4MzBtZVFMMTdxRTJVeERHdkpqMWFQRE5MbS1jTmxPUFA4bTVucUlHNW9WQ1NGRzVtQ2cyQ3FBNzFoZTExakh4ZWFVb0VBQ3liTmY0ZVRRWmVZZWFYVkVUbnp2UlZCbUk4ZjJQN3ZTSE01YV9uOGlndkktYURQYmZRb3VuMktCZzcyVHRpeFNNbUttU1B4d1lLbGR3dkNGeGxYZmljRUtfVWhEcHBxV25xMHdZenBpV3RVZlRnZVo5ZWJMSEF0Zm4xWEVIUE5wZTlUclNVQ21vMTFrQXdmekpoc1lscVE?oc=5",
+      "publishedAt": "2026-11-30T11:46:54.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 1 日罢工：SNCF、RATP、巴黎示威……周二会发生什么",
+      "content": null
+    },
+    {
+      "title": "Grève du 1er décembre : fonctionnaires, rassemblements, étudiants, transports… À quoi faut-il s’attendre ce mardi ?",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcWUxaTM3VUhYbkxPaHFiaDhSYjEzZjk0SXRFRVpRREhiNTRFVjRJS3RzSGJsZ2Jxd0RPdVktSFZpUU13Rm11VS1PaW82TVRERHBCUmR4SWpDX3EtMjhLZ09BdElXbEZoZ3V0MFBoRGNKNjg0SXQweFItWHVCZlZZNzEzNDNnZk8xNlozMFk1VjFrQVl1d1ljSHZpcTVuSFRDYnhOWnB3ZEl3ZzBjRWNIR1E4TTdUeTN0RFZtZGYwMl9YWGF3bjBNQnRjMVJ3TmZSZHZIX0w1WExRd1Npa0FCb1dIc2ZxcWhyUDVZZGg5cHhHSFQyQUhaRUFmRnNHSlFINGJNQjVQNUFkVEJiWlJwYmhvVV8?oc=5",
+      "publishedAt": "2026-11-30T11:23:48.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 1 日罢工：公务员、集会、学生、交通……本周二我们应该期待什么？",
+      "content": null
+    },
+    {
+      "title": "L’acteur Omar Sy jugé ce lundi à Paris pour « violence, menace et outrage » sur des agents SNCF en 2025",
+      "source": "maville.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTmdiY0lLYmR6N3VmZ3NYMnFGVTQtNWo1endLM25jYTMxV0I0VGtaaWNNRFVOQ2wzS2thVHo1Z2lQbGY0RUkzUEhUTWp4SVFmZkViZ3FELWZNNGlvcXNIdkZjR3hnM1VSVFpKbEs2d1ZnUzhGUHZpNkZvRmZMU1d3dDRyYUwydWdUdllIbTZ3blRMU2IxeFpqNV9ydmQwUWxRbGt6WG9kcFgxQW1Fa2lXWGlsSmFwNHBDRk9CWEpwc203VGo3NVVDVXJkQTdNSFBFNEpFdF8zak9zU1J3Y2NkYks3OUE4NnNoU0ZrZG1Cb0UxUUl6TFE?oc=5",
+      "publishedAt": "2026-11-30T10:04:00.000Z",
+      "severity": "high",
+      "titleZh": "演员 Omar Sy 本周一在巴黎受审，罪名是 2025 年针对 SNCF 特工的“暴力、威胁和愤怒”",
+      "content": null
+    },
+    {
+      "title": "Manifestation du 1er décembre : grève, transports, écoles… À quoi faut-il s’attendre ce mardi",
+      "source": "Charente Libre",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNFhyN3d0a19Jb0Z0UllOa2VNZXpfZklmUEQxX25MWXFNZkIxMlllcTJBSHNheG1UanVEdmdIR1ptazhmMHlSYU5KUkJka3o0TXpPS01lQThJYVdqTEc3T284c2RpOUZkMVFJUURzWDNKSGpKVkFqb3BvLTZlbFNsSnRhVFFSUDJLcktURTJjb0p4c24zZzRCWVlVaVBDZGEzdHVJa1YxMDJXbUgzUURMS1lEcERiMG5LMEdzZ2xIOWFpUnd0Y25kMWx4SW9mUHRtWEFqQw?oc=5",
+      "publishedAt": "2026-11-30T09:32:02.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 1 日示威：罢工、交通、学校……本周二会发生什么",
+      "content": null
+    },
+    {
+      "title": "Grève du 1er décembre : quel impact demain à la SNCF ?",
+      "source": "mesinfos",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY2VUazF6OVJNNFp6MjhmZUlnd05BT19BWWY0YWo0REJDNVo0NEpPelBfTkJaZkNJU1Jwd0lTa1doaVQ0RkdudjA4ZU01MHhUdklIblBpWk9DUU9Dd0VGU2FYNk90M1ZTbi1QcFk1T2J0UXkxeFMxRzV4cjNIaGVCT3ZrRFhJX2wzS2c?oc=5",
+      "publishedAt": "2026-11-30T09:03:00.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 1 日罢工：明天对 SNCF 有何影响？",
+      "content": null
+    },
+    {
+      "title": "Roissy et Orly : deux syndicats déposent un préavis de grève juste avant Noël",
+      "source": "mesinfos",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVWcwWmVNdGZsSjROVFNxNURpTFp2NTRXLXlQZnlkUWE4N3J4bEpiTGU1cWZyc29FYkdFejRvYVdFcllWUmJqSEtYaDliNUpIYnpmUWxoVXFFRFMwVF81OHNkUXBSNGxHb3dpanMwbjdzdEtsTWFsUk40VF9ScU12MzBwaWtjSlgyZzlOZmVMUzJ4WVlNR04tZEMyNkc5WTJKT3E0ZWEzNGRsZThFcjlKbFhYVER0d0E4VXYtZTVB?oc=5",
+      "publishedAt": "2026-11-30T08:54:00.000Z",
+      "severity": "medium",
+      "titleZh": "鲁瓦西和奥利：两个工会在圣诞节前提交罢工通知",
+      "content": null
+    },
+    {
+      "title": "Paris : une manifestation tonique pour la journée internationale de solidarité avec la Palestine",
+      "source": "CAPJPO EuroPalestine",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYmlOU0hMN0I2Vk05dmwtODEwbUd4T3EycHNJbjlYNURNVDJGckY4QWlLNnhTcFd0RHB3aUFLSmJnc05ucnpPNmFLWUdsNDFZb3lVQVp3VHVMWjBwTlZjYlhkM1padVlMNWFIcS02S1FPN1Z2cWxieFhwbzYxSVdzWEdKOVRHUVZIWnRSY3Z5T3lJWV9lUk56WVhWdEE3N2FtTFo5am5YQ1FYMzhleTJyUlJRTXg2eGRINWRHUXdCOWNOR1NBdFRsYVd5a3A?oc=5",
+      "publishedAt": "2026-11-30T08:37:07.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎：声援巴勒斯坦国际日的振奋人心的示威活动",
+      "content": null
+    },
+    {
+      "title": "December 1 strike in Paris: demonstrations, schools, transport—what to expect?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTThtRkxUdUtqY0xoY21qallTTVlQU25JVVA2QnZLaC1rR0kyZGhmUE1xeXVVTk9UMVg3RmloZkdNTWZFRGdxYndhS1JNRHJoSzlnV0t0UVIwU2NwbW5RSnlDRmN3aG9PUUhoRVcwdXJtNHpmcEYyTVBsLVRVNEJXVVYzNWlyeDFfSHo2aWtCYXU3eHc0UXV1WGp2NEVaWmdBVHM0YVVCQU1EQ19QdHh3OWVTd2RlODlJajFUMDR5Ql9fb1lrMEMzWmhnblg5Mm5JbHc?oc=5",
+      "publishedAt": "2026-11-30T08:34:47.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎 12 月 1 日罢工：示威、学校、交通——会发生什么？",
+      "content": null
+    },
+    {
+      "title": "Manifestation du 1er décembre à Paris : quel parcours ?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEtiaTNCTkh4RVI0NWhiaHZQSURGQTgwM0duV1VZMWdlZ094ZTRIX1NGdU1VMUJCTEQwNUxHcXpkUlRLeTVYZlcxOW40ajJXTVFDOE1mU0RJVlFObEVBQzNlVnlUa0V4VnFqVE9FUmtDWHNSM2VwcFBrVDBwSXlsc3ZTXzZwNlhWU3ExMzQ1MFZURS1IVGQ0QXBtQ1FvUy0tZFlGY25WM0tfdjVUcVFXcjN2YWh0UQ?oc=5",
+      "publishedAt": "2026-11-30T08:17:37.000Z",
+      "severity": "medium",
+      "titleZh": "12月1日巴黎示威：什么路线？",
+      "content": null
+    },
+    {
+      "title": "December 1 demonstration in Paris: What is the route?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHljVjZDTU1tdFJmRHZ0a3RCWFBCbTNFUVlCdDZMZ3E1N3J4Q1pBSWJPRkdheGRDVHhGWFYyV3FpT2JsclNmYjNHN3Eyc3loMkJiRXRSeEFQWFFpMnlzeUJBX1Y1QzNuRDMxekxNbGVjMXBwSG5vZzdyMmJoNWg4M2x0cmFFOXotVVU5UnRMUVFoelQyWi1TN2pwaWpwb3lUdVVkejdBSWJ3LXpYcVNxcWhEMA?oc=5",
+      "publishedAt": "2026-11-30T08:17:37.000Z",
+      "severity": "medium",
+      "titleZh": "12月1日巴黎示威：路线是什么？",
+      "content": null
+    },
+    {
+      "title": "Grève du 1er décembre à Paris : manif, écoles, transports, à quoi s'attendre ?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOejZuUWxwWnRMSDJzVEtldFdrTlhoNUgzT21kZm1IbEhsV2dZWWVhaUxJdjd2QUZxOFNvbTRMRk8wZnVqeWJqOHo2WDBzWXJvaG5jbGtTOUx5NGRQRU1iN2ZCZ3g2aDRzdDNpM0xDNlpLWEE1VkVEM01obU5wVHFwaE1nakRRLUFaMG9UaElFNUx1YnFuTi15dmt5OG5VNHB1YWhSWHROQzN3VFBHM1ZoRG9LWmtuOVVDUHlxNEU3Q2tvU0NVeHZPQjRFS0Y3UzFX?oc=5",
+      "publishedAt": "2026-11-30T08:06:00.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 1 日巴黎罢工：示威、学校、交通，接下来会发生什么？",
+      "content": null
+    },
+    {
+      "title": "Métro, RER : les perturbations cette semaine du 30 novembre au 6 décembre 2026",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa0JHamJKeVJpYXNDNnh2VUFYbU1IRnd0aTludTZXUkNEbk83RUpRZmVtZ3FSZnA3WlMzbjl2RTFMajAyNnQxZ3MxdWpJc1JmYTdxbnRFQlM3SzkyaTlhbllzNnFpVVdVVm93S0NuaEFmRnNTX1pWSy03WnFIdzlDSE0tZDVKdkhsTzBGTmpoVXJITHhSalNCWnZEMWtDTUNkOUtUTmd3YXhaVEpadHMwTXpuUE03aU5LLTdpQjVwclRTMW5rM1BFZDQ0RXdxSkVkc3FHWGVR?oc=5",
+      "publishedAt": "2026-11-30T07:53:00.000Z",
+      "severity": "info",
+      "titleZh": "地铁、RER：2026 年 11 月 30 日至 12 月 6 日本周发生中断",
+      "content": null
+    },
+    {
+      "title": "Salaires : le 1er décembre, pour la revalorisation des grilles indiciaires et du point d’indice",
+      "source": "Paris-luttes.info",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scW50a0VyakJOZXkxYVpHMmRESWlaMjA0cWNVMlNPM0lqcUJGRkp2YWpwODBNZkI0ZmktVGhKLWE3WFBnWmxNc0gxdTN1X3d1VFZvSVhUeFloaW96QmFjajBubGQ2aVh3ZUlRSlFWOVJFUQ?oc=5",
+      "publishedAt": "2026-11-30T07:00:00.000Z",
+      "severity": "info",
+      "titleZh": "工资：12月1日，用于指数尺度和指数点的重估",
+      "content": null
+    },
+    {
+      "title": "Hanouka 2026 : où ont lieu les allumages publics à Paris et en Île-de-France ?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTmNZVGdxWUVxNzNlWDcySWNIeXZzaGE2RnpKbHhuMHNKdXF6ci1tS1NCcktqWGh6VzBPNnJXSmhweWpHVmRWTTUyNEN4MVJlUmFNZ2w3VmVtNlJObmdpQ3E3T1Y4Zm94UWZJdWM5cXAxbGJZbTBkNzlwTHNyZVl1dHB1Nmw0NmljM0NFamY4QzY1aWgzY0lyZEdhbUdBWGw1WGV2ZFBsVnVnWXdpMGpPMHRuaTNYZlphOG5Fa3lYWE5zSGE1dlNaUk9RSnM2OGVOT3c?oc=5",
+      "publishedAt": "2026-11-30T06:52:22.000Z",
+      "severity": "info",
+      "titleZh": "哈努卡 2026：巴黎和法兰西岛的公共照明地点在哪里？",
+      "content": null
+    },
+    {
+      "title": "Violences sur des agents SNCF : le procès de l'acteur Omar Sy s'ouvre à Paris",
+      "source": "CNews",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUpTNVo0RUE5LWptaGpLbkR6dmE4aU9KSy1Uc0EwMjJHMUN1ZEZVUGwwNE55SjZyQ0tIN2VlQko4Q015Q2tBVUlBc2ZPWXRTZlZxSjdDRmxLLWlxSThvd2lmRk1SZWQ1NkFBVEdJX2dPRTBQTi0xS09mQzhDc3lmdUQwcnhLbEh0eEZOYmp3SjdUdUYxdkRUdlpsaVMtWVJUdERoVXY4VlhTWktjampxcFhzMlY2WEU3REHSAb8BQVVfeXFMUFFQSEpKYTlESDNrNEFxX1NMM25QRjhTNV95WUlUb0dNMWxVMXIzV0YtVVZZTUhwUVVSRUhIWWZKRm41VGh2T2Q0MGcyeDFocGFTLUZId0FZbDYtZE1VMzd3S2U4TEYyWnVrM05feXRPcWtKWjV6aUgxU193WXNiS0hpc0lzZ1ZnaFQ4MTRsQTlRS0dKM3NkX1BubWpVM2tIaFhwVnQtQldfdS1LMk5wQXNCY0NWNTVPR2dCMDkxcVE?oc=5",
+      "publishedAt": "2026-11-30T05:50:33.000Z",
+      "severity": "high",
+      "titleZh": "针对 SNCF 特工的暴力行为：演员奥马尔·西 (Omar Sy) 的审判在巴黎开庭",
+      "content": null
+    },
+    {
+      "title": "Albanie : émeute le jour de la fête nationale",
+      "source": "Contre Attaque",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeXZNc1BlazkycDNoeHFJMWNzZ3FSVE4yWW16aUhMYzlsNEhjZTd6X29WaGpJV1hCcG1EdjA4X3RtZVdMbEJYbGJLTDJyZndoZ0dKa0E5dklxQmdPVGxhVU9QdnRUM3ltQjdSaFFaUmdQSGJLRmtGamJ0QWgtVUcxR1pxdmFQem45WVE?oc=5",
+      "publishedAt": "2026-11-30T05:26:20.000Z",
+      "severity": "info",
+      "titleZh": "阿尔巴尼亚：国庆节骚乱",
+      "content": null
+    },
+    {
+      "title": "Jean-Michel Baylet porte plainte pour agression : le couple jugé le 9 février 2027 pour violence sur élu, que risque-t-il ? Ce que dit la loi",
+      "source": "Hassan KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcjdlQ1B1WnhuR1NQcE56dWVVNnh2aDNPSUZ2RE15bURDbU51UDZlTGZPS0U0aHo3cEpCYzllaG9TTjFGZ2tTYkJOWGNaa3ZoeEJtcXd6UU85dzNOc29vcFRFaVpGVktreTlmVnNQbmpSQTVnWDUxNDdMU05QcVN6Ymota2hHRmUyNWszRmFMbmNFMjZpLTB3NnZCVzZubVdLNmdCUEZ2X2p6VGlIZzFSbzloNW1ZQmJDLUVrVFYyUWhKSU9GUE9BVDJMV0UtN01TODJvTVYzMA?oc=5",
+      "publishedAt": "2026-11-30T00:46:00.000Z",
+      "severity": "high",
+      "titleZh": "让-米歇尔·贝莱特 (Jean-Michel Baylet) 提出殴打投诉：这对夫妇于 2027 年 2 月 9 日因对民选官员施暴而受审，他面临什么风险？法律怎么说",
+      "content": null
+    },
+    {
+      "title": "Police ban protests near some Paris schools and universities",
+      "source": "The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0JnYVhld0JkSUFQOHViV2tsVzVfTXYzNEJVNTZqclB3OVRqMzZuQlhzZC1BYTMtVjQ1d2xSalROaFBzMy1lYl9aTU10V0ZSN2VDV1RsOENJMWFydHdXa1IzQy0wYmszbi1QLTNkQnVsR2ZXd09GUDlHd3A4b2VYcVAwTFVOQ09vN3pxeWp4dFdPVktTN25mSWlBR29TM0h5YTVTUkNlZW9OS05VRUVuLXNVQQ?oc=5",
+      "publishedAt": "2026-11-29T23:57:44.000Z",
+      "severity": "medium",
+      "titleZh": "警方禁止巴黎部分学校和大学附近举行抗议活动",
+      "content": null
+    },
+    {
+      "title": "Concours : Findom au POPUP! à Paris le 3 décembre",
+      "source": "Sound Of Violence",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2JtN1hLVVY4TGFEa0ZBOW13eUhvZGRPWnE0YjlubnNtVkNHYURSaWZ4ZDdOOHpwbV8tV2JiMVRvUUpIbzZ0OWo5eHVBV1FmclE1bEE4Y1B1bVQxZmVFaW5tVG9tRUtHbW1CRUp0eE54ekNmWlozbjNaWjVnMjdKQzZNdDNpVE1OTmZNVDROQ0ZHMndkRzRsR2hB?oc=5",
+      "publishedAt": "2026-11-29T23:40:07.000Z",
+      "severity": "info",
+      "titleZh": "竞赛：Findom at POPUP! 12月3日在巴黎",
+      "content": null
+    },
+    {
+      "title": "Pour la deuxième journée consécutive, la police et les manifestants s'affrontent en Albanie",
       "source": "France 24",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTVVSSDRnUDBHb2hZYTJXVThCZUp2SnpXMFVUY09QVVlRbzFlNHRxVG8zNVhDa3h3RTNXWjZETVYxOFVwVXFmRVZRV1IzU2E0azJrazdHWURWRzRld2RlWHdCRERMUDVqazNFeVlzNDVwYXd5dS1zNWNRNjhmU2dJN0N1bVNSYVRYWHQ5Q3Q4YkY2bFp6b1hiT0FPdmhSN2NpdXF5RG1NenF0eFc5ZUk2UzZDdTNhdVRiX1BaMGlLZnppZEIycnhNZFdOWHJDLVNYQmVrdWlsV3dubFRzZEg3ZmFic3dzb1cwNEhWOGk3OA?oc=5",
       "publishedAt": "2026-11-29T22:42:39.000Z",
       "severity": "info",
-      "titleZh": "阿尔巴尼亚警察与示威者连续第二天发生冲突",
+      "titleZh": "阿尔巴尼亚警察和抗议者连续第二天发生冲突",
       "content": null
     },
     {
-      "title": "\"Sale gauchiste\" : un militant de la campagne de Raphaël Glucksmann agressé à Amboise, l'équipe du candidat dénonce \"un climat de violence\"",
-      "source": "RTL",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQV9TU1NQZHQwcTZEd1ByN3hpck55TWo5OWdjNy1QYlQzRW5sWHRMc3JiV2lwUnBDTTRHWmZYRktiaktXWFNNRGJrMXZLREM5Vm9LRmYtMUJKeXlHcWp6MGZZRUxFVnhZQlJTRnlqbmd6LWNUbnlfS2pVMFZWR3gyN05jUEF4NmVhdHBmOXYzUW1zMGV4Ti1XUFpsSWdWWUVjYUZOdHFfNERjZXBOUXJYMjFUeXVlOVJmUGlTaGNaeEtVUmJ4cVFQSFhCOUJxVy0zT2o3eTFqeU1FaWFkUGYzc2gxRXZ4ZjUxMEYzSzdJYTR0d3ZmVTUxUnpDbmctTDRCMW5ZN3BYOVBpbE81bGk2VnpiSGFScGs?oc=5",
-      "publishedAt": "2026-11-29T20:52:51.000Z",
-      "severity": "high",
-      "titleZh": "“肮脏的左派”：拉斐尔·格鲁克斯曼竞选活动的一名活动人士在昂布瓦斯遭到袭击，候选人团队谴责“暴力气氛”",
+      "title": "Weekend of fiery protests in France raises questions, costs millions",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
+      "publishedAt": "2026-11-29T21:46:29.000Z",
+      "severity": "medium",
+      "titleZh": "法国周末激烈抗议引发问题，造成数百万美元损失",
       "content": null
     },
     {
@@ -481,21 +711,21 @@
       "content": null
     },
     {
+      "title": "Protests erupt over ‘hard-right’ French banquet",
+      "source": "The Times",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmhIaHhXcEotZS03clVuV1NZbnZEcWhwNk8wX1YyMGo4QlI1aERiTkdMZU9oS0pnVWVzSzk3b1MtQUc5ajc3YmR6WkJ4QldWbzd5bzB2VzdST0lJdG5hQ1lPaWlEMnNZSUpaTlBBTjVyQWduc2dvbF90UWR1Z1djZk8zWVpaeEp6U09xbTNKSlpLc0owQUxYRQ?oc=5",
+      "publishedAt": "2026-11-29T17:50:00.000Z",
+      "severity": "medium",
+      "titleZh": "法国“极右翼”宴会引发抗议",
+      "content": null
+    },
+    {
       "title": "France : Grève à Roissy et Orly du 17 au 20 décembre, les départs de Noël menacés",
       "source": "Maghreb Émergent",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWmd3YnA0SjU3OU5RWEFEOUpxcHNFS3pDckxYY1BxMkJjOTZuYkhidkxjODdQSlJ5NHVYdVdJSzhkUE94QkROZEo1b1ZDNkxnSFFHQnFDbkxKQlJNdmJqUWw2VXJmYVMyZk82bmVvZGdROUY1dDlMU2hPS1l6VUQ1NVg1cS0xNTBvd1Z1WXZGNzB6dw?oc=5",
       "publishedAt": "2026-11-29T17:32:40.000Z",
       "severity": "medium",
       "titleZh": "法国：12月17日至20日鲁瓦西和奥利发生罢工，圣诞节出发受到威胁",
-      "content": null
-    },
-    {
-      "title": "Le collectif \"Nous vivrons\" porte plainte contre le service d'ordre de la CGT pour des \"violences en réunion\"",
-      "source": "Yahoo Actualités",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaWs4eFgtRHBNRzhqQUNvcnNWSl83SmNRbUdGaWVhbEE4ZmliUUF3UjBGSzFSdUV5NnRHTVpPdWl2ZDBjanZ0dU5TVU5ZbExkQjVsVUlIM0RsUlZOQUMwdlJKbEdFUzNBT3ZiWnI2Y2dxbTd4c3lPZXpKa2E5RldTMzNVcmZjdw?oc=5",
-      "publishedAt": "2026-11-29T17:22:51.000Z",
-      "severity": "high",
-      "titleZh": "“我们将活下去”团体对 CGT 安全部门提出“会议暴力”投诉",
       "content": null
     },
     {
@@ -544,12 +774,21 @@
       "content": null
     },
     {
-      "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPQ2d6cmpNTDh0STVpTEQ0N2NZV2ZZRjh5SS1vVk1UdlJob2lLQnJxaHIxb2syeG8zUDg5SWlwVFlXOFN5bzBwNmNZTTNOb3U4VDRJYmx1Tm5XV3lObHpEdUhoNGlzU3RmdGNZWHh2Q21sSmg5WktLR0ZFWUpBU0lRUFMxRkwwNmIxSmlkM1hYYlV5TE1kQmFKOGt4Ujd4dGxzT1drLUZDbTB1b2pwaFU2VEUxRThFY3piWVFjLXd6aE9rYW16LVhFNjF1V3dYMThRR0N2bW5Dd2dyT21acDVVcmFfYnFScS1JUFd3YVQybFVmRThta3J2Z09HalAxWXlWeFV4Z1Y4R19kY1c0X2xPT3Q5OHhRWjhCYlpwYUFkVUZJdw?oc=5",
-      "publishedAt": "2026-11-29T15:51:34.000Z",
+      "title": "Malentendu, grève des encouragements, mauvais résultats : entre Angers Sco et ses supporters, un besoin d’aplanir des incompréhensions",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRTZFMFJkVVZ6R0pFbHpvUWIxRGFMd09kNC1fV3FJVEljQkZIWGJmN29ySS1QcTBXY3o5dlVMTEVqRGo1Z3dNeFR6ckkwcHlPNUJoVHJkdWZLOG8tdTJTcXpUOTRsTlhBaTJfSWdRTC11S1lBX1NvSHZRNGZBMzh4VkcxblBlb2Y4TVM5ZHF3RENlNi1hUlEydHhINUhvQ3FzUjVSQUtrV2FkQk5SSTJZX3BvQ3FwR3MxSXNocFpmQ0ZmTnl6MFNPQk1ucXpqb190TUhibkt2ejZIQ0swTHEzRFZTc2wzdlc3c0lmREplb3ZpZnhjQmdtQ3M0WnNNU1M0QjJ4cnZwamJIdUdQNFE5ckVIT043OXlnQVFrRnFaRkUwNGxnbFcyNXNVZ0RRelVEME1iSEhabV9QMUhUaXZjSg?oc=5",
+      "publishedAt": "2026-11-29T15:56:06.000Z",
       "severity": "medium",
-      "titleZh": "“我们永远不会接受”：巴黎示威后第二天，Nous viverons 集体向 CGT 提出投诉",
+      "titleZh": "误会、鼓励罢工、糟糕的结果：昂热斯科及其支持者之间，需要解决误会",
+      "content": null
+    },
+    {
+      "title": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
+      "source": "Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNM29mNDhaUXhQemJXUVQyeHpSNGVLWk8zYnJEWGQxeWE5OHBFOVBaUFpvQm9EZi1YNzg1MENTTFlSOXBBa1NTT094Qm9UaExoOWI5YldGUjRZc2diYUpjcUlOZ1Y0RG14aHAtNmh6ampuR2Z5V2ZmSlBRb3dtQ3k4RXB4bHNTM2x1U1d1LWpWbGVqWmVVQVdieC1VYXhmUG1XR1hIWklYbjNTamVXMjJyZGdDMUtxWXc5SGk1X1RQa19qSTNya3pnaXRMRm83VU5HMEJCYkZtb1dWakU3S0JvQzNWczl3MjBsVEZNVEt1VVVyWmNyUDgxV042ZkZiNE1ia3RNQjk1LTdNSzRuMVF4UVRzcnVkTUVQMDcyX1NKb25udw?oc=5",
+      "publishedAt": "2026-11-29T15:46:15.000Z",
+      "severity": "high",
+      "titleZh": "反对暴力侵害妇女行为的示威：反对反犹太主义的 Nous viverons 集体对 CGT 安全部门提出投诉",
       "content": null
     },
     {
@@ -571,237 +810,21 @@
       "content": null
     },
     {
-      "title": "Grève à Paris-CDG et Paris-Orly : préavis déposés par la CGT et FO du 17 au 20 décembre 2026",
-      "source": "AeroWeb-fr.net",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS09Vb2hWWVRZdFN4ZkdsWVl3dGlRRmtWeDJVdTBsaTd1Q2xKdDQzc1YtLXFNM3FGU29hcGRtSWctRUVLY1g2OVE1eTJqMmZpeWYzci16bU42N0JRX2k3SVMzWDlXc0JieWEtaUZ6ZTFVdTBucVJZREExbHd2cVdVTG1kT0lzdkFRM09ZTUhjUkhWUHZDODMwYkN6SjAxQWRtQ05icXJEc29yeXRiRlYzU09lVFV3ek9EX2hwdk8xTWNiYjJXYVhWLXZETzg5ckZUdUE?oc=5",
-      "publishedAt": "2026-11-29T15:04:52.000Z",
+      "title": "Paris Charles de Gaulle and Orly Airports Face Four-Day Strike Before Christmas",
+      "source": "Rus Tourism News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY1VudzFBNG1yN2xhbm5RTWNXYVVVN2Jfc1F6NmNiNkdLRENkS3c5eG51WTdXSDNOZ2czTkxiMENXWTdYMUJxeEV3R0dudFRsd1VXSEpIQms1ZGF3WmtDT1luMm5PaHJuaFFBUlhhaVVpSVdpMXI2SFJOS1Z3UDNpbFQ1N25GdDZZR1d2MEpiSDZvMkY2bFRVendWWUhHWnFLSmdaNnlQTC1YMHVJM3EwR3ZZOFFyc3o0WnZsYVJscw?oc=5",
+      "publishedAt": "2026-11-29T15:30:14.000Z",
       "severity": "medium",
-      "titleZh": "巴黎戴高乐机场和巴黎奥利机场罢工：CGT 和 FO 于 2026 年 12 月 17 日至 20 日提交的通知",
+      "titleZh": "巴黎戴高乐机场和奥利机场圣诞节前面临四天罢工",
       "content": null
     },
     {
-      "title": "Grève du 1er décembre : SNCF, RATP… Les prévisions de trafic dans les transports",
-      "source": "Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzViUmdlekRQWjc0bkp6THg5WnVRZnZ5cHJBU0cxWmJXVlhXQ0x4TkI4YWpoX0JQSmEwYjNLajhTMjU5aUd4ZTVKUkQ1SnFHX3VWZV9VdGJpc2Q3VnZmR2VZdnFGRGpXS0xtbG9kQUx4ZVZsczZrbkhKNVQ5dVUzTmZCRTBQb0JvcTI3cUpXZlZfUWJ1QW9HRm42c0VGTE84WHZnTm5CelIzZFEwcHZzOGNxZUVNb0U?oc=5",
-      "publishedAt": "2026-11-29T14:53:38.000Z",
-      "severity": "medium",
-      "titleZh": "12 月 1 日罢工：SNCF、RATP……交通运输交通预测",
-      "content": null
-    },
-    {
-      "title": "Grève du 1er décembre : la RATP et la SNCF dévoilent leurs prévisions de trafic à Paris et en Île-de-France",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3VzUkFhTUpQN0Y4NmRiMFBra2tCN3BnY3JKZngxOTFGTjNLdGNmR21kdmpiSG1iTHVjSmxmWER0bFoyMEVtd1Fyc0VyVmtCYzlpamdCdXBfb0RQV0dWTnFLWWp6NnVaYlRxdjBvS0stM1JMcXBMSHVmVzFqMmZ0Y1FiSy1hVTlfaDIxd2w4cWNIaHhTZElLRDctVWNTSXJHeFVKa0tIYmNLaUZjVU1kY1JLS2VYclFQaDJSdkV5ekRzSC1SOWtOVld6aHJfaGFPVWFLckVDVDFhQ28?oc=5",
-      "publishedAt": "2026-11-29T14:51:51.000Z",
-      "severity": "medium",
-      "titleZh": "12 月 1 日罢工：RATP 和 SNCF 公布巴黎和法兰西岛的交通预测",
-      "content": null
-    },
-    {
-      "title": "L’acteur Omar Sy jugé lundi 30 novembre pour « violence, menace et outrage » sur des agents SNCF en 2025",
-      "source": "Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUWVGTkNQY2xQRzU2N1RxTWZzZnZ3WjRwSzh4c2dsdkZEZVUzbHdyejFITHl6TTRLelpBQlAtSWwta1FBbm9tcVo4SzIxUGcwWEJKa0E4cTlhV1k3elVxVWtqYXhqemR2bFhxM21Wcy1UMEJWdDktakcxWVpMNjRUeXZORzltb01faS1LMnpZV1pMMEJlb1dHbnlmM3pwRDR2YVhDVTdTLWkxa19xZ2pOUFB2anFuMndXMUh3Z2dlNVZnVlR0S2NvQVIzWERHR3M4MVUxbWVRRDgxRlRLcVMwWlpFNm5XaE5HbWsxUUM1M2pwVWs?oc=5",
-      "publishedAt": "2026-11-29T14:47:21.000Z",
-      "severity": "high",
-      "titleZh": "演员 Omar Sy 于 11 月 30 日星期一因 2025 年针对 SNCF 特工的“暴力、威胁和愤怒”而受审",
-      "content": null
-    },
-    {
-      "title": "Street medic en manifestation : le préfet peut-il interdire casque, lunettes et masque à gaz ? Ce qu'ont jugé le Conseil d'État et les tribunaux",
-      "source": "Hassan KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlWVXNnekZjTVlDeE9TQkZWem5zcmRlb2JuWUxkZXFxQUVOWENieEZvYmdXbUlsN0NQZUpueVBiM2lEZTFHeDk1RkhFRmNMVXk3R2RETDdESXlRdHdGcWhBMFpOZE1kRnAyc2NDY21GRVJ5WXJoNl9zdW9ONzBCV2h0TXVGQUNnZS0waXZHd3N1enByWUk4b1RVcjd4VGlsaHlSX2ZaLTJoYzcyRkRUUA?oc=5",
-      "publishedAt": "2026-11-29T14:43:00.000Z",
-      "severity": "medium",
-      "titleZh": "街头医护示威：省长可以禁止戴头盔、眼镜和防毒面具吗？国务委员会和法院的裁决",
-      "content": null
-    },
-    {
-      "title": "Grève dans les aéroports de Paris du 17 au 20 décembre : l’inquiétude monte pour les Réunionnais qui partiront en métropole pour Noël",
-      "source": "Free Dom",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb0VRcTZYbVNhQlZnTnZ1Q2V1ck4xTTFySFFkdUZ4bWdkcGNhSGh5Q0Y4U1BCbENRczVXYVJ4VE1ZUmNVZ1FxZGxnV19kT0VMTFZhSDcxTG41Zl92VU01dXdxZlIzbkk5WnloWHRjZVhYX3pJOUs4N2NWTmdWWC1RUTVGVUJmbWxERml5SHJPMUUxbW9HS29fUUJuaHpqR2FEdW9MVXZBVHROcXlBM25EOVE0dUFZQ0lrLVkxLV9sd19zdUNSQ3paaENseVVmWmNORWx1clhtTjVCZENjLS11SUVYNkY?oc=5",
-      "publishedAt": "2026-11-29T14:39:27.000Z",
-      "severity": "medium",
-      "titleZh": "12月17日至20日巴黎机场罢工：前往法国大陆过圣诞节的留尼汪岛居民的担忧日益加剧",
-      "content": null
-    },
-    {
-      "title": "France's protest wave shrinks to 44,500 marchers in its seventh weekend",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMmZjNEhFcDFhM1A3RGdDYVN6NWZLMVVuSTdrM0RYTEFXUmxSX25vb29ISmZHb3d2WXJrS3hRSVJ0UzI0ZmNpZTNxWlBHdUxyUEhmVmlFNVJDSXpySkMxMk9EeWR1T1V2aHBYQUxtX2pfeFBOOVZ2V2JEeDA5U1FRQ2R3MlpYYWZaa1g4UWVMSEk4OFpD?oc=5",
-      "publishedAt": "2026-11-29T14:26:36.000Z",
-      "severity": "medium",
-      "titleZh": "法国抗议浪潮在第七个周末缩减至44,500人",
-      "content": null
-    },
-    {
-      "title": "Semaine du 30 novembre au 6 décembre : grève le 1er en France, l’Italie en grève le 4",
-      "source": "MisterTravel",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkhpdVQtd3h6TnJRSXUzNU1FZVJua19rMlQwc3ZfT09CMGI0MlFGUXZRYl9zRm5fYjFYR3RfenEycDFwSTNobFB3RmJUcHd6cHh1RUJZemV4R0c5RGdsSHRPVHFTT29Lcm5XSlZ1V25UczBlOXhfemhyeW9leUxVdUFlUmR1Tmk2cUtLVkIzdm1VOGstenNQdU9wWUhpQWlGYl9lNkI3OUhTMzhENTFDbHBBZlNManNWWDJZ?oc=5",
-      "publishedAt": "2026-11-29T14:00:00.000Z",
-      "severity": "medium",
-      "titleZh": "11月30日至12月6日一周：法国1日罢工，意大利4日罢工",
-      "content": null
-    },
-    {
-      "title": "Assurance habitation en cas de guerre : sabotage, attentat, émeute, ce que couvre le contrat et qui indemnise",
-      "source": "Reda KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdGJpNlAxaDR2eHI5QzB3OXJMVnptaXZfTlZiSVM0ZzlHN1Rxb3JDYUVQVXV1c0pOVjlEWVhTTVBQWUZ5dEZjNU5vU2FDMTZ0dzVyX1A4aFRVRmV2Y0xONnBFQ0tLMFU5amZMbUVaVmgwc0ppV0NPTXA1RXRKbDFDaFdXN0x0d0tRY19iYk5MOTgtRVFnV1ltWnpkc3JGQS14UDhYRmRtZWgwbkxDQnZHMmpRdDVMRFpOc3JFR2hGTXo?oc=5",
-      "publishedAt": "2026-11-29T12:55:00.000Z",
+      "title": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT",
+      "source": "Bourse Direct",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSjFzRzZWdXdPcU1vc08zeDcySXFleHA2OWZGb2hfUmRqSkpRZDUzeVI5R3RyVFdvVldxeHNIQzQtM0pBWVVXVVBKcUtrLUdZQ1IxUVRBNl9yUWVQbGhNMTRmWGZKemRVZGZxdEtWekVCRGpnZDBvZW1wWUlTNFY4eXhoTERzQi1Zb2RSdkp4N0lsdnNacXJhZW9YMTdacDd3UFpBZUFIOC1INmFGem90NHBVQjF1Zkh2N3dLTGtBX29zQ3c1NjYyZkhfSzdTNWdrQXlFTHF2WDIzbkJ0bm51MVVaRzk2cV9QU3VIeG13eGJyZnBxSVdBWVlYZHRWVkJ6XzIwTFhR?oc=5",
+      "publishedAt": "2026-11-29T15:16:00.000Z",
       "severity": "info",
-      "titleZh": "发生战争时的家庭保险：破坏、袭击、骚乱、合同涵盖范围以及赔偿对象",
-      "content": null
-    },
-    {
-      "title": "Convention des jeunes du RN à Paris : plusieurs blessés et 12 interpellations lors de heurts",
-      "source": "TF1 Info",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1NTNERoMk9JSWcwcmtZbUQ2VGRUVjRDZ1VQMUdMeUlkVmp3RHZ1NEZpcHRLa0FjTG4tSEFFUUpsalVQbjFWLVgxZXptNXVGQjVwNHlxNDJaMHQtdmlWWHRtM01TaGNudnlwdE5CcUVxbjUtcFBUUnlqaUtfSzg2WERRTmxuWDFuN09QVXZDVmpNQTdvRHpOU2pNWVExQXd1dFN0QngtTjhFX1NWUVoxZkxUU3ByZVJoT3otNDkxN2xVLWFQb3gydlI1SkJmUUw3RUo4Y2hHUlBjQXph?oc=5",
-      "publishedAt": "2026-11-29T11:33:12.000Z",
-      "severity": "high",
-      "titleZh": "巴黎 RN 青年大会：冲突中造成数人受伤、12 人被捕",
-      "content": null
-    },
-    {
-      "title": "Aéroports de Paris : une grève de quatre jours annoncée avant Noël",
-      "source": "Tuniscope",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeDctdW5WUXUtUFhvbVRxUlRYeUdEWVpGeVZmRzA0ay1uR3BaOFo1cFFlU1k3ZGRlZk5SLW1OMjViVEVFVEJaNDEwYzJ0QkhaZDFUUkw3d2ZEeTI0QlFmVnNRcUIydmpoU29LR3Y3YThnMkNYMFoyZWEtWE9BcXhTUFRyVnRkbThjeV9zcVkzdDMxOFJXeEE?oc=5",
-      "publishedAt": "2026-11-29T11:04:37.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎机场：圣诞节前宣布为期四天的罢工",
-      "content": null
-    },
-    {
-      "title": "Convention des jeunes du RN à Paris : des affrontements font plusieurs blessés, douze personnes interpellées",
-      "source": "France 3 Régions",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONW1ta3VmZjNMb3ExTDJDYjBxZzVzS2FwRHdwVGZUTGlGdHR0RTNKV29pUEx5QmJsbEdCU2s0alhOaFIzM3BVc1RhWk1iTGE5cjV6UHdrM0VSNXFSc3hQUWRtVDVQZTFmOUd4YjBqUFdEZEdmelktNWlPM0w5Tkh5NHBjcGE1cGpZZ3ZPU3ViYlFLbHgwWExrVXd1ZEdXbXVmdFdTQXA3Smhmblo5SDZCaF9XbkVod0dyZDhKV3ZCYUtQUU8tQ2FMVExsRGktckJvb2NYLWpwbnFqT1gyMGVuSzZERGViNDFxSl9QVFJ4Z1ZxZnJuTkRwMllNaEFIeTNfSjhDYnJwU2V2LWNOb05N?oc=5",
-      "publishedAt": "2026-11-29T11:04:28.000Z",
-      "severity": "info",
-      "titleZh": "巴黎 RN 青年大会：冲突导致多人受伤，十二人被捕",
-      "content": null
-    },
-    {
-      "title": "« Le cauchemar des vacances de Noël commence avant même le décollage » une grève de 4 jours menace Roissy et Orly en plein grand départ",
-      "source": "Ulysse Travel",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWUQ0b2ZXZGhKM3N0bk5kYVM0QVdDeFpVaEtVZEhSZzRLanJfcVh0WTgyZkJpSkpBVDJqNXh3YUNJRHRzelJuT3VCRjZOdDRkSnJlN3VhQVJpSWNKcHJtWW04WDdHYndLRm5pekpEOGxidEU5UUhQNzB3MDdFcE1lOFFmTXRXWEVQZDgzb254SEpESTdiX3hmMDlnYjRXSTRqU01Va20yMzR2Znozc3lPeWRoMUVBUnVkdUZwamwtLXkxUlRaR3pvRWxOQ2FfWlQ3OVhpN2VXNldZM2xhajJxQ3l4QkcydFVWckNV?oc=5",
-      "publishedAt": "2026-11-29T11:00:00.000Z",
-      "severity": "medium",
-      "titleZh": "“圣诞节假期的噩梦甚至在起飞前就开始了”，为期 4 天的罢工威胁着鲁瓦西和���利的大出发",
-      "content": null
-    },
-    {
-      "title": "La convention des jeunes du RN à Paris perturbée : plusieurs blessés, 12 interpellations",
-      "source": "Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUzdSSm9nV21ONXVhMEFmb1M4bEtNc0FaR2E4WmpmOWthRkItZnJwM0ozM0Z0RFRkWHZwUy1EZTRwOWJMTS1wSU9hN05PaHQ4UXUtTDV6WFVVNEllekNjSjJXUWZfNVpGR0Q1S2M4S01VV0lvUzZuc19DamZoWVBqYU9TMzdtby1hcS1jUGxLWmhGVkVxUU9sX0dIb2FZM0l0SXg1QmJ2Qm0tNEFndVd5UUFidHZqWFlvUWNWdG5iNVI2X0J3M21EMHljdlZ2NTQ?oc=5",
-      "publishedAt": "2026-11-29T10:38:50.000Z",
-      "severity": "high",
-      "titleZh": "巴黎 RN 青年大会中断：多人受伤、12 人被捕",
-      "content": null
-    },
-    {
-      "title": "Commémoration du 11 novembre à Paris : les étudiants parisiens à l'honneur sous l'Arc de Triomphe",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWp2WS1HazI0ZlVSOHFEdXN4RzFHV3ZZeGM0eW5DekZRLWUyRGMzdTBKU0hITnJzOEg3SFdzdmNadmEwc01sOTlGOXFwZUljYmJ6RFhVRDgxdkRIS0tFMERad0tOREw0Uzl2LTZpTmxMZFl4WnBlek1XQktlZ1lvNWowQjVvYldoRXc5d1M5Z0I2Q21CcktiOEU1OWFtR21CeUpLcQ?oc=5",
-      "publishedAt": "2026-11-29T10:34:57.000Z",
-      "severity": "info",
-      "titleZh": "巴黎 11 月 11 日纪念活动：巴黎学生在凯旋门下成为众人瞩目的焦点",
-      "content": null
-    },
-    {
-      "title": "Grève à Aéroports de Paris le premier week-end des vacances de Noël : si vous rejoignez vos petits-enfants en avion, ce que la compagnie vous devra",
-      "source": "SeniorActu",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWDdGY2hIdnBxQ01oVkl2cy1hd3pOLTNFM3JCNjhZa0dnN0xMckROMFFPdF9JSGtWek9FZEIwM3pjd2NzQTE3UjlSTFg5RWVXNnQxTVFUbHcwLVRYWTNiT1FBa2tpNmo1OEdTcFpWcmthal8zd2g3Y0lrNkp0MW10U3ZraUVITXB5eDhLY25UdzMtX1k3czJRYXd5UE1NZThVYUktOFpyME16bFFFSm9QTW1BdXhaNklFT2V0UmFCM3pWWXJDb0JYTkdiczVyUy1sMzZXX0lkWkFuVk44NkljSDViWlBqMWowUUhVVUFKbzdPZVlWTmlwX251b2EtWGs?oc=5",
-      "publishedAt": "2026-11-29T10:26:00.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎机场圣诞假期第一个周末罢工：如果你乘飞机与孙子团聚，公司将欠你什么",
-      "content": null
-    },
-    {
-      "title": "Après les violences contre le Canon Français hier midi, les participants à la réunion de Marine Le Pen ...",
-      "source": "Jean-Marc Morandini",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSGdKMlRRUTdxMjdGcXNXdV9qQllEaDZmNG12eVFycU1mNlh0RkFfeVkyQkwxbU1KZjBsd21qYTVWa0dWTy1ScGhPeDJlWXp6SzVjTWc2aGhEa0I1OGpjbEhBNDJkZlZyMVRNVGhCbWM0WFdJU2ZqTXh1TktsU2tnU1Q1VnZhQ3ZnYnhQbFl2aXJJcFdhYWt4RzhWemduX3F0V3lXMUg0NUZvM0Qwa0dWZTNndHo1bmFMNXVGNnZQcXFNWXhJV0pVYmpHend1QUtqemJlblNUZThWZmVtNTlhRlpQWE1JUlRhdEF3ZXFfZEg5UVFzUzZ0RGlxME8yb3pQM3ZOTXU4N0lEbmsycU5kYmN4bUFIbWY1cDd5X0dWRHBXQ0pmMndNdGtvTHplUzRsalJV0gG4AkFVX3lxTE10blVQeHJIVmR3bGNkR1d6ek5XWWUwb3NKcUg4VG5KNUk0SGk4dXc1OWthSFkwVjVqRGMxamg4NkZ1V0xfRHY0aENXX2Y3TkxtN3EwS2hPNXlhbEZHaEdCQUwxdGxaNFBBMnZjdTZLeE5uc280OWcyZGxjampPTnVfa2h6SklBbGxtS1RERDhBZjdlTi1sM3N3dTBia3RCaW1GZkdWOUdIUVhXcHRWQ3BlVUo2XzR3RmIzZnkzZUhxUHp5SHF2TjFJUnQ5Uk5YN1RRVjJ2VF9ZQmJRY0ZaYzRSdFJ6cjZUT0hjdWhhSEhpZDlRcG5SUUhaYU9hand5ekY1RmJ6eDRGS1JRcUlsSk1hMURrVkxPY3NodGp3S084VnlwNld2aHNWaUd0UWV4bVJvRV94S3VDbw?oc=5",
-      "publishedAt": "2026-11-29T10:07:30.000Z",
-      "severity": "high",
-      "titleZh": "昨天中午针对法国佳能的暴力事件发生后，马琳·勒庞会议的参与者......",
-      "content": null
-    },
-    {
-      "title": "Nouvel appel à la grève du privé et du public mardi pour les salaires",
-      "source": "20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOanhuTWFVLWxtYkptbWpHdWxvTUpKS3VQX1lEallaN2dwMkdyWXBsbGdWNnFvbGtMQzBjVEpwLVZ1M1N1b2RVWmtQc2VtelBUR0dnMG1RY25HeXRxamctai1zYW9BYWV5T1VuZnhEcDBMRXk3aDBfeEtLWV9aSl94OTROVm9VXzV3VGxic1BBQmNuV1paaXhKZXhfUExTUVFndFlOS3cxempPTWFuT2ppVFd6TVFnUHBZSTloVTRUM3N3Y0l6VnllRzVOM3NnRk5LRkJ5dw?oc=5",
-      "publishedAt": "2026-11-29T09:47:00.000Z",
-      "severity": "medium",
-      "titleZh": "新呼吁周二举行私人和公共罢工以索取工资",
-      "content": null
-    },
-    {
-      "title": "Panneaux directionnels : la mairie de Paris se lance dans un nouveau chantier inutile",
-      "source": "Boulevard Voltaire",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblp3eHBxZ3QzaG9BcFRjTUlvRmlQVEZrRENTMUtRMjFqUGF4Nlo1TVNnbUtXaWt4bTA5dV93MFVIbmxseGtidThkZk1CSGhkc2tBeENFXzA1U3R0R3YyQkRjc2dBdXRfRHFBOTVBRm50RjctSGpucWdSNEplNTBqUUxXMFB1WDlJWjhTUm9kelJsRHVDZVFIeHhncjA0U0xuUXo0NDFWRlpRLWc2NUE?oc=5",
-      "publishedAt": "2026-11-29T09:45:00.000Z",
-      "severity": "info",
-      "titleZh": "方向标志：巴黎市政厅正在着手一项新的无用项目",
-      "content": null
-    },
-    {
-      "title": "Four-day strike announced at Paris-Charles de Gaulle and Orly airports before Christmas",
-      "source": "connexionfrance",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXB1QnBvQUNqcHYtbWxGTXo3RDc0YnNjLXctXzRPSk5HUUVySG1yM2FfcUlnNVJOTml6WDRHZ0xRbGM3d19qQ3QtdVdwMEV0eGQ1V3pyaDVVSzJVazZHWnRmQ2pKU3IwUUVaVU8wQWVTWHhDd3RkeFlpMGlLVGcwOHVac05IYnJZNC1CSlBOOWxaaklabi02X2RNYVN0LUhuOHpJTzFtTHZpTWF3N1BQTEY5c2NsTjl5S0JuSENmbDFHVnYtZkdycHkteXVadUJkVEE?oc=5",
-      "publishedAt": "2026-11-29T09:42:57.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎戴高乐机场和奥利机场宣布圣诞节前举行为期四天的罢工",
-      "content": null
-    },
-    {
-      "title": "Thousands march to denounce violence against women, high living costs in Paris",
-      "source": "TheStarTV.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2J1dmRQR0ZLT21EUUV1LW5ZZDlLZ0JJcGM2US0tTEI4OUpuTW8zb2VyVWJEb3o3aW1MM3AwS3NDMWl3XzV6Zmo2YThKN29tUlVkTy01czBDRXlkQWQyc19oWGw0aXY5ZGJwcDFpS2Fzd1Y3QThKLXZPNnU5UzEwTlpYZmZPMjB1Q3Y2VEdfNER1ZWoyelY0aThjU1o1eFNaNEJRUmJxek8?oc=5",
-      "publishedAt": "2026-11-29T09:29:53.000Z",
-      "severity": "high",
-      "titleZh": "巴黎数千人游行谴责暴力侵害妇女行为和高昂的生活成本",
-      "content": null
-    },
-    {
-      "title": "Mort d'un jeune homme de 20 ans frappé après le sacre du PSG : cinq personnes mises en examen et écroué",
-      "source": "TF1 Info",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY0ZOaVAxcmJHa3JteGkzUG55Vy1JZUxtYWNESkVub2YxLWpFUlpVWVFsSVZVem1vN1ZRX1Zrdm5yM2F4dUhiTXFCLWMwVEhPZXJySGFxbzVFWk5iMkFVaHpfamVYSVc2RzN1ZlBVUEdBeXV3bEVpOUZPdWRnSHZ1Mnk0UzNUN1lBdlg5ckJ3d2tSSHlEckx2U1JaWDNXUy1XaWVCdjhSdExHeFdQeHdQZG90RXVnX3pPSl9LMERGdTJQUjNYWWdlNGJub0dpTFBHYmp5VFpkbEx0NFFmNTZtcXJvM0FjSXQzMUFqd2RGbw?oc=5",
-      "publishedAt": "2026-11-29T09:19:15.000Z",
-      "severity": "info",
-      "titleZh": "巴黎圣日尔曼加冕后一名20岁年轻人被殴打致死：五人被起诉并入狱",
-      "content": null
-    },
-    {
-      "title": "Weekend of fiery protests in France raises questions, costs millions",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
-      "publishedAt": "2026-11-29T09:02:34.000Z",
-      "severity": "medium",
-      "titleZh": "法国周末激烈抗议引发问题，造成数百万美元损失",
-      "content": null
-    },
-    {
-      "title": "France: Anti-fascists protest the Rassemblement National's first national youth convention in Paris.",
-      "source": "Agenzia Nova",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeTkxRU1SWFNKM1hqMGl5ZnR4Mmo0Q0hkX2wwdHo1SnpnYTMtNHhwTGVsZ1pZXzBjVm9tZmNFRnk3ZU11cTg3QjAxSEo3Tzc0UXZVMzVlUDR5R0c0NlJKVjRaeHhza01GQTF4RmhvM1hydjh2ZksxdG1qV19yU28wNU0zcHgwVFNubFkyMFdvWU9zQ3dKWnlBeE9HUTZSYjhtUmFKV0xWRDBUeE9YOGVfZ3cyRktUdS1lbU40RmxFSzQ1WUVXQ2JqUzBta1E4ODZvdHY0SWVBTU4?oc=5",
-      "publishedAt": "2026-11-29T08:27:27.000Z",
-      "severity": "medium",
-      "titleZh": "法国：反法西斯分子抗议国民联盟在巴黎举行的第一次全国青年大会。",
-      "content": null
-    },
-    {
-      "title": "Vos vacances de Noël menacées, une grève se prépare à Roissy et Orly du 17 au 20 décembre",
-      "source": "Capital.fr",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWTBkbjRmVnBIME93VHF5eS1xWlVpQnBGb1Nsb1BNZDk4RjlGZ1ZYZDV4aEZjbGxDV1oxa2xqX281MGJWMEF6SV9iLWJwemJYbFFZbmt4d1ZBdWlqaHV3MGlaU2JPMmhiUzVrUFFUU1ZyREZwekp3aXBHbFdpTFhRRXhXSVh3MjRTV0IzVEFqYzQ0TFR6NVFKWUtiUXpyTHR4N2RLczRmc2dqa0NpNE5vdXFkTDV0VjRpM1FfRnNNaTE0YVpUb1gwMFpLbzVwYTluMk95dA?oc=5",
-      "publishedAt": "2026-11-29T08:25:16.000Z",
-      "severity": "medium",
-      "titleZh": "圣诞节假期受到威胁，鲁瓦西和奥利正准备于 12 月 17 日至 20 日举行罢工",
-      "content": null
-    },
-    {
-      "title": "Grève à Roissy et Orly du 17 au 20 décembre 2026 : un préavis pour Noël",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUFZtb0JEUk9HWU96VGtxczVndDBFeGs0WE5FWTNHd2xJU0s1emU4Ni0zTW5HQ3gwUng4V2ZhUHlwekwtNjRiRU1xeFVzWERDWlRvVDNJYUp2dVkxYnNGWjRtQlJjWWdRdWVIaG9qV2RqUndZLVlnNDNGdVFTbWczaE0zM2RqTVFvazZkdDNyUko1OUVPckVVWk9lREdIM0dIVEdIUEhoZWtxUEViR2djR3Fsc2cyeF94YnZVYkJYYm42WHdEZUtCUDFla3pDdw?oc=5",
-      "publishedAt": "2026-11-29T08:06:44.000Z",
-      "severity": "medium",
-      "titleZh": "2026 年 12 月 17 日至 20 日鲁瓦西和奥利罢工：圣诞节提前通知",
+      "titleZh": "Nous viverons 集体对 CGT 安全部门提出投诉",
       "content": null
     }
   ]
