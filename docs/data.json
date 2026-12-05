@@ -1,8 +1,27 @@
 {
   "success": true,
   "today": "2026-12-05",
-  "updatedAt": "2026-12-05T10:34:01.478Z",
+  "updatedAt": "2026-12-05T18:56:38.876Z",
   "events": [
+    {
+      "date": "2026-12-06",
+      "articles": [
+        {
+          "title": "Travaux SNCF et froid : le week-end des 5 et 6 décembre",
+          "source": "MisterTravel",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVFqV2dURWx0NF92am4zQ093U1BNWDRQUVhUYmFndzhMclJMYmJNelpTMk9YYk1FR2tTdnBvV29pOVdRbmFiaWRPaDdoVGFuRi1DWkpmWnpMbzdtMnpfSDJqWjRIZ29NbnFoRDdqdEZNNUsxZnJwNGNOQXJOUTl3RERZcS0?oc=5",
+          "publishedAt": "2026-12-05T14:00:49.000Z",
+          "severity": "info",
+          "titleZh": "SNCF 正常运行且寒冷：12 月 5 日至 6 日周末",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
     {
       "date": "2027-09-28",
       "articles": [
@@ -14,20 +33,11 @@
           "severity": "medium",
           "titleZh": "RATP：无限期CGT罢工将于9月28日开始",
           "content": null
-        },
-        {
-          "title": "RATP : la CGT appelle à une grève illimitée dès le 28 septembre",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHNwZzZ0SnpJR1E1Sm01eHlNY3ZWTGo3cThrZnpOV2tucktiN1g3MG1ZaS1Eblg2UlB0YWtUV0lxR1drVU1aRF9UQjBpZWlkS0J0OGplYUNfWmlwU3lMUzZ6TE1Id3VINXYtNmx4VFd0TThQbGR3TmZVendKSGkxak1qbG9iM19hN2NPNFZR?oc=5",
-          "publishedAt": "2026-12-04T22:12:50.000Z",
-          "severity": "medium",
-          "titleZh": "RATP：CGT 呼吁从 9 月 28 日起无限期罢工",
-          "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 2,
+      "articleCount": 1,
       "clashCount": 0,
       "status": "recent"
     },
@@ -38,30 +48,165 @@
           "title": "BHV Marais : le grand magasin rouvre ce samedi 5 décembre 2026",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTUQ3SGRJZTdUdHF1XzdxV05qa2paQmhuSE9EZmpPUDVnS2ZGU2RtV3hDYWJ2YVl0UnZ2Ui02b2VDdHhxWWVtdHIwWTJMNlpoTFpuczJDQ1JOWklUSVlBV3pCMXQwaDVOS2FhVkdoajUwWjlKelZxU0YtTW50Qmd3ZGZvX180bFE0NThYRkdmN0ozSjhNYjZKaWlPbi1KNTRYaWZ6WTFpcFhlQktHd0c2SzZfNkVSTWU0R0cwY3FZalNYQQ?oc=5",
-          "publishedAt": "2026-12-05T08:24:30.000Z",
+          "publishedAt": "2026-12-05T08:24:00.000Z",
           "severity": "info",
           "titleZh": "BHV Marais：百货公司将于 2026 年 12 月 5 日星期六重新开业",
-          "content": null
-        },
-        {
-          "title": "Que faire ce samedi 5 décembre 2026 à Paris ? Les sorties du jour",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjczaUVCTVI1YmViQllSbHVTQzYzdlhqUlZvb0dXdWRCWVhZQjNzaUlKbmlaNUtDT2NrY21ZekhqSkVYZ0tyU0prQ1pMVjBWeWJnOHR6WjJvUUE5QzhBeThsdDhINnNhMndVTGVCN1hkY0ZpTGdMQ0JxMmhMdUxzQWYtajk3LWl5bHBuSjMxZU1rNU5PR0xaT25OVF9Uc3JsVmh3dzVJZ1ByeVpianNYSzlCNU51aV91RXVid2k5RGtQOEk?oc=5",
-          "publishedAt": "2026-12-05T04:00:00.000Z",
-          "severity": "info",
-          "titleZh": "2026 年 12 月 5 日星期六在巴黎可以做什么？今天的郊游",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 2,
+      "articleCount": 1,
       "clashCount": 0,
       "status": "recent"
     },
     {
       "date": "unknown",
       "articles": [
+        {
+          "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+          "source": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOSklpRHlKTlU5amowTG1LR3haeDNrdUdzTzQ1R29CNDk0U1F4cGJtSXJxc1BoYy1zQk9TWW9kT014SmluVzhZQkgxWTAtNG1PSTJPdWFWdE1VTV9RTGp3eV84ZEFfbHpHdTFEcm5BSDM3MDYtbXR0SjVOQU5YRmZCQ2dwR2ZfYkw1dlVRRlEzRUtGLVFXdDNoOXVVbGpKYzYzSUhKTkFRR3J3OVRCVnhEaTNJajNyVnBYTmt4NGwxLWtWWU03MWFzT3FtOWdVTHZZRmdrUTJfcGdybXlCYXZ6TWpqcE5oa0stSEtRbDBqNWhyX3FzYzJ2MzlCenlBYzRET3BDVjdiRHEtYm9UbUk1aWJZYVRkU2EzRU5xbDNGS1Jpb1d3ZEE?oc=5",
+          "publishedAt": "2026-12-05T17:10:42.000Z",
+          "severity": "medium",
+          "titleZh": "“不再进来，不再出去”：法国拖船水手在主要港口再次罢工",
+          "content": null
+        },
+        {
+          "title": "Manifestation en octobre: Un jeune Luxembourg arrêté en France ? Xavier Bettel répond",
+          "source": "RTL Lëtzebuerg",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUkzNDR6emdVa3AxbGhrMW9JVTJkSjVRNy15eGRUMzBZM0JXaTNqR1I0REFPMVQydmJlVHMwdXhFVEpDb2VtcHNTVkp5ZFZXZlpFVktxQlZTUDBiTHp3S2N1Q3JHSEJ5Wko5UG5fa3I4TzZPSzhmdjV2VGppZ0ZfS05ubDNsQUJ1aDZnbnJXZnBOei11WTU5R0lHYV9DOHBV?oc=5",
+          "publishedAt": "2026-12-05T15:15:00.000Z",
+          "severity": "medium",
+          "titleZh": "十月的表现：一名年轻的卢森堡人在法国被捕？泽维尔·贝特尔 答案",
+          "content": null
+        },
+        {
+          "title": "Le coup d'envoi de Manchester United-Coventry retardé à cause d'une manifestation de supporters ayant bloqué la route du bus mancunien",
+          "source": "franceinfo",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPbE9JSFVLMWpIZXN1WGNUcWxKYldXeHY0SVNRem1nQ2VKOXgwWlBBZFJnQnR5Y01la21sVzM5bjAtMXNDZi1GbDEzX0FUYVZ5ZUdWeDIyamJlaEFjMXVoRThrVjB3ME1LZ0NkQ09RZnVQS0dqT3Npc0hlbFhpYTh2cmhvVmFVS3dpZFAwaVdfX0RlS0FtcXM2aGllNmZ6bDg4S1JHcjA2cXY0WHpuR1JIQmF2UzVVNXlWUmNnclN5cVF0eU1nRFpBNDlDV2lqSDZMY2RtNEp1amhkZHFxYnlPNTNpalhsXzJCYlBHdENCOTdPYkFLMjg4dVBnbFhRTzRBOW1ueWx2QnVTYUh6Q21qZkFrd0ExWkdPUzdYN3FPc0NHQy1HT0E?oc=5",
+          "publishedAt": "2026-12-05T14:24:56.000Z",
+          "severity": "medium",
+          "titleZh": "由于球迷抗议封锁曼彻斯特巴士路线，曼联-考文垂的开球被推迟",
+          "content": null
+        },
+        {
+          "title": "France protesters rally against banquets they view as far-right events",
+          "source": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTTFzS1JDLXZZbWdJaXlyN0JXQ2had0tkSHpjbHpMRkxmc0hUYm11by1CTy1ITUdNUjZ5TjE5MVViVWJJSnBZTUVNQnhuTFdocklhc25iWEVYVnYwMV9PbllOS0Q1SV9JS0RMc25rUnNubDlpMWpKWTRMdVZzVHRoQy1TZE9MNDBkaDhNYWJhM2NON0FIcUJhcmJRMmVReThIVjNqelRZZGNpWWZwb09ReXVPVm5rekZqRTdMV2NFU1hTTFhoakNBM0ppUk5oQlB6UHNZ?oc=5",
+          "publishedAt": "2026-12-05T13:38:55.000Z",
+          "severity": "medium",
+          "titleZh": "法国抗议者集会反对他们认为极右翼活动的宴会",
+          "content": null
+        },
+        {
+          "title": "Julie Martinez agressée à Clichy : ce que l’on sait après les violences contre l’élue d’opposition socialiste",
+          "source": "Libération",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVkliUGVkeXFXeU9OaldaWlNCVWlxMElwRlF5NXBURXBSNFdlTUpLQU8yYzVISnA3OGdZSXhOVjJod2JPZjBvVTRZdmdIOUg4VDNJTW5mX0N0LTdLU3gtZzRTelJuNnlfY1JLNUJUWDVDY29LbDZpaHBaNXZ0RDl1c25DT0txNC1LOWtMS1ctazk0em5kQ3MyQjZfcUt6S1ljWUpuVDVjdFk5bUVoc1dMUnpqaVpvNE8zeUFxdlpJeThocEFaTGJ5SUt1Q3JyQ2hMZm9WdGhqbkJRSWhDZ1lKU0VHMkJDSUNpbXpVS3gxcEl3alYzbGJHWjFJYnpyQnltVDktVDI1MDhxWklfNXYzMXR6RlVZd2VLcXc?oc=5",
+          "publishedAt": "2026-12-05T13:33:00.000Z",
+          "severity": "high",
+          "titleZh": "朱莉·马丁内斯在克利希遭到袭击：针对社会主义反对派民选官员的暴力事件后我们所知道的",
+          "content": null
+        },
+        {
+          "title": "Violences conjugales à Val-de-Reuil : trente mois de prison pour un homme de 41 ans",
+          "source": "Paris Normandie",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV0tJbEFuNnRpVUo3a1lFVzdnd2hQaUNWV21iTW1mQ1dWTXZaOVFLd00zUF9iQ3laOTRxZVR4ZlZlN2RMbjd5SE1RQzk1azZXdE9MLU1HYjhTNklIQXhtYllWeXdHUGExZ1E4TENaUmltRGtuckpKMU5HSW41LWtjWk5hSFFOT3JPSGJvbGd4b1dKVy0yZWFNQ0REb1pLalFDNmpobFBjUW5nVXlGdzVrWFJ1V1dpX3VvNGJqeEp0Y0IySzdoODFFVnF2dVdTby11MGhRSA?oc=5",
+          "publishedAt": "2026-12-05T13:14:00.000Z",
+          "severity": "high",
+          "titleZh": "Val-de-Reuil 的家庭暴力：一名 41 岁男子被判入狱 30 个月",
+          "content": null
+        },
+        {
+          "title": "The politics of the banlieues: Saint-Denis in the 2027 French presidential elections",
+          "source": "Palatinate",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemtzMVB6UFhldldEVkJKVkozclo2R1FubzZjdUFUN0Q5dEtjVXhlbkNhNjNjTHBza190NWtkTjEzSkRMamI3SFhVaU9UY1plSnhnYWNqY3FfYWxSbGFZdldxY1l0Yl9LTG5OUTNoRmR1TU5iMlY4Yk9YWnhmSmxNTmdUTG9kUzFTZVBZVDN1Z1NyYzJEZlNmOFBVUWZxdGU1bTdHaW1LUWVkQ3NWSkRXS0RqZ3E?oc=5",
+          "publishedAt": "2026-12-05T13:02:33.000Z",
+          "severity": "info",
+          "titleZh": "郊区政治：2027 年法国总统选举中的圣但尼",
+          "content": null
+        },
+        {
+          "title": "Netflix closes out 2026 with Emily in Paris finale and a Tarantino sequel",
+          "source": "Daily Voice Of Asia",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSmFkNTdDbFhaZU51RVVGZDEtRVk0Zk1IVmF6UVNaWEgzTWxtVzhrd1RmX0Iwdk03c3dZczF2YngzcmJURkg5TFZJZEVKQjI5WkRvZ3ZRdG92YzEtZ1FGekZTZ2dMV0t4V2tEM3lxVjVQRzVoYm0xODJudjdzanVCZVhBbkM1WEQzeXRscjk2Q0pjT1k5cXNEdTI3NFFYVTNGVzVjUXA3eHhSVkoyYkU5cDZR?oc=5",
+          "publishedAt": "2026-12-05T12:31:21.000Z",
+          "severity": "info",
+          "titleZh": "Netflix 以艾米丽的《巴黎大结局》和塔伦蒂诺的续集为 2026 年画上句号",
+          "content": null
+        },
+        {
+          "title": "Cyclisme : la Classic Grand Besançon Doubs et le Tour du Jura sur NOVO19 en 2027",
+          "source": "Plein Air",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEpOYVcweGJER0VoN2JnaWtXZjFTcVVkbWh6UXFHZTc1cTY5SThIMUl2R2M5dnlERjBjYTRjdmR4a3JTRTdKcktScDd2bExOWDRMODBpMVBobnVUWGFXYmp4QkpZU2E0d1l1cHdOZ0FfNkpJd3oycHg1RzZydVpCTWxsbEJ6bU9ucHl2dHp3YTZXbDIyb3AwMWxmUkZOck5Eb29vMG5DWHBzZW5WWmU3cWlDU19ST3phQnVhWnI3YUQ3NG8?oc=5",
+          "publishedAt": "2026-12-05T12:12:00.000Z",
+          "severity": "info",
+          "titleZh": "自行车：2027 年 NOVO19 经典贝桑松杜省赛和环汝拉自行车赛",
+          "content": null
+        },
+        {
+          "title": "Questionnaire violences sexistes et sexuelles à l’école : que deviennent les réponses de votre enfant et pouvez-vous vous y opposer",
+          "source": "Reda KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWZfOEJQZzRUNVZaUm5kU0NsV3oyWlpSSEZJUGxVV0VBVU9ja0ZGeXEyRU1ZcnR2Y3hsLWlFWERXUGx2WTk0b1VmajNWT01YNU5tbmg1VHB3LVREeHlVQnhRa3ZkbHVVVzRnUExrcEk0cGpwVFM2U1ItZGhxOUpDSlI0Uy05Z0hVblg3TDYzRUZYa0VpcHVrLUJfNHFHUUw5bldJdy04dDBYOUZ1bEMyWHZzb0JNaG83SG5z?oc=5",
+          "publishedAt": "2026-12-05T11:57:00.000Z",
+          "severity": "high",
+          "titleZh": "学校性别暴力和性暴力调查问卷：您孩子的答案会怎样？您可以反对吗？",
+          "content": null
+        },
+        {
+          "title": "Que faire en décembre 2026 à Paris et en Île-de-France ? Le programme des sorties et activités à ne pas manquer",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTVJnRXNRQ3IxVTM2UGpjZE5vRUphUjRSWlRsazNxNlZHVjFiaWxfcEVIRDB5aEVuZ1NGNVdDdWR2N0sxUkNwVmd1dWprRXRfMVFVYmVwWlFiNE4zZTltYTd2SGZER2hfOWctU3o0ajE1YXRmWHJyNmRnV1lVOWo1Z1pOaHY3UEhDRUlZNnFGZUhIbzdZSjM0bE1xbXpBREozRHZNbF9IYm9aNk1sLUx0bGo5U1VhRk9vMF95Vzl5UnRqSFk2dmpGM040bHI0M0FlZmtjWlBhZHpJNzNQTjFTdVVoWXFTNlRFTWh6Q2Fjenc4N2M1NHhkWmd0ekNtV0o1?oc=5",
+          "publishedAt": "2026-12-05T11:51:00.000Z",
+          "severity": "info",
+          "titleZh": "2026 年 12 月在巴黎和法兰西岛可以做什么？不容错过的郊游和活动计划",
+          "content": null
+        },
+        {
+          "title": "French MP files police complaint after protest against Bardella in Guadeloupe",
+          "source": "Antigua News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdE4tLVhnaU5mdDdQdkJ2WHh2dHZwUXB3djdjeF9mRUE1c1lTMDY0OGNWZUZpRFI5ZTJySWlwUWcydWVaOTVma19TOUx5NktnTW5McXVkbG1tLWRVY083Qi12NWlCMFJVYmhZUEJaMlJqbzFldlhfdE0zV2NwVVpSNWVaeHplYnlBYjlaN3RYVjdwX090RUtwVVpZelE?oc=5",
+          "publishedAt": "2026-12-05T11:49:38.000Z",
+          "severity": "medium",
+          "titleZh": "法国议员在瓜德罗普岛抗议巴尔德拉后向警方投诉",
+          "content": null
+        },
+        {
+          "title": "Across Europe, students take to the streets to demand change",
+          "source": "The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaktnVHNTSWhlbkt6RlAxMnVFcjQxcEtqcGRTR0g4aVdaVEQ2YXNRUVdLMzU4SGFqamFSWHRQMURJQTZZV2UwTm1uYTlYMFJfS0pnSlhLWG1BY1BSTjFqekJ1LUd2bHp3WW1URDhzcnBFMUZMOWVYWkEybzZwUVlvazFpXzJGT21Ha0tYY2pQM29SeVhQcEg3VW9HS2N2TTdzd3E4VWROZ18ydw?oc=5",
+          "publishedAt": "2026-12-05T11:00:00.000Z",
+          "severity": "info",
+          "titleZh": "欧洲各地的学生走上街头要求变革",
+          "content": null
+        },
+        {
+          "title": "Weekend of fiery protests in France raises questions, costs millions",
+          "source": "DW.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
+          "publishedAt": "2026-12-05T10:54:33.000Z",
+          "severity": "medium",
+          "titleZh": "法国周末激烈抗议引发问题，造成数百万美元损失",
+          "content": null
+        },
+        {
+          "title": "\"Je préfère me concentrer sur la santé de mon bébé\" : victime d'une violente agression, Julie Martinez, élue PS à Clichy-la-Garenne hospitalisée",
+          "source": "France 3 Régions",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQU3hxcVRjMXBTWk9jaWg2X0gwUk0xU1VKajlsN2kwOUU2NlVzX1JacEVoM0RrYjgzeFEzdTJNZmF1SElnanVvVDBoaGlLOTRRRXVrUlJ4Sk5nY1Zfd0hibzYwT25kd05SVzJvZ0ctZzJlRnJnVURFcGI5ODVncTNqTXhFZ1FacHdUZGtZOVFFTVJzdU1YbGw3aFBjWE5zem5MTmVDdEREOEtKVUlCVnQtNGNlVUpOR3VWR3RkRC13eTRYd3ppektKejRJNlZSdENJQkJ3SFVhQUJxWXFpTFBwdGxna3B3eld2MG9BdFZPR3U2ZzQ1Q2h6M3kzbkdySFhUQmtaeUQ2YldIX0Jtd2JhSm1CaGhZMVNhM2JwZ2RXVFB5MjBydlpkYWk4bnFSUUZuYk42a2ZZUldJUHozUDVuVXJTVzFVck0?oc=5",
+          "publishedAt": "2026-12-05T10:47:23.000Z",
+          "severity": "info",
+          "titleZh": "“我更愿意专注于我宝宝的健康”：暴力袭击的受害者朱莉·马丁内斯 (Julie Martinez)，克利希拉加雷纳当选议员，住院治疗",
+          "content": null
+        },
+        {
+          "title": "Ligue 1 : Paris enchaîne une dizième victoire à Toulouse",
+          "source": "Orange Actualités",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTl9nQUNOQXM2bGZrN0kzUTJ3UHZXbU9ka1FpWHJMa3pGUnB1dnloQnRCUnpxZEFNeDVOZHczNmQ5X3pyMmZaWE9tTDMyLU8zLVVYWWdURFNpWDJGWnhfdHM3eHB3R2pDcnBsN25QTk5RRkVKdnNMMk9TVXFkR3prMlpmMFczSldWbTM5ZDNONmlucFBPYml0M1hzbWFiQS1IQWdhVkg0LXM1VTZxci1z?oc=5",
+          "publishedAt": "2026-12-05T10:41:31.000Z",
+          "severity": "info",
+          "titleZh": "法甲：巴黎在图卢兹取得第十场胜利",
+          "content": null
+        },
         {
           "title": "Julie Martinez: agression et menaces de viol près de Paris",
           "source": "Le Matin",
@@ -72,12 +217,12 @@
           "content": null
         },
         {
-          "title": "Le théâtre audacieux des acteurs neurodivergents de Back to back sur scène à Paris",
+          "title": "Paris museums celebrate French Impressionist Monet 100 years after his death",
           "source": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdlNDam5yb3ItRE9KWUxNZUFlWmFld2sxNmtCZ1RILWh5czhMUjM1RmlaWmFvVWdMQUcyWFVqYzFGY2s4YzRxOVZUb3h6cDJEcWJXNlBHZEtLSmR0bGdqMkJyVGxkdk1LZGNEMWVuVkFCRS05TXBnWks4TzF6MGRKMU9rdThmb2g3UzZJc1paMWJKMEdfU1J2NVdCWGp4dUw5OFRXczJnd1N0MXdNYld4b3RYcHJIdTc5WE5wX3A2SGhVbXYzRGpGQ3lOTzJoTzdYYmNXeEVZVnZBdG9wSEptdDk5OU8tMWNidEE4?oc=5",
-          "publishedAt": "2026-12-05T10:01:33.000Z",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNGQ3Q2JJd0RqR29ROXRqSDQwdlY0RmtGN2YtRjVVSUpLaENTVTlNNTdFeTBRUFVQcTJfV25STHlwd1Y0MTF4NzgtUDEyMGJTRF9LN21DU1daLS1oNUVxbWQwQ2t1ODltdTFDakxveXdjakhpWEIxX1ZCTzRQM0h5OXBvMmZoLTV5T19pUHduS2JkOXpxcTRsYklTbzc2bkc2TGtFcjdGRWIyY3RjOEswMEkyODBNZmpUT215YQ?oc=5",
+          "publishedAt": "2026-12-05T10:01:52.000Z",
           "severity": "info",
-          "titleZh": "巴黎舞台上神经分叉演员的大胆戏剧《背对背》",
+          "titleZh": "巴黎博物馆庆祝法国印象派莫奈去世100周年",
           "content": null
         },
         {
@@ -90,6 +235,24 @@
           "content": null
         },
         {
+          "title": "Près de Paris, une élue socialiste victime d’un « guet-apens d’une violence inouïe »",
+          "source": "Le HuffPost",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOVZyc240cnJYNnI3UlFZZEZPbFR1ZWdPbGJWdkZINm9ZU3RCVDVTUk5ZWkl6UC01WEllQVpJTTg5NjBKNlVJWG9JOTRnUlg3bFJxUk9kRi15TXZKbk9TNy1QN3A5YU9uamdObXppOG1GdHF1V0FLRVlvZ0tHQk1fZjV5aFZ5SFRrYkVFcmtOYW9rVnpDdDZIZHdoQWtvMnZIVU80UUpXbkduNFFVb3U4c01pVFhDZlgwb1dyMzF4NDJNblNkWjY4bjZmeTRSTE1UY2NBZ2NRSFB3ZDR5UzhLNXY4RjNFYVk0b1pGOWVMbw?oc=5",
+          "publishedAt": "2026-12-05T09:51:46.000Z",
+          "severity": "high",
+          "titleZh": "巴黎附近，一名社会党民选官员成为“令人难以置信的暴力伏击”的受害者",
+          "content": null
+        },
+        {
+          "title": "Un biplan Stampe SV-4 restauré et remotorisé Renault 4P03 rejoint l'AJBS à La Ferté-Alais",
+          "source": "AeroWeb-fr.net",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM25QSTVORXBmUHIxbWFjRVIzeHIxWHNtSy1SSzIzTXZwTzdyd2t4TWpZUDB3UEpDbWJ5MUN6aFo0X25DMjg5N0dSeHpGWmFZU01LT1JDc3d0UUI1anp3bnJZaFdwTlpwOXVvNVRPUE5TdUp3UUp0MlV5QzFhaTVlQ256OGZpS1ZtRS03UDQtazdpYXBQb0ZFZVRPZ3NnbXhXU1lvYnBmR3RubjNHd095R2hPZzZGUEpVeXc1WlVMRQ?oc=5",
+          "publishedAt": "2026-12-05T09:31:04.000Z",
+          "severity": "info",
+          "titleZh": "一架经过修复和重新设计的 Stampe SV-4 双翼飞机雷诺 4P03 加入阿莱堡 AJBS",
+          "content": null
+        },
+        {
           "title": "Video | France Protests | Hundreds March In Paris To Honour Black Man Killed In Suspected Racist Shooting",
           "source": "NDTV",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdXV3bnJSZS10ZUJlTFRNdmVuMnpVaFJzQkg1WkZWQ0lXbW1tVkpPajk3RnY5OHNtWEJ2QUw2eUZwUWJseGtZdmRXZ2tBNlVsd1lZMUlSRi1KbnZSWUoyc1pIRXdqUTdKRFZtdlcxZXV0N1ptLTRPVVNFeXpIZThJODFhM0lXZkltTmc3ZURndEJDVEJPTWVIT1RTM19ELUF6S0VQM2VONE1VSzBIOG9ndC1xNEwxUXBud3pRbWIwaUhLR2VjbjRKTi1B?oc=5",
@@ -99,12 +262,30 @@
           "content": null
         },
         {
+          "title": "Le théâtre audacieux des acteurs neurodivergents de Back to back sur scène à Paris",
+          "source": "tv5monde",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYmdlVWF6SW10cUExVkItRlJ0aGlFYTlFZnloQVNnZk9VR0dkanJldDRKMVV0V1l3al9TUEF1XzFGWnhITnNuOGZTMWRKVFV1Zm1HMGwtRmJSNXBBNERTc0xDVC1DVzNXY1pjYnpvR0ZkdmFQYUNRSzFrTVN2eWZ6WTktNlp0NlFIUFl0TWtpd2lJWkZOQW4zQWRzalpqR2pnb3phQmdGVXFVRUVmOUVhNHZWWG12VUdlRFE5OVg3Y0YxTjVq?oc=5",
+          "publishedAt": "2026-12-05T08:59:00.000Z",
+          "severity": "info",
+          "titleZh": "巴黎舞台上神经分叉演员的大胆戏剧《背对背》",
+          "content": null
+        },
+        {
           "title": "Périscolaire à Paris : 280 animateurs suspendus depuis le début de l’année, Sarah El Haïry appelle à renforcer les contrôles",
           "source": "Europe 1",
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVTRkVWZWMDdOSnVjWnF5cTV2VEFmXy02TG95enZlaDhsRFBfSWM5TWp3RHBMY2lMYUdFVzgyWTl6OHNLZU1HdjJPUlRTT0F1d1ZwYUhYaTM5aTdPTXpUUjc4MnN4RFVLbDJRQkZJU0U0ZmNNNC0xZzR1UDZHM3JJY3N4VE5Fc1NIcDhyQTQzTnpuZ21EVVpsWTI4SlQ4UXBwMUt3R1dSd3l4dnhVZ1pSZDMxVkk1RjVFaXlGR2p5dmVIeE9mUUJSZGJoSGtKOWFabWZqZ2FKRkNIMXNLX1FmRS1wTDU4YUhjcXRSa3JEMVQ?oc=5",
           "publishedAt": "2026-12-05T08:46:00.000Z",
           "severity": "info",
           "titleZh": "巴黎课外活动：年初以来280名领导人被停职，莎拉·埃尔·海里呼吁加强管控",
+          "content": null
+        },
+        {
+          "title": "Le Stampe SV-4 F-PSEO restauré et remotorisé Renault 4P03 rejoint l'AJBS à La Ferté-Alais",
+          "source": "AeroWeb-fr.net",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTdYeEw3VEZFLUVrb00tTE56SW9vQ3loMGJYdnFfZ29KQ2xibU1nRWdzcXRMcVpibk8tT2htb0J4ZUJfbEtPdW40THd5Wk9qQ3dvdzB5cUE3bFFjWElnaGpHWWMxT1psdTZtUDhybk5ybjVkMG0zcEZfLUdtemNhQlV1OHRuOUxoRy1kb1FmNjZmUEpjOE9seVdqRkFucHNMUnk3RUxsamN3dlg4bVN1bUhWLUdKWDNNNGtEb2xKbGlYcjlTbkc3b2FSN29vbUU?oc=5",
+          "publishedAt": "2026-12-05T08:25:06.000Z",
+          "severity": "info",
+          "titleZh": "经过修复和重新设计的 Stampe SV-4 F-PSEO Renault 4P03 加入了 La Ferté-Alais 的 AJBS",
           "content": null
         },
         {
@@ -132,6 +313,15 @@
           "publishedAt": "2026-12-05T07:30:00.000Z",
           "severity": "info",
           "titleZh": "马利克·乌塞金 (Malik Oussekine)：在巴黎被两名警察杀害的年轻人去世 40 年后，计划举行多项悼念活动",
+          "content": null
+        },
+        {
+          "title": "Commentez sur l'article \"Actu Paris - « Un guet-apens d'une violence inouïe » : une élue enceinte agressée devant son domicile à Clichy-la-Garenne\"",
+          "source": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sZVRGSnhObHQ5RGdGNUlTTW9LT2tHWmdXbEY0dnN2WlZMZGFpbFZmMEpUekYyQ19CU19HeXVlcVNDWWQzQ1QtTHJWMm44dUE4cll2MmduLVFJbmhFY2F6UA?oc=5",
+          "publishedAt": "2026-12-05T07:20:47.000Z",
+          "severity": "high",
+          "titleZh": "对“巴黎新闻 - “令人难以置信的暴力伏击”：一名怀孕的民选官员在克利希拉加雷纳的家门前遭到袭击”一文发表评论",
           "content": null
         },
         {
@@ -189,15 +379,6 @@
           "content": null
         },
         {
-          "title": "Que faire en décembre 2026 à Paris et en Île-de-France ? Le programme des sorties et activités à ne pas manquer",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTVJnRXNRQ3IxVTM2UGpjZE5vRUphUjRSWlRsazNxNlZHVjFiaWxfcEVIRDB5aEVuZ1NGNVdDdWR2N0sxUkNwVmd1dWprRXRfMVFVYmVwWlFiNE4zZTltYTd2SGZER2hfOWctU3o0ajE1YXRmWHJyNmRnV1lVOWo1Z1pOaHY3UEhDRUlZNnFGZUhIbzdZSjM0bE1xbXpBREozRHZNbF9IYm9aNk1sLUx0bGo5U1VhRk9vMF95Vzl5UnRqSFk2dmpGM040bHI0M0FlZmtjWlBhZHpJNzNQTjFTdVVoWXFTNlRFTWh6Q2Fjenc4N2M1NHhkWmd0ekNtV0o1?oc=5",
-          "publishedAt": "2026-12-05T05:14:46.000Z",
-          "severity": "info",
-          "titleZh": "2026 年 12 月在巴黎和法兰西岛可以做什么？不容错过的郊游和活动计划",
-          "content": null
-        },
-        {
           "title": "\"Il y a eu une rupture\" : 40 ans après la mort de Malik Oussekine à Paris, le maintien de l'ordre est-il plus brutal ?",
           "source": "Actu.fr",
           "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPazg0TTBEaGdLVUJsU0Y5cGRlS1FGTVZLanF0bXhTRlVDVXJzRlhZUy1ZR2Z1Wl9kVFl2T0pEUGxwUmlsejBYY3lFNTJPUENxeUV3LUI3NE13clRnTXpzXzU5TlAzNmdxWTVhelYzQTlDUGdhYTZrTjZCSHUtT0ZzdWg4SU5oNzVFNXZPZTVwcFRiQnZVN01SdFo1M0wzVDBvYlRuRjV6cXA1VWRDdWZCaVEzb2p3SGk1a1RJd3E1R1pJS1FVU2RMdVRsTGdGM2xHUTNjNzRRTm94cHRqUzAzRVl5NFVGUzdMVHVmdV94SnBTTVdnV3dPcnBHMA?oc=5",
@@ -214,189 +395,169 @@
           "severity": "medium",
           "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
           "content": null
-        },
-        {
-          "title": "Tear Gas Tested Only on Men Is Now Being Blamed for Heavy Bleeding and 15 Miscarriages Among French Women",
-          "source": "The New York Sun",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTk1KS000c1FRcDg3YnAzVExYM20wM0JqUzc1MjBTVmNVbkpxYXZLMUxXUWl6VkRQc3VwaHJhVlpyUU1fRW1PRXJRWVNLNkFNUmhyR0lsWHZPTlRsejVZTThIR3JpSl92NUxvVnRMcGVWYnQzN3RxM3NYdGJiemRtS3Y5a1dVSmxxQVVDaHdqMVdBVjNTR0p6ZWtiT1FzN20zbXBYelpSVXRWMnpTQXJzRVJURzNuZmJiblNYMUUxZ3M4SlA4Rm14QWVrcTNpd2wy?oc=5",
-          "publishedAt": "2026-12-05T02:48:00.000Z",
-          "severity": "info",
-          "titleZh": "仅对男性进行催泪瓦斯测试，如今却被指责为法国女性大出血和 15 例流产的罪魁祸首",
-          "content": null
-        },
-        {
-          "title": "Saint-Pierre-des-Corps émeutes : interpellés deux mois et demi après, comment l'enquête retrouve les suspects et ce qu'ils risquent",
-          "source": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2l5MmxmRERyVTBkNEJrMFUxbklXaGdhRFpHTHFJSDJKeU9iTDdoYlNGZ2EtdkUtQkRwUkkyMV8yZnFnd0NyNUZxTkdpSVpJRGhoS1JPM3Q2V2FrSERRaVlhQzJ0dWw4bDVrNzU2MkR1elFSZlRXZFVDNHpOaWdRMDFpRVp1dzZsclZWR2Jld09USWozVmI3WE1ST0RoTGRf?oc=5",
-          "publishedAt": "2026-12-05T02:38:00.000Z",
-          "severity": "info",
-          "titleZh": "圣皮埃尔德科尔普骚乱：两个半月后被捕，调查如何找到嫌疑人以及他们面临的风险",
-          "content": null
-        },
-        {
-          "title": "Après la violence, la délinquance d’État",
-          "source": "cqfd-journal.org",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56cG1xV2NPSExPS0hKWDhoY3lObmNYbW9XZXZ6WW5sZUhIOWc4aU5pUGFDOEd3bkxEUGt4dURQQnhkbTNtbWRLdEttOEJrRVdpcE9aZ3pQOVVoNktuVkVCc21sTjVHV2JxY3Zz?oc=5",
-          "publishedAt": "2026-12-05T00:33:38.000Z",
-          "severity": "high",
-          "titleZh": "暴力之后，国家违法行为",
-          "content": null
-        },
-        {
-          "title": "Ouvertures et grands événements attendus en 2026 à Paris et en Ile-de-France : l'agenda de l'année",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmRfblllM0Q0VkZXUGExbEVqQWNudjNqa2hnd1BVc3RhZTViRFhPUHIxUDFhbV9udlBTLWtNYnYteEpMa05yWWtGUFNETE5CcjBLT19RTmNJWGUzM1RIaTV3OWhiV1FtOV9ieTRReWtiNnlYMGdCa1hBNGdfYXY5cGNVaTNsT3hkTU9mRGJ6XzhqT1QzSFdpeVB4QjdkQVRuaEd3cmF6VThEaVZTNWg4NXF5ZmwyZVlkNzdEU0lXZVdfUGR2Vm5mQkZScWREQQ?oc=5",
-          "publishedAt": "2026-12-05T00:19:31.000Z",
-          "severity": "info",
-          "titleZh": "预计 2026 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
-          "content": null
-        },
-        {
-          "title": "Périscolaire à Paris : 281 animateurs suspendus en onze mois, dont 108 pour violences sexuelles",
-          "source": "Le Journal des Français",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjBKRl9HcktjcmI3YnBYaF9Cd09adWxwLUVrRENtbHhDVlpzeEFyQ1dRNHZqMjRyR09fbjl6SVZKdGFBWE00M21NYTdKSmNLRGtoQ0FORUtUZFVTWV9vbWxnd1VORmd3WTRIZTFvTkwtcUpyVUxLU1lXSzkyd3NreG9LRFVuVGFSTWZtQ3VVdjFkaEM2VmZwSXRraDNSSWp5aDdBX3JpWERCZVl3Y0pZ?oc=5",
-          "publishedAt": "2026-12-04T23:40:00.000Z",
-          "severity": "high",
-          "titleZh": "巴黎课外活动：281 名领导人在 11 个月内被停职，其中 108 名因性暴力",
-          "content": null
-        },
-        {
-          "title": "Paname, le grand Paris du rap",
-          "source": "Télérama",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY29hOU1qZDNRSHNyTktNSEdvVjJiQnFuWmc3RUJRNC1xUWxONUlKb2tReVlNNW14bE5OejU3TUlkZmJLMEcyQWZNbzBNcTc5blE3NkVNc1lvaFkwYVYwd1ZSWXJ6N1pJcWZDdzFzbHQzNEhsTXl1WnhtLTZDanZxUm5MeXpDNHp1bFlUZkxzRF9waF80UWkzRg?oc=5",
-          "publishedAt": "2026-12-04T23:24:31.000Z",
-          "severity": "info",
-          "titleZh": "Paname，说唱界的伟大巴黎",
-          "content": null
-        },
-        {
-          "title": "Haut-Rhin : une enquête ouverte après des signalements de violences sexuelles commises par un enfant de 7 ans",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZXk2d0xNdkFXemNFd3J4TzFXc1ZGNHEzUFI2TV9JaFFkQlIwbWlRR2NZaHF1QXMzekZxUmd0czlMdVB0c0JMZEI5VmZjYXZEaGkwQ0Rha0EyeG5VT2FmMVJkMTdTUE9vQlRvYnZHdGhVZXJyU00xTE14SWNJSWZ4ODdwTThiUmg5LTFaeFNoSmFyU0JFTHduOWRvOWZEWEZYZ2dpVUM1T190T2pNczdTUVBmTFpTM1JKUjJTeg?oc=5",
-          "publishedAt": "2026-12-04T21:48:25.000Z",
-          "severity": "high",
-          "titleZh": "上莱茵省：针对一名 7 岁儿童实施性暴力的报道后展开调查",
-          "content": null
-        },
-        {
-          "title": "Mobilisations du 1er décembre : face au reflux, s'organiser à la base et tirer les bilans",
-          "source": "Revolution Permanente",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeW9ONWZfVm5UOUJYdWdEd2x4VU5oaDE1RmhhaVFua3otdEJrSVRPOVlNVTVaNnU3YVJ4eF9CbGJrNzZQOHdCUktXWnRSVDRybGR4Vm4yVEcycVdQQkVGYVNwMzZDUWNhcUdDa2dFRFdEUlNwNlNmc2cyRlgyUm9QVmM2bnlpY3dKcW43MzRPSkFjMzJsWjZiZXRKTkNuMkZ6aG5MaVdLVVl2RmdTRF9ianhVWktId0d1N25OYldhTdIBxwFBVV95cUxNM1lXQjh4c0ppLW0wYWtBVS1iWF80RFVpSGhnVGUtbFJiN1I3NlRXdl9Qbkhva3ZpbGtUb1RETkcwbGVITER3ZWlOcWI1alh2WmFHelpkbnVlZ0VyLWNlSWJRaFVENUdKRWF1T1gtb18tOXdJdnRYeVlFaVhzekhQWkxQd0hZVUZBWWtlZXNSU0gyRFpzSmF3ZW1ITnVEQ2lUQW1hQlR0aE9TR1RrQVY4bDVxUUZ6WDBWdkk1aWhndkJyRFduUDlv?oc=5",
-          "publishedAt": "2026-12-04T20:54:52.000Z",
-          "severity": "info",
-          "titleZh": "12月1日动员：面对低潮，基层组织盘点",
-          "content": null
-        },
-        {
-          "title": "Violence éducative et violences sexuelles à l’école : le chiffre fou du nombre d’agents du périscolaire suspendus à Paris en 2026",
-          "source": "Centre Presse Aveyron",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNajlNbmNORVl1Vk0xVm9TdW1LZGFUUzJOdU9xZVYteVJYSXVZTktIeUw3d2IzdXpkU2lGMnFpTjBSTHlmVldqOS02UWlyNmtsZ2dkN1VBWjdHSTA3dFlVWkJXWlBRQmd6U0lxY0VXNnJUMjRQNmVzNWlaN192MUtxSUt6S2MwcWtTanNKNHFVTjNMbW95eXdZMGJYdVFEalh5V2RGMlFZQll0TVV0aXdKR09zZjJxTkFlYnJSWmk4UGJ2bENDaGY4YkhSdk1hTk5pcFM4WURhSk12SmRQYlp4cWNDdzR1LUFYX2JMV3k4Q1E1RVBCYjBSS040VEV5WW9EOFJEQzAxSTltNjIzWGZOWGFn?oc=5",
-          "publishedAt": "2026-12-04T20:35:00.000Z",
-          "severity": "high",
-          "titleZh": "学校教育暴力和性暴力：2026年巴黎停职课外特工人数的疯狂数字",
-          "content": null
-        },
-        {
-          "title": "France, U.K. call Russia's claim of annexation discussion a \"crude attempt at disinformation\"",
-          "source": "CBS News",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUzRRc2xzNmhPcU5Wd283cTEtb1c2NDMxd2d6OGwyVjJfU0txeVRJRzZpMGhFSVE4U1VZSDNKQVpadFcwd0hlbVpPUC1tQWdtNHpTRWt3cC1OTksxamsxeDRDSTUxMHU0cXd5SWh2YTNMa2s0U2VCcUhfYUc?oc=5",
-          "publishedAt": "2026-12-04T20:31:41.000Z",
-          "severity": "info",
-          "titleZh": "法国和英国称俄罗斯声称进行吞并讨论是“粗鲁的虚假信息尝试”",
-          "content": null
-        },
-        {
-          "title": "Senegal FA protests 2026 CAF Awards over alleged irregularities",
-          "source": "Citi Sports Online",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWdXVGpiTWJTMFNndVdndUNTN2dTT2dnNzhLSFdBbFh2SnEtd0ZEY2ZNZ2N0QXRKLTd0WmZSNzZyNHpJT2Y4WVVHWTQ1WjM5aE54RnRnUUJWSy1iNlk3S2I5YUV5QV9tclZlcDVubEpZcXRRLXc4UlBXU1c1cWsyRWdXZXZ4Z0c3NVRyNXZfUTBLb2RMR3VKdllhNmc2Z1A0aEg0?oc=5",
-          "publishedAt": "2026-12-04T19:34:30.000Z",
-          "severity": "medium",
-          "titleZh": "塞内加尔足协抗议2026年非洲足球协会奖涉嫌违规行为",
-          "content": null
-        },
-        {
-          "title": "Guerre en Ukraine : à Paris, les Européens cherchent la parade contre la flotte fantôme russe",
-          "source": "La Croix",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHVwSkR3ZHdhUW5oaXR6VXRoNWpaclFoMTNnMlA3SmxBWjJDT2xMb0pWYTJvWFJPV0JsTHRmQlZSNTBCUkdHeXRZVHZNdTE2SmNTR3R1ZVFEUmpqLUg4OU1uV3lSbW9VNW1xamlJaV9Odzk4a0ZXaHNrcTJfQkNFeGhGeWdWTWlhck5JUkR0Ykk2YkRfZC1Eb1FLWkRadjRoVnFLYU1qb0dHTXQ4NjRabUtRa0NVX3d2X3dDTDZlNDNOWDZoWkZLNElnbDdiaHdXWTZKcw?oc=5",
-          "publishedAt": "2026-12-04T18:33:46.000Z",
-          "severity": "info",
-          "titleZh": "乌克兰战争：欧洲人寻求在巴黎举行阅兵式对抗俄罗斯幽灵舰队",
-          "content": null
-        },
-        {
-          "title": "Grève chez Viandes du Breton après l'échec des négociations salariales",
-          "source": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1A0ZmVVSm8wcE4tdU1WSl9mSzRsRTFoaGtKX0Y5WTdJVk1aeGJtRVl6UEJDQ2ZnTHp1SHM5aTNQTnpqQkliVmUyZ1FFRm5KWGw2VHJJZE9ORElCc3ViNExhcHpSUWFucTR1Z0xTWFNYQ3ZlbnZnVGRvZVFULUFhU0JVbzdkQklwQ2JiODRrQl9mT3Q0LVlMbEJaUm5RVUtGWi1LNm04UGcySWRWeU5uSEVfbw?oc=5",
-          "publishedAt": "2026-12-04T18:16:08.000Z",
-          "severity": "medium",
-          "titleZh": "薪资谈判失败后维安德斯杜布雷顿工厂罢工",
-          "content": null
-        },
-        {
-          "title": "Bons plans pour les étudiants et les plus précaires : les adresses abordables et pas chères à Paris",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQVZaX0pSaHlqd2g3ZWVwRk4zcHFnZWJad3owb0o5MkhBdzMxc0dlYTFwUDFZQUpNUFp1UlRteEk3OGlJYlNpbnBRTDQ5VzZmREpVU2VDSDRSZ0pJN2pSTDRGM3h1Zmd0WEM5ZjBFOVI3ZV9nV3N4dlJITUNBWk1CM01OLVowY1RPeS1VRG1FLUhkRFlVWkQ0d1VhZ0xLNW91TlVWWGVzSks4RlpRa2U4TWxfcnNfZnpMODBEUG14ZU5wWjJsR2VndWdQRDFsSGstUklHNGJOdlFMN09sc3c?oc=5",
-          "publishedAt": "2026-12-04T18:15:40.000Z",
-          "severity": "info",
-          "titleZh": "为学生和最不稳定的人提供优惠：巴黎经济实惠且价格低廉的地址",
-          "content": null
-        },
-        {
-          "title": "Condamné pour violences volontaires : comment invoquer la légitime défense en appel ?",
-          "source": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDYzanlOWlpPYlg3QmJ6aFFPVzl1U2Y3MFlWS0xqbUxyanlhSUxrRzlQcFNGUXFuT2Izci14TmRzME9vNW1FaVRvZExsdVRnNFRFSEVKUnNWWmNTb1RLQ3o4ZVhHWXRncTVhU3hUSGo1YWlNcFZKa0xHcTQzUVhJRlFVdGdlSWRhMXZ3?oc=5",
-          "publishedAt": "2026-12-04T17:58:00.000Z",
-          "severity": "high",
-          "titleZh": "故意暴力被定罪：上诉时如何援引自卫？",
-          "content": null
-        },
-        {
-          "title": "Why French Police Arresting Andreas Malm Exposes A Free Spee",
-          "source": "ИФЗ РАН",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFBuejF3VDdBcVJUcHFSYUc4Q0Vwc1o2ZVIyVjRONUpNOUFsVUFEN1ZNLXMzc1EzMzN6dVhJS2djdThKb2JNbDIzNFJnMHZBNzctNnR6QjRCOW9MMmhFeWFsbjZqWEYydnFkQnBxLWt3b1Njci1sM3NyM2paUGlrX1dwMGNUUUJQVGdpSTRfZEJCNUxWUEE?oc=5",
-          "publishedAt": "2026-12-04T17:44:41.000Z",
-          "severity": "high",
-          "titleZh": "法国警方为何逮捕安德烈亚斯·马尔姆并曝光自由施佩事件",
-          "content": null
-        },
-        {
-          "title": "Plombé par la taxe sur les petits colis, cet aéroport français va fermer",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORW9kSkI2Rjk0NXhTalpLNGpFVVZlYjk2ejctYUxlejcwM0hGRjdjbWtzVXB5S2lrekstSjM3RTVJZ2F4aWd3Nlczc1EzTno3RHNmNnBtYlpFNDUtZkc5SFl5WXJHLUNlZzZaY3VWSDZzQ2pMbmVGNGhuZkpiX004RjdGSDVWTHAwZGJMRFdIUE1UUndtRHp6YS1OVWQ5VVB3N21FdkYtLWxSUW94U24tbEpaSzRNRzdGWVE?oc=5",
-          "publishedAt": "2026-12-04T17:40:57.000Z",
-          "severity": "info",
-          "titleZh": "受小包裹税拖累，法国机场将关闭",
-          "content": null
-        },
-        {
-          "title": "« Une glorification de la violence » : grimé en super-héros avec l’IA, Javier Milei se met en scène agressant des journalistes",
-          "source": "Paris Match",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdEw5MkV5ZXM2Wk5xdnY4alNqb0hHNnRDRTVwVF9uYjR2OXJ4SC1KTl9HNk94akZ3SDVYTENDYnUtdUFhVkRrM0JxMldwWHowTmxRbkl1SFFCMmR3UmE3Z2FuRGZEOElSVGpYT3NsbmwyclhETzltRzFvV3lmcEFFUVFLMnBMTWlwSERoekZrZXI1Y1dnc3hiMEZWVDkzS1c4eU5zN3hhQXIyZ01FR05POUpud3ZlRjVQRHZFU3BocTRaWTd5T0VETkdhczFrZmFYTGd0R3c2ZXZicXhIVVV5VDdNbjJJczN0U0E?oc=5",
-          "publishedAt": "2026-12-04T17:19:11.000Z",
-          "severity": "high",
-          "titleZh": "“颂扬暴力”：哈维尔·米雷用人工智能装扮成超级英雄，攻击记者",
-          "content": null
-        },
-        {
-          "title": "À Paris, 281 animateurs du périscolaire suspendus en 2026, dont 108 pour suspicions de violences sexuelles",
-          "source": "Le Télégramme",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTXIxUE4xWDdKbjhIa2p6d21FN3o5ZWd2WUtFSXdLbUZlSG5oS25pd1htMVdqSFV0UWxaMWM0dlE0dDE4VzhackdzYmF0d29hZkQ5dVU5XzlQVEhPalFlTXQzMTBoSWt5c00tRU1LcU5jejcwdDNXRU5rYlhod0NnQV8wNkJkaWtkT3czWERseVZHNENIbjkwcGtScWQtZnFJaUs2TS1ZMVpDMG5oQnlvTDV5X1VGUmVoZ25zeEdmc0VGZTJsaXRJLWFCaW9BTTl3NUt5YW5NY3c5SmgxMmhzM185am9JZw?oc=5",
-          "publishedAt": "2026-12-04T17:09:33.000Z",
-          "severity": "high",
-          "titleZh": "巴黎281名课后领袖将于2026年停职，其中108人因涉嫌性暴力",
-          "content": null
         }
       ],
       "places": [],
-      "districts": [
-        1
-      ],
-      "articleCount": 36,
-      "clashCount": 10,
+      "districts": [],
+      "articleCount": 37,
+      "clashCount": 7,
       "status": "unknown"
     }
   ],
   "latest": [
+    {
+      "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+      "source": "Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOSklpRHlKTlU5amowTG1LR3haeDNrdUdzTzQ1R29CNDk0U1F4cGJtSXJxc1BoYy1zQk9TWW9kT014SmluVzhZQkgxWTAtNG1PSTJPdWFWdE1VTV9RTGp3eV84ZEFfbHpHdTFEcm5BSDM3MDYtbXR0SjVOQU5YRmZCQ2dwR2ZfYkw1dlVRRlEzRUtGLVFXdDNoOXVVbGpKYzYzSUhKTkFRR3J3OVRCVnhEaTNJajNyVnBYTmt4NGwxLWtWWU03MWFzT3FtOWdVTHZZRmdrUTJfcGdybXlCYXZ6TWpqcE5oa0stSEtRbDBqNWhyX3FzYzJ2MzlCenlBYzRET3BDVjdiRHEtYm9UbUk1aWJZYVRkU2EzRU5xbDNGS1Jpb1d3ZEE?oc=5",
+      "publishedAt": "2026-12-05T17:10:42.000Z",
+      "severity": "medium",
+      "titleZh": "“不再进来，不再出去”：法国拖船水手在主要港口再次罢工",
+      "content": null
+    },
+    {
+      "title": "Manifestation en octobre: Un jeune Luxembourg arrêté en France ? Xavier Bettel répond",
+      "source": "RTL Lëtzebuerg",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUkzNDR6emdVa3AxbGhrMW9JVTJkSjVRNy15eGRUMzBZM0JXaTNqR1I0REFPMVQydmJlVHMwdXhFVEpDb2VtcHNTVkp5ZFZXZlpFVktxQlZTUDBiTHp3S2N1Q3JHSEJ5Wko5UG5fa3I4TzZPSzhmdjV2VGppZ0ZfS05ubDNsQUJ1aDZnbnJXZnBOei11WTU5R0lHYV9DOHBV?oc=5",
+      "publishedAt": "2026-12-05T15:15:00.000Z",
+      "severity": "medium",
+      "titleZh": "十月的表现：一名年轻的卢森堡人在法国被捕？泽维尔·贝特尔 答案",
+      "content": null
+    },
+    {
+      "title": "Le coup d'envoi de Manchester United-Coventry retardé à cause d'une manifestation de supporters ayant bloqué la route du bus mancunien",
+      "source": "franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPbE9JSFVLMWpIZXN1WGNUcWxKYldXeHY0SVNRem1nQ2VKOXgwWlBBZFJnQnR5Y01la21sVzM5bjAtMXNDZi1GbDEzX0FUYVZ5ZUdWeDIyamJlaEFjMXVoRThrVjB3ME1LZ0NkQ09RZnVQS0dqT3Npc0hlbFhpYTh2cmhvVmFVS3dpZFAwaVdfX0RlS0FtcXM2aGllNmZ6bDg4S1JHcjA2cXY0WHpuR1JIQmF2UzVVNXlWUmNnclN5cVF0eU1nRFpBNDlDV2lqSDZMY2RtNEp1amhkZHFxYnlPNTNpalhsXzJCYlBHdENCOTdPYkFLMjg4dVBnbFhRTzRBOW1ueWx2QnVTYUh6Q21qZkFrd0ExWkdPUzdYN3FPc0NHQy1HT0E?oc=5",
+      "publishedAt": "2026-12-05T14:24:56.000Z",
+      "severity": "medium",
+      "titleZh": "由于球迷抗议封锁曼彻斯特巴士路线，曼联-考文垂的开球被推迟",
+      "content": null
+    },
+    {
+      "title": "Travaux SNCF et froid : le week-end des 5 et 6 décembre",
+      "source": "MisterTravel",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVFqV2dURWx0NF92am4zQ093U1BNWDRQUVhUYmFndzhMclJMYmJNelpTMk9YYk1FR2tTdnBvV29pOVdRbmFiaWRPaDdoVGFuRi1DWkpmWnpMbzdtMnpfSDJqWjRIZ29NbnFoRDdqdEZNNUsxZnJwNGNOQXJOUTl3RERZcS0?oc=5",
+      "publishedAt": "2026-12-05T14:00:49.000Z",
+      "severity": "info",
+      "titleZh": "SNCF 正常运行且寒冷：12 月 5 日至 6 日周末",
+      "content": null
+    },
+    {
+      "title": "France protesters rally against banquets they view as far-right events",
+      "source": "Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTTFzS1JDLXZZbWdJaXlyN0JXQ2had0tkSHpjbHpMRkxmc0hUYm11by1CTy1ITUdNUjZ5TjE5MVViVWJJSnBZTUVNQnhuTFdocklhc25iWEVYVnYwMV9PbllOS0Q1SV9JS0RMc25rUnNubDlpMWpKWTRMdVZzVHRoQy1TZE9MNDBkaDhNYWJhM2NON0FIcUJhcmJRMmVReThIVjNqelRZZGNpWWZwb09ReXVPVm5rekZqRTdMV2NFU1hTTFhoakNBM0ppUk5oQlB6UHNZ?oc=5",
+      "publishedAt": "2026-12-05T13:38:55.000Z",
+      "severity": "medium",
+      "titleZh": "法国抗议者集会反对他们认为极右翼活动的宴会",
+      "content": null
+    },
+    {
+      "title": "Julie Martinez agressée à Clichy : ce que l’on sait après les violences contre l’élue d’opposition socialiste",
+      "source": "Libération",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVkliUGVkeXFXeU9OaldaWlNCVWlxMElwRlF5NXBURXBSNFdlTUpLQU8yYzVISnA3OGdZSXhOVjJod2JPZjBvVTRZdmdIOUg4VDNJTW5mX0N0LTdLU3gtZzRTelJuNnlfY1JLNUJUWDVDY29LbDZpaHBaNXZ0RDl1c25DT0txNC1LOWtMS1ctazk0em5kQ3MyQjZfcUt6S1ljWUpuVDVjdFk5bUVoc1dMUnpqaVpvNE8zeUFxdlpJeThocEFaTGJ5SUt1Q3JyQ2hMZm9WdGhqbkJRSWhDZ1lKU0VHMkJDSUNpbXpVS3gxcEl3alYzbGJHWjFJYnpyQnltVDktVDI1MDhxWklfNXYzMXR6RlVZd2VLcXc?oc=5",
+      "publishedAt": "2026-12-05T13:33:00.000Z",
+      "severity": "high",
+      "titleZh": "朱莉·马丁内斯在克利希遭到袭击：针对社会主义反对派民选官员的暴力事件后我们所知道的",
+      "content": null
+    },
+    {
+      "title": "Violences conjugales à Val-de-Reuil : trente mois de prison pour un homme de 41 ans",
+      "source": "Paris Normandie",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV0tJbEFuNnRpVUo3a1lFVzdnd2hQaUNWV21iTW1mQ1dWTXZaOVFLd00zUF9iQ3laOTRxZVR4ZlZlN2RMbjd5SE1RQzk1azZXdE9MLU1HYjhTNklIQXhtYllWeXdHUGExZ1E4TENaUmltRGtuckpKMU5HSW41LWtjWk5hSFFOT3JPSGJvbGd4b1dKVy0yZWFNQ0REb1pLalFDNmpobFBjUW5nVXlGdzVrWFJ1V1dpX3VvNGJqeEp0Y0IySzdoODFFVnF2dVdTby11MGhRSA?oc=5",
+      "publishedAt": "2026-12-05T13:14:00.000Z",
+      "severity": "high",
+      "titleZh": "Val-de-Reuil 的家庭暴力：一名 41 岁男子被判入狱 30 个月",
+      "content": null
+    },
+    {
+      "title": "The politics of the banlieues: Saint-Denis in the 2027 French presidential elections",
+      "source": "Palatinate",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemtzMVB6UFhldldEVkJKVkozclo2R1FubzZjdUFUN0Q5dEtjVXhlbkNhNjNjTHBza190NWtkTjEzSkRMamI3SFhVaU9UY1plSnhnYWNqY3FfYWxSbGFZdldxY1l0Yl9LTG5OUTNoRmR1TU5iMlY4Yk9YWnhmSmxNTmdUTG9kUzFTZVBZVDN1Z1NyYzJEZlNmOFBVUWZxdGU1bTdHaW1LUWVkQ3NWSkRXS0RqZ3E?oc=5",
+      "publishedAt": "2026-12-05T13:02:33.000Z",
+      "severity": "info",
+      "titleZh": "郊区政治：2027 年法国总统选举中的圣但尼",
+      "content": null
+    },
+    {
+      "title": "Netflix closes out 2026 with Emily in Paris finale and a Tarantino sequel",
+      "source": "Daily Voice Of Asia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSmFkNTdDbFhaZU51RVVGZDEtRVk0Zk1IVmF6UVNaWEgzTWxtVzhrd1RmX0Iwdk03c3dZczF2YngzcmJURkg5TFZJZEVKQjI5WkRvZ3ZRdG92YzEtZ1FGekZTZ2dMV0t4V2tEM3lxVjVQRzVoYm0xODJudjdzanVCZVhBbkM1WEQzeXRscjk2Q0pjT1k5cXNEdTI3NFFYVTNGVzVjUXA3eHhSVkoyYkU5cDZR?oc=5",
+      "publishedAt": "2026-12-05T12:31:21.000Z",
+      "severity": "info",
+      "titleZh": "Netflix 以艾米丽的《巴黎大结局》和塔伦蒂诺的续集为 2026 年画上句号",
+      "content": null
+    },
+    {
+      "title": "Cyclisme : la Classic Grand Besançon Doubs et le Tour du Jura sur NOVO19 en 2027",
+      "source": "Plein Air",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEpOYVcweGJER0VoN2JnaWtXZjFTcVVkbWh6UXFHZTc1cTY5SThIMUl2R2M5dnlERjBjYTRjdmR4a3JTRTdKcktScDd2bExOWDRMODBpMVBobnVUWGFXYmp4QkpZU2E0d1l1cHdOZ0FfNkpJd3oycHg1RzZydVpCTWxsbEJ6bU9ucHl2dHp3YTZXbDIyb3AwMWxmUkZOck5Eb29vMG5DWHBzZW5WWmU3cWlDU19ST3phQnVhWnI3YUQ3NG8?oc=5",
+      "publishedAt": "2026-12-05T12:12:00.000Z",
+      "severity": "info",
+      "titleZh": "自行车：2027 年 NOVO19 经典贝桑松杜省赛和环汝拉自行车赛",
+      "content": null
+    },
+    {
+      "title": "Questionnaire violences sexistes et sexuelles à l’école : que deviennent les réponses de votre enfant et pouvez-vous vous y opposer",
+      "source": "Reda KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWZfOEJQZzRUNVZaUm5kU0NsV3oyWlpSSEZJUGxVV0VBVU9ja0ZGeXEyRU1ZcnR2Y3hsLWlFWERXUGx2WTk0b1VmajNWT01YNU5tbmg1VHB3LVREeHlVQnhRa3ZkbHVVVzRnUExrcEk0cGpwVFM2U1ItZGhxOUpDSlI0Uy05Z0hVblg3TDYzRUZYa0VpcHVrLUJfNHFHUUw5bldJdy04dDBYOUZ1bEMyWHZzb0JNaG83SG5z?oc=5",
+      "publishedAt": "2026-12-05T11:57:00.000Z",
+      "severity": "high",
+      "titleZh": "学校性别暴力和性暴力调查问卷：您孩子的答案会怎样？您可以反对吗？",
+      "content": null
+    },
+    {
+      "title": "Que faire en décembre 2026 à Paris et en Île-de-France ? Le programme des sorties et activités à ne pas manquer",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTVJnRXNRQ3IxVTM2UGpjZE5vRUphUjRSWlRsazNxNlZHVjFiaWxfcEVIRDB5aEVuZ1NGNVdDdWR2N0sxUkNwVmd1dWprRXRfMVFVYmVwWlFiNE4zZTltYTd2SGZER2hfOWctU3o0ajE1YXRmWHJyNmRnV1lVOWo1Z1pOaHY3UEhDRUlZNnFGZUhIbzdZSjM0bE1xbXpBREozRHZNbF9IYm9aNk1sLUx0bGo5U1VhRk9vMF95Vzl5UnRqSFk2dmpGM040bHI0M0FlZmtjWlBhZHpJNzNQTjFTdVVoWXFTNlRFTWh6Q2Fjenc4N2M1NHhkWmd0ekNtV0o1?oc=5",
+      "publishedAt": "2026-12-05T11:51:00.000Z",
+      "severity": "info",
+      "titleZh": "2026 年 12 月在巴黎和法兰西岛可以做什么？不容错过的郊游和活动计划",
+      "content": null
+    },
+    {
+      "title": "French MP files police complaint after protest against Bardella in Guadeloupe",
+      "source": "Antigua News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdE4tLVhnaU5mdDdQdkJ2WHh2dHZwUXB3djdjeF9mRUE1c1lTMDY0OGNWZUZpRFI5ZTJySWlwUWcydWVaOTVma19TOUx5NktnTW5McXVkbG1tLWRVY083Qi12NWlCMFJVYmhZUEJaMlJqbzFldlhfdE0zV2NwVVpSNWVaeHplYnlBYjlaN3RYVjdwX090RUtwVVpZelE?oc=5",
+      "publishedAt": "2026-12-05T11:49:38.000Z",
+      "severity": "medium",
+      "titleZh": "法国议员在瓜德罗普岛抗议巴尔德拉后向警方投诉",
+      "content": null
+    },
+    {
+      "title": "Across Europe, students take to the streets to demand change",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaktnVHNTSWhlbkt6RlAxMnVFcjQxcEtqcGRTR0g4aVdaVEQ2YXNRUVdLMzU4SGFqamFSWHRQMURJQTZZV2UwTm1uYTlYMFJfS0pnSlhLWG1BY1BSTjFqekJ1LUd2bHp3WW1URDhzcnBFMUZMOWVYWkEybzZwUVlvazFpXzJGT21Ha0tYY2pQM29SeVhQcEg3VW9HS2N2TTdzd3E4VWROZ18ydw?oc=5",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "severity": "info",
+      "titleZh": "欧洲各地的学生走上街头要求变革",
+      "content": null
+    },
+    {
+      "title": "Weekend of fiery protests in France raises questions, costs millions",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
+      "publishedAt": "2026-12-05T10:54:33.000Z",
+      "severity": "medium",
+      "titleZh": "法国周末激烈抗议引发问题，造成数百万美元损失",
+      "content": null
+    },
+    {
+      "title": "\"Je préfère me concentrer sur la santé de mon bébé\" : victime d'une violente agression, Julie Martinez, élue PS à Clichy-la-Garenne hospitalisée",
+      "source": "France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQU3hxcVRjMXBTWk9jaWg2X0gwUk0xU1VKajlsN2kwOUU2NlVzX1JacEVoM0RrYjgzeFEzdTJNZmF1SElnanVvVDBoaGlLOTRRRXVrUlJ4Sk5nY1Zfd0hibzYwT25kd05SVzJvZ0ctZzJlRnJnVURFcGI5ODVncTNqTXhFZ1FacHdUZGtZOVFFTVJzdU1YbGw3aFBjWE5zem5MTmVDdEREOEtKVUlCVnQtNGNlVUpOR3VWR3RkRC13eTRYd3ppektKejRJNlZSdENJQkJ3SFVhQUJxWXFpTFBwdGxna3B3eld2MG9BdFZPR3U2ZzQ1Q2h6M3kzbkdySFhUQmtaeUQ2YldIX0Jtd2JhSm1CaGhZMVNhM2JwZ2RXVFB5MjBydlpkYWk4bnFSUUZuYk42a2ZZUldJUHozUDVuVXJTVzFVck0?oc=5",
+      "publishedAt": "2026-12-05T10:47:23.000Z",
+      "severity": "info",
+      "titleZh": "“我更愿意专注于我宝宝的健康”：暴力袭击的受害者朱莉·马丁内斯 (Julie Martinez)，克利希拉加雷纳当选议员，住院治疗",
+      "content": null
+    },
+    {
+      "title": "Ligue 1 : Paris enchaîne une dizième victoire à Toulouse",
+      "source": "Orange Actualités",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTl9nQUNOQXM2bGZrN0kzUTJ3UHZXbU9ka1FpWHJMa3pGUnB1dnloQnRCUnpxZEFNeDVOZHczNmQ5X3pyMmZaWE9tTDMyLU8zLVVYWWdURFNpWDJGWnhfdHM3eHB3R2pDcnBsN25QTk5RRkVKdnNMMk9TVXFkR3prMlpmMFczSldWbTM5ZDNONmlucFBPYml0M1hzbWFiQS1IQWdhVkg0LXM1VTZxci1z?oc=5",
+      "publishedAt": "2026-12-05T10:41:31.000Z",
+      "severity": "info",
+      "titleZh": "法甲：巴黎在图卢兹取得第十场胜利",
+      "content": null
+    },
     {
       "title": "Julie Martinez: agression et menaces de viol près de Paris",
       "source": "Le Matin",
@@ -407,12 +568,12 @@
       "content": null
     },
     {
-      "title": "Le théâtre audacieux des acteurs neurodivergents de Back to back sur scène à Paris",
+      "title": "Paris museums celebrate French Impressionist Monet 100 years after his death",
       "source": "France 24",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdlNDam5yb3ItRE9KWUxNZUFlWmFld2sxNmtCZ1RILWh5czhMUjM1RmlaWmFvVWdMQUcyWFVqYzFGY2s4YzRxOVZUb3h6cDJEcWJXNlBHZEtLSmR0bGdqMkJyVGxkdk1LZGNEMWVuVkFCRS05TXBnWks4TzF6MGRKMU9rdThmb2g3UzZJc1paMWJKMEdfU1J2NVdCWGp4dUw5OFRXczJnd1N0MXdNYld4b3RYcHJIdTc5WE5wX3A2SGhVbXYzRGpGQ3lOTzJoTzdYYmNXeEVZVnZBdG9wSEptdDk5OU8tMWNidEE4?oc=5",
-      "publishedAt": "2026-12-05T10:01:33.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNGQ3Q2JJd0RqR29ROXRqSDQwdlY0RmtGN2YtRjVVSUpLaENTVTlNNTdFeTBRUFVQcTJfV25STHlwd1Y0MTF4NzgtUDEyMGJTRF9LN21DU1daLS1oNUVxbWQwQ2t1ODltdTFDakxveXdjakhpWEIxX1ZCTzRQM0h5OXBvMmZoLTV5T19pUHduS2JkOXpxcTRsYklTbzc2bkc2TGtFcjdGRWIyY3RjOEswMEkyODBNZmpUT215YQ?oc=5",
+      "publishedAt": "2026-12-05T10:01:52.000Z",
       "severity": "info",
-      "titleZh": "巴黎舞台上神经分叉演员的大胆戏剧《背对背》",
+      "titleZh": "巴黎博物馆庆祝法国印象派莫奈去世100周年",
       "content": null
     },
     {
@@ -422,6 +583,24 @@
       "publishedAt": "2026-12-05T09:58:35.000Z",
       "severity": "info",
       "titleZh": "每周亮点 |这是你这周错过的事情",
+      "content": null
+    },
+    {
+      "title": "Près de Paris, une élue socialiste victime d’un « guet-apens d’une violence inouïe »",
+      "source": "Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOVZyc240cnJYNnI3UlFZZEZPbFR1ZWdPbGJWdkZINm9ZU3RCVDVTUk5ZWkl6UC01WEllQVpJTTg5NjBKNlVJWG9JOTRnUlg3bFJxUk9kRi15TXZKbk9TNy1QN3A5YU9uamdObXppOG1GdHF1V0FLRVlvZ0tHQk1fZjV5aFZ5SFRrYkVFcmtOYW9rVnpDdDZIZHdoQWtvMnZIVU80UUpXbkduNFFVb3U4c01pVFhDZlgwb1dyMzF4NDJNblNkWjY4bjZmeTRSTE1UY2NBZ2NRSFB3ZDR5UzhLNXY4RjNFYVk0b1pGOWVMbw?oc=5",
+      "publishedAt": "2026-12-05T09:51:46.000Z",
+      "severity": "high",
+      "titleZh": "巴黎附近，一名社会党民选官员成为“令人难以置信的暴力伏击”的受害者",
+      "content": null
+    },
+    {
+      "title": "Un biplan Stampe SV-4 restauré et remotorisé Renault 4P03 rejoint l'AJBS à La Ferté-Alais",
+      "source": "AeroWeb-fr.net",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM25QSTVORXBmUHIxbWFjRVIzeHIxWHNtSy1SSzIzTXZwTzdyd2t4TWpZUDB3UEpDbWJ5MUN6aFo0X25DMjg5N0dSeHpGWmFZU01LT1JDc3d0UUI1anp3bnJZaFdwTlpwOXVvNVRPUE5TdUp3UUp0MlV5QzFhaTVlQ256OGZpS1ZtRS03UDQtazdpYXBQb0ZFZVRPZ3NnbXhXU1lvYnBmR3RubjNHd095R2hPZzZGUEpVeXc1WlVMRQ?oc=5",
+      "publishedAt": "2026-12-05T09:31:04.000Z",
+      "severity": "info",
+      "titleZh": "一架经过修复和重新设计的 Stampe SV-4 双翼飞机雷诺 4P03 加入阿莱堡 AJBS",
       "content": null
     },
     {
@@ -443,12 +622,30 @@
       "content": null
     },
     {
+      "title": "Le théâtre audacieux des acteurs neurodivergents de Back to back sur scène à Paris",
+      "source": "tv5monde",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYmdlVWF6SW10cUExVkItRlJ0aGlFYTlFZnloQVNnZk9VR0dkanJldDRKMVV0V1l3al9TUEF1XzFGWnhITnNuOGZTMWRKVFV1Zm1HMGwtRmJSNXBBNERTc0xDVC1DVzNXY1pjYnpvR0ZkdmFQYUNRSzFrTVN2eWZ6WTktNlp0NlFIUFl0TWtpd2lJWkZOQW4zQWRzalpqR2pnb3phQmdGVXFVRUVmOUVhNHZWWG12VUdlRFE5OVg3Y0YxTjVq?oc=5",
+      "publishedAt": "2026-12-05T08:59:00.000Z",
+      "severity": "info",
+      "titleZh": "巴黎舞台上神经分叉演员的大胆戏剧《背对背》",
+      "content": null
+    },
+    {
       "title": "Périscolaire à Paris : 280 animateurs suspendus depuis le début de l’année, Sarah El Haïry appelle à renforcer les contrôles",
       "source": "Europe 1",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVTRkVWZWMDdOSnVjWnF5cTV2VEFmXy02TG95enZlaDhsRFBfSWM5TWp3RHBMY2lMYUdFVzgyWTl6OHNLZU1HdjJPUlRTT0F1d1ZwYUhYaTM5aTdPTXpUUjc4MnN4RFVLbDJRQkZJU0U0ZmNNNC0xZzR1UDZHM3JJY3N4VE5Fc1NIcDhyQTQzTnpuZ21EVVpsWTI4SlQ4UXBwMUt3R1dSd3l4dnhVZ1pSZDMxVkk1RjVFaXlGR2p5dmVIeE9mUUJSZGJoSGtKOWFabWZqZ2FKRkNIMXNLX1FmRS1wTDU4YUhjcXRSa3JEMVQ?oc=5",
       "publishedAt": "2026-12-05T08:46:00.000Z",
       "severity": "info",
       "titleZh": "巴黎课外活动：年初以来280名领导人被停职，莎拉·埃尔·海里呼吁加强管控",
+      "content": null
+    },
+    {
+      "title": "Le Stampe SV-4 F-PSEO restauré et remotorisé Renault 4P03 rejoint l'AJBS à La Ferté-Alais",
+      "source": "AeroWeb-fr.net",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTdYeEw3VEZFLUVrb00tTE56SW9vQ3loMGJYdnFfZ29KQ2xibU1nRWdzcXRMcVpibk8tT2htb0J4ZUJfbEtPdW40THd5Wk9qQ3dvdzB5cUE3bFFjWElnaGpHWWMxT1psdTZtUDhybk5ybjVkMG0zcEZfLUdtemNhQlV1OHRuOUxoRy1kb1FmNjZmUEpjOE9seVdqRkFucHNMUnk3RUxsamN3dlg4bVN1bUhWLUdKWDNNNGtEb2xKbGlYcjlTbkc3b2FSN29vbUU?oc=5",
+      "publishedAt": "2026-12-05T08:25:06.000Z",
+      "severity": "info",
+      "titleZh": "经过修复和重新设计的 Stampe SV-4 F-PSEO Renault 4P03 加入了 La Ferté-Alais 的 AJBS",
       "content": null
     },
     {
@@ -464,7 +661,7 @@
       "title": "BHV Marais : le grand magasin rouvre ce samedi 5 décembre 2026",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTUQ3SGRJZTdUdHF1XzdxV05qa2paQmhuSE9EZmpPUDVnS2ZGU2RtV3hDYWJ2YVl0UnZ2Ui02b2VDdHhxWWVtdHIwWTJMNlpoTFpuczJDQ1JOWklUSVlBV3pCMXQwaDVOS2FhVkdoajUwWjlKelZxU0YtTW50Qmd3ZGZvX180bFE0NThYRkdmN0ozSjhNYjZKaWlPbi1KNTRYaWZ6WTFpcFhlQktHd0c2SzZfNkVSTWU0R0cwY3FZalNYQQ?oc=5",
-      "publishedAt": "2026-12-05T08:24:30.000Z",
+      "publishedAt": "2026-12-05T08:24:00.000Z",
       "severity": "info",
       "titleZh": "BHV Marais：百货公司将于 2026 年 12 月 5 日星期六重新开业",
       "content": null
@@ -485,6 +682,15 @@
       "publishedAt": "2026-12-05T07:30:00.000Z",
       "severity": "info",
       "titleZh": "马利克·乌塞金 (Malik Oussekine)：在巴黎被两名警察杀害的年轻人去世 40 年后，计划举行多项悼念活动",
+      "content": null
+    },
+    {
+      "title": "Commentez sur l'article \"Actu Paris - « Un guet-apens d'une violence inouïe » : une élue enceinte agressée devant son domicile à Clichy-la-Garenne\"",
+      "source": "Actu.fr",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sZVRGSnhObHQ5RGdGNUlTTW9LT2tHWmdXbEY0dnN2WlZMZGFpbFZmMEpUekYyQ19CU19HeXVlcVNDWWQzQ1QtTHJWMm44dUE4cll2MmduLVFJbmhFY2F6UA?oc=5",
+      "publishedAt": "2026-12-05T07:20:47.000Z",
+      "severity": "high",
+      "titleZh": "对“巴黎新闻 - “令人难以置信的暴力伏击”：一名怀孕的民选官员在克利希拉加雷纳的家门前遭到袭击”一文发表评论",
       "content": null
     },
     {
@@ -542,15 +748,6 @@
       "content": null
     },
     {
-      "title": "Que faire en décembre 2026 à Paris et en Île-de-France ? Le programme des sorties et activités à ne pas manquer",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTVJnRXNRQ3IxVTM2UGpjZE5vRUphUjRSWlRsazNxNlZHVjFiaWxfcEVIRDB5aEVuZ1NGNVdDdWR2N0sxUkNwVmd1dWprRXRfMVFVYmVwWlFiNE4zZTltYTd2SGZER2hfOWctU3o0ajE1YXRmWHJyNmRnV1lVOWo1Z1pOaHY3UEhDRUlZNnFGZUhIbzdZSjM0bE1xbXpBREozRHZNbF9IYm9aNk1sLUx0bGo5U1VhRk9vMF95Vzl5UnRqSFk2dmpGM040bHI0M0FlZmtjWlBhZHpJNzNQTjFTdVVoWXFTNlRFTWh6Q2Fjenc4N2M1NHhkWmd0ekNtV0o1?oc=5",
-      "publishedAt": "2026-12-05T05:14:46.000Z",
-      "severity": "info",
-      "titleZh": "2026 年 12 月在巴黎和法兰西岛可以做什么？不容错过的郊游和活动计划",
-      "content": null
-    },
-    {
       "title": "\"Il y a eu une rupture\" : 40 ans après la mort de Malik Oussekine à Paris, le maintien de l'ordre est-il plus brutal ?",
       "source": "Actu.fr",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPazg0TTBEaGdLVUJsU0Y5cGRlS1FGTVZLanF0bXhTRlVDVXJzRlhZUy1ZR2Z1Wl9kVFl2T0pEUGxwUmlsejBYY3lFNTJPUENxeUV3LUI3NE13clRnTXpzXzU5TlAzNmdxWTVhelYzQTlDUGdhYTZrTjZCSHUtT0ZzdWg4SU5oNzVFNXZPZTVwcFRiQnZVN01SdFo1M0wzVDBvYlRuRjV6cXA1VWRDdWZCaVEzb2p3SGk1a1RJd3E1R1pJS1FVU2RMdVRsTGdGM2xHUTNjNzRRTm94cHRqUzAzRVl5NFVGUzdMVHVmdV94SnBTTVdnV3dPcnBHMA?oc=5",
@@ -566,195 +763,6 @@
       "publishedAt": "2026-12-05T04:42:30.000Z",
       "severity": "medium",
       "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
-      "content": null
-    },
-    {
-      "title": "Que faire ce samedi 5 décembre 2026 à Paris ? Les sorties du jour",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjczaUVCTVI1YmViQllSbHVTQzYzdlhqUlZvb0dXdWRCWVhZQjNzaUlKbmlaNUtDT2NrY21ZekhqSkVYZ0tyU0prQ1pMVjBWeWJnOHR6WjJvUUE5QzhBeThsdDhINnNhMndVTGVCN1hkY0ZpTGdMQ0JxMmhMdUxzQWYtajk3LWl5bHBuSjMxZU1rNU5PR0xaT25OVF9Uc3JsVmh3dzVJZ1ByeVpianNYSzlCNU51aV91RXVid2k5RGtQOEk?oc=5",
-      "publishedAt": "2026-12-05T04:00:00.000Z",
-      "severity": "info",
-      "titleZh": "2026 年 12 月 5 日星期六在巴黎可以做什么？今天的郊游",
-      "content": null
-    },
-    {
-      "title": "Tear Gas Tested Only on Men Is Now Being Blamed for Heavy Bleeding and 15 Miscarriages Among French Women",
-      "source": "The New York Sun",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTk1KS000c1FRcDg3YnAzVExYM20wM0JqUzc1MjBTVmNVbkpxYXZLMUxXUWl6VkRQc3VwaHJhVlpyUU1fRW1PRXJRWVNLNkFNUmhyR0lsWHZPTlRsejVZTThIR3JpSl92NUxvVnRMcGVWYnQzN3RxM3NYdGJiemRtS3Y5a1dVSmxxQVVDaHdqMVdBVjNTR0p6ZWtiT1FzN20zbXBYelpSVXRWMnpTQXJzRVJURzNuZmJiblNYMUUxZ3M4SlA4Rm14QWVrcTNpd2wy?oc=5",
-      "publishedAt": "2026-12-05T02:48:00.000Z",
-      "severity": "info",
-      "titleZh": "仅对男性进行催泪瓦斯测试，如今却被指责为法国女性大出血和 15 例流产的罪魁祸首",
-      "content": null
-    },
-    {
-      "title": "Saint-Pierre-des-Corps émeutes : interpellés deux mois et demi après, comment l'enquête retrouve les suspects et ce qu'ils risquent",
-      "source": "Hassan KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2l5MmxmRERyVTBkNEJrMFUxbklXaGdhRFpHTHFJSDJKeU9iTDdoYlNGZ2EtdkUtQkRwUkkyMV8yZnFnd0NyNUZxTkdpSVpJRGhoS1JPM3Q2V2FrSERRaVlhQzJ0dWw4bDVrNzU2MkR1elFSZlRXZFVDNHpOaWdRMDFpRVp1dzZsclZWR2Jld09USWozVmI3WE1ST0RoTGRf?oc=5",
-      "publishedAt": "2026-12-05T02:38:00.000Z",
-      "severity": "info",
-      "titleZh": "圣皮埃尔德科尔普骚乱：两个半月后被捕，调查如何找到嫌疑人以及他们面临的风险",
-      "content": null
-    },
-    {
-      "title": "Après la violence, la délinquance d’État",
-      "source": "cqfd-journal.org",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56cG1xV2NPSExPS0hKWDhoY3lObmNYbW9XZXZ6WW5sZUhIOWc4aU5pUGFDOEd3bkxEUGt4dURQQnhkbTNtbWRLdEttOEJrRVdpcE9aZ3pQOVVoNktuVkVCc21sTjVHV2JxY3Zz?oc=5",
-      "publishedAt": "2026-12-05T00:33:38.000Z",
-      "severity": "high",
-      "titleZh": "暴力之后，国家违法行为",
-      "content": null
-    },
-    {
-      "title": "Ouvertures et grands événements attendus en 2026 à Paris et en Ile-de-France : l'agenda de l'année",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmRfblllM0Q0VkZXUGExbEVqQWNudjNqa2hnd1BVc3RhZTViRFhPUHIxUDFhbV9udlBTLWtNYnYteEpMa05yWWtGUFNETE5CcjBLT19RTmNJWGUzM1RIaTV3OWhiV1FtOV9ieTRReWtiNnlYMGdCa1hBNGdfYXY5cGNVaTNsT3hkTU9mRGJ6XzhqT1QzSFdpeVB4QjdkQVRuaEd3cmF6VThEaVZTNWg4NXF5ZmwyZVlkNzdEU0lXZVdfUGR2Vm5mQkZScWREQQ?oc=5",
-      "publishedAt": "2026-12-05T00:19:31.000Z",
-      "severity": "info",
-      "titleZh": "预计 2026 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
-      "content": null
-    },
-    {
-      "title": "Périscolaire à Paris : 281 animateurs suspendus en onze mois, dont 108 pour violences sexuelles",
-      "source": "Le Journal des Français",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjBKRl9HcktjcmI3YnBYaF9Cd09adWxwLUVrRENtbHhDVlpzeEFyQ1dRNHZqMjRyR09fbjl6SVZKdGFBWE00M21NYTdKSmNLRGtoQ0FORUtUZFVTWV9vbWxnd1VORmd3WTRIZTFvTkwtcUpyVUxLU1lXSzkyd3NreG9LRFVuVGFSTWZtQ3VVdjFkaEM2VmZwSXRraDNSSWp5aDdBX3JpWERCZVl3Y0pZ?oc=5",
-      "publishedAt": "2026-12-04T23:40:00.000Z",
-      "severity": "high",
-      "titleZh": "巴黎课外活动：281 名领导人在 11 个月内被停职，其中 108 名因性暴力",
-      "content": null
-    },
-    {
-      "title": "Paname, le grand Paris du rap",
-      "source": "Télérama",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY29hOU1qZDNRSHNyTktNSEdvVjJiQnFuWmc3RUJRNC1xUWxONUlKb2tReVlNNW14bE5OejU3TUlkZmJLMEcyQWZNbzBNcTc5blE3NkVNc1lvaFkwYVYwd1ZSWXJ6N1pJcWZDdzFzbHQzNEhsTXl1WnhtLTZDanZxUm5MeXpDNHp1bFlUZkxzRF9waF80UWkzRg?oc=5",
-      "publishedAt": "2026-12-04T23:24:31.000Z",
-      "severity": "info",
-      "titleZh": "Paname，说唱界的伟大巴黎",
-      "content": null
-    },
-    {
-      "title": "RATP : la CGT appelle à une grève illimitée dès le 28 septembre",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHNwZzZ0SnpJR1E1Sm01eHlNY3ZWTGo3cThrZnpOV2tucktiN1g3MG1ZaS1Eblg2UlB0YWtUV0lxR1drVU1aRF9UQjBpZWlkS0J0OGplYUNfWmlwU3lMUzZ6TE1Id3VINXYtNmx4VFd0TThQbGR3TmZVendKSGkxak1qbG9iM19hN2NPNFZR?oc=5",
-      "publishedAt": "2026-12-04T22:12:50.000Z",
-      "severity": "medium",
-      "titleZh": "RATP：CGT 呼吁从 9 月 28 日起无限期罢工",
-      "content": null
-    },
-    {
-      "title": "Haut-Rhin : une enquête ouverte après des signalements de violences sexuelles commises par un enfant de 7 ans",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZXk2d0xNdkFXemNFd3J4TzFXc1ZGNHEzUFI2TV9JaFFkQlIwbWlRR2NZaHF1QXMzekZxUmd0czlMdVB0c0JMZEI5VmZjYXZEaGkwQ0Rha0EyeG5VT2FmMVJkMTdTUE9vQlRvYnZHdGhVZXJyU00xTE14SWNJSWZ4ODdwTThiUmg5LTFaeFNoSmFyU0JFTHduOWRvOWZEWEZYZ2dpVUM1T190T2pNczdTUVBmTFpTM1JKUjJTeg?oc=5",
-      "publishedAt": "2026-12-04T21:48:25.000Z",
-      "severity": "high",
-      "titleZh": "上莱茵省：针对一名 7 岁儿童实施性暴力的报道后展开调查",
-      "content": null
-    },
-    {
-      "title": "Mobilisations du 1er décembre : face au reflux, s'organiser à la base et tirer les bilans",
-      "source": "Revolution Permanente",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeW9ONWZfVm5UOUJYdWdEd2x4VU5oaDE1RmhhaVFua3otdEJrSVRPOVlNVTVaNnU3YVJ4eF9CbGJrNzZQOHdCUktXWnRSVDRybGR4Vm4yVEcycVdQQkVGYVNwMzZDUWNhcUdDa2dFRFdEUlNwNlNmc2cyRlgyUm9QVmM2bnlpY3dKcW43MzRPSkFjMzJsWjZiZXRKTkNuMkZ6aG5MaVdLVVl2RmdTRF9ianhVWktId0d1N25OYldhTdIBxwFBVV95cUxNM1lXQjh4c0ppLW0wYWtBVS1iWF80RFVpSGhnVGUtbFJiN1I3NlRXdl9Qbkhva3ZpbGtUb1RETkcwbGVITER3ZWlOcWI1alh2WmFHelpkbnVlZ0VyLWNlSWJRaFVENUdKRWF1T1gtb18tOXdJdnRYeVlFaVhzekhQWkxQd0hZVUZBWWtlZXNSU0gyRFpzSmF3ZW1ITnVEQ2lUQW1hQlR0aE9TR1RrQVY4bDVxUUZ6WDBWdkk1aWhndkJyRFduUDlv?oc=5",
-      "publishedAt": "2026-12-04T20:54:52.000Z",
-      "severity": "info",
-      "titleZh": "12月1日动员：面对低潮，基层组织盘点",
-      "content": null
-    },
-    {
-      "title": "Violence éducative et violences sexuelles à l’école : le chiffre fou du nombre d’agents du périscolaire suspendus à Paris en 2026",
-      "source": "Centre Presse Aveyron",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNajlNbmNORVl1Vk0xVm9TdW1LZGFUUzJOdU9xZVYteVJYSXVZTktIeUw3d2IzdXpkU2lGMnFpTjBSTHlmVldqOS02UWlyNmtsZ2dkN1VBWjdHSTA3dFlVWkJXWlBRQmd6U0lxY0VXNnJUMjRQNmVzNWlaN192MUtxSUt6S2MwcWtTanNKNHFVTjNMbW95eXdZMGJYdVFEalh5V2RGMlFZQll0TVV0aXdKR09zZjJxTkFlYnJSWmk4UGJ2bENDaGY4YkhSdk1hTk5pcFM4WURhSk12SmRQYlp4cWNDdzR1LUFYX2JMV3k4Q1E1RVBCYjBSS040VEV5WW9EOFJEQzAxSTltNjIzWGZOWGFn?oc=5",
-      "publishedAt": "2026-12-04T20:35:00.000Z",
-      "severity": "high",
-      "titleZh": "学校教育暴力和性暴力：2026年巴黎停职课外特工人数的疯狂数字",
-      "content": null
-    },
-    {
-      "title": "France, U.K. call Russia's claim of annexation discussion a \"crude attempt at disinformation\"",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUzRRc2xzNmhPcU5Wd283cTEtb1c2NDMxd2d6OGwyVjJfU0txeVRJRzZpMGhFSVE4U1VZSDNKQVpadFcwd0hlbVpPUC1tQWdtNHpTRWt3cC1OTksxamsxeDRDSTUxMHU0cXd5SWh2YTNMa2s0U2VCcUhfYUc?oc=5",
-      "publishedAt": "2026-12-04T20:31:41.000Z",
-      "severity": "info",
-      "titleZh": "法国和英国称俄罗斯声称进行吞并讨论是“粗鲁的虚假信息尝试”",
-      "content": null
-    },
-    {
-      "title": "Senegal FA protests 2026 CAF Awards over alleged irregularities",
-      "source": "Citi Sports Online",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWdXVGpiTWJTMFNndVdndUNTN2dTT2dnNzhLSFdBbFh2SnEtd0ZEY2ZNZ2N0QXRKLTd0WmZSNzZyNHpJT2Y4WVVHWTQ1WjM5aE54RnRnUUJWSy1iNlk3S2I5YUV5QV9tclZlcDVubEpZcXRRLXc4UlBXU1c1cWsyRWdXZXZ4Z0c3NVRyNXZfUTBLb2RMR3VKdllhNmc2Z1A0aEg0?oc=5",
-      "publishedAt": "2026-12-04T19:34:30.000Z",
-      "severity": "medium",
-      "titleZh": "塞内加尔足协抗议2026年非洲足球协会奖涉嫌违规行为",
-      "content": null
-    },
-    {
-      "title": "Guerre en Ukraine : à Paris, les Européens cherchent la parade contre la flotte fantôme russe",
-      "source": "La Croix",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHVwSkR3ZHdhUW5oaXR6VXRoNWpaclFoMTNnMlA3SmxBWjJDT2xMb0pWYTJvWFJPV0JsTHRmQlZSNTBCUkdHeXRZVHZNdTE2SmNTR3R1ZVFEUmpqLUg4OU1uV3lSbW9VNW1xamlJaV9Odzk4a0ZXaHNrcTJfQkNFeGhGeWdWTWlhck5JUkR0Ykk2YkRfZC1Eb1FLWkRadjRoVnFLYU1qb0dHTXQ4NjRabUtRa0NVX3d2X3dDTDZlNDNOWDZoWkZLNElnbDdiaHdXWTZKcw?oc=5",
-      "publishedAt": "2026-12-04T18:33:46.000Z",
-      "severity": "info",
-      "titleZh": "乌克兰战争：欧洲人寻求在巴黎举行阅兵式对抗俄罗斯幽灵舰队",
-      "content": null
-    },
-    {
-      "title": "Grève chez Viandes du Breton après l'échec des négociations salariales",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1A0ZmVVSm8wcE4tdU1WSl9mSzRsRTFoaGtKX0Y5WTdJVk1aeGJtRVl6UEJDQ2ZnTHp1SHM5aTNQTnpqQkliVmUyZ1FFRm5KWGw2VHJJZE9ORElCc3ViNExhcHpSUWFucTR1Z0xTWFNYQ3ZlbnZnVGRvZVFULUFhU0JVbzdkQklwQ2JiODRrQl9mT3Q0LVlMbEJaUm5RVUtGWi1LNm04UGcySWRWeU5uSEVfbw?oc=5",
-      "publishedAt": "2026-12-04T18:16:08.000Z",
-      "severity": "medium",
-      "titleZh": "薪资谈判失败后维安德斯杜布雷顿工厂罢工",
-      "content": null
-    },
-    {
-      "title": "Bons plans pour les étudiants et les plus précaires : les adresses abordables et pas chères à Paris",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQVZaX0pSaHlqd2g3ZWVwRk4zcHFnZWJad3owb0o5MkhBdzMxc0dlYTFwUDFZQUpNUFp1UlRteEk3OGlJYlNpbnBRTDQ5VzZmREpVU2VDSDRSZ0pJN2pSTDRGM3h1Zmd0WEM5ZjBFOVI3ZV9nV3N4dlJITUNBWk1CM01OLVowY1RPeS1VRG1FLUhkRFlVWkQ0d1VhZ0xLNW91TlVWWGVzSks4RlpRa2U4TWxfcnNfZnpMODBEUG14ZU5wWjJsR2VndWdQRDFsSGstUklHNGJOdlFMN09sc3c?oc=5",
-      "publishedAt": "2026-12-04T18:15:40.000Z",
-      "severity": "info",
-      "titleZh": "为学生和最不稳定的人提供优惠：巴黎经济实惠且价格低廉的地址",
-      "content": null
-    },
-    {
-      "title": "Condamné pour violences volontaires : comment invoquer la légitime défense en appel ?",
-      "source": "Hassan KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDYzanlOWlpPYlg3QmJ6aFFPVzl1U2Y3MFlWS0xqbUxyanlhSUxrRzlQcFNGUXFuT2Izci14TmRzME9vNW1FaVRvZExsdVRnNFRFSEVKUnNWWmNTb1RLQ3o4ZVhHWXRncTVhU3hUSGo1YWlNcFZKa0xHcTQzUVhJRlFVdGdlSWRhMXZ3?oc=5",
-      "publishedAt": "2026-12-04T17:58:00.000Z",
-      "severity": "high",
-      "titleZh": "故意暴力被定罪：上诉时如何援引自卫？",
-      "content": null
-    },
-    {
-      "title": "Why French Police Arresting Andreas Malm Exposes A Free Spee",
-      "source": "ИФЗ РАН",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFBuejF3VDdBcVJUcHFSYUc4Q0Vwc1o2ZVIyVjRONUpNOUFsVUFEN1ZNLXMzc1EzMzN6dVhJS2djdThKb2JNbDIzNFJnMHZBNzctNnR6QjRCOW9MMmhFeWFsbjZqWEYydnFkQnBxLWt3b1Njci1sM3NyM2paUGlrX1dwMGNUUUJQVGdpSTRfZEJCNUxWUEE?oc=5",
-      "publishedAt": "2026-12-04T17:44:41.000Z",
-      "severity": "high",
-      "titleZh": "法国警方为何逮捕安德烈亚斯·马尔姆并曝光自由施佩事件",
-      "content": null
-    },
-    {
-      "title": "Plombé par la taxe sur les petits colis, cet aéroport français va fermer",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORW9kSkI2Rjk0NXhTalpLNGpFVVZlYjk2ejctYUxlejcwM0hGRjdjbWtzVXB5S2lrekstSjM3RTVJZ2F4aWd3Nlczc1EzTno3RHNmNnBtYlpFNDUtZkc5SFl5WXJHLUNlZzZaY3VWSDZzQ2pMbmVGNGhuZkpiX004RjdGSDVWTHAwZGJMRFdIUE1UUndtRHp6YS1OVWQ5VVB3N21FdkYtLWxSUW94U24tbEpaSzRNRzdGWVE?oc=5",
-      "publishedAt": "2026-12-04T17:40:57.000Z",
-      "severity": "info",
-      "titleZh": "受小包裹税拖累，法国机场将关闭",
-      "content": null
-    },
-    {
-      "title": "« Une glorification de la violence » : grimé en super-héros avec l’IA, Javier Milei se met en scène agressant des journalistes",
-      "source": "Paris Match",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdEw5MkV5ZXM2Wk5xdnY4alNqb0hHNnRDRTVwVF9uYjR2OXJ4SC1KTl9HNk94akZ3SDVYTENDYnUtdUFhVkRrM0JxMldwWHowTmxRbkl1SFFCMmR3UmE3Z2FuRGZEOElSVGpYT3NsbmwyclhETzltRzFvV3lmcEFFUVFLMnBMTWlwSERoekZrZXI1Y1dnc3hiMEZWVDkzS1c4eU5zN3hhQXIyZ01FR05POUpud3ZlRjVQRHZFU3BocTRaWTd5T0VETkdhczFrZmFYTGd0R3c2ZXZicXhIVVV5VDdNbjJJczN0U0E?oc=5",
-      "publishedAt": "2026-12-04T17:19:11.000Z",
-      "severity": "high",
-      "titleZh": "“颂扬暴力”：哈维尔·米雷用人工智能装扮成超级英雄，攻击记者",
-      "content": null
-    },
-    {
-      "title": "À Paris, 281 animateurs du périscolaire suspendus en 2026, dont 108 pour suspicions de violences sexuelles",
-      "source": "Le Télégramme",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTXIxUE4xWDdKbjhIa2p6d21FN3o5ZWd2WUtFSXdLbUZlSG5oS25pd1htMVdqSFV0UWxaMWM0dlE0dDE4VzhackdzYmF0d29hZkQ5dVU5XzlQVEhPalFlTXQzMTBoSWt5c00tRU1LcU5jejcwdDNXRU5rYlhod0NnQV8wNkJkaWtkT3czWERseVZHNENIbjkwcGtScWQtZnFJaUs2TS1ZMVpDMG5oQnlvTDV5X1VGUmVoZ25zeEdmc0VGZTJsaXRJLWFCaW9BTTl3NUt5YW5NY3c5SmgxMmhzM185am9JZw?oc=5",
-      "publishedAt": "2026-12-04T17:09:33.000Z",
-      "severity": "high",
-      "titleZh": "巴黎281名课后领袖将于2026年停职，其中108人因涉嫌性暴力",
       "content": null
     }
   ]
