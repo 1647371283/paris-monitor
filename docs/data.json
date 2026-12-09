@@ -1,65 +1,75 @@
 {
   "success": true,
   "today": "2026-12-09",
-  "updatedAt": "2026-12-09T04:43:45.022Z",
+  "updatedAt": "2026-12-09T18:51:32.900Z",
   "events": [
+    {
+      "date": "2026-12-10",
+      "articles": [
+        {
+          "title": "Planning, rémunération, armement : à Dieppe, les policiers municipaux en grève à partir du 10 décembre",
+          "source": "Paris Normandie",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzlZV0J4a0R5al9YY0dnd0NBQTV3cXl6eFVMRkRGNkF2TTdteERySVREb3pDeEwzMWtIYzhnWnJiYVhyVXkxXzdSWUUyVk1CblNaalBtcl9HVEgxVENMVENwOWZlNk1UajlhUFk0d3laQU10T2tJTmh3aUdxRnlMX3QtakRCQmwtWVdjeDRvclN0ajRhNG9ZcUFRVEN5VTIyWTJ3aEg1STRCNlFxb01LcFB2bV9pYTBpcjhHSGtGUUtnaEQyQXl4T2NYN1R3V2lta3I4?oc=5",
+          "publishedAt": "2026-12-09T13:39:08.000Z",
+          "severity": "medium",
+          "titleZh": "规划、薪酬、装备：迪耶普市警察从 12 月 10 日起罢工",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2026-12-14",
+      "articles": [
+        {
+          "title": "Géminides 2026 : pic d'étoiles filantes dans la nuit du 13 au 14 décembre",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXJSUkdQMUlqeEd5cnRVQUxwS0VHMmdHanVGZXVQX21xLUx2X1hRalJEQnZzWUdsWWQ3bFFuZlZFOFJ0OXljanA1QTZ2UEw4cS1KalBIQVN1MzVQMlFsX3FnUldvRnNhSUp0TU9kNkNGSXQzSHZPX3VxUG01YmZuVGlORkt3ZXNJbGxaejdHZi1FaFl2Z2pYX2RhU2hiSXU3UzZEVkRCRGRHZlJ6bGx5UnF6THlncHFTQ05nMzllcXFZYnVxS0pPeFpPZ2NBSUxj?oc=5",
+          "publishedAt": "2026-12-09T14:07:00.000Z",
+          "severity": "info",
+          "titleZh": "2026年双子座流星雨：12月13日至14日夜间流星达到顶峰",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2026-12-15",
+      "articles": [
+        {
+          "title": "Grève port du Havre : marchandise bloquée ou déroutée, qui paie les frais et le retard, et que faire avant le 15 décembre",
+          "source": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaHh4SWNEb3gtZFpvLXpGRDBNajhfSTZ0bzhlZE1aNkNnc3VtUnI2RFM0QUswMmhwLVIzMlFsMndacFFPR1lkTzNmdXpFT1pEZTRrVHVQRTFBNzNnMVFsSGRQckNwbVIwTWtGUmdUV0JYR09GczBVVndLNHhjNUtnbW9DUExfSXQxQ2VaMkxuNkhTMnh1bWJhOC1kN2hkZw?oc=5",
+          "publishedAt": "2026-12-09T11:41:00.000Z",
+          "severity": "medium",
+          "titleZh": "勒阿弗尔港口罢工：货物被封锁或转移，谁支付费用和延误，以及 12 月 15 日之前该做什么",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
     {
       "date": "2026-12-16",
       "articles": [
         {
-          "title": "Liban : le Hezbollah appelle à une grève et à des manifestations mercredi",
-          "source": "Courrier international",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeUlYRmZwNXFvN25ubDljQjVjbDVpT0hSZWNvZ3lCYmd3UHZVazdxc0FiUjNxWFFUUl9mTVBsSHRwN1JkMXNZSmltazdBMFJ4MGs0NlBTbl9HeWtLanlsME1mcFAtTUJqMGFJTlF1RWdXUUt2eVA1RTBFUlRvWDA1VzRjS3BRbWpKWURuMXdTNXpFeXAtRVpKdERfN2ZZVzFQZEh1VWtjaUdfZTFwVnV2bnFTaDB2UmNxRjVWZ3diS0Zxb0hST29jRDg1enF1a0V0M0J3dWtMZDBOZFk4dE83TmZld1I?oc=5",
-          "publishedAt": "2026-12-08T19:38:00.000Z",
-          "severity": "medium",
-          "titleZh": "黎巴嫩：真主党呼吁周三举行罢工和示威",
-          "content": null
-        },
-        {
-          "title": "Liban : les partisans du Hezbollah appelés à une grève et des manifestations mercredi",
-          "source": "tv5monde",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmhjc0FvU0lrVmp2a0tsMG51SUNkN09ub2NRZ3VNTGpTYzluMlh4MDI2Q2FSRzVNZWxJMnRwSXRfdHlPMXU0TV9KZ0JRRzh1cUx3c0dNLTdhelloeEdpUTZBNnFSNl9GVE5JMHczcmlVamNhYlNfUzA3Vm4wVU9tSEdOd3ZEOFJTOFRQVkNFOF9oSi1falFXNlIwWEF2RlBRNDFVbXJWTHVmZGpWS0NERk03ZFk0dU9USFQ5c0F4Zk5pX3dlbGF4VkhPMFVUSnlxM2pTdkJCSQ?oc=5",
-          "publishedAt": "2026-12-08T18:18:00.000Z",
-          "severity": "medium",
-          "titleZh": "黎巴嫩：真主党支持者周三呼吁罢工和示威",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 2,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-01-18",
-      "articles": [
-        {
-          "title": "Loi intégrale contre les violences sexistes et sexuelles : le texte sera examiné le 18 janvier par le Sénat",
-          "source": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPelI3cV9qUFFqR2g3dkVJOU9wVUt0dVhEOGVicXRqQUV1bjlaYXo4ZUhUZjZMWl9yYlg1UUZSaWdadmlQTjNEMVM4MVVFdWFLb2dEZjdMN250Yk9TclhCTFpaUUgtU01sS3BzdHFRZEowX213SnhBYnVPdERwMUZUYl80Tmc2U19WY1NEV0hOcGFzajZXZEdObmoydHk0cmx4VHFuekRGTWVLT09rbUNxUGlpRTdQUWVZTm9ZSkxfMUc1Y0w5WkFtdEVCb2hha2dUemxaQ196VDNsVFVqZFBnd2hDbDFJdmk0ZG5nb2Z6VkhRamg4bWh6VUdNWUp0cjZpX0FIdmtoVDJ2UDlUU2ZMVUczM3Z2akVGZ1NVS2p3SUp5cVBla0hCRA?oc=5",
-          "publishedAt": "2026-12-08T21:21:50.000Z",
-          "severity": "high",
-          "titleZh": "反对性别歧视和性暴力的综合法律：参议院将于 1 月 18 日审查文本",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 1,
-      "status": "recent"
-    },
-    {
-      "date": "2027-01-21",
-      "articles": [
-        {
-          "title": "Œdipe Antigone. Trilogie de théâtre Théâtre de la Ville – Sarah Bernhardt Paris – 21 janvier 2027",
-          "source": "Unidivers",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0JYci1OaEdDc0lSUS1kdXlJTmlXenR4YVVUZWwxRWVqdEFxRi1ZamQzbWdVdWctZUZzbWVBLWxJVDE1ZFFWYi1JNHFTWEVrb0dSSHBXaXFXY0FoWlVZcVBZOW9rM3F4cGVOV1VVODNJalNPWnBoX195UkVYeWMtZ214VEJZak9LY0lQY08wNWdNcFZiTkpWNnJGc3pXNmwwNWhYVklTdVF2ZVJpYVM0cVJ4YnUxZVQ0SjQycUsxZ1M4V2ljUlNpdFBPVlI0QQ?oc=5",
-          "publishedAt": "2026-12-08T20:44:31.000Z",
+          "title": "Un rassemblement en soutien à Julie Martinez organisé ce mercredi, une semaine après son agression à Clichy-la-Garenne",
+          "source": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSUVwOU0xSjJES204ZUNpckVTNWxpaXpTa3FuSDFyREZueTNzU3Bvb2hGN3ZsNHE1LS0tMTV0SjFpZnBvZ3VGOTR6LXNJcWNyWG5PaWJXdXl0Zy1mVEVnNHlJd284Y2lxZ003UXBuNWg0QzZ1YmJNdUMwdHpNQVlOTkhoRXBLX0FvX2FDNDY5ekkzNjFDdVhwY3NMQ3VoUGhwYkZ1RUdMY0hyd3VxLXpoQ3lJeXY5aHdVb1J2ejBNOWFtRllNakdBT0xQNmc4blRNbWhqb0p3c05nVXlocFlQS3c1ejVtUkxxNG00Vno3cXhYZFh0U0dLMk9rZ0E3eGl3Q29zeA?oc=5",
+          "publishedAt": "2026-12-09T16:09:08.000Z",
           "severity": "info",
-          "titleZh": "俄狄浦斯·安提戈涅。剧院三部曲《Théâtre de la Ville》——莎拉·伯恩哈特 巴黎——2027 年 1 月 21 日",
+          "titleZh": "朱莉·马丁内斯在克利希拉加雷纳遇袭一周后，本周三组织了一次支持朱莉·马丁内斯的集会",
           "content": null
         }
       ],
@@ -70,30 +80,59 @@
       "status": "recent"
     },
     {
-      "date": "2027-09-28",
+      "date": "2026-12-20",
       "articles": [
         {
-          "title": "RATP : la CGT appelle à une grève illimitée dès le 28 septembre",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHNwZzZ0SnpJR1E1Sm01eHlNY3ZWTGo3cThrZnpOV2tucktiN1g3MG1ZaS1Eblg2UlB0YWtUV0lxR1drVU1aRF9UQjBpZWlkS0J0OGplYUNfWmlwU3lMUzZ6TE1Id3VINXYtNmx4VFd0TThQbGR3TmZVendKSGkxak1qbG9iM19hN2NPNFZR?oc=5",
-          "publishedAt": "2026-12-09T00:36:16.000Z",
+          "title": "Grève de décembre : si vous attendez un vol entre le 17 et le 20 décembre, voici les blocages et retards à prévoir",
+          "source": "Maison & Travaux",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVnhhN201M0NIYzdDUzhTOUFxUC1qZ3o2cW80WHVVZ3lTYktTTEhTYzdubHNuUVVZWXlqMmRWMDQzUzUwNGhTWWFrWU1KWEFQc29KSWJnZ1NEeDdKSzhoUTdadTFmUHQ3UnhrTF9HOXJwWUt5WFFtZGplUFBBS0Z4QTRVNUlNcjN0OFdXa2xKeVhhcEkyTHB6eUFNX1NZcmRsV2FYQ0g4UktGbjFrOXdvV2NYNXdSc2owZUlyajRiZHRMRndlMHBkbjA4T0UxT0xzN0l3amhKUTlEZEZFZnkxU0tuRURTUUY3TUxENngzc0FBalhLRW5hamNmZWhGSEVH?oc=5",
+          "publishedAt": "2026-12-09T15:45:51.000Z",
           "severity": "medium",
-          "titleZh": "RATP：CGT 呼吁从 9 月 28 日起无限期罢工",
-          "content": null
-        },
-        {
-          "title": "RATP : la grève illimitée de la CGT débute le 28 septembre",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnczQzZPOHZYbjE4Yi13MnlDLVNvM2pQOFlYcnBBZUFheTNBeUlGdnUxWnNKQ3NuQXh5TFVrRFlKSzhrZy1IM2lEc1lUMmRmSDg1QVFwLVFUZWJmbjExSkVaWDRtWnliNnc3Z0N5c2FaZzJUR3pFa2UzR2RuQjAxWWo2NEZILTNvTXJiYkxZaDI?oc=5",
-          "publishedAt": "2026-12-08T18:40:52.000Z",
-          "severity": "medium",
-          "titleZh": "RATP：无限期CGT罢工将于9月28日开始",
+          "titleZh": "12 月罢工：如果您在 12 月 17 日至 20 日期间等待航班，以下是预计会出现的堵塞和延误情况",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 2,
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2026-12-26",
+      "articles": [
+        {
+          "title": "Grève Air France et Transavia du 17 au 26 décembre : quels vols vers l'Algérie sont menacés",
+          "source": "Algerie360",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYURhM1BiOElpS1dtMEw4TVlCMmI0VDNfVWFvLWF0a2phU3c0VzJJWUgxaUhwcXdBN1J1azROWXdiTHZZMnFyR1ZoM1VnXzhVN3Nwb2ozUGx4ZUw3XzhiN1ZOVTlvOWVxbEF3N0s1T3hMNDNWWnVPYlB0elZnQ1BhTGxn?oc=5",
+          "publishedAt": "2026-12-09T16:29:59.000Z",
+          "severity": "medium",
+          "titleZh": "法航和泛航航空12月17日至26日罢工：哪些飞往阿尔及利亚的航班受到威胁",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-10-17",
+      "articles": [
+        {
+          "title": "APPEL A TEMOIGNAGES. Vous comptez manifester samedi 17 octobre ? Expliquez-nous pourquoi",
+          "source": "franceinfo",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSVRmYm11M2ZzYUdEWnBwTWhKN0dVY1RFQ18zMXhMNF9tTEhMR1ZiTlIzSXNtV3dyV29kQ1BsOWVLeEpuLUhkNmFHclFDN2FEVkJRWjA3R2hIdEdQT09nZzJ3RmVaczR2MTZZSWFpT19DTURtdTVzTjhfckdWU0FWa1QtTHhEVm50cGV2aWVQOUkxS0J5Z19NMXJWdmQ3dWxDcXBzX18yeEptTmZ2MGtwQWNUMEV6cEZ5RENuRHczdENXWGkzeHdOYlFpWWtJeXR1bUttell3?oc=5",
+          "publishedAt": "2026-12-09T15:20:26.000Z",
+          "severity": "info",
+          "titleZh": "征求推荐。您计划在 10 月 17 日星期六进行示威吗？告诉我们原因",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
       "clashCount": 0,
       "status": "recent"
     },
@@ -101,678 +140,671 @@
       "date": "unknown",
       "articles": [
         {
-          "title": "Étienne Jarrier, l'ambition d'\"amener l'orchestre symphonique dans les luttes sociales\"",
-          "source": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbjA5RzFwRW1zVktXM05IamlnTmJwUE5JTzZUVVFablF5MGR2bDRGb1RqLWR3ZjdPNXlWaVpZT3hRMFl5Rllfb2Z6S3hCNkNkMWpVanFyWkZiZjhEd3E1V3Vla3ZfeF9CMjIwQlBlcUlzamRsTXV4YzcxdGVvMG5Oa0hKcmZqemlsYkJOajdfdmhuNGVVZGR5amp4a055Y1JKbklBRW1fSmRIN0MtNEZCdEFjQ2p3UHFUVDg5ZE16VFlpSURBSi14OWxTR2d5cF9kamtReng0a19VZw?oc=5",
-          "publishedAt": "2026-12-09T04:15:36.000Z",
-          "severity": "info",
-          "titleZh": "艾蒂安·贾里尔（Étienne Jarrier），“将交响乐团带入社会斗争”的雄心",
-          "content": null
-        },
-        {
-          "title": "Remorquage portuaire : les marins suspendent leur grève, le préavis reste sur la table",
-          "source": "Mer et Marine",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXIzMlNsbVV2aGVKb01yNjcxeU5OMmRaelFpMHJVcHJCdFZxdFFzTGgycmdzY1pTODcySVVWSHdGVFRMOEFvMXZUdXhiOTBzcVotZlZWa2tYd2ZQNzB1X08zQzRDU3Z6VUtoSXR1ZE5iVFlvMEJtbmFDS2s4RDI5U3hPQl84TUtxODc1WmJXYnViaVAzcmJpd2ZnX0E5R1VSeHg5Mno4Tjlad0tnX2hEWVlMbFZwV0dYekFsRlFYSzhkd0NuYW9LUFR4WQ?oc=5",
-          "publishedAt": "2026-12-08T23:25:00.000Z",
-          "severity": "medium",
-          "titleZh": "港口拖航：水手暂停罢工，通知仍在桌面上",
-          "content": null
-        },
-        {
-          "title": "Max Bauer : un appel à la solidarité et à l'espérance à Paris",
-          "source": "Presse Agence",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbEpPV3Zvd010TjdhVnlOMU0zVXA2YTlDRlJmZW9DTTc4eXZSTUVSNlRvck1JajFPUHBLM3dFSnhYU0NrOGgwenRpcEVvVWlyd2tCcWNMenhMbURqYzZzbnI0di1CTXNyVnYtQ2Z5S20xSU9oZTV1aDNkWjNTSERuOEZYZElkSDQzVnF0NjB1VENLQQ?oc=5",
-          "publishedAt": "2026-12-08T22:00:00.000Z",
-          "severity": "info",
-          "titleZh": "马克斯·鲍尔：呼吁巴黎团结和希望",
-          "content": null
-        },
-        {
-          "title": "Letter from Paris",
-          "source": "The Brooklyn Rail",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iYWRIS0hfOXUyX3Mwa3ladk9BdldNVFBEd0pXU2VwTEw0MlJxaFJSNjNQSUY2MnJuR0RLV1JuY1ZjV2VOdGVPd1N2TXA4V1B5U3FHM1gtU2E1NjdDMGNlVHRaQ0xQSWE0eUtvdTVNa1l1TTZtQ0pvWDlndw?oc=5",
-          "publishedAt": "2026-12-08T21:11:25.000Z",
-          "severity": "info",
-          "titleZh": "来自巴黎的信",
-          "content": null
-        },
-        {
-          "title": "Air France - Transavia : des syndicats déposent un préavis de grève pour les vacances de Noël !",
-          "source": "TourMaG.com",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkxNRDN1S0Rhb0hkdHVJZHVWeUtObm5iZXNBaFlSSk1OWkwxLVVOeU1xQXhhd3NUMi1STnJFWldkbWt4eHVrTndVSGNsUl9zbHVob3VTRjg3QU42ZVNPbWJMcTZPaEhNWUxncjFpMTZNeFNRbzg4S184ZjkwMGtSTVcyMFYzMU1DdXJvSFJCaElvaldpYzdUUF83UFBkeC05OGFWVVdWbUxOOWZtUG1hMmlKQTY0a1I5cnNIQlZNRXYxcmd1a2c?oc=5",
-          "publishedAt": "2026-12-08T21:10:00.000Z",
-          "severity": "medium",
-          "titleZh": "法航 - 泛航航空：工会提交圣诞假期罢工通知！",
-          "content": null
-        },
-        {
-          "title": "Marins remorqueurs : la grève pour le pavillon français suspendue",
-          "source": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0ZBZnBMNjVRaDN0WmpTZ0c0d1NFeDZjWEVObmNuTndGdzNtOHMwaDhlY1BjWWNaVzRLV0tZd3I5b2Nyal9kLWZsRGtYMWsxUnFuQ19nQXpFU2o3em5QNEozTGlmcmpqUGdEdHZKZldCRDRlSjFUVFdlZ3lwYnl6T2ZNOE9KdGdudEN2T2V4THU3MmNEbzZ1VHItUjktb2FJZXVFYUg1UDVfZw?oc=5",
-          "publishedAt": "2026-12-08T20:32:00.000Z",
-          "severity": "medium",
-          "titleZh": "拖船水手：争取法国国旗的罢工暂停",
-          "content": null
-        },
-        {
-          "title": "Loi intégrale : audition du tribunal judiciaire de Paris",
-          "source": "Direct Sénat",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeFVfTTJFa2ptY0JGMnhDMnhYZlFLZk5DNTZ0dDI4R0ZMNkdYY1M1enpzZWI3eGJrWmQ3RkI2YmFLcHhzSm5NMGFQZ1ExVGZ6OFZkRlRfaUVGcGphY0ZZZE5neXcydEp0djViMjF6Z0djQlVpMk1vdFRNWjFST3FMYUkxRlV4d0lBTFg4dEpjcFlDUkszS2JGbS1nSVh2S1J4dmxoMDE1a004U2c?oc=5",
-          "publishedAt": "2026-12-08T20:29:33.000Z",
-          "severity": "info",
-          "titleZh": "整体法：巴黎法院听证会",
-          "content": null
-        },
-        {
-          "title": "Violences à Paris : les commerçants des Halles retirent enfin les barricades pour faire revenir les clients avant Noël",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQR3VsWGF2UVpmUU9fSW9CdVNVeFhzV1NLUWxFUGs4Z08wU3hQMzZER2toV2ZOSXJUb1hVVkRYNVctVE5raDZMUzE4aVJjSUtGRm55UF9ubUJjYVVPbU9rODZIeHRWWmkwbDh2bDF6cDYwQUE0VzdycldRclgxRzRSLUt2Q2RwdUJrT3dmSTRTa0M5bWdjeW44SWR5SkJQTnRWVDVmbkhTY0ItSk1xN29DMTFfdnROc00zdy1vTmtsZTJOMXJ3d3RXZnh5cUFVN2FEaHJ1bVdPdWkzTl9aaTlXUDVTeTFCRnMzbEtnbVJOd1RTT1h6T1h3Y2lBWVpCdlNkUUE?oc=5",
-          "publishedAt": "2026-12-08T19:32:01.000Z",
-          "severity": "high",
-          "titleZh": "巴黎暴力事件：哈勒商贩终于拆除路障，在圣诞节前将顾客带回来",
-          "content": null
-        },
-        {
-          "title": "\"Ça nous révolte\" : à Paris, la colère des parents après une quinzaine de plaintes pour violences sexuelles dans le périscolaire",
-          "source": "RTL",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRk81WlV1N1JJelgyOWFoOV9VQ19qWnhKbGVNOUpDRmc4Q0xORGx5SU10X2dVRGNOWEJMOWlRcVFfVG1Ed2RMRHZGZk5UMHB4c0Y3eTlBanllRXhERWRzWFJua1czRGhRTi05UllUTmIxUHlyWGlTR0tzN19sX256c2NCaU1ZRVNxOHlUMHB6UkxKNjdwQTJUX0t4NWxqbmlaSDJRZWQ5SmFYQlNMeWZMVXJtS2FsRHc3N0ZybVpvTWQtdS1Xckx1cDhpU0xKaEZadS1haS1yNWprQXhpQ2tTTlVKZzZVSnJxZjFrOUN1NlBUVk5QLWtkY0lGajhHNEpybFY3UVVMVlZwUmc?oc=5",
-          "publishedAt": "2026-12-08T19:22:08.000Z",
-          "severity": "high",
-          "titleZh": "“这让我们感到反感”：在巴黎，大约十五起课外活动中发生性暴力的投诉后，家长们感到愤怒",
-          "content": null
-        },
-        {
-          "title": "Manifestations : la France en tête d’un classement de RSF sur les entraves au travail des journalistes en 2026",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeTlHbUljbU5XOHg4WWMyUngzeG5uWWFyWXZlOEZwWndMdktqMDZqWW9jOXpPaUFqaEFzeDR0RkI4cEl3SGpJR3duVWJYcmI0WWpUNUZsRjdEeTRRcHZrRzJFQm45bDFHSVlkbG55SmpLTTBLWl9yYi1OOVBmSUZrMG1sc1NBUXdwa2Y3dDVGTXhnTWpRSGIyNHppLU91dDAxQUJZbzlGOGNaV1hCMXNLd1JIbUphM2gzR05qM1pyTFVwd25zMFdORk1kcnRheXVOV1RBTGQxZ3Vzb05hV3BIVVExcXBfcENhekN1N29FVVZrc1B5cGdHM1dtcno3SnkxT1EzNFVsUnNZdw?oc=5",
-          "publishedAt": "2026-12-08T18:42:32.000Z",
-          "severity": "medium",
-          "titleZh": "示威活动：法国在无国界记者组织 2026 年记者工作障碍排名中名列前茅",
-          "content": null
-        },
-        {
-          "title": "Mass arrests and police violence push EU civic freedoms to record low",
-          "source": "EUobserver",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEt5ZlBpS05DNEJkalVQcktzaDgtUk9IdHIzWm5nSVdiaUw0b3RDaWtHSS13ejFNWFhpOUg5bTRYc29WZFRqTlRVeDBrMFdCWFh1V1lRYllRaXFveC01eHhnclM2ajI2SXlvZEVHNF9iZ1l2RTlYelhsSUgxTmtReFJVME0yZDNFNDdXeng3c0hlODUyai1vZVg2ZXdZSFhSMHc?oc=5",
-          "publishedAt": "2026-12-08T18:27:38.000Z",
-          "severity": "high",
-          "titleZh": "大规模逮捕和警察暴力导致欧盟公民自由度创历史新低",
-          "content": null
-        },
-        {
-          "title": "Paris students continue protests despite government concessions",
-          "source": "Roya News",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGRk5vaklNNTlueUw1cGg2M2pZMllwcnhMSzNjM1c5cm9DZWQtbllwMzM0RWtfZEJxbWI2dE9KZF9reGxBWDNHbm93?oc=5",
-          "publishedAt": "2026-12-08T18:13:41.000Z",
-          "severity": "medium",
-          "titleZh": "尽管政府做出让步，巴黎学生仍继续抗议",
-          "content": null
-        },
-        {
-          "title": "Il y aura une piscine sur le toit : le nouveau projet fou de Cristiano Ronaldo à 60 millions d’euros à Paris",
-          "source": "RTL Info",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOFJrWHg1cWNOakxOV2hQQTIwR1AxYURNdUhBdGY1Yk5Pek91eVlBQkdSejdJXzZUa19mS2hocV95aXNLNzFBbFh3LVF1Ynlab0x3ZTNTS2VjckpmSWhMWEtVbXdtTmhvVGRvTE9UVEd2N3Nrc0FuWm1fQ25ZdEoyTmN0ZXVCYVFJc3JJN2tNRlBES0ZwTzB1SEpJbWotTEVjRWYwYVJYOU54QmtZTGpVN20xUG9BMWFlSlhUREtqNjI1V2ZkNWlvU3ZIb1p3V29wendlcHNSb05wczJEbkVIXzU0Snd0ZjdaWGV6akpR?oc=5",
-          "publishedAt": "2026-12-08T17:43:26.000Z",
-          "severity": "info",
-          "titleZh": "屋顶将有一个游泳池：克里斯蒂亚诺·罗纳尔多在巴黎的疯狂新项目耗资6000万欧元",
-          "content": null
-        },
-        {
-          "title": "L’homme qui a giflé Vincent Bolloré au tribunal sera jugé en juin 2027 pour \"violence avec préméditation\"",
-          "source": "La Provence",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVG9HQ2hsSzAtYUYxUFlnZHl1anRmaTJqanNRYzdDaXZwNGVvYnJSNUdsS2hSSG16LWF6WFdDWmhQVXNyWkpuM1lmMFh5VVBPUmV4UGg1SEJpaUo4S2R5Mm5nU2tUT252ZHZhdnplelFVSEQwdFAzWEprQlZSUjBCWTRTN3BKZUtEWmtmd1BwSXZMWmJ1cGR2djhmNDlHbVVoMy10UHpNZ01Ua2JmaFotX3RITUNmaktIM2FwS1RzMWJkUU9YLTQtVmdldWNkNTVyYzVxRkxhby1TeEFGbHhCMTZiSlhtY0ZmTGkzSFdlV3BfYTRlQmZZTDhTSXNPR01NcFRQSkhmRQ?oc=5",
-          "publishedAt": "2026-12-08T17:34:38.000Z",
-          "severity": "high",
-          "titleZh": "在法庭上掌掴文森特·博洛雷的男子将于 2027 年 6 月因“有预谋的暴力”受审",
-          "content": null
-        },
-        {
-          "title": "Michel Bosio, l’homme qui a giflé Vincent Bolloré, sera jugé en juin",
-          "source": "L'Humanité",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmhCdlJhTi1GTXVGTzVYckk4cm40dldnZUpIQjFMQUlBdVdkYXlRLWlUS0pVUUM2bHMtX0pKSG1iV1EwVjMtdmpiOXJTYTF4RHBZcGdHU2xwMl9LZTRITy0wZGJkdWhPTmFrNURGT3dpY1hFUVZaWGNJU1NBRFJFZ3k0SXUyMTNjTk9CcHZ5bTh5SnlDQkFYNzJNeEFhSlRrNTdjbnRpRngyOU5XNWc?oc=5",
-          "publishedAt": "2026-12-08T17:32:59.000Z",
-          "severity": "info",
-          "titleZh": "掌掴文森特·博洛雷的米歇尔·博西奥将于六月受审",
-          "content": null
-        },
-        {
-          "title": "Questionnaire sur les violences sexistes et sexuelles à l’école : \"Il faut adapter\" les questions à l’âge des élèves, estime la PEEP",
-          "source": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPcTQxakc0VVN0R2VTSE5RVTduNW95RF80M2Z4dTFJcm9oN2Z4bkxUcnY2aUI3Mm52bjN0cF9Ma2pXSjNIbC1hbHpoMVdJLW1zWFpoeDV0dmV2dHpoclN0VUZSelJVSTdhQVNHY1p2ZUhxTUt6SVJRdVNmYVM4b01iLWprMlJnWVFTOEdiU3YzQVlRQ3VVd3FsY3BVNHlpYUF3dVFuaEtmUF9fdlEySDdSM0Y3TFNPN1ZZY1JIbTJJYUF0a1FFRGJRdXR3cEV6ZDNJU1NhUHZtZHk0U2ZPQlVEWjJhblF0N2RCeHdVc29Yd19wUnltMFk2eTFOUFl0Q1BOejZWUUs4SEdaXzd3bTZKM3ZB?oc=5",
-          "publishedAt": "2026-12-08T17:28:41.000Z",
-          "severity": "high",
-          "titleZh": "关于学校性别暴力和性暴力的调查问卷：PEEP 认为，“我们必须根据学生的年龄调整”问题",
-          "content": null
-        },
-        {
-          "title": "L’homme qui a giflé Vincent Bolloré au tribunal est sorti de garde à vue et sera jugé en juin pour « violence avec préméditation",
-          "source": "maville.com",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQdHZoTlhoODA2SEZnZmVDaS1lLWdDRHBicWtnSHBZQWU5R0o3ZzZIU3dob1A4UXNBS2h6Q1lOeENpNVBWblF6THREN0poUDlRZ0FhSVI4Y1BkRFRPdWs2OHVpX281X0sxb3EwRGg0dmJnVVpLb3ZDUGdpNHhQUG5YRWhSOW5qY3BraFNJLTBEdk82dkVKYjJBMFV1RFdaWDc5RkYxdndKOFpUbTdRMm1xTFduVV9iV0lNQjJSazhqR2lFQmRZX2JFdkhlY281Vm9WQXZROHU3bFRxRzJIZG85QUpjMkpqTG1vWTBXdWhFSlc2LUJkc1lWRGNJRTd1OEFGYUZTeVc4bW5uQWxDQW5FWUMwY2FOR3Iz?oc=5",
-          "publishedAt": "2026-12-08T17:24:00.000Z",
-          "severity": "high",
-          "titleZh": "在法庭上掌掴文森特·博洛雷的男子已被警方释放，并将于 6 月因“有预谋的暴力行为”受审。",
-          "content": null
-        },
-        {
-          "title": "Michel Bosio, l'homme qui a giflé Vincent Bolloré, sera jugé en juin 2027",
-          "source": "Sud Radio",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2NyY183SURMdk52WWIwUG1jSUp5b0haS3BtUUNINnJHRWxnZzMtaFI4eGNaZEJUOTJYOXRiZzBhN2xILTdPd2Qzai03WTZfZmRzbVV6YmNueDVURVlWU1BfSGo1a0dGWFBGX0NoMU53V19NaU9BM2M4a0ozdzhLWE52X0d0QUtKOHVwbmthdFZ6S19jR0ZiZnRUTlk?oc=5",
-          "publishedAt": "2026-12-08T17:21:43.000Z",
-          "severity": "info",
-          "titleZh": "掌掴文森特·博洛雷的米歇尔·博西奥将于 2027 年 6 月受审",
-          "content": null
-        },
-        {
-          "title": "Distribution de la presse : à Lyon, les livreurs de magazines et journaux en grève",
-          "source": "mesinfos",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbzFHZmRwODFhYk5NRk9XLVlTcTBhVlQxRzhVMDlEUGp5T3pQVUFpclZ1azFVYUF2d282OW92NEFpV3ZsLXgyaWNpVFRqbVdESVlrbUNaaEx2OGFPeEV3QWVGMlF0ZzVpQ1h1NGJEMVNDTldFcDc1M0xOcTNZelVzUHIzMjVOSDdKS1lrWWdfRnFrSkNkQVR2b1Jvd0xrLVBsRHpzeVJrWWhISnVxOTFFSUhWdGxlNklwRTFQN2IxXzJxdnNlOVNYTzBDN3c?oc=5",
-          "publishedAt": "2026-12-08T17:21:00.000Z",
-          "severity": "medium",
-          "titleZh": "新闻发布：里昂杂志和报纸投递员罢工",
-          "content": null
-        },
-        {
-          "title": "Après sa gifle à Vincent Bolloré, Michel Bosio sera jugé en juin",
-          "source": "20 Minutes",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEc1dVd4Sm1tSzlOalk3NVNrSlpFblhiTUpOREwxblRqTGtFeWJEU2FMb3VXUy1JZjJYX3JhaEdZaVV4M21zR0lqZTVNZnZxZWpjbi1NendfaDAwMzU5eGJZMHI5RDctcXBmdEFfdHpFMDk5a3dxTF9sc3lMNjZ3TUJuMHI1cTUxNV94LUsxM2taRVJ4ZGYtVkNPYnFwQ3M0cW5qa0dGcGtDWmZfelZ5b1VzdGVZVzl5ZkctLXpIOTBUSGIweUVKR2w0aHFNUQ?oc=5",
-          "publishedAt": "2026-12-08T17:10:00.000Z",
-          "severity": "info",
-          "titleZh": "米歇尔·博西奥 (Michel Bosio) 扇了文森特·博洛雷 (Vincent Bolloré) 耳光后将于六月接受审判",
-          "content": null
-        },
-        {
-          "title": "L’homme qui a giflé Vincent Bolloré pour un litige autour du projet ferroviaire Africarail sera jugé en juin",
-          "source": "lanouvellerepublique.fr",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeld5X0I1NmliZGpXWDdJQUdpdDRyalhQNDFxMi0wYUxUWHE0Rzg5NU94R0lZRmZVWDZJNEJvTm5rUzlxR0JTUjBtRFZFZHFyNmZQSHYzVTV6MEdXNTRuaktHY2JudVByc2l3WFdDdjdNVy1TbXptaDVOcEM2TTRsX1czVkptdG5mSFVyNnh0X256cXlpNkxvZkVEZm1VZ2RoUXVPZzFST0NpS013ajVJeU9YdjlYWnhwWTd4dUpFRW05Y2pMc2JlMEVVTWY3dWtvckpUa1FlZjBtdTlFeVZZUjBXVHkzVFBUaHA0Z1RSVEF1Q3lYZ0lj?oc=5",
-          "publishedAt": "2026-12-08T17:06:52.000Z",
-          "severity": "info",
-          "titleZh": "因非洲铁路项目纠纷而掌掴文森特·博洛雷的男子将于六月受审",
-          "content": null
-        },
-        {
-          "title": "« On est déterminés à poursuivre » : au Havre, la grève gagne du terrain à la Ville et à l’Agglo",
-          "source": "Paris Normandie",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU0pUTzRTV0g5a1phbzBSZXZPS0xCSkxxRnU5emxPVy1HSlQtVkFHYl90dmFyblNSUzE2MlhMZnRZaDlkZlczUHJlRXgzTnFWQWlSZWVCMG01SHNJb3ZxblppU3NORkg0N3lHUGc3TzhKd0pEMnRUUjExczluMkZsbWJtSWJPem11VHpqY1J1WW05QXJ1N3d0SzVQV1U4ZW5wZzB4WVI1bUxFbTlWdENZX1lZY0JoeGp4SkV1eVdkUldFNnA4ekxjSVpDTzRKdkN6NHYyNA?oc=5",
-          "publishedAt": "2026-12-08T17:02:00.000Z",
-          "severity": "medium",
-          "titleZh": "“我们决心继续下去”：在勒阿弗尔，罢工在该市和阿格洛取得进展",
-          "content": null
-        },
-        {
-          "title": "\"Vous avez volé Michel Rocard\" : Michel Bosio, l'homme d'affaires qui a giflé Vincent Bolloré, sera jugé en juin pour \"violence avec préméditation\"",
-          "source": "L'Indépendant",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRFF1RDBDaWN4Vlg3cGJFTEF2ai16MHlFem5SZTd4UDM4dVRKaC1TRFpqT1NZREw2OVF1S01jTWZTMjhaNHZYcmNodnRxSGJxcm5yQUJrM2lNazYydkhiVjcteHlQVDZtMVFSMkJEOERSbHdLZUx0amp1VE91T0c0TERFS3RodkFzdXpwWnF1aGRZVlhOXzRyLTQxWlFCektxcXp5MXN1bng1empHNnU3QmFKck1TLXl0REVPZ2NjY1dMNDF6TkprcE1VTWp4Y0VCaGRSY3pkMUJxRXVrUjVla2VCXy1BZzFTWmxYNGRwUU92c25sVTFXbHllVDFTVTdwbk45U2xEbGtQNGdPWmY3Y3BKVnJNOUdG?oc=5",
-          "publishedAt": "2026-12-08T16:40:00.000Z",
-          "severity": "high",
-          "titleZh": "“你从米歇尔·罗卡尔那里偷了东西”：掌掴文森特·博洛雷的商人米歇尔·博西奥将于六月因“有预谋的暴力”受审",
-          "content": null
-        },
-        {
-          "title": "Les remorqueurs suspendent, sous condition, leur grève dans les ports français",
-          "source": "Yahoo Finance France",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXRIQUhya2RjeEJYcDZZUURwbEpfaFlqZ01OdVBvLVZ5cDRRbWVieUNWRmxoVHpCb2lQX0s5VHFqenlzX3k5OW1fZlZicWNqa1Y3TG9PSlNFSmxNNUh1UTAycktpYU4wTjNNOGZrOXJmVDZkWmJ0OFh0UUJ4dUtFemk3TjBmYkhmUDFoZXFzenl4UUhIYUtZc0VJVEx0S2pPNjJzWERraw?oc=5",
-          "publishedAt": "2026-12-08T16:28:50.000Z",
-          "severity": "medium",
-          "titleZh": "法国港口拖船有条件暂停罢工",
-          "content": null
-        },
-        {
-          "title": "L’homme qui a giflé Vincent Bolloré au tribunal est sorti de garde à vue et sera jugé en juin pour « violence avec préméditation »",
-          "source": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPdVpDeWdFRVQxaUhrcGZiRVZrVU9QWS1PUk5CQUJfWFV5QU5LVDJiX0Y1WHR5NWlCS2VveFd3Z0k1VGdPVTBpRmF3Rlo4aUtRTEdVTHZDMWJGQjEtbVdCeklMNkJJVTBHOGRWVHYwQ1Z1RGg0OUxQTXRJT2NtaW5HNWRRZzBBSUpJMUVXS0JsSGZNbGtudnp4Nk9CVU12blJKcnRSdkhXbUF0a1lpbU4yVGZfdDFHcXlCZ3lydTBGMFIzazh4LURiUFk4UjBucm1GamRTc1dzblNtU3E5R1BvclFqZ3FrRXdiTF8tWjl3QjlkMWtTS015OFBMamFwaEJTbWtNNDhPZDZQR0s0cFhLZ3oyODhNdUlwTUpMWTA3ekZqUkh1ZU5xenp5NGZhOUpnWVRXbEhVM1owdWYxYU1lcQ?oc=5",
-          "publishedAt": "2026-12-08T16:24:29.000Z",
-          "severity": "high",
-          "titleZh": "在法庭上掌掴文森特·博洛雷的男子已被警方释放，并将于 6 月因“有预谋的暴力”罪名受审",
-          "content": null
-        },
-        {
-          "title": "14 arrested in France over paedophile video-streaming ring",
-          "source": "HUM News English",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa0F2NDNBWEQ4V05ERzVqZmI5LWNZQk91dGN3RzRHUWtRLWE3WTV2c0NoTDZHUm44LWNzWkJweW4wUzBMdEN1RkRzVldwTFJReWZZeW1vcXAwVlgtdm93UUc1TWo4RUNBLWE3WTlMTGQ4bXJuUm1IRUdPS0dCMWJfS1lNSkZxMk5xWnpGbF85bmROcmRIUmVvSWVVU2tSd3c?oc=5",
-          "publishedAt": "2026-12-08T16:22:48.000Z",
-          "severity": "high",
-          "titleZh": "14人因恋童癖视频流媒体团伙在法国被捕",
-          "content": null
-        },
-        {
-          "title": "Violences sexuelles dans le périscolaire : une quinzaine de plaintes déposées dans une école parisienne... Ce que l’on sait",
+          "title": "“Un glissement extrêmement inquiétant” : comment l’Etat de droit a été malmené durant le mouvement social",
           "source": "Le Nouvel Obs",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObHBTQkdWX2x6R2JvZDVScEd2THh2TGlYam4wQ2JrWU4zY1d6eHZSc0NvUkE3V2Vtb1FCWE5wMUR5LW1WbVNWRmJIc3N2X1Rrb0xqejN2ZEFhNUxObGgxc0c2WlU5THl6d1Fqc093dVM1TjlUZlZETVQ5N0d5aFB4SmFsT0VzX2hZVFZRRkl1VmNWZ0tJNjFib0ZqX3Nia3ZwT3U5dGpPVHlEbEpPTi1ZczllS194YzFFRm9ndnlYdGY0TTRtQ0VzbzJkTlA0b0tFNVUwUUZvWmMxbXNXeDZzRllMNTBsbG5sYjdFV3RxcVJfRWNkTHZ2bFA0bE4xOEt1ZEVQanF2MA?oc=5",
-          "publishedAt": "2026-12-08T16:09:52.000Z",
-          "severity": "high",
-          "titleZh": "课外活动中的性暴力：巴黎一所学校收到约 15 起投诉……我们所知道的",
-          "content": null
-        },
-        {
-          "title": "Violences dans le périscolaire : des parents \"atterrés\" après des plaintes dans une école maternelle parisienne",
-          "source": "Radio France",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXFGbnkyUmdyZllQWFVPSmo2amd1QWZIYVhoUzBCaDVXX3lPR2hzWU96WjhTSWxXczF0VWRRRnVQV3cxUVItOW1wMFFkdGRnNFItRU51YWFKcktQdVNiVzdvUVAtempFUGM1SEd2V0xraWszRlRWc0JGWHlzZm5IRnY2ejVidmNHVE5XV0ZKVjNab2tySmQ3UmsweWJtemJmYS1R?oc=5",
-          "publishedAt": "2026-12-08T15:29:00.000Z",
-          "severity": "high",
-          "titleZh": "课外暴力：巴黎一所幼儿园投诉后，家长们“感到沮丧”",
-          "content": null
-        },
-        {
-          "title": "Périscolaire : une quinzaine de plaintes déposées dans une école parisienne pour «viol, agression sexuelle, exhibition et violences",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTkhuQ0E2dTR6YjVkaHJoRGRRd3QxRXRhZTJ0WTh0cE1BOUt3YVhjMklnS2d0cXc4ZzdUTUhDYmhIS1Q5N25HR2ktSlE3cWZZVnhPNVFGMFlCMVlQM082VnEySndjalZUcmxaUGNCUm1lV2tMNjZHRzJVQzhWa3JZWi1TelR1dWNBVU85cHR3MnQzTXZCbXdMUXhIbzdsVE9sZ1RkSUUzTXFhdU0zYmlWOFlULW5JbjQ0Qy1KQWI2WUNVdzMxUHhoZ2t0cEE5Y29TaUxHaUlVaHhfOGlDekpIOUpGbldWdzRkQ3JvN05KQW8zY2UzT09hamN0OEVzdW5kWTF1N3dUSnBzclFRMjdTMjI5azloUWp6VFg3LUV1Z3A5TE0?oc=5",
-          "publishedAt": "2026-12-08T15:18:00.000Z",
-          "severity": "high",
-          "titleZh": "课外活动：巴黎一所学校收到约 15 起关于“强奸、性侵犯、表演和暴力”的投诉",
-          "content": null
-        },
-        {
-          "title": "Villetaneuse : le blocus se poursuit, la présidence de Sorbonne Paris Nord durcit la répression",
-          "source": "Revolution Permanente",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcU5ZT2FNejFpMUZQQVVhY0Z4aWo1ZGE4cUxRbWI3UnpvM25HQzFwekFNVkVmRTZCc0M0dUZXZkxqa3ViUUQ4bWFodmNMLUhiLXh1c29TdFNCSU84RGdjSGZhOWMyN1plUGVJR1dMTW9LLU9weG5kamYzclN3SFBZTWQ0d29tTm52X2paQTNLTnRZTFZkNXppdnE0Ql94VElkTlM2S3RDbmdkWDRYOFExS3NSNzFYWnVuZUJtMDFfTFFPay1kMFJR0gHPAUFVX3lxTE5KYWZXQVJVQUg5NktnU3otR0tHaGphRDRjQzVGc1lOT3FRcXRUSndzNHRNYmlVei1FdlNJYVdUNGxqVlc2VUtZczdWbVN0UkNIUDI0TGxYNVNHdzZnNHhJeUViRGVOMHFVVUUtZ2lyTWNhWnFweWlKYlliTklVYXNrcjVqUUJGVlJrN3E4dmZ5d0J4bWF5S0t4d1lBRXlFaGlaeW9WZTRVLWVXYjllQm5yaTZHd194RjVuV29CbW1hV0tzQnNCTG5yQnlGaVZIOA?oc=5",
-          "publishedAt": "2026-12-08T14:49:32.000Z",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVY2bnF1QVc0bk5DOFVSY3lzb1lCSEVqaGR5MW1oUkdhdF9iLXhLZUxEWUdIT0lfVnpBOGZncDJ0QWZ0YzRZbVlRekthWlZ4Z0VhUTZsNWpDZ24yNk8tdmstdzFTZFNfMFJFM3BVSTJLMjZDaXUzaWUtNTh3Nk93eWQ2VGtYQklmeDViSUNpMW5KZUl2ZkR6a1lUSkM3NkwtY2txSVNQT3BwRlVjSThzZzFFbnQ2MFRDQm5kWlk4OTVVX1NtOElBOWhJb0U4LUV1dDJBOU4wbnU5U0xGY2ttUGQ4NDUwaXFja2lXOHY1Yw?oc=5",
+          "publishedAt": "2026-12-09T18:15:24.000Z",
           "severity": "info",
-          "titleZh": "维勒塔讷斯：封锁仍在继续，巴黎北部索邦大学校长加强镇压",
+          "titleZh": "“极其令人担忧的转变”：社会运动中法治如何被滥用",
           "content": null
         },
         {
-          "title": "Lidl - Magasins fermés spontanément, les travailleurs sous pression",
-          "source": "Tele MB",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzRvTS16RTZzanRwdjJRN0VZa0JhaVlMU0lMNmVldzBIWVAwN0Fhb3dXRDBkdlZLdEY2aEdNSUZrZ1BXOU13VUdXNXhjaGg4aHEyR1FITTZVN1c0VTNCR2pmdzZOMXM3QmJvUVh4bUhSZTN0WUViOF9Mdm1TZXdPQm9VdDY0U2pvTW1YNjFicWVGaTJfUmV1dWtsVlVuZw?oc=5",
-          "publishedAt": "2026-12-08T14:42:05.000Z",
+          "title": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
+          "source": "RFI",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcXVKdFVkeGp4SktwVEVvejVwNEo2WkxJTGJDY0VzWjg1VEd2TV9Lam5SQ00zaWJZV1lGV1RJeElpcmc0N2RxQjl1TDU4R1piLXEzeDRHZUQ2alBuaThiMVZaN3BFMW5yUkgtT2RjcnloYXU3TF9xVG5Zdk1LLTJYUUlSM1JUM2xrZjdRdEdLVG1Za1ZqaXB6eVVYb0tOSTlaWENNMUdlbllnVGJIWnl2VVJEVmxQTlZBal9wMkJicUZZblV1NHpzSl9WbEE0bjhvUW5HRUpEZkVBenN2T0tNMk52MVNjZ081Z29N?oc=5",
+          "publishedAt": "2026-12-09T17:41:32.000Z",
           "severity": "info",
-          "titleZh": "Lidl——商店自发关门，工人面临压力",
+          "titleZh": "法国高中运动：1000多名学生被永久排除在学校之外",
           "content": null
         },
         {
-          "title": "Vacances scolaires à Paris, zone C : calendrier 2026–2027",
-          "source": "Paris evous",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNTM1NDB1VGJnS1VRV1JZeERpbkYwOG5wVVFQcmFJUlR1VGhmZHRKMUswbnc5SVFEeEgxVDl6d3NySlJtMENIanIxTXBWaWxUZUxxZWhRTnFNVzJmdWJCN0I4cmR3cDlkSVlRemY2QzZPa3hqODhiQzJiUG9TRmpBY0UwZlU3T3hKSUE?oc=5",
-          "publishedAt": "2026-12-08T14:38:10.000Z",
+          "title": "News : Basht. doublent leur venue à Paris",
+          "source": "Sound Of Violence",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWw5S0ZMb0VPX2pDWU9UcC1nLTBpVDZSS2hkRzRKMjgzM3M0dnVCYjVUSEJXM0tyRlNfMUQ1Mi1Sckc0T0JqV3pMOVBCZ2Y3TXdSd3l3VzBSSWhrWkdvbU5QeGl5R1dCd2MtdEc3Zzd4NXM1ckVldkJUNkFQZEUyTVlRblRuSEJLSHhjdHZPbw?oc=5",
+          "publishedAt": "2026-12-09T17:29:36.000Z",
           "severity": "info",
-          "titleZh": "巴黎 C 区学校假期：2026–2027 年日历",
+          "titleZh": "新闻：巴什特。巴黎访问次数增加一倍",
           "content": null
         },
         {
-          "title": "« L’épilogue de son contentieux avec Deuspi »… Koba LaD jugé en appel pour violences sur son ex-manager",
+          "title": "News : Une soirée dédiée à So Young à Paris en janvier",
+          "source": "Sound Of Violence",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUpYd0VXRThleWExekJ2cXVhUzk0SUJrWDJuT2dQbGlHZ0JmS3d0SjJXblZKNzBRV0ZHcVRNVVZ0M3cxT2Z4cC1yNHQ4T1JPb3JDZjZVQkFjeVBEdUROZWx2N21Ga01LR0MySkxoclRCRGFObG50OU9hWnVDQm1VNFhRY0x4NTlXbU5oZjRpemFFckc0c1oyaWdFN2laSEtGV0E?oc=5",
+          "publishedAt": "2026-12-09T17:29:36.000Z",
+          "severity": "info",
+          "titleZh": "News : Une soirée dédiée à So Young à Paris en janvier",
+          "content": null
+        },
+        {
+          "title": "Mouvement lycéen : plus de 1.000 élèves exclus définitivement",
+          "source": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUmozaHJaUXNZenBoWHhQUzdKWURYWlpjS0dJX0hhQUdFRlRvb19TRVpZVm1MNlo5ZzBFTTNoU2UwdWM5UTNuQkZZc2NqQ0xfeEJBQ2t0RGQwV2Z0eF9odUlDZjExRGplaG5wSmVVQklUbGlsUldnQnRYQVAtcmtOVDYyRFVwb243S0FkZFhyRm04dFpCNVRHZGRib3hWRExyLWNROXdzLXR0d0twQXA0Q3dJV2F3ZEFuTFpUbTJCNC1jTjlSWGRydm9fZV8?oc=5",
+          "publishedAt": "2026-12-09T17:17:38.000Z",
+          "severity": "info",
+          "titleZh": "高中运动：1000多名学生永久被开除",
+          "content": null
+        },
+        {
+          "title": "News : Matt Elliott à Paris en janvier",
+          "source": "Sound Of Violence",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc05YMXNTQUxqbUJSLWFvajJaQkdrWENPLVZ1ZlI5TkRGZ3hkYUs5b3BBeWtKY01CNWhERDRiYzJOYXJWaDNzc2JNV2FEeWkxSmk2SmV4YVlPLVJXakx0WncwWi1tT21SX0JQMUs4MUZjZ0pwS1dkczJVd3JxWXlpdk5DdURjWl9GMjZ0dQ?oc=5",
+          "publishedAt": "2026-12-09T17:13:58.000Z",
+          "severity": "info",
+          "titleZh": "新闻：马特·埃利奥特 (Matt Elliott) 一月在巴黎",
+          "content": null
+        },
+        {
+          "title": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Edouard Geffray",
+          "source": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcllQVWthWW9xQVBsbEJIWHA4RGs4bEdLSUVJOWgtYXlfa0NkdmVRRVp6bkxYUE0zUFRmNms1VkFQc1VHdjU4T1dKdDVMSV9sNW1STWJoSzZINGo3dnFXajc4bnVTRVFLblhmSlVVRlNBTHpPelhWZklJTFpma1JEbVlHbnYyUUE1QWU5aTlfdjcxc2hNWThDbUlBWkRra2ozVXFlcDR5OWdyeXNlLW9CZm92YVoxQnhxNXRMWGoxUks2SjJTaXprX21XWFB6bVlhOVBrU0hNTnE4aTBrVkFZRmpRT0FFWC0wSURVS3JRaw?oc=5",
+          "publishedAt": "2026-12-09T17:05:41.000Z",
+          "severity": "info",
+          "titleZh": "高中运动：Edouard Geffray 表示，1,000 名学生被永久排除在学校之外",
+          "content": null
+        },
+        {
+          "title": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
+          "source": "RFI",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX3VfRU9CdlhXYmZabjI4OE9QTy15a0lyOXk1V0d5ZjlJam9NMy1GVzdkQ0U5MnB6X08tcFFiS04tdTRYMHk2Sl9Nc1lXU1BtVHl1aEJjV2hCbk0zYTJ6NHB0aWRhRVJBNVVtejMtUDhldlA1N3Z3dTNBVTF1NmxNYWFRY0pqQV95dC1wdElRZlNkcml4dHFfRlBqcFp5VkJZM2xQS3RSb0VfWGM1RVR2cG5Ed0pMRDJUZFZocTFYbGtnWEM2dHpIN1dGbkt4SjUzeTVvZ3A2Zw?oc=5",
+          "publishedAt": "2026-12-09T16:55:23.000Z",
+          "severity": "info",
+          "titleZh": "5 月 1 日在乡村：为何总统选举日期在法国颇具争议",
+          "content": null
+        },
+        {
+          "title": "Que signifie ce salut à trois doigts, brandi dans les manifestations des lycéens et contre la vie chère ?",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNFIxdjdDcS0zek5PaTZSZnY5RFJ6ZjZ4b0pRX0VpVEV2djZudDRrRFFxTGZmakdXRzlVWVh1ZjYyUlRaYjh6SUwtcVVlODhFdnpXWEFoM2xUa2w0TWZrVjdYbWZXa21neElpeUhsTTVYOGpleFBIVzQzMjQ4dWthb1JWaFJ3VWhLb3h0bWs4VGp3QmwweDNoWDRjRTJSMUY5XzlJMUV0TUZnaFlqNUlRYUpJa2dDYlM2SzlhaWF2OUZlcm51ZU5fblJpd2Y0cndvbDRDYUV3Yzh6T1hNR3JkVmhrOEtpenNIS2xNRUs1bEc2c19VZnZXVktqTWQtOTU5SGlGeHhuWHVfZHhxV0RMdHFwcHctSDVocEJHdGpn?oc=5",
+          "publishedAt": "2026-12-09T16:30:57.000Z",
+          "severity": "medium",
+          "titleZh": "在高中生示威和反对高生活成本时挥舞的三指敬礼意味着什么？",
+          "content": null
+        },
+        {
+          "title": "Grève Air France : serez-vous indemnisé si votre vol est annulé ?",
+          "source": "Juriguide",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0VJbURjWm1FTUtwcENpTnBIRnA1ZjdQTF9URHQ3S2g3Z2NUcklFNDRKX3lGSHN2al9KVE5vUmtZQ0hfZThzTDB3WDRkQks2ZzJ6VDZhd2RqVDBlZU9OYzlScmxoUlBLMEwzb1RYY0NLZVNneUtfeTdiM1BhWFY0RmpKcHN2MXo1VmZnVl9GZjlfcjA?oc=5",
+          "publishedAt": "2026-12-09T15:30:00.000Z",
+          "severity": "medium",
+          "titleZh": "法航罢工：航班取消你会得到赔偿吗？",
+          "content": null
+        },
+        {
+          "title": "Attention si vous voyagez pendant les fêtes : des appels à la grève lancés dans les aéroports de Paris et chez Air France avant Noël",
+          "source": "Midi Libre",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVnh0enlCMzdHdnlWWUhTbW9BSE1HZ2U5SFQwd3M5SF9EZkwzVTBCWXdNR1h6SzBoRVFCNGlLNGRDMWwwUE1IZkVEeTViYmxJbW8ydWh4X0hTYTR6MDdhd0xpNkRuYWhfMFlSSjZRUXB5aVRkTzdSU2JqLVFvR2pDekZtMWRhdWt5YzlXRnMwSTFmM2VpT0ZOUmo4QTA3UjdacWlKYW8xS0szRnFsa0FDNHpfTHVnaUhJMHowcEdRZzlrZGE2ZjA5ZzJFekl3RHBnWVZtZHlxSHVSXzVzZ1VaYkxUMzd6MTloXzZ3NjhyYXJqblY1RlBQNERoS3B1S0hIdlZyV1JBbmtzZWc?oc=5",
+          "publishedAt": "2026-12-09T15:10:00.000Z",
+          "severity": "medium",
+          "titleZh": "假期出行要小心：巴黎机场和法航呼吁圣诞节前罢工",
+          "content": null
+        },
+        {
+          "title": "Students Force a Funding Shift: France Pledges €2 Billion for Education After Months of Protests",
+          "source": "Savage Minds | Substack",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWDlhd0NyeGZ4UU15RXh1dXpsYWpBdHRXY3lKTnBTRVd1UEJTV0F1TDZHMDAyRHRkNlhLSkZvVThvM0J1MTdMUFBrOUNuYXdSR0JKckJWRldrVVpzSk04VWYwNE45dThXM3hn?oc=5",
+          "publishedAt": "2026-12-09T15:01:47.000Z",
+          "severity": "medium",
+          "titleZh": "学生迫使资金转移：法国在数月抗议后承诺提供 20 亿欧元用于教育",
+          "content": null
+        },
+        {
+          "title": "Aviation : Des appels à la grève avant Noël dans les aéroports de Paris et chez Air France",
           "source": "20 Minutes",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUllOZC1BeWVoczdmQ3lfWnRXdGUwV1RET3FPZGpSZVNIX3hUXzg1WXQ1LTZjaVhZcHFEQlh2dG1acFhoaU9CVFhXZmZ1WDdaTmpJbUhSQUNUaHdJdk02OE1RUnJ5bmRxeGhYZDJsNUpaam9JZGQyQk9scDk0WTBGMTB3bXNhcUVoYmJKZnM0Tnh3eVN0bGhhVW5kckRXU0pKMl9nRlcwcV9Wekx3SmV1NnJOQW9Vb0t5bkE?oc=5",
-          "publishedAt": "2026-12-08T14:07:00.000Z",
-          "severity": "high",
-          "titleZh": "“他与德乌斯皮纠纷的尾声”……科巴·拉德因针对前任经理的暴力行为上诉而受审",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcDVpNTFZR3kybnJRUENUWEcweXdxalRPWkxrLXdfN052LVo4ajJjbWx6aHdONkx1WmlxUlpXVTlqXzdkSV9CQlY2akZwRnlZYzRGTUFULXlZTTViM25GaGNBd25Lb3k4OFJlbmp2bEpDZzlpUnd4RkNsMEUzUHVOblJLQ1lyODZPWHdaYjN1ZXZCdGEwRmhSTHlGbWYyRDgxczhrRjhmMkVTX2pWNjYwblRzbC1rb3dvNU9WdQ?oc=5",
+          "publishedAt": "2026-12-09T15:00:00.000Z",
+          "severity": "medium",
+          "titleZh": "航空：呼吁圣诞节前巴黎机场和法航罢工",
           "content": null
         },
         {
-          "title": "Devant Strasbourg ou Colmar, Paris sacré meilleur marché des fêtes de fin d'année en France",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS1VYSU1LUjJEd0NRNFp5LWUtOXlPS1phN3RjRlI1OU5pUU4zTG41c3hPcWRqendOcUpHTXN2dFZ2c0lvVkVJWlNEVXBHTW9GRnppdWhWdTRVWnU3QnZka0FybktIWnR3eVFEWktrelZmU0tibHFfcU1tNEpWM2VkUENYS1MxRnM2dVBJbEEtYzJZcEp5VjNvYzJETmhsTTJNWmlhTWRHOE55a0pvR05WV1dqUjlhRnJsVElOME9YRlkxTi1aMUFKdmhPQnliYmFZUHM0WDdBR2VJLVhlVzlR?oc=5",
-          "publishedAt": "2026-12-08T14:03:42.000Z",
+          "title": "News : Fujiya & Miyagi à Paris",
+          "source": "Sound Of Violence",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jSkE0aG5YNVVnVlhhbG9PSzd3X25JdVBfYWRpdHBhOTVRb3RBR01jc3VwSjhka3FMci1sSGNycEFsX2xEZS03V2dmamZpQUxsMkphWEtxYjh1dk42cFJxRkxCSlpXeWljZ3lQZUFaSklzZGFBektHZE5kbFR4QlE?oc=5",
+          "publishedAt": "2026-12-09T14:55:05.000Z",
           "severity": "info",
-          "titleZh": "巴黎领先斯特拉斯堡或科尔马，成为法国最佳年终度假市场",
+          "titleZh": "新闻：Fujiya & Miyagi 在巴黎",
+          "content": null
+        },
+        {
+          "title": "Départs de Noël : les aéroports parisiens face à une menace de grève",
+          "source": "Boursier.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3k2Q1N5c3llRzRXS0w1TTY5aG5mRHh5SWFLdlRKdTlGMGpYM2VaRi1aVHN5UjRrSnU0ZGJ5RGN1dktiN1UzQmZfMUhvQTNKZkRTbjNKR2o1NnRiaDNvbUhBWHRLRUE3X0dsZWhoak90Q3I2dTJaX3hLZlJNMHpEZ3dsVjVXUjh4T3lmeVdBVDRTRk1BT0h5SHJkSXktOTNGNGFxZDBwUnRWSnRGUy1PY3hIeHNFX2Y1U0M1QmVrVQ?oc=5",
+          "publishedAt": "2026-12-09T14:55:00.000Z",
+          "severity": "medium",
+          "titleZh": "圣诞节出发：巴黎机场面临罢工威胁",
+          "content": null
+        },
+        {
+          "title": "Grèves de Noël 2026 : Air France, Transavia, Roissy et Orly",
+          "source": "Economie Matin",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fUmVZdHpjT29pMWxWbFNCdm1Sak1WUEdJN3IxZVpISjBxTVRYOUNFRkJRLUxYdzEwUXFjM2VUOG9Oa3NNcG1lZ0I0aDl2RlduVi1tYmJfSk51QXliSUZCZDFfVUFMS1NPOVVIMERVT0wyLUlvcHFPdA?oc=5",
+          "publishedAt": "2026-12-09T14:15:00.000Z",
+          "severity": "medium",
+          "titleZh": "2026 年圣诞节罢工：法航、泛航、鲁瓦西和奥利机场",
+          "content": null
+        },
+        {
+          "title": "Préavis de grève chez Aéroports de Paris et Air France : le trafic aérien pourrait être perturbé dès le début des vacances de Noël",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOUXFibDc4em1oY3FyTkRRc2ZqSWJYdEQ1T21fU0VfbnREaHZBVFlIU09QYTZiaUhET0lwbXRnSm9qbEd0NUQ0NDdRS3hnbkw3T0lkLVdLMjNXZHJENTlQeWJ0bXlZVUM5N2hOVzZOLTI2TUJIUGNLbVY4R3JlXzJHWENFWXZCVDduOFZZT2gzSl9kTmh5UnJFeHRETGdjTUo4QVN3MHNwaFhBbDJHeTlIVW1XQzl4c0p5eU5xTldSbV9yWWxQQ1pIV2h6Wjg1TnRDYlo5UmpMWF9mOUFWWlpXZmpLcEE3ZDR0LVJhWlI5dG9QY01Nb3NLRFdVY1NsU1BEeGdiT0dNU0haZGdldFY2dGI3NVA4c2VMUFVXN2M2ZklfZkZmTzZzU3YxUmkwMjR6TXc?oc=5",
+          "publishedAt": "2026-12-09T14:11:49.000Z",
+          "severity": "medium",
+          "titleZh": "巴黎机场和法航罢工通知：圣诞假期开始时空中交通可能受到干扰",
+          "content": null
+        },
+        {
+          "title": "Appels à la grève avant Noël dans les aéroports de Paris et chez Air France",
+          "source": "ici.fr",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1pXNVpVWnpJQ1V4Tlp5VjBhQWFXZGwzX0RCS0dWUjVJQWJ6N0FDTUN2U1pYTkNabWFPaWt2LVY4ZjEtTHFrUkxBZUhMS05uQ0w2aHNvTXNMN29NT28zQlE2NENGYnJqZXdwOXVCR1lKLUVyUmhpY1NIQjhqQ0cwRkVzeHVqNnpQT2FXbENja0FkLUx4cDBLSUppbXJkM2s4N00xTTE2eVh1WHI4VDZwbDJ2enpHSGpyWUNZUkJCVnRGUQ?oc=5",
+          "publishedAt": "2026-12-09T13:56:51.000Z",
+          "severity": "medium",
+          "titleZh": "呼吁圣诞节前巴黎机场和法航罢工",
+          "content": null
+        },
+        {
+          "title": "France Tops List for Violence Against Journalists During Demonstrations in 2026 » Iraqi News Agency",
+          "source": "وكالة الانباء العراقية (واع)",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNDJXczBqMFdKb0tTZmxtcTVUaFhyeDcyZ2xKbXlKZ0xpa1I0d3BBcEJJSEt5SmRVckdoUi1zR1dhd0dKWjJmXzZORUJVZHNIc1JNVEdBNXd4TzVFSjdER3pBbFVTUjIxYndVUGw1TmtDblRqbFB5enhmN0Q0djhmYXk0MFlhdDVGR2hJTTZpVTZUOUdySUVaWUVZeXljbW1ibVhWQU9BZDdWVjlCeGJCaC13Z1RzTGFiX0swbkg1TQ?oc=5",
+          "publishedAt": "2026-12-09T13:46:27.000Z",
+          "severity": "high",
+          "titleZh": "法国在 2026 年示威期间针对记者的暴力行为名列前茅 » 伊拉克通讯社",
+          "content": null
+        },
+        {
+          "title": "France : des syndicats d’Air France et des aéroports de Paris appellent à la grève à l’approche des fêtes de Noël",
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZGJjbUpFWUNMX1IxSFBLVXJtcDlNb183eklqS1gxdEZpaFFJaHA2SThQNHNHdHRNbno3LUt0SEtPYURJM280Ym13VWJoU2twNTZ3TVY4ZC1KVHEyVVR4MWNZU1NFUGo0UWFIak0xQmRMN0JMTnlWMUhHVFkzenluNnd4QnYtV0N0MnJwelQ4bW40VVdtOXlhaEVrMko4aDR6QVUwTVhDaTBjOEJZU1p3QjBzQVRzX2hEQWdrc3FDWXdJdC1TU081V2IybmlMNVFteFk1R3lBZGt1SmJIV3MxLTI2eVN0UkNUTGtzMTU2Z3FNMUdUX1Q5QURMMVh6WDFQaTE5UzVJdm4xZmdCY1E?oc=5",
+          "publishedAt": "2026-12-09T13:31:12.000Z",
+          "severity": "medium",
+          "titleZh": "法国：圣诞节假期临近，法航和巴黎机场工会呼吁罢工",
+          "content": null
+        },
+        {
+          "title": "Vacances de Noël : des appels à la grève dans les aéroports de Paris et chez Air France pourraient perturber l",
+          "source": "Boursorama",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVE1uVC1sZFd0cmJjSWNQX2xHN2Ytbk94ME96TUhNTDhjVEZLbkdKN1JrRnJUTjBUUXFRN2FnYndrbFlmbzkxamZ5VzA4S08xUml1M2xmRGEwdlpfdnVQNm1yS3ZmdTFhd0xPMHRUSmdBOXlkNWxTWnNpU0J6SDJUcVdnN3EzNGc1dG5EMzlidG80Wi1BYmJYVXhjQzlQMmVYcGNxRm9DWUFYMVZNRTdDM0hCQTZYc2ZVR1lYQUYxUlNOSmllNXhValFpZ1U0Y2EzZGxVeGpicEZTUXliQ01BUHNMVWpIZWpCTnJxbUVsQ3BoRlNGaS03Y0hDblhtcE5RVFRoLUNYU2c3NXoxRlFvaGw1NDBFeFpveEdnN3hncVBsbW1wa2VnYdIBrgJBVV95cUxQME1jMU5YZXVCNWVEblY3SE5vMHVyRVNpeXZrMVpZOGI0NWVDamlVOUs1UGg2bmFaTFBZeXFkWDVBNFJyTmI5aDZrN1BZVzJMblZaNjAtWHk5VmpVV1EzdzNLSFBJcEJiUWxTY2tzbC1hSVJZbGdIWjBpcC1RT2QtS3BqTHV4elIwZUVYQWZCZXd4TWFYay1vbWxxMktRZFlGbkg2NkE5N09CazJTYXNuLU9NVnY0TGxGTHIxT09IR0tIc3hxSGFlSDJPQnNTMGVBbC0wak9vbjEyWmhkU2p2MFNPb2hXb3h5Y3c0VGVQZUkwdGQyV3BPZ1FhRWhybVdXZS1wY05wN1FaR0tVbzVsdkVpOERhdjhVVkowbEtKRW84NmxvaWF6eTF5WkZ4Zw?oc=5",
+          "publishedAt": "2026-12-09T13:26:58.000Z",
+          "severity": "medium",
+          "titleZh": "圣诞假期：巴黎机场和法航罢工的呼声可能会扰乱",
+          "content": null
+        },
+        {
+          "title": "Grève à Air France, Transavia et dans les aéroports de Paris : les dates à surveiller avant Noël",
+          "source": "Urban Hit",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEpRTWVrbXYwOXVUMlNYVVBVTEhjY2gtUkhzbVBYMGEzNWp1dHNEakpUc0J2MkhORjNnOVJBWENUZTFrWkhtVEsxUnYySEhvUUthZk5kWENRTmxRT3N2TlNBWGpwR1hEb1FiWVBXMXZ4emxIOEZsWmxlemF3aTdEd3hiUDNxQUVidjdEa2dza2E4SURBZklXYy1BMnlsdkgwSy1iWlRFZ2kwUFpnNF9PYTZITmxWRUE3X2RRVA?oc=5",
+          "publishedAt": "2026-12-09T13:01:00.000Z",
+          "severity": "medium",
+          "titleZh": "法国航空、泛航航空和巴黎机场罢工：圣诞节前值得关注的日期",
+          "content": null
+        },
+        {
+          "title": "News : Fujiy& & Miyagi à Paris",
+          "source": "Sound Of Violence",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJWDlnTm5UQ1JocWVEaXE0YmxJeXJjTGhjWlE1MUxyZDJwRWFrZ3VxQXJWRVlnZTR3NUJWemdtRTFZanlRYmVDOGJ5WWVGWTJlLTBTdmdWMlh1SnZsd0ZrVlRSSGlTeFU0RnlKR19oTk1LdHRTQW9kWEE2R19fUQ?oc=5",
+          "publishedAt": "2026-12-09T13:00:55.000Z",
+          "severity": "info",
+          "titleZh": "新闻：Fujiy&&Miyagi 在巴黎",
+          "content": null
+        },
+        {
+          "title": "Vacances de Noël sous tension à Roissy et Orly, le personnel d’ADP appelle à la grève",
+          "source": "Entrevue.fr",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnNWenNJdzdfeUswTEFHZHItbnVpZGxUM28wbEl4dVhQVmsxVW9QQkZ3RWxSOXBsNUxUSklnU2hyOUlWR25OdGFCbFI5QmRieklwdVZIMTlVVjJndE44UENLcHVtMkhiWmZlcTA2RnR6a2d5cmFzdUpnZzFldDZpd05CdVB6X3dnOEdOWktMNVZQTHlscFA5SnpkREJzdnZBLWxZRmxhMA?oc=5",
+          "publishedAt": "2026-12-09T13:00:00.000Z",
+          "severity": "medium",
+          "titleZh": "鲁瓦西和奥利圣诞节假期气氛紧张，ADP工作人员呼吁罢工",
+          "content": null
+        },
+        {
+          "title": "Orly, Roissy, Air France, Transavia : un préavis de grève qui tombe mal pour les voyageurs algériens",
+          "source": "Diasporas",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ1phNEhrWlhHZVRyU2U0a09haUc5NHpJTTV2LUE1RVV5ZWpvdnNENHVXSk5YdFNRcFdJSWVfb0lxV09iR2VEWVZlX3V4NjZjVk9XMHE1YTFtenp3MWc5RE1aNC1VWWxEUV9oSDhqaEV3OTlWQlVjb1lPNzh0bmFqQTgzNWk0NzRXbDZPVi1rRGdBVDZ5emlGbGpIWTh2aG1tb3lQQ3VRcFkyc0REdW1TbTR5UVl2NFNZQXB3SzNJNHA?oc=5",
+          "publishedAt": "2026-12-09T12:53:25.000Z",
+          "severity": "medium",
+          "titleZh": "奥利机场、鲁瓦西机场、法航、泛航航空：对于阿尔及利亚旅客来说，罢工通知来得不是时候",
+          "content": null
+        },
+        {
+          "title": "Des syndicats appellent à la grève avant les fêtes de Noël dans les aéroports de Paris et au sein de la compagnie Air France",
+          "source": "BFM",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPX19CdXNHQkFNLXRCZDBGdjQ5NHBxdHlHUVJYTVhVQnNkYTRMUDAyNlgyWjQ5VXY1ZDk5Ynp5WWlTckhtQU1hUHZYalBsRlpGOW15eHBNNEIxbk5HN2VvelVxaERBM3NXMVprMHdDTkVxR1pQU21xSV82U1JIcGZiWGtaMXpmaWhoa3NaYzhFdE9KU1dFb19ZNkZKNUtZNHJIRklZcE9qalZSQm5ROFFVdmZweWJkWnB4T1lPNlFXVFFJZ1A2QUUxMDliajZmNDVEWEJ5ck5MMHMtUnZ3QjJ0M0NNd0cxcUtxcjFCTmk2WDA2Z29QZVM1dHRRaGlBV3pJcWY4N08xaGJ6RjdnTU9PQTJJUUhfMTNrclJKbFdvbmdMSTM2SUE?oc=5",
+          "publishedAt": "2026-12-09T12:49:07.000Z",
+          "severity": "medium",
+          "titleZh": "工会呼吁圣诞节假期前在巴黎机场和法航内部举行罢工",
+          "content": null
+        },
+        {
+          "title": "Périscolaire à Paris : deux animateurs de l’école Lamarck suspendus, une plainte déposée pour violences physiques et sexuelles",
+          "source": "Le Figaro",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNR1hLNXNoVjdvb184c3lRSVFoc0JkMDZyWjJvaFFQbXJzM0E1TjJoTWxSMVVuRmV5UnV3S0FTRU9UZ3UxbkFkQ0R5a2pzWHkyVlREci00VF9ZejNmRE9KYjk5aVR3QmlCUDlIbG5fNnl3M3AySEVNa3VJQ1YxZFlpVllJLU16TGNqcEJ2R2RGQ21VbE9vcHdyV1BqWjhqd0FVM012azA1X1p0cDNVeU1ETkhpYzFuMHpRbmlrWUpYdWtsbENlNG9VbUVLOXlmX3ZTXzBIbjgyYnJpemRaUTF2TUM3SjJlNTdOLVpuN1ZQdEdyQl84VkNqQ0daU0ZzdXZvOEdJ?oc=5",
+          "publishedAt": "2026-12-09T12:40:20.000Z",
+          "severity": "high",
+          "titleZh": "巴黎的课外活动：拉马克学校的两名领导被停职，因身体暴力和性暴力提出投诉",
+          "content": null
+        },
+        {
+          "title": "News : Une date à Paris pour Panda Bear & Sonic Boom",
+          "source": "Sound Of Violence",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGNjMzJmTlBnODFFZDV2b0lZbzRJTWxNdVhJaWhmTDgyWkRDNlFvSmFEVHE2QmI5WDZZSnFvMFZJZWtZTGpOSjdLVzdIb2w2TnRNRktCaWJGV1NlVUdzS29IWXJMaXlydnJzY3RCZjVPc253ZEUzWE14VkJWS1E1Yjhqc3ZsT3pnTUVlT21qejluc1l1cl9J?oc=5",
+          "publishedAt": "2026-12-09T12:10:53.000Z",
+          "severity": "info",
+          "titleZh": "新闻：Panda Bear 和 Sonic Boom 在巴黎的约会",
+          "content": null
+        },
+        {
+          "title": "Incendie à Rosny-sous-Bois : qu'est-ce qui a pris feu ? Le secteur à éviter",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVlJrQ0djanpRaVlyRy1IdmR4VUcwZGNTam9YOEpieHYtNFNFZF9zVEZsME93Sk5tUVhBMGlPSUwxYjd4Q2xBUGw0NmYzU2JaQ0l4YWt1dGk5YlhVRUJyWGhGaUhoUlVoYzRPS2dCNjBJcVNWdXQ3bW0tTElfUGhwak9EdWxIWXdlS0FtVW1rcjZmYTVMOEdEVWlWQjB2Sm55R1dvMVNIUXhWU1JUM3BSeVM2ajhhNXloSEVDcG4wN2dHTEZ2cFFRZEpyNmN0SHFW?oc=5",
+          "publishedAt": "2026-12-09T11:24:27.000Z",
+          "severity": "info",
+          "titleZh": "罗斯尼苏布瓦火灾：什么着火了？应避免的行业",
+          "content": null
+        },
+        {
+          "title": "Fire in Rosny-sous-Bois: What caught fire? The area to avoid",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTkFQTXFhNU1zYmR0QVNTZkt3Z1dzNzc0eGEzMkdKN2xNck95Q2w2V2pTMllIQVppVVFlcnBfM012VzRQUmdES1ZqTzJ6SUhpaGdBVUlYcGhSMEIyR1U5RlFxcEJkRnhEY2lHdzg4Znh1aV85MFJGQURiRkMzaUVjbU44bkdzdVVDVmZRdlJzdzdOMnZ6WS1ibkpidlUxZ3ZpRDItZVJnVjlTNXJVbmFmMlh4cWhYSGYtOTNSbWV5Sk1YU1ot?oc=5",
+          "publishedAt": "2026-12-09T11:24:27.000Z",
+          "severity": "info",
+          "titleZh": "罗斯尼苏布瓦火灾：什么着火了？应避开的区域",
+          "content": null
+        },
+        {
+          "title": "Des appels à la grève lancés dans les aéroports de Paris et chez Air France avant Noël",
+          "source": "franceinfo",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOUhrTDVHbWlUWEV3MkpXMHJRXzBuZEJBYUtwLUN4eFJsMjZTR3ZJTTgtcWNCNWJZUmEzcm5WelFFQTFMYzU4dl91TWVPbVVSRmNRRm1TeTNWYUdzV3o0c0hjS0FFVDlmWGFLRmQ4MG5saUd4UUFYRk1FX3ZKZ2VhcHJWV0hqdTZ3cTBUODUyV3VpdmJja1d4YWhNSDdxMTRPWTMtYkhHLWpORVo3VlZlSzZXdS1vOEQtNUVwQTNyOFp6NzFIc1RWS1RPOTlMTEc1R2NtbHJCOA?oc=5",
+          "publishedAt": "2026-12-09T11:13:57.000Z",
+          "severity": "medium",
+          "titleZh": "呼吁圣诞节前在巴黎机场和法航发起罢工",
+          "content": null
+        },
+        {
+          "title": "La ligne L perturbée la semaine prochaine par un mouvement de grève ?",
+          "source": "mesinfos",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQU9Ic0hGUVdlVVpwR1N0Nm4xeUhjRnE4Wk9ZYkJOSjB5RVVqcG1ZTlFfQ2RaU3dkZ3Y3WndsdWdnaDlpM2xaNFB1NmNzUGp4RWVVY29DbHU1aFFUVFl2SnNEM2hIanhVSkIxc1pzRk1DVHRNVkVSLS1xTUNTV3ZSNGVwTEtfeEh6UHg2cll1aE1lcmhzR1FVVzlZTi1XUXYyZDd1MWNZR3QzRFpWZWFQaw?oc=5",
+          "publishedAt": "2026-12-09T11:04:00.000Z",
+          "severity": "medium",
+          "titleZh": "L 线下周因罢工而中断？",
+          "content": null
+        },
+        {
+          "title": "France : RSF recense 83 atteintes au travail des journalistes lors de manifestations",
+          "source": "BENIN WEB TV",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUHFPRFozN0pTRGk5QVJteGRieW9iS0Flc1dPYXBmeDloTTYybVNnSENacHpLSDhkU2tER2RZbWhPVUt2N2ROel9EQlJIeHdCcnQ2OE5sZ3RLSkdlc0RvaEVnZnN2N3hvMTVHakVwNUE3ZktKVTg1WGhUQzFOM3VFN05NekJMcjQ?oc=5",
+          "publishedAt": "2026-12-09T10:52:09.000Z",
+          "severity": "medium",
+          "titleZh": "法国：无国界记者组织记录了示威期间发生的 83 起针对记者工作的袭击事件",
           "content": null
         }
       ],
       "places": [],
-      "districts": [],
-      "articleCount": 34,
-      "clashCount": 13,
+      "districts": [
+        1
+      ],
+      "articleCount": 33,
+      "clashCount": 2,
       "status": "unknown"
     }
   ],
   "latest": [
     {
-      "title": "Étienne Jarrier, l'ambition d'\"amener l'orchestre symphonique dans les luttes sociales\"",
-      "source": "France 24",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbjA5RzFwRW1zVktXM05IamlnTmJwUE5JTzZUVVFablF5MGR2bDRGb1RqLWR3ZjdPNXlWaVpZT3hRMFl5Rllfb2Z6S3hCNkNkMWpVanFyWkZiZjhEd3E1V3Vla3ZfeF9CMjIwQlBlcUlzamRsTXV4YzcxdGVvMG5Oa0hKcmZqemlsYkJOajdfdmhuNGVVZGR5amp4a055Y1JKbklBRW1fSmRIN0MtNEZCdEFjQ2p3UHFUVDg5ZE16VFlpSURBSi14OWxTR2d5cF9kamtReng0a19VZw?oc=5",
-      "publishedAt": "2026-12-09T04:15:36.000Z",
-      "severity": "info",
-      "titleZh": "艾蒂安·贾里尔（Étienne Jarrier），“将交响乐团带入社会斗争”的雄心",
-      "content": null
-    },
-    {
-      "title": "RATP : la CGT appelle à une grève illimitée dès le 28 septembre",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHNwZzZ0SnpJR1E1Sm01eHlNY3ZWTGo3cThrZnpOV2tucktiN1g3MG1ZaS1Eblg2UlB0YWtUV0lxR1drVU1aRF9UQjBpZWlkS0J0OGplYUNfWmlwU3lMUzZ6TE1Id3VINXYtNmx4VFd0TThQbGR3TmZVendKSGkxak1qbG9iM19hN2NPNFZR?oc=5",
-      "publishedAt": "2026-12-09T00:36:16.000Z",
-      "severity": "medium",
-      "titleZh": "RATP：CGT 呼吁从 9 月 28 日起无限期罢工",
-      "content": null
-    },
-    {
-      "title": "Remorquage portuaire : les marins suspendent leur grève, le préavis reste sur la table",
-      "source": "Mer et Marine",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXIzMlNsbVV2aGVKb01yNjcxeU5OMmRaelFpMHJVcHJCdFZxdFFzTGgycmdzY1pTODcySVVWSHdGVFRMOEFvMXZUdXhiOTBzcVotZlZWa2tYd2ZQNzB1X08zQzRDU3Z6VUtoSXR1ZE5iVFlvMEJtbmFDS2s4RDI5U3hPQl84TUtxODc1WmJXYnViaVAzcmJpd2ZnX0E5R1VSeHg5Mno4Tjlad0tnX2hEWVlMbFZwV0dYekFsRlFYSzhkd0NuYW9LUFR4WQ?oc=5",
-      "publishedAt": "2026-12-08T23:25:00.000Z",
-      "severity": "medium",
-      "titleZh": "港口拖航：水手暂停罢工，通知仍在桌面上",
-      "content": null
-    },
-    {
-      "title": "Max Bauer : un appel à la solidarité et à l'espérance à Paris",
-      "source": "Presse Agence",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbEpPV3Zvd010TjdhVnlOMU0zVXA2YTlDRlJmZW9DTTc4eXZSTUVSNlRvck1JajFPUHBLM3dFSnhYU0NrOGgwenRpcEVvVWlyd2tCcWNMenhMbURqYzZzbnI0di1CTXNyVnYtQ2Z5S20xSU9oZTV1aDNkWjNTSERuOEZYZElkSDQzVnF0NjB1VENLQQ?oc=5",
-      "publishedAt": "2026-12-08T22:00:00.000Z",
-      "severity": "info",
-      "titleZh": "马克斯·鲍尔：呼吁巴黎团结和希望",
-      "content": null
-    },
-    {
-      "title": "Loi intégrale contre les violences sexistes et sexuelles : le texte sera examiné le 18 janvier par le Sénat",
-      "source": "Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPelI3cV9qUFFqR2g3dkVJOU9wVUt0dVhEOGVicXRqQUV1bjlaYXo4ZUhUZjZMWl9yYlg1UUZSaWdadmlQTjNEMVM4MVVFdWFLb2dEZjdMN250Yk9TclhCTFpaUUgtU01sS3BzdHFRZEowX213SnhBYnVPdERwMUZUYl80Tmc2U19WY1NEV0hOcGFzajZXZEdObmoydHk0cmx4VHFuekRGTWVLT09rbUNxUGlpRTdQUWVZTm9ZSkxfMUc1Y0w5WkFtdEVCb2hha2dUemxaQ196VDNsVFVqZFBnd2hDbDFJdmk0ZG5nb2Z6VkhRamg4bWh6VUdNWUp0cjZpX0FIdmtoVDJ2UDlUU2ZMVUczM3Z2akVGZ1NVS2p3SUp5cVBla0hCRA?oc=5",
-      "publishedAt": "2026-12-08T21:21:50.000Z",
-      "severity": "high",
-      "titleZh": "反对性别歧视和性暴力的综合法律：参议院将于 1 月 18 日审查文本",
-      "content": null
-    },
-    {
-      "title": "Letter from Paris",
-      "source": "The Brooklyn Rail",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iYWRIS0hfOXUyX3Mwa3ladk9BdldNVFBEd0pXU2VwTEw0MlJxaFJSNjNQSUY2MnJuR0RLV1JuY1ZjV2VOdGVPd1N2TXA4V1B5U3FHM1gtU2E1NjdDMGNlVHRaQ0xQSWE0eUtvdTVNa1l1TTZtQ0pvWDlndw?oc=5",
-      "publishedAt": "2026-12-08T21:11:25.000Z",
-      "severity": "info",
-      "titleZh": "来自巴黎的信",
-      "content": null
-    },
-    {
-      "title": "Air France - Transavia : des syndicats déposent un préavis de grève pour les vacances de Noël !",
-      "source": "TourMaG.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkxNRDN1S0Rhb0hkdHVJZHVWeUtObm5iZXNBaFlSSk1OWkwxLVVOeU1xQXhhd3NUMi1STnJFWldkbWt4eHVrTndVSGNsUl9zbHVob3VTRjg3QU42ZVNPbWJMcTZPaEhNWUxncjFpMTZNeFNRbzg4S184ZjkwMGtSTVcyMFYzMU1DdXJvSFJCaElvaldpYzdUUF83UFBkeC05OGFWVVdWbUxOOWZtUG1hMmlKQTY0a1I5cnNIQlZNRXYxcmd1a2c?oc=5",
-      "publishedAt": "2026-12-08T21:10:00.000Z",
-      "severity": "medium",
-      "titleZh": "法航 - 泛航航空：工会提交圣诞假期罢工通知！",
-      "content": null
-    },
-    {
-      "title": "Œdipe Antigone. Trilogie de théâtre Théâtre de la Ville – Sarah Bernhardt Paris – 21 janvier 2027",
-      "source": "Unidivers",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0JYci1OaEdDc0lSUS1kdXlJTmlXenR4YVVUZWwxRWVqdEFxRi1ZamQzbWdVdWctZUZzbWVBLWxJVDE1ZFFWYi1JNHFTWEVrb0dSSHBXaXFXY0FoWlVZcVBZOW9rM3F4cGVOV1VVODNJalNPWnBoX195UkVYeWMtZ214VEJZak9LY0lQY08wNWdNcFZiTkpWNnJGc3pXNmwwNWhYVklTdVF2ZVJpYVM0cVJ4YnUxZVQ0SjQycUsxZ1M4V2ljUlNpdFBPVlI0QQ?oc=5",
-      "publishedAt": "2026-12-08T20:44:31.000Z",
-      "severity": "info",
-      "titleZh": "俄狄浦斯·安提戈涅。剧院三部曲《Théâtre de la Ville》——莎拉·伯恩哈特 巴黎——2027 年 1 月 21 日",
-      "content": null
-    },
-    {
-      "title": "Marins remorqueurs : la grève pour le pavillon français suspendue",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0ZBZnBMNjVRaDN0WmpTZ0c0d1NFeDZjWEVObmNuTndGdzNtOHMwaDhlY1BjWWNaVzRLV0tZd3I5b2Nyal9kLWZsRGtYMWsxUnFuQ19nQXpFU2o3em5QNEozTGlmcmpqUGdEdHZKZldCRDRlSjFUVFdlZ3lwYnl6T2ZNOE9KdGdudEN2T2V4THU3MmNEbzZ1VHItUjktb2FJZXVFYUg1UDVfZw?oc=5",
-      "publishedAt": "2026-12-08T20:32:00.000Z",
-      "severity": "medium",
-      "titleZh": "拖船水手：争取法国国旗的罢工暂停",
-      "content": null
-    },
-    {
-      "title": "Loi intégrale : audition du tribunal judiciaire de Paris",
-      "source": "Direct Sénat",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeFVfTTJFa2ptY0JGMnhDMnhYZlFLZk5DNTZ0dDI4R0ZMNkdYY1M1enpzZWI3eGJrWmQ3RkI2YmFLcHhzSm5NMGFQZ1ExVGZ6OFZkRlRfaUVGcGphY0ZZZE5neXcydEp0djViMjF6Z0djQlVpMk1vdFRNWjFST3FMYUkxRlV4d0lBTFg4dEpjcFlDUkszS2JGbS1nSVh2S1J4dmxoMDE1a004U2c?oc=5",
-      "publishedAt": "2026-12-08T20:29:33.000Z",
-      "severity": "info",
-      "titleZh": "整体法：巴黎法院听证会",
-      "content": null
-    },
-    {
-      "title": "Liban : le Hezbollah appelle à une grève et à des manifestations mercredi",
-      "source": "Courrier international",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeUlYRmZwNXFvN25ubDljQjVjbDVpT0hSZWNvZ3lCYmd3UHZVazdxc0FiUjNxWFFUUl9mTVBsSHRwN1JkMXNZSmltazdBMFJ4MGs0NlBTbl9HeWtLanlsME1mcFAtTUJqMGFJTlF1RWdXUUt2eVA1RTBFUlRvWDA1VzRjS3BRbWpKWURuMXdTNXpFeXAtRVpKdERfN2ZZVzFQZEh1VWtjaUdfZTFwVnV2bnFTaDB2UmNxRjVWZ3diS0Zxb0hST29jRDg1enF1a0V0M0J3dWtMZDBOZFk4dE83TmZld1I?oc=5",
-      "publishedAt": "2026-12-08T19:38:00.000Z",
-      "severity": "medium",
-      "titleZh": "黎巴嫩：真主党呼吁周三举行罢工和示威",
-      "content": null
-    },
-    {
-      "title": "Violences à Paris : les commerçants des Halles retirent enfin les barricades pour faire revenir les clients avant Noël",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQR3VsWGF2UVpmUU9fSW9CdVNVeFhzV1NLUWxFUGs4Z08wU3hQMzZER2toV2ZOSXJUb1hVVkRYNVctVE5raDZMUzE4aVJjSUtGRm55UF9ubUJjYVVPbU9rODZIeHRWWmkwbDh2bDF6cDYwQUE0VzdycldRclgxRzRSLUt2Q2RwdUJrT3dmSTRTa0M5bWdjeW44SWR5SkJQTnRWVDVmbkhTY0ItSk1xN29DMTFfdnROc00zdy1vTmtsZTJOMXJ3d3RXZnh5cUFVN2FEaHJ1bVdPdWkzTl9aaTlXUDVTeTFCRnMzbEtnbVJOd1RTT1h6T1h3Y2lBWVpCdlNkUUE?oc=5",
-      "publishedAt": "2026-12-08T19:32:01.000Z",
-      "severity": "high",
-      "titleZh": "巴黎暴力事件：哈勒商贩终于拆除路障，在圣诞节前将顾客带回来",
-      "content": null
-    },
-    {
-      "title": "\"Ça nous révolte\" : à Paris, la colère des parents après une quinzaine de plaintes pour violences sexuelles dans le périscolaire",
-      "source": "RTL",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRk81WlV1N1JJelgyOWFoOV9VQ19qWnhKbGVNOUpDRmc4Q0xORGx5SU10X2dVRGNOWEJMOWlRcVFfVG1Ed2RMRHZGZk5UMHB4c0Y3eTlBanllRXhERWRzWFJua1czRGhRTi05UllUTmIxUHlyWGlTR0tzN19sX256c2NCaU1ZRVNxOHlUMHB6UkxKNjdwQTJUX0t4NWxqbmlaSDJRZWQ5SmFYQlNMeWZMVXJtS2FsRHc3N0ZybVpvTWQtdS1Xckx1cDhpU0xKaEZadS1haS1yNWprQXhpQ2tTTlVKZzZVSnJxZjFrOUN1NlBUVk5QLWtkY0lGajhHNEpybFY3UVVMVlZwUmc?oc=5",
-      "publishedAt": "2026-12-08T19:22:08.000Z",
-      "severity": "high",
-      "titleZh": "“这让我们感到反感”：在巴黎，大约十五起课外活动中发生性暴力的投诉后，家长们感到愤怒",
-      "content": null
-    },
-    {
-      "title": "Manifestations : la France en tête d’un classement de RSF sur les entraves au travail des journalistes en 2026",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeTlHbUljbU5XOHg4WWMyUngzeG5uWWFyWXZlOEZwWndMdktqMDZqWW9jOXpPaUFqaEFzeDR0RkI4cEl3SGpJR3duVWJYcmI0WWpUNUZsRjdEeTRRcHZrRzJFQm45bDFHSVlkbG55SmpLTTBLWl9yYi1OOVBmSUZrMG1sc1NBUXdwa2Y3dDVGTXhnTWpRSGIyNHppLU91dDAxQUJZbzlGOGNaV1hCMXNLd1JIbUphM2gzR05qM1pyTFVwd25zMFdORk1kcnRheXVOV1RBTGQxZ3Vzb05hV3BIVVExcXBfcENhekN1N29FVVZrc1B5cGdHM1dtcno3SnkxT1EzNFVsUnNZdw?oc=5",
-      "publishedAt": "2026-12-08T18:42:32.000Z",
-      "severity": "medium",
-      "titleZh": "示威活动：法国在无国界记者组织 2026 年记者工作障碍排名中名列前茅",
-      "content": null
-    },
-    {
-      "title": "RATP : la grève illimitée de la CGT débute le 28 septembre",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnczQzZPOHZYbjE4Yi13MnlDLVNvM2pQOFlYcnBBZUFheTNBeUlGdnUxWnNKQ3NuQXh5TFVrRFlKSzhrZy1IM2lEc1lUMmRmSDg1QVFwLVFUZWJmbjExSkVaWDRtWnliNnc3Z0N5c2FaZzJUR3pFa2UzR2RuQjAxWWo2NEZILTNvTXJiYkxZaDI?oc=5",
-      "publishedAt": "2026-12-08T18:40:52.000Z",
-      "severity": "medium",
-      "titleZh": "RATP：无限期CGT罢工将于9月28日开始",
-      "content": null
-    },
-    {
-      "title": "Mass arrests and police violence push EU civic freedoms to record low",
-      "source": "EUobserver",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEt5ZlBpS05DNEJkalVQcktzaDgtUk9IdHIzWm5nSVdiaUw0b3RDaWtHSS13ejFNWFhpOUg5bTRYc29WZFRqTlRVeDBrMFdCWFh1V1lRYllRaXFveC01eHhnclM2ajI2SXlvZEVHNF9iZ1l2RTlYelhsSUgxTmtReFJVME0yZDNFNDdXeng3c0hlODUyai1vZVg2ZXdZSFhSMHc?oc=5",
-      "publishedAt": "2026-12-08T18:27:38.000Z",
-      "severity": "high",
-      "titleZh": "大规模逮捕和警察暴力导致欧盟公民自由度创历史新低",
-      "content": null
-    },
-    {
-      "title": "Liban : les partisans du Hezbollah appelés à une grève et des manifestations mercredi",
-      "source": "tv5monde",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmhjc0FvU0lrVmp2a0tsMG51SUNkN09ub2NRZ3VNTGpTYzluMlh4MDI2Q2FSRzVNZWxJMnRwSXRfdHlPMXU0TV9KZ0JRRzh1cUx3c0dNLTdhelloeEdpUTZBNnFSNl9GVE5JMHczcmlVamNhYlNfUzA3Vm4wVU9tSEdOd3ZEOFJTOFRQVkNFOF9oSi1falFXNlIwWEF2RlBRNDFVbXJWTHVmZGpWS0NERk03ZFk0dU9USFQ5c0F4Zk5pX3dlbGF4VkhPMFVUSnlxM2pTdkJCSQ?oc=5",
-      "publishedAt": "2026-12-08T18:18:00.000Z",
-      "severity": "medium",
-      "titleZh": "黎巴嫩：真主党支持者周三呼吁罢工和示威",
-      "content": null
-    },
-    {
-      "title": "Paris students continue protests despite government concessions",
-      "source": "Roya News",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGRk5vaklNNTlueUw1cGg2M2pZMllwcnhMSzNjM1c5cm9DZWQtbllwMzM0RWtfZEJxbWI2dE9KZF9reGxBWDNHbm93?oc=5",
-      "publishedAt": "2026-12-08T18:13:41.000Z",
-      "severity": "medium",
-      "titleZh": "尽管政府做出让步，巴黎学生仍继续抗议",
-      "content": null
-    },
-    {
-      "title": "Il y aura une piscine sur le toit : le nouveau projet fou de Cristiano Ronaldo à 60 millions d’euros à Paris",
-      "source": "RTL Info",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOFJrWHg1cWNOakxOV2hQQTIwR1AxYURNdUhBdGY1Yk5Pek91eVlBQkdSejdJXzZUa19mS2hocV95aXNLNzFBbFh3LVF1Ynlab0x3ZTNTS2VjckpmSWhMWEtVbXdtTmhvVGRvTE9UVEd2N3Nrc0FuWm1fQ25ZdEoyTmN0ZXVCYVFJc3JJN2tNRlBES0ZwTzB1SEpJbWotTEVjRWYwYVJYOU54QmtZTGpVN20xUG9BMWFlSlhUREtqNjI1V2ZkNWlvU3ZIb1p3V29wendlcHNSb05wczJEbkVIXzU0Snd0ZjdaWGV6akpR?oc=5",
-      "publishedAt": "2026-12-08T17:43:26.000Z",
-      "severity": "info",
-      "titleZh": "屋顶将有一个游泳池：克里斯蒂亚诺·罗纳尔多在巴黎的疯狂新项目耗资6000万欧元",
-      "content": null
-    },
-    {
-      "title": "L’homme qui a giflé Vincent Bolloré au tribunal sera jugé en juin 2027 pour \"violence avec préméditation\"",
-      "source": "La Provence",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVG9HQ2hsSzAtYUYxUFlnZHl1anRmaTJqanNRYzdDaXZwNGVvYnJSNUdsS2hSSG16LWF6WFdDWmhQVXNyWkpuM1lmMFh5VVBPUmV4UGg1SEJpaUo4S2R5Mm5nU2tUT252ZHZhdnplelFVSEQwdFAzWEprQlZSUjBCWTRTN3BKZUtEWmtmd1BwSXZMWmJ1cGR2djhmNDlHbVVoMy10UHpNZ01Ua2JmaFotX3RITUNmaktIM2FwS1RzMWJkUU9YLTQtVmdldWNkNTVyYzVxRkxhby1TeEFGbHhCMTZiSlhtY0ZmTGkzSFdlV3BfYTRlQmZZTDhTSXNPR01NcFRQSkhmRQ?oc=5",
-      "publishedAt": "2026-12-08T17:34:38.000Z",
-      "severity": "high",
-      "titleZh": "在法庭上掌掴文森特·博洛雷的男子将于 2027 年 6 月因“有预谋的暴力”受审",
-      "content": null
-    },
-    {
-      "title": "Michel Bosio, l’homme qui a giflé Vincent Bolloré, sera jugé en juin",
-      "source": "L'Humanité",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmhCdlJhTi1GTXVGTzVYckk4cm40dldnZUpIQjFMQUlBdVdkYXlRLWlUS0pVUUM2bHMtX0pKSG1iV1EwVjMtdmpiOXJTYTF4RHBZcGdHU2xwMl9LZTRITy0wZGJkdWhPTmFrNURGT3dpY1hFUVZaWGNJU1NBRFJFZ3k0SXUyMTNjTk9CcHZ5bTh5SnlDQkFYNzJNeEFhSlRrNTdjbnRpRngyOU5XNWc?oc=5",
-      "publishedAt": "2026-12-08T17:32:59.000Z",
-      "severity": "info",
-      "titleZh": "掌掴文森特·博洛雷的米歇尔·博西奥将于六月受审",
-      "content": null
-    },
-    {
-      "title": "Questionnaire sur les violences sexistes et sexuelles à l’école : \"Il faut adapter\" les questions à l’âge des élèves, estime la PEEP",
-      "source": "franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPcTQxakc0VVN0R2VTSE5RVTduNW95RF80M2Z4dTFJcm9oN2Z4bkxUcnY2aUI3Mm52bjN0cF9Ma2pXSjNIbC1hbHpoMVdJLW1zWFpoeDV0dmV2dHpoclN0VUZSelJVSTdhQVNHY1p2ZUhxTUt6SVJRdVNmYVM4b01iLWprMlJnWVFTOEdiU3YzQVlRQ3VVd3FsY3BVNHlpYUF3dVFuaEtmUF9fdlEySDdSM0Y3TFNPN1ZZY1JIbTJJYUF0a1FFRGJRdXR3cEV6ZDNJU1NhUHZtZHk0U2ZPQlVEWjJhblF0N2RCeHdVc29Yd19wUnltMFk2eTFOUFl0Q1BOejZWUUs4SEdaXzd3bTZKM3ZB?oc=5",
-      "publishedAt": "2026-12-08T17:28:41.000Z",
-      "severity": "high",
-      "titleZh": "关于学校性别暴力和性暴力的调查问卷：PEEP 认为，“我们必须根据学生的年龄调整”问题",
-      "content": null
-    },
-    {
-      "title": "L’homme qui a giflé Vincent Bolloré au tribunal est sorti de garde à vue et sera jugé en juin pour « violence avec préméditation",
-      "source": "maville.com",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQdHZoTlhoODA2SEZnZmVDaS1lLWdDRHBicWtnSHBZQWU5R0o3ZzZIU3dob1A4UXNBS2h6Q1lOeENpNVBWblF6THREN0poUDlRZ0FhSVI4Y1BkRFRPdWs2OHVpX281X0sxb3EwRGg0dmJnVVpLb3ZDUGdpNHhQUG5YRWhSOW5qY3BraFNJLTBEdk82dkVKYjJBMFV1RFdaWDc5RkYxdndKOFpUbTdRMm1xTFduVV9iV0lNQjJSazhqR2lFQmRZX2JFdkhlY281Vm9WQXZROHU3bFRxRzJIZG85QUpjMkpqTG1vWTBXdWhFSlc2LUJkc1lWRGNJRTd1OEFGYUZTeVc4bW5uQWxDQW5FWUMwY2FOR3Iz?oc=5",
-      "publishedAt": "2026-12-08T17:24:00.000Z",
-      "severity": "high",
-      "titleZh": "在法庭上掌掴文森特·博洛雷的男子已被警方释放，并将于 6 月因“有预谋的暴力行为”受审。",
-      "content": null
-    },
-    {
-      "title": "Michel Bosio, l'homme qui a giflé Vincent Bolloré, sera jugé en juin 2027",
-      "source": "Sud Radio",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2NyY183SURMdk52WWIwUG1jSUp5b0haS3BtUUNINnJHRWxnZzMtaFI4eGNaZEJUOTJYOXRiZzBhN2xILTdPd2Qzai03WTZfZmRzbVV6YmNueDVURVlWU1BfSGo1a0dGWFBGX0NoMU53V19NaU9BM2M4a0ozdzhLWE52X0d0QUtKOHVwbmthdFZ6S19jR0ZiZnRUTlk?oc=5",
-      "publishedAt": "2026-12-08T17:21:43.000Z",
-      "severity": "info",
-      "titleZh": "掌掴文森特·博洛雷的米歇尔·博西奥将于 2027 年 6 月受审",
-      "content": null
-    },
-    {
-      "title": "Distribution de la presse : à Lyon, les livreurs de magazines et journaux en grève",
-      "source": "mesinfos",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbzFHZmRwODFhYk5NRk9XLVlTcTBhVlQxRzhVMDlEUGp5T3pQVUFpclZ1azFVYUF2d282OW92NEFpV3ZsLXgyaWNpVFRqbVdESVlrbUNaaEx2OGFPeEV3QWVGMlF0ZzVpQ1h1NGJEMVNDTldFcDc1M0xOcTNZelVzUHIzMjVOSDdKS1lrWWdfRnFrSkNkQVR2b1Jvd0xrLVBsRHpzeVJrWWhISnVxOTFFSUhWdGxlNklwRTFQN2IxXzJxdnNlOVNYTzBDN3c?oc=5",
-      "publishedAt": "2026-12-08T17:21:00.000Z",
-      "severity": "medium",
-      "titleZh": "新闻发布：里昂杂志和报纸投递员罢工",
-      "content": null
-    },
-    {
-      "title": "Après sa gifle à Vincent Bolloré, Michel Bosio sera jugé en juin",
-      "source": "20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEc1dVd4Sm1tSzlOalk3NVNrSlpFblhiTUpOREwxblRqTGtFeWJEU2FMb3VXUy1JZjJYX3JhaEdZaVV4M21zR0lqZTVNZnZxZWpjbi1NendfaDAwMzU5eGJZMHI5RDctcXBmdEFfdHpFMDk5a3dxTF9sc3lMNjZ3TUJuMHI1cTUxNV94LUsxM2taRVJ4ZGYtVkNPYnFwQ3M0cW5qa0dGcGtDWmZfelZ5b1VzdGVZVzl5ZkctLXpIOTBUSGIweUVKR2w0aHFNUQ?oc=5",
-      "publishedAt": "2026-12-08T17:10:00.000Z",
-      "severity": "info",
-      "titleZh": "米歇尔·博西奥 (Michel Bosio) 扇了文森特·博洛雷 (Vincent Bolloré) 耳光后将于六月接受审判",
-      "content": null
-    },
-    {
-      "title": "L’homme qui a giflé Vincent Bolloré pour un litige autour du projet ferroviaire Africarail sera jugé en juin",
-      "source": "lanouvellerepublique.fr",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeld5X0I1NmliZGpXWDdJQUdpdDRyalhQNDFxMi0wYUxUWHE0Rzg5NU94R0lZRmZVWDZJNEJvTm5rUzlxR0JTUjBtRFZFZHFyNmZQSHYzVTV6MEdXNTRuaktHY2JudVByc2l3WFdDdjdNVy1TbXptaDVOcEM2TTRsX1czVkptdG5mSFVyNnh0X256cXlpNkxvZkVEZm1VZ2RoUXVPZzFST0NpS013ajVJeU9YdjlYWnhwWTd4dUpFRW05Y2pMc2JlMEVVTWY3dWtvckpUa1FlZjBtdTlFeVZZUjBXVHkzVFBUaHA0Z1RSVEF1Q3lYZ0lj?oc=5",
-      "publishedAt": "2026-12-08T17:06:52.000Z",
-      "severity": "info",
-      "titleZh": "因非洲铁路项目纠纷而掌掴文森特·博洛雷的男子将于六月受审",
-      "content": null
-    },
-    {
-      "title": "« On est déterminés à poursuivre » : au Havre, la grève gagne du terrain à la Ville et à l’Agglo",
-      "source": "Paris Normandie",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU0pUTzRTV0g5a1phbzBSZXZPS0xCSkxxRnU5emxPVy1HSlQtVkFHYl90dmFyblNSUzE2MlhMZnRZaDlkZlczUHJlRXgzTnFWQWlSZWVCMG01SHNJb3ZxblppU3NORkg0N3lHUGc3TzhKd0pEMnRUUjExczluMkZsbWJtSWJPem11VHpqY1J1WW05QXJ1N3d0SzVQV1U4ZW5wZzB4WVI1bUxFbTlWdENZX1lZY0JoeGp4SkV1eVdkUldFNnA4ekxjSVpDTzRKdkN6NHYyNA?oc=5",
-      "publishedAt": "2026-12-08T17:02:00.000Z",
-      "severity": "medium",
-      "titleZh": "“我们决心继续下去”：在勒阿弗尔，罢工在该市和阿格洛取得进展",
-      "content": null
-    },
-    {
-      "title": "\"Vous avez volé Michel Rocard\" : Michel Bosio, l'homme d'affaires qui a giflé Vincent Bolloré, sera jugé en juin pour \"violence avec préméditation\"",
-      "source": "L'Indépendant",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRFF1RDBDaWN4Vlg3cGJFTEF2ai16MHlFem5SZTd4UDM4dVRKaC1TRFpqT1NZREw2OVF1S01jTWZTMjhaNHZYcmNodnRxSGJxcm5yQUJrM2lNazYydkhiVjcteHlQVDZtMVFSMkJEOERSbHdLZUx0amp1VE91T0c0TERFS3RodkFzdXpwWnF1aGRZVlhOXzRyLTQxWlFCektxcXp5MXN1bng1empHNnU3QmFKck1TLXl0REVPZ2NjY1dMNDF6TkprcE1VTWp4Y0VCaGRSY3pkMUJxRXVrUjVla2VCXy1BZzFTWmxYNGRwUU92c25sVTFXbHllVDFTVTdwbk45U2xEbGtQNGdPWmY3Y3BKVnJNOUdG?oc=5",
-      "publishedAt": "2026-12-08T16:40:00.000Z",
-      "severity": "high",
-      "titleZh": "“你从米歇尔·罗卡尔那里偷了东西”：掌掴文森特·博洛雷的商人米歇尔·博西奥将于六月因“有预谋的暴力”受审",
-      "content": null
-    },
-    {
-      "title": "Les remorqueurs suspendent, sous condition, leur grève dans les ports français",
-      "source": "Yahoo Finance France",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXRIQUhya2RjeEJYcDZZUURwbEpfaFlqZ01OdVBvLVZ5cDRRbWVieUNWRmxoVHpCb2lQX0s5VHFqenlzX3k5OW1fZlZicWNqa1Y3TG9PSlNFSmxNNUh1UTAycktpYU4wTjNNOGZrOXJmVDZkWmJ0OFh0UUJ4dUtFemk3TjBmYkhmUDFoZXFzenl4UUhIYUtZc0VJVEx0S2pPNjJzWERraw?oc=5",
-      "publishedAt": "2026-12-08T16:28:50.000Z",
-      "severity": "medium",
-      "titleZh": "法国港口拖船有条件暂停罢工",
-      "content": null
-    },
-    {
-      "title": "L’homme qui a giflé Vincent Bolloré au tribunal est sorti de garde à vue et sera jugé en juin pour « violence avec préméditation »",
-      "source": "Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPdVpDeWdFRVQxaUhrcGZiRVZrVU9QWS1PUk5CQUJfWFV5QU5LVDJiX0Y1WHR5NWlCS2VveFd3Z0k1VGdPVTBpRmF3Rlo4aUtRTEdVTHZDMWJGQjEtbVdCeklMNkJJVTBHOGRWVHYwQ1Z1RGg0OUxQTXRJT2NtaW5HNWRRZzBBSUpJMUVXS0JsSGZNbGtudnp4Nk9CVU12blJKcnRSdkhXbUF0a1lpbU4yVGZfdDFHcXlCZ3lydTBGMFIzazh4LURiUFk4UjBucm1GamRTc1dzblNtU3E5R1BvclFqZ3FrRXdiTF8tWjl3QjlkMWtTS015OFBMamFwaEJTbWtNNDhPZDZQR0s0cFhLZ3oyODhNdUlwTUpMWTA3ekZqUkh1ZU5xenp5NGZhOUpnWVRXbEhVM1owdWYxYU1lcQ?oc=5",
-      "publishedAt": "2026-12-08T16:24:29.000Z",
-      "severity": "high",
-      "titleZh": "在法庭上掌掴文森特·博洛雷的男子已被警方释放，并将于 6 月因“有预谋的暴力”罪名受审",
-      "content": null
-    },
-    {
-      "title": "14 arrested in France over paedophile video-streaming ring",
-      "source": "HUM News English",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa0F2NDNBWEQ4V05ERzVqZmI5LWNZQk91dGN3RzRHUWtRLWE3WTV2c0NoTDZHUm44LWNzWkJweW4wUzBMdEN1RkRzVldwTFJReWZZeW1vcXAwVlgtdm93UUc1TWo4RUNBLWE3WTlMTGQ4bXJuUm1IRUdPS0dCMWJfS1lNSkZxMk5xWnpGbF85bmROcmRIUmVvSWVVU2tSd3c?oc=5",
-      "publishedAt": "2026-12-08T16:22:48.000Z",
-      "severity": "high",
-      "titleZh": "14人因恋童癖视频流媒体团伙在法国被捕",
-      "content": null
-    },
-    {
-      "title": "Violences sexuelles dans le périscolaire : une quinzaine de plaintes déposées dans une école parisienne... Ce que l’on sait",
+      "title": "“Un glissement extrêmement inquiétant” : comment l’Etat de droit a été malmené durant le mouvement social",
       "source": "Le Nouvel Obs",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObHBTQkdWX2x6R2JvZDVScEd2THh2TGlYam4wQ2JrWU4zY1d6eHZSc0NvUkE3V2Vtb1FCWE5wMUR5LW1WbVNWRmJIc3N2X1Rrb0xqejN2ZEFhNUxObGgxc0c2WlU5THl6d1Fqc093dVM1TjlUZlZETVQ5N0d5aFB4SmFsT0VzX2hZVFZRRkl1VmNWZ0tJNjFib0ZqX3Nia3ZwT3U5dGpPVHlEbEpPTi1ZczllS194YzFFRm9ndnlYdGY0TTRtQ0VzbzJkTlA0b0tFNVUwUUZvWmMxbXNXeDZzRllMNTBsbG5sYjdFV3RxcVJfRWNkTHZ2bFA0bE4xOEt1ZEVQanF2MA?oc=5",
-      "publishedAt": "2026-12-08T16:09:52.000Z",
-      "severity": "high",
-      "titleZh": "课外活动中的性暴力：巴黎一所学校收到约 15 起投诉……我们所知道的",
-      "content": null
-    },
-    {
-      "title": "Violences dans le périscolaire : des parents \"atterrés\" après des plaintes dans une école maternelle parisienne",
-      "source": "Radio France",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXFGbnkyUmdyZllQWFVPSmo2amd1QWZIYVhoUzBCaDVXX3lPR2hzWU96WjhTSWxXczF0VWRRRnVQV3cxUVItOW1wMFFkdGRnNFItRU51YWFKcktQdVNiVzdvUVAtempFUGM1SEd2V0xraWszRlRWc0JGWHlzZm5IRnY2ejVidmNHVE5XV0ZKVjNab2tySmQ3UmsweWJtemJmYS1R?oc=5",
-      "publishedAt": "2026-12-08T15:29:00.000Z",
-      "severity": "high",
-      "titleZh": "课外暴力：巴黎一所幼儿园投诉后，家长们“感到沮丧”",
-      "content": null
-    },
-    {
-      "title": "Périscolaire : une quinzaine de plaintes déposées dans une école parisienne pour «viol, agression sexuelle, exhibition et violences",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTkhuQ0E2dTR6YjVkaHJoRGRRd3QxRXRhZTJ0WTh0cE1BOUt3YVhjMklnS2d0cXc4ZzdUTUhDYmhIS1Q5N25HR2ktSlE3cWZZVnhPNVFGMFlCMVlQM082VnEySndjalZUcmxaUGNCUm1lV2tMNjZHRzJVQzhWa3JZWi1TelR1dWNBVU85cHR3MnQzTXZCbXdMUXhIbzdsVE9sZ1RkSUUzTXFhdU0zYmlWOFlULW5JbjQ0Qy1KQWI2WUNVdzMxUHhoZ2t0cEE5Y29TaUxHaUlVaHhfOGlDekpIOUpGbldWdzRkQ3JvN05KQW8zY2UzT09hamN0OEVzdW5kWTF1N3dUSnBzclFRMjdTMjI5azloUWp6VFg3LUV1Z3A5TE0?oc=5",
-      "publishedAt": "2026-12-08T15:18:00.000Z",
-      "severity": "high",
-      "titleZh": "课外活动：巴黎一所学校收到约 15 起关于“强奸、性侵犯、表演和暴力”的投诉",
-      "content": null
-    },
-    {
-      "title": "Villetaneuse : le blocus se poursuit, la présidence de Sorbonne Paris Nord durcit la répression",
-      "source": "Revolution Permanente",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcU5ZT2FNejFpMUZQQVVhY0Z4aWo1ZGE4cUxRbWI3UnpvM25HQzFwekFNVkVmRTZCc0M0dUZXZkxqa3ViUUQ4bWFodmNMLUhiLXh1c29TdFNCSU84RGdjSGZhOWMyN1plUGVJR1dMTW9LLU9weG5kamYzclN3SFBZTWQ0d29tTm52X2paQTNLTnRZTFZkNXppdnE0Ql94VElkTlM2S3RDbmdkWDRYOFExS3NSNzFYWnVuZUJtMDFfTFFPay1kMFJR0gHPAUFVX3lxTE5KYWZXQVJVQUg5NktnU3otR0tHaGphRDRjQzVGc1lOT3FRcXRUSndzNHRNYmlVei1FdlNJYVdUNGxqVlc2VUtZczdWbVN0UkNIUDI0TGxYNVNHdzZnNHhJeUViRGVOMHFVVUUtZ2lyTWNhWnFweWlKYlliTklVYXNrcjVqUUJGVlJrN3E4dmZ5d0J4bWF5S0t4d1lBRXlFaGlaeW9WZTRVLWVXYjllQm5yaTZHd194RjVuV29CbW1hV0tzQnNCTG5yQnlGaVZIOA?oc=5",
-      "publishedAt": "2026-12-08T14:49:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVY2bnF1QVc0bk5DOFVSY3lzb1lCSEVqaGR5MW1oUkdhdF9iLXhLZUxEWUdIT0lfVnpBOGZncDJ0QWZ0YzRZbVlRekthWlZ4Z0VhUTZsNWpDZ24yNk8tdmstdzFTZFNfMFJFM3BVSTJLMjZDaXUzaWUtNTh3Nk93eWQ2VGtYQklmeDViSUNpMW5KZUl2ZkR6a1lUSkM3NkwtY2txSVNQT3BwRlVjSThzZzFFbnQ2MFRDQm5kWlk4OTVVX1NtOElBOWhJb0U4LUV1dDJBOU4wbnU5U0xGY2ttUGQ4NDUwaXFja2lXOHY1Yw?oc=5",
+      "publishedAt": "2026-12-09T18:15:24.000Z",
       "severity": "info",
-      "titleZh": "维勒塔讷斯：封锁仍在继续，巴黎北部索邦大学校长加强镇压",
+      "titleZh": "“极其令人担忧的转变”：社会运动中法治如何被滥用",
       "content": null
     },
     {
-      "title": "Lidl - Magasins fermés spontanément, les travailleurs sous pression",
-      "source": "Tele MB",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzRvTS16RTZzanRwdjJRN0VZa0JhaVlMU0lMNmVldzBIWVAwN0Fhb3dXRDBkdlZLdEY2aEdNSUZrZ1BXOU13VUdXNXhjaGg4aHEyR1FITTZVN1c0VTNCR2pmdzZOMXM3QmJvUVh4bUhSZTN0WUViOF9Mdm1TZXdPQm9VdDY0U2pvTW1YNjFicWVGaTJfUmV1dWtsVlVuZw?oc=5",
-      "publishedAt": "2026-12-08T14:42:05.000Z",
+      "title": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcXVKdFVkeGp4SktwVEVvejVwNEo2WkxJTGJDY0VzWjg1VEd2TV9Lam5SQ00zaWJZV1lGV1RJeElpcmc0N2RxQjl1TDU4R1piLXEzeDRHZUQ2alBuaThiMVZaN3BFMW5yUkgtT2RjcnloYXU3TF9xVG5Zdk1LLTJYUUlSM1JUM2xrZjdRdEdLVG1Za1ZqaXB6eVVYb0tOSTlaWENNMUdlbllnVGJIWnl2VVJEVmxQTlZBal9wMkJicUZZblV1NHpzSl9WbEE0bjhvUW5HRUpEZkVBenN2T0tNMk52MVNjZ081Z29N?oc=5",
+      "publishedAt": "2026-12-09T17:41:32.000Z",
       "severity": "info",
-      "titleZh": "Lidl——商店自发关门，工人面临压力",
+      "titleZh": "法国高中运动：1000多名学生被永久排除在学校之外",
       "content": null
     },
     {
-      "title": "Vacances scolaires à Paris, zone C : calendrier 2026–2027",
-      "source": "Paris evous",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNTM1NDB1VGJnS1VRV1JZeERpbkYwOG5wVVFQcmFJUlR1VGhmZHRKMUswbnc5SVFEeEgxVDl6d3NySlJtMENIanIxTXBWaWxUZUxxZWhRTnFNVzJmdWJCN0I4cmR3cDlkSVlRemY2QzZPa3hqODhiQzJiUG9TRmpBY0UwZlU3T3hKSUE?oc=5",
-      "publishedAt": "2026-12-08T14:38:10.000Z",
+      "title": "News : Basht. doublent leur venue à Paris",
+      "source": "Sound Of Violence",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWw5S0ZMb0VPX2pDWU9UcC1nLTBpVDZSS2hkRzRKMjgzM3M0dnVCYjVUSEJXM0tyRlNfMUQ1Mi1Sckc0T0JqV3pMOVBCZ2Y3TXdSd3l3VzBSSWhrWkdvbU5QeGl5R1dCd2MtdEc3Zzd4NXM1ckVldkJUNkFQZEUyTVlRblRuSEJLSHhjdHZPbw?oc=5",
+      "publishedAt": "2026-12-09T17:29:36.000Z",
       "severity": "info",
-      "titleZh": "巴黎 C 区学校假期：2026–2027 年日历",
+      "titleZh": "新闻：巴什特。巴黎访问次数增加一倍",
       "content": null
     },
     {
-      "title": "« L’épilogue de son contentieux avec Deuspi »… Koba LaD jugé en appel pour violences sur son ex-manager",
-      "source": "20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUllOZC1BeWVoczdmQ3lfWnRXdGUwV1RET3FPZGpSZVNIX3hUXzg1WXQ1LTZjaVhZcHFEQlh2dG1acFhoaU9CVFhXZmZ1WDdaTmpJbUhSQUNUaHdJdk02OE1RUnJ5bmRxeGhYZDJsNUpaam9JZGQyQk9scDk0WTBGMTB3bXNhcUVoYmJKZnM0Tnh3eVN0bGhhVW5kckRXU0pKMl9nRlcwcV9Wekx3SmV1NnJOQW9Vb0t5bkE?oc=5",
-      "publishedAt": "2026-12-08T14:07:00.000Z",
-      "severity": "high",
-      "titleZh": "“他与德乌斯皮纠纷的尾声”……科巴·拉德因针对前任经理的暴力行为上诉而受审",
+      "title": "News : Une soirée dédiée à So Young à Paris en janvier",
+      "source": "Sound Of Violence",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUpYd0VXRThleWExekJ2cXVhUzk0SUJrWDJuT2dQbGlHZ0JmS3d0SjJXblZKNzBRV0ZHcVRNVVZ0M3cxT2Z4cC1yNHQ4T1JPb3JDZjZVQkFjeVBEdUROZWx2N21Ga01LR0MySkxoclRCRGFObG50OU9hWnVDQm1VNFhRY0x4NTlXbU5oZjRpemFFckc0c1oyaWdFN2laSEtGV0E?oc=5",
+      "publishedAt": "2026-12-09T17:29:36.000Z",
+      "severity": "info",
+      "titleZh": "News : Une soirée dédiée à So Young à Paris en janvier",
       "content": null
     },
     {
-      "title": "Devant Strasbourg ou Colmar, Paris sacré meilleur marché des fêtes de fin d'année en France",
+      "title": "Mouvement lycéen : plus de 1.000 élèves exclus définitivement",
+      "source": "France 24",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUmozaHJaUXNZenBoWHhQUzdKWURYWlpjS0dJX0hhQUdFRlRvb19TRVpZVm1MNlo5ZzBFTTNoU2UwdWM5UTNuQkZZc2NqQ0xfeEJBQ2t0RGQwV2Z0eF9odUlDZjExRGplaG5wSmVVQklUbGlsUldnQnRYQVAtcmtOVDYyRFVwb243S0FkZFhyRm04dFpCNVRHZGRib3hWRExyLWNROXdzLXR0d0twQXA0Q3dJV2F3ZEFuTFpUbTJCNC1jTjlSWGRydm9fZV8?oc=5",
+      "publishedAt": "2026-12-09T17:17:38.000Z",
+      "severity": "info",
+      "titleZh": "高中运动：1000多名学生永久被开除",
+      "content": null
+    },
+    {
+      "title": "News : Matt Elliott à Paris en janvier",
+      "source": "Sound Of Violence",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc05YMXNTQUxqbUJSLWFvajJaQkdrWENPLVZ1ZlI5TkRGZ3hkYUs5b3BBeWtKY01CNWhERDRiYzJOYXJWaDNzc2JNV2FEeWkxSmk2SmV4YVlPLVJXakx0WncwWi1tT21SX0JQMUs4MUZjZ0pwS1dkczJVd3JxWXlpdk5DdURjWl9GMjZ0dQ?oc=5",
+      "publishedAt": "2026-12-09T17:13:58.000Z",
+      "severity": "info",
+      "titleZh": "新闻：马特·埃利奥特 (Matt Elliott) 一月在巴黎",
+      "content": null
+    },
+    {
+      "title": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Edouard Geffray",
+      "source": "France 24",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcllQVWthWW9xQVBsbEJIWHA4RGs4bEdLSUVJOWgtYXlfa0NkdmVRRVp6bkxYUE0zUFRmNms1VkFQc1VHdjU4T1dKdDVMSV9sNW1STWJoSzZINGo3dnFXajc4bnVTRVFLblhmSlVVRlNBTHpPelhWZklJTFpma1JEbVlHbnYyUUE1QWU5aTlfdjcxc2hNWThDbUlBWkRra2ozVXFlcDR5OWdyeXNlLW9CZm92YVoxQnhxNXRMWGoxUks2SjJTaXprX21XWFB6bVlhOVBrU0hNTnE4aTBrVkFZRmpRT0FFWC0wSURVS3JRaw?oc=5",
+      "publishedAt": "2026-12-09T17:05:41.000Z",
+      "severity": "info",
+      "titleZh": "高中运动：Edouard Geffray 表示，1,000 名学生被永久排除在学校之外",
+      "content": null
+    },
+    {
+      "title": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX3VfRU9CdlhXYmZabjI4OE9QTy15a0lyOXk1V0d5ZjlJam9NMy1GVzdkQ0U5MnB6X08tcFFiS04tdTRYMHk2Sl9Nc1lXU1BtVHl1aEJjV2hCbk0zYTJ6NHB0aWRhRVJBNVVtejMtUDhldlA1N3Z3dTNBVTF1NmxNYWFRY0pqQV95dC1wdElRZlNkcml4dHFfRlBqcFp5VkJZM2xQS3RSb0VfWGM1RVR2cG5Ed0pMRDJUZFZocTFYbGtnWEM2dHpIN1dGbkt4SjUzeTVvZ3A2Zw?oc=5",
+      "publishedAt": "2026-12-09T16:55:23.000Z",
+      "severity": "info",
+      "titleZh": "5 月 1 日在乡村：为何总统选举日期在法国颇具争议",
+      "content": null
+    },
+    {
+      "title": "Que signifie ce salut à trois doigts, brandi dans les manifestations des lycéens et contre la vie chère ?",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNFIxdjdDcS0zek5PaTZSZnY5RFJ6ZjZ4b0pRX0VpVEV2djZudDRrRFFxTGZmakdXRzlVWVh1ZjYyUlRaYjh6SUwtcVVlODhFdnpXWEFoM2xUa2w0TWZrVjdYbWZXa21neElpeUhsTTVYOGpleFBIVzQzMjQ4dWthb1JWaFJ3VWhLb3h0bWs4VGp3QmwweDNoWDRjRTJSMUY5XzlJMUV0TUZnaFlqNUlRYUpJa2dDYlM2SzlhaWF2OUZlcm51ZU5fblJpd2Y0cndvbDRDYUV3Yzh6T1hNR3JkVmhrOEtpenNIS2xNRUs1bEc2c19VZnZXVktqTWQtOTU5SGlGeHhuWHVfZHhxV0RMdHFwcHctSDVocEJHdGpn?oc=5",
+      "publishedAt": "2026-12-09T16:30:57.000Z",
+      "severity": "medium",
+      "titleZh": "在高中生示威和反对高生活成本时挥舞的三指敬礼意味着什么？",
+      "content": null
+    },
+    {
+      "title": "Grève Air France et Transavia du 17 au 26 décembre : quels vols vers l'Algérie sont menacés",
+      "source": "Algerie360",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYURhM1BiOElpS1dtMEw4TVlCMmI0VDNfVWFvLWF0a2phU3c0VzJJWUgxaUhwcXdBN1J1azROWXdiTHZZMnFyR1ZoM1VnXzhVN3Nwb2ozUGx4ZUw3XzhiN1ZOVTlvOWVxbEF3N0s1T3hMNDNWWnVPYlB0elZnQ1BhTGxn?oc=5",
+      "publishedAt": "2026-12-09T16:29:59.000Z",
+      "severity": "medium",
+      "titleZh": "法航和泛航航空12月17日至26日罢工：哪些飞往阿尔及利亚的航班受到威胁",
+      "content": null
+    },
+    {
+      "title": "Un rassemblement en soutien à Julie Martinez organisé ce mercredi, une semaine après son agression à Clichy-la-Garenne",
       "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS1VYSU1LUjJEd0NRNFp5LWUtOXlPS1phN3RjRlI1OU5pUU4zTG41c3hPcWRqendOcUpHTXN2dFZ2c0lvVkVJWlNEVXBHTW9GRnppdWhWdTRVWnU3QnZka0FybktIWnR3eVFEWktrelZmU0tibHFfcU1tNEpWM2VkUENYS1MxRnM2dVBJbEEtYzJZcEp5VjNvYzJETmhsTTJNWmlhTWRHOE55a0pvR05WV1dqUjlhRnJsVElOME9YRlkxTi1aMUFKdmhPQnliYmFZUHM0WDdBR2VJLVhlVzlR?oc=5",
-      "publishedAt": "2026-12-08T14:03:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSUVwOU0xSjJES204ZUNpckVTNWxpaXpTa3FuSDFyREZueTNzU3Bvb2hGN3ZsNHE1LS0tMTV0SjFpZnBvZ3VGOTR6LXNJcWNyWG5PaWJXdXl0Zy1mVEVnNHlJd284Y2lxZ003UXBuNWg0QzZ1YmJNdUMwdHpNQVlOTkhoRXBLX0FvX2FDNDY5ekkzNjFDdVhwY3NMQ3VoUGhwYkZ1RUdMY0hyd3VxLXpoQ3lJeXY5aHdVb1J2ejBNOWFtRllNakdBT0xQNmc4blRNbWhqb0p3c05nVXlocFlQS3c1ejVtUkxxNG00Vno3cXhYZFh0U0dLMk9rZ0E3eGl3Q29zeA?oc=5",
+      "publishedAt": "2026-12-09T16:09:08.000Z",
       "severity": "info",
-      "titleZh": "巴黎领先斯特拉斯堡或科尔马，成为法国最佳年终度假市场",
+      "titleZh": "朱莉·马丁内斯在克利希拉加雷纳遇袭一周后，本周三组织了一次支持朱莉·马丁内斯的集会",
+      "content": null
+    },
+    {
+      "title": "Grève de décembre : si vous attendez un vol entre le 17 et le 20 décembre, voici les blocages et retards à prévoir",
+      "source": "Maison & Travaux",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVnhhN201M0NIYzdDUzhTOUFxUC1qZ3o2cW80WHVVZ3lTYktTTEhTYzdubHNuUVVZWXlqMmRWMDQzUzUwNGhTWWFrWU1KWEFQc29KSWJnZ1NEeDdKSzhoUTdadTFmUHQ3UnhrTF9HOXJwWUt5WFFtZGplUFBBS0Z4QTRVNUlNcjN0OFdXa2xKeVhhcEkyTHB6eUFNX1NZcmRsV2FYQ0g4UktGbjFrOXdvV2NYNXdSc2owZUlyajRiZHRMRndlMHBkbjA4T0UxT0xzN0l3amhKUTlEZEZFZnkxU0tuRURTUUY3TUxENngzc0FBalhLRW5hamNmZWhGSEVH?oc=5",
+      "publishedAt": "2026-12-09T15:45:51.000Z",
+      "severity": "medium",
+      "titleZh": "12 月罢工：如果您在 12 月 17 日至 20 日期间等待航班，以下是预计会出现的堵塞和延误情况",
+      "content": null
+    },
+    {
+      "title": "Grève Air France : serez-vous indemnisé si votre vol est annulé ?",
+      "source": "Juriguide",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0VJbURjWm1FTUtwcENpTnBIRnA1ZjdQTF9URHQ3S2g3Z2NUcklFNDRKX3lGSHN2al9KVE5vUmtZQ0hfZThzTDB3WDRkQks2ZzJ6VDZhd2RqVDBlZU9OYzlScmxoUlBLMEwzb1RYY0NLZVNneUtfeTdiM1BhWFY0RmpKcHN2MXo1VmZnVl9GZjlfcjA?oc=5",
+      "publishedAt": "2026-12-09T15:30:00.000Z",
+      "severity": "medium",
+      "titleZh": "法航罢工：航班取消你会得到赔偿吗？",
+      "content": null
+    },
+    {
+      "title": "APPEL A TEMOIGNAGES. Vous comptez manifester samedi 17 octobre ? Expliquez-nous pourquoi",
+      "source": "franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSVRmYm11M2ZzYUdEWnBwTWhKN0dVY1RFQ18zMXhMNF9tTEhMR1ZiTlIzSXNtV3dyV29kQ1BsOWVLeEpuLUhkNmFHclFDN2FEVkJRWjA3R2hIdEdQT09nZzJ3RmVaczR2MTZZSWFpT19DTURtdTVzTjhfckdWU0FWa1QtTHhEVm50cGV2aWVQOUkxS0J5Z19NMXJWdmQ3dWxDcXBzX18yeEptTmZ2MGtwQWNUMEV6cEZ5RENuRHczdENXWGkzeHdOYlFpWWtJeXR1bUttell3?oc=5",
+      "publishedAt": "2026-12-09T15:20:26.000Z",
+      "severity": "info",
+      "titleZh": "征求推荐。您计划在 10 月 17 日星期六进行示威吗？告诉我们原因",
+      "content": null
+    },
+    {
+      "title": "Attention si vous voyagez pendant les fêtes : des appels à la grève lancés dans les aéroports de Paris et chez Air France avant Noël",
+      "source": "Midi Libre",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVnh0enlCMzdHdnlWWUhTbW9BSE1HZ2U5SFQwd3M5SF9EZkwzVTBCWXdNR1h6SzBoRVFCNGlLNGRDMWwwUE1IZkVEeTViYmxJbW8ydWh4X0hTYTR6MDdhd0xpNkRuYWhfMFlSSjZRUXB5aVRkTzdSU2JqLVFvR2pDekZtMWRhdWt5YzlXRnMwSTFmM2VpT0ZOUmo4QTA3UjdacWlKYW8xS0szRnFsa0FDNHpfTHVnaUhJMHowcEdRZzlrZGE2ZjA5ZzJFekl3RHBnWVZtZHlxSHVSXzVzZ1VaYkxUMzd6MTloXzZ3NjhyYXJqblY1RlBQNERoS3B1S0hIdlZyV1JBbmtzZWc?oc=5",
+      "publishedAt": "2026-12-09T15:10:00.000Z",
+      "severity": "medium",
+      "titleZh": "假期出行要小心：巴黎机场和法航呼吁圣诞节前罢工",
+      "content": null
+    },
+    {
+      "title": "Students Force a Funding Shift: France Pledges €2 Billion for Education After Months of Protests",
+      "source": "Savage Minds | Substack",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWDlhd0NyeGZ4UU15RXh1dXpsYWpBdHRXY3lKTnBTRVd1UEJTV0F1TDZHMDAyRHRkNlhLSkZvVThvM0J1MTdMUFBrOUNuYXdSR0JKckJWRldrVVpzSk04VWYwNE45dThXM3hn?oc=5",
+      "publishedAt": "2026-12-09T15:01:47.000Z",
+      "severity": "medium",
+      "titleZh": "学生迫使资金转移：法国在数月抗议后承诺提供 20 亿欧元用于教育",
+      "content": null
+    },
+    {
+      "title": "Aviation : Des appels à la grève avant Noël dans les aéroports de Paris et chez Air France",
+      "source": "20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcDVpNTFZR3kybnJRUENUWEcweXdxalRPWkxrLXdfN052LVo4ajJjbWx6aHdONkx1WmlxUlpXVTlqXzdkSV9CQlY2akZwRnlZYzRGTUFULXlZTTViM25GaGNBd25Lb3k4OFJlbmp2bEpDZzlpUnd4RkNsMEUzUHVOblJLQ1lyODZPWHdaYjN1ZXZCdGEwRmhSTHlGbWYyRDgxczhrRjhmMkVTX2pWNjYwblRzbC1rb3dvNU9WdQ?oc=5",
+      "publishedAt": "2026-12-09T15:00:00.000Z",
+      "severity": "medium",
+      "titleZh": "航空：呼吁圣诞节前巴黎机场和法航罢工",
+      "content": null
+    },
+    {
+      "title": "News : Fujiya & Miyagi à Paris",
+      "source": "Sound Of Violence",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jSkE0aG5YNVVnVlhhbG9PSzd3X25JdVBfYWRpdHBhOTVRb3RBR01jc3VwSjhka3FMci1sSGNycEFsX2xEZS03V2dmamZpQUxsMkphWEtxYjh1dk42cFJxRkxCSlpXeWljZ3lQZUFaSklzZGFBektHZE5kbFR4QlE?oc=5",
+      "publishedAt": "2026-12-09T14:55:05.000Z",
+      "severity": "info",
+      "titleZh": "新闻：Fujiya & Miyagi 在巴黎",
+      "content": null
+    },
+    {
+      "title": "Départs de Noël : les aéroports parisiens face à une menace de grève",
+      "source": "Boursier.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3k2Q1N5c3llRzRXS0w1TTY5aG5mRHh5SWFLdlRKdTlGMGpYM2VaRi1aVHN5UjRrSnU0ZGJ5RGN1dktiN1UzQmZfMUhvQTNKZkRTbjNKR2o1NnRiaDNvbUhBWHRLRUE3X0dsZWhoak90Q3I2dTJaX3hLZlJNMHpEZ3dsVjVXUjh4T3lmeVdBVDRTRk1BT0h5SHJkSXktOTNGNGFxZDBwUnRWSnRGUy1PY3hIeHNFX2Y1U0M1QmVrVQ?oc=5",
+      "publishedAt": "2026-12-09T14:55:00.000Z",
+      "severity": "medium",
+      "titleZh": "圣诞节出发：巴黎机场面临罢工威胁",
+      "content": null
+    },
+    {
+      "title": "Grèves de Noël 2026 : Air France, Transavia, Roissy et Orly",
+      "source": "Economie Matin",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fUmVZdHpjT29pMWxWbFNCdm1Sak1WUEdJN3IxZVpISjBxTVRYOUNFRkJRLUxYdzEwUXFjM2VUOG9Oa3NNcG1lZ0I0aDl2RlduVi1tYmJfSk51QXliSUZCZDFfVUFMS1NPOVVIMERVT0wyLUlvcHFPdA?oc=5",
+      "publishedAt": "2026-12-09T14:15:00.000Z",
+      "severity": "medium",
+      "titleZh": "2026 年圣诞节罢工：法航、泛航、鲁瓦西和奥利机场",
+      "content": null
+    },
+    {
+      "title": "Préavis de grève chez Aéroports de Paris et Air France : le trafic aérien pourrait être perturbé dès le début des vacances de Noël",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOUXFibDc4em1oY3FyTkRRc2ZqSWJYdEQ1T21fU0VfbnREaHZBVFlIU09QYTZiaUhET0lwbXRnSm9qbEd0NUQ0NDdRS3hnbkw3T0lkLVdLMjNXZHJENTlQeWJ0bXlZVUM5N2hOVzZOLTI2TUJIUGNLbVY4R3JlXzJHWENFWXZCVDduOFZZT2gzSl9kTmh5UnJFeHRETGdjTUo4QVN3MHNwaFhBbDJHeTlIVW1XQzl4c0p5eU5xTldSbV9yWWxQQ1pIV2h6Wjg1TnRDYlo5UmpMWF9mOUFWWlpXZmpLcEE3ZDR0LVJhWlI5dG9QY01Nb3NLRFdVY1NsU1BEeGdiT0dNU0haZGdldFY2dGI3NVA4c2VMUFVXN2M2ZklfZkZmTzZzU3YxUmkwMjR6TXc?oc=5",
+      "publishedAt": "2026-12-09T14:11:49.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎机场和法航罢工通知：圣诞假期开始时空中交通可能受到干扰",
+      "content": null
+    },
+    {
+      "title": "Géminides 2026 : pic d'étoiles filantes dans la nuit du 13 au 14 décembre",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXJSUkdQMUlqeEd5cnRVQUxwS0VHMmdHanVGZXVQX21xLUx2X1hRalJEQnZzWUdsWWQ3bFFuZlZFOFJ0OXljanA1QTZ2UEw4cS1KalBIQVN1MzVQMlFsX3FnUldvRnNhSUp0TU9kNkNGSXQzSHZPX3VxUG01YmZuVGlORkt3ZXNJbGxaejdHZi1FaFl2Z2pYX2RhU2hiSXU3UzZEVkRCRGRHZlJ6bGx5UnF6THlncHFTQ05nMzllcXFZYnVxS0pPeFpPZ2NBSUxj?oc=5",
+      "publishedAt": "2026-12-09T14:07:00.000Z",
+      "severity": "info",
+      "titleZh": "2026年双子座流星雨：12月13日至14日夜间流星达到顶峰",
+      "content": null
+    },
+    {
+      "title": "Appels à la grève avant Noël dans les aéroports de Paris et chez Air France",
+      "source": "ici.fr",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1pXNVpVWnpJQ1V4Tlp5VjBhQWFXZGwzX0RCS0dWUjVJQWJ6N0FDTUN2U1pYTkNabWFPaWt2LVY4ZjEtTHFrUkxBZUhMS05uQ0w2aHNvTXNMN29NT28zQlE2NENGYnJqZXdwOXVCR1lKLUVyUmhpY1NIQjhqQ0cwRkVzeHVqNnpQT2FXbENja0FkLUx4cDBLSUppbXJkM2s4N00xTTE2eVh1WHI4VDZwbDJ2enpHSGpyWUNZUkJCVnRGUQ?oc=5",
+      "publishedAt": "2026-12-09T13:56:51.000Z",
+      "severity": "medium",
+      "titleZh": "呼吁圣诞节前巴黎机场和法航罢工",
+      "content": null
+    },
+    {
+      "title": "France Tops List for Violence Against Journalists During Demonstrations in 2026 » Iraqi News Agency",
+      "source": "وكالة الانباء العراقية (واع)",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNDJXczBqMFdKb0tTZmxtcTVUaFhyeDcyZ2xKbXlKZ0xpa1I0d3BBcEJJSEt5SmRVckdoUi1zR1dhd0dKWjJmXzZORUJVZHNIc1JNVEdBNXd4TzVFSjdER3pBbFVTUjIxYndVUGw1TmtDblRqbFB5enhmN0Q0djhmYXk0MFlhdDVGR2hJTTZpVTZUOUdySUVaWUVZeXljbW1ibVhWQU9BZDdWVjlCeGJCaC13Z1RzTGFiX0swbkg1TQ?oc=5",
+      "publishedAt": "2026-12-09T13:46:27.000Z",
+      "severity": "high",
+      "titleZh": "法国在 2026 年示威期间针对记者的暴力行为名列前茅 » 伊拉克通讯社",
+      "content": null
+    },
+    {
+      "title": "Planning, rémunération, armement : à Dieppe, les policiers municipaux en grève à partir du 10 décembre",
+      "source": "Paris Normandie",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzlZV0J4a0R5al9YY0dnd0NBQTV3cXl6eFVMRkRGNkF2TTdteERySVREb3pDeEwzMWtIYzhnWnJiYVhyVXkxXzdSWUUyVk1CblNaalBtcl9HVEgxVENMVENwOWZlNk1UajlhUFk0d3laQU10T2tJTmh3aUdxRnlMX3QtakRCQmwtWVdjeDRvclN0ajRhNG9ZcUFRVEN5VTIyWTJ3aEg1STRCNlFxb01LcFB2bV9pYTBpcjhHSGtGUUtnaEQyQXl4T2NYN1R3V2lta3I4?oc=5",
+      "publishedAt": "2026-12-09T13:39:08.000Z",
+      "severity": "medium",
+      "titleZh": "规划、薪酬、装备：迪耶普市警察从 12 月 10 日起罢工",
+      "content": null
+    },
+    {
+      "title": "France : des syndicats d’Air France et des aéroports de Paris appellent à la grève à l’approche des fêtes de Noël",
+      "source": "Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZGJjbUpFWUNMX1IxSFBLVXJtcDlNb183eklqS1gxdEZpaFFJaHA2SThQNHNHdHRNbno3LUt0SEtPYURJM280Ym13VWJoU2twNTZ3TVY4ZC1KVHEyVVR4MWNZU1NFUGo0UWFIak0xQmRMN0JMTnlWMUhHVFkzenluNnd4QnYtV0N0MnJwelQ4bW40VVdtOXlhaEVrMko4aDR6QVUwTVhDaTBjOEJZU1p3QjBzQVRzX2hEQWdrc3FDWXdJdC1TU081V2IybmlMNVFteFk1R3lBZGt1SmJIV3MxLTI2eVN0UkNUTGtzMTU2Z3FNMUdUX1Q5QURMMVh6WDFQaTE5UzVJdm4xZmdCY1E?oc=5",
+      "publishedAt": "2026-12-09T13:31:12.000Z",
+      "severity": "medium",
+      "titleZh": "法国：圣诞节假期临近，法航和巴黎机场工会呼吁罢工",
+      "content": null
+    },
+    {
+      "title": "Vacances de Noël : des appels à la grève dans les aéroports de Paris et chez Air France pourraient perturber l",
+      "source": "Boursorama",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVE1uVC1sZFd0cmJjSWNQX2xHN2Ytbk94ME96TUhNTDhjVEZLbkdKN1JrRnJUTjBUUXFRN2FnYndrbFlmbzkxamZ5VzA4S08xUml1M2xmRGEwdlpfdnVQNm1yS3ZmdTFhd0xPMHRUSmdBOXlkNWxTWnNpU0J6SDJUcVdnN3EzNGc1dG5EMzlidG80Wi1BYmJYVXhjQzlQMmVYcGNxRm9DWUFYMVZNRTdDM0hCQTZYc2ZVR1lYQUYxUlNOSmllNXhValFpZ1U0Y2EzZGxVeGpicEZTUXliQ01BUHNMVWpIZWpCTnJxbUVsQ3BoRlNGaS03Y0hDblhtcE5RVFRoLUNYU2c3NXoxRlFvaGw1NDBFeFpveEdnN3hncVBsbW1wa2VnYdIBrgJBVV95cUxQME1jMU5YZXVCNWVEblY3SE5vMHVyRVNpeXZrMVpZOGI0NWVDamlVOUs1UGg2bmFaTFBZeXFkWDVBNFJyTmI5aDZrN1BZVzJMblZaNjAtWHk5VmpVV1EzdzNLSFBJcEJiUWxTY2tzbC1hSVJZbGdIWjBpcC1RT2QtS3BqTHV4elIwZUVYQWZCZXd4TWFYay1vbWxxMktRZFlGbkg2NkE5N09CazJTYXNuLU9NVnY0TGxGTHIxT09IR0tIc3hxSGFlSDJPQnNTMGVBbC0wak9vbjEyWmhkU2p2MFNPb2hXb3h5Y3c0VGVQZUkwdGQyV3BPZ1FhRWhybVdXZS1wY05wN1FaR0tVbzVsdkVpOERhdjhVVkowbEtKRW84NmxvaWF6eTF5WkZ4Zw?oc=5",
+      "publishedAt": "2026-12-09T13:26:58.000Z",
+      "severity": "medium",
+      "titleZh": "圣诞假期：巴黎机场和法航罢工的呼声可能会扰乱",
+      "content": null
+    },
+    {
+      "title": "Grève à Air France, Transavia et dans les aéroports de Paris : les dates à surveiller avant Noël",
+      "source": "Urban Hit",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEpRTWVrbXYwOXVUMlNYVVBVTEhjY2gtUkhzbVBYMGEzNWp1dHNEakpUc0J2MkhORjNnOVJBWENUZTFrWkhtVEsxUnYySEhvUUthZk5kWENRTmxRT3N2TlNBWGpwR1hEb1FiWVBXMXZ4emxIOEZsWmxlemF3aTdEd3hiUDNxQUVidjdEa2dza2E4SURBZklXYy1BMnlsdkgwSy1iWlRFZ2kwUFpnNF9PYTZITmxWRUE3X2RRVA?oc=5",
+      "publishedAt": "2026-12-09T13:01:00.000Z",
+      "severity": "medium",
+      "titleZh": "法国航空、泛航航空和巴黎机场罢工：圣诞节前值得关注的日期",
+      "content": null
+    },
+    {
+      "title": "News : Fujiy& & Miyagi à Paris",
+      "source": "Sound Of Violence",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJWDlnTm5UQ1JocWVEaXE0YmxJeXJjTGhjWlE1MUxyZDJwRWFrZ3VxQXJWRVlnZTR3NUJWemdtRTFZanlRYmVDOGJ5WWVGWTJlLTBTdmdWMlh1SnZsd0ZrVlRSSGlTeFU0RnlKR19oTk1LdHRTQW9kWEE2R19fUQ?oc=5",
+      "publishedAt": "2026-12-09T13:00:55.000Z",
+      "severity": "info",
+      "titleZh": "新闻：Fujiy&&Miyagi 在巴黎",
+      "content": null
+    },
+    {
+      "title": "Vacances de Noël sous tension à Roissy et Orly, le personnel d’ADP appelle à la grève",
+      "source": "Entrevue.fr",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnNWenNJdzdfeUswTEFHZHItbnVpZGxUM28wbEl4dVhQVmsxVW9QQkZ3RWxSOXBsNUxUSklnU2hyOUlWR25OdGFCbFI5QmRieklwdVZIMTlVVjJndE44UENLcHVtMkhiWmZlcTA2RnR6a2d5cmFzdUpnZzFldDZpd05CdVB6X3dnOEdOWktMNVZQTHlscFA5SnpkREJzdnZBLWxZRmxhMA?oc=5",
+      "publishedAt": "2026-12-09T13:00:00.000Z",
+      "severity": "medium",
+      "titleZh": "鲁瓦西和奥利圣诞节假期气氛紧张，ADP工作人员呼吁罢工",
+      "content": null
+    },
+    {
+      "title": "Orly, Roissy, Air France, Transavia : un préavis de grève qui tombe mal pour les voyageurs algériens",
+      "source": "Diasporas",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ1phNEhrWlhHZVRyU2U0a09haUc5NHpJTTV2LUE1RVV5ZWpvdnNENHVXSk5YdFNRcFdJSWVfb0lxV09iR2VEWVZlX3V4NjZjVk9XMHE1YTFtenp3MWc5RE1aNC1VWWxEUV9oSDhqaEV3OTlWQlVjb1lPNzh0bmFqQTgzNWk0NzRXbDZPVi1rRGdBVDZ5emlGbGpIWTh2aG1tb3lQQ3VRcFkyc0REdW1TbTR5UVl2NFNZQXB3SzNJNHA?oc=5",
+      "publishedAt": "2026-12-09T12:53:25.000Z",
+      "severity": "medium",
+      "titleZh": "奥利机场、鲁瓦西机场、法航、泛航航空：对于阿尔及利亚旅客来说，罢工通知来得不是时候",
+      "content": null
+    },
+    {
+      "title": "Des syndicats appellent à la grève avant les fêtes de Noël dans les aéroports de Paris et au sein de la compagnie Air France",
+      "source": "BFM",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPX19CdXNHQkFNLXRCZDBGdjQ5NHBxdHlHUVJYTVhVQnNkYTRMUDAyNlgyWjQ5VXY1ZDk5Ynp5WWlTckhtQU1hUHZYalBsRlpGOW15eHBNNEIxbk5HN2VvelVxaERBM3NXMVprMHdDTkVxR1pQU21xSV82U1JIcGZiWGtaMXpmaWhoa3NaYzhFdE9KU1dFb19ZNkZKNUtZNHJIRklZcE9qalZSQm5ROFFVdmZweWJkWnB4T1lPNlFXVFFJZ1A2QUUxMDliajZmNDVEWEJ5ck5MMHMtUnZ3QjJ0M0NNd0cxcUtxcjFCTmk2WDA2Z29QZVM1dHRRaGlBV3pJcWY4N08xaGJ6RjdnTU9PQTJJUUhfMTNrclJKbFdvbmdMSTM2SUE?oc=5",
+      "publishedAt": "2026-12-09T12:49:07.000Z",
+      "severity": "medium",
+      "titleZh": "工会呼吁圣诞节假期前在巴黎机场和法航内部举行罢工",
+      "content": null
+    },
+    {
+      "title": "Périscolaire à Paris : deux animateurs de l’école Lamarck suspendus, une plainte déposée pour violences physiques et sexuelles",
+      "source": "Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNR1hLNXNoVjdvb184c3lRSVFoc0JkMDZyWjJvaFFQbXJzM0E1TjJoTWxSMVVuRmV5UnV3S0FTRU9UZ3UxbkFkQ0R5a2pzWHkyVlREci00VF9ZejNmRE9KYjk5aVR3QmlCUDlIbG5fNnl3M3AySEVNa3VJQ1YxZFlpVllJLU16TGNqcEJ2R2RGQ21VbE9vcHdyV1BqWjhqd0FVM012azA1X1p0cDNVeU1ETkhpYzFuMHpRbmlrWUpYdWtsbENlNG9VbUVLOXlmX3ZTXzBIbjgyYnJpemRaUTF2TUM3SjJlNTdOLVpuN1ZQdEdyQl84VkNqQ0daU0ZzdXZvOEdJ?oc=5",
+      "publishedAt": "2026-12-09T12:40:20.000Z",
+      "severity": "high",
+      "titleZh": "巴黎的课外活动：拉马克学校的两名领导被停职，因身体暴力和性暴力提出投诉",
+      "content": null
+    },
+    {
+      "title": "News : Une date à Paris pour Panda Bear & Sonic Boom",
+      "source": "Sound Of Violence",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGNjMzJmTlBnODFFZDV2b0lZbzRJTWxNdVhJaWhmTDgyWkRDNlFvSmFEVHE2QmI5WDZZSnFvMFZJZWtZTGpOSjdLVzdIb2w2TnRNRktCaWJGV1NlVUdzS29IWXJMaXlydnJzY3RCZjVPc253ZEUzWE14VkJWS1E1Yjhqc3ZsT3pnTUVlT21qejluc1l1cl9J?oc=5",
+      "publishedAt": "2026-12-09T12:10:53.000Z",
+      "severity": "info",
+      "titleZh": "新闻：Panda Bear 和 Sonic Boom 在巴黎的约会",
+      "content": null
+    },
+    {
+      "title": "Grève port du Havre : marchandise bloquée ou déroutée, qui paie les frais et le retard, et que faire avant le 15 décembre",
+      "source": "Hassan KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaHh4SWNEb3gtZFpvLXpGRDBNajhfSTZ0bzhlZE1aNkNnc3VtUnI2RFM0QUswMmhwLVIzMlFsMndacFFPR1lkTzNmdXpFT1pEZTRrVHVQRTFBNzNnMVFsSGRQckNwbVIwTWtGUmdUV0JYR09GczBVVndLNHhjNUtnbW9DUExfSXQxQ2VaMkxuNkhTMnh1bWJhOC1kN2hkZw?oc=5",
+      "publishedAt": "2026-12-09T11:41:00.000Z",
+      "severity": "medium",
+      "titleZh": "勒阿弗尔港口罢工：货物被封锁或转移，谁支付费用和延误，以及 12 月 15 日之前该做什么",
+      "content": null
+    },
+    {
+      "title": "Incendie à Rosny-sous-Bois : qu'est-ce qui a pris feu ? Le secteur à éviter",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVlJrQ0djanpRaVlyRy1IdmR4VUcwZGNTam9YOEpieHYtNFNFZF9zVEZsME93Sk5tUVhBMGlPSUwxYjd4Q2xBUGw0NmYzU2JaQ0l4YWt1dGk5YlhVRUJyWGhGaUhoUlVoYzRPS2dCNjBJcVNWdXQ3bW0tTElfUGhwak9EdWxIWXdlS0FtVW1rcjZmYTVMOEdEVWlWQjB2Sm55R1dvMVNIUXhWU1JUM3BSeVM2ajhhNXloSEVDcG4wN2dHTEZ2cFFRZEpyNmN0SHFW?oc=5",
+      "publishedAt": "2026-12-09T11:24:27.000Z",
+      "severity": "info",
+      "titleZh": "罗斯尼苏布瓦火灾：什么着火了？应避免的行业",
+      "content": null
+    },
+    {
+      "title": "Fire in Rosny-sous-Bois: What caught fire? The area to avoid",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTkFQTXFhNU1zYmR0QVNTZkt3Z1dzNzc0eGEzMkdKN2xNck95Q2w2V2pTMllIQVppVVFlcnBfM012VzRQUmdES1ZqTzJ6SUhpaGdBVUlYcGhSMEIyR1U5RlFxcEJkRnhEY2lHdzg4Znh1aV85MFJGQURiRkMzaUVjbU44bkdzdVVDVmZRdlJzdzdOMnZ6WS1ibkpidlUxZ3ZpRDItZVJnVjlTNXJVbmFmMlh4cWhYSGYtOTNSbWV5Sk1YU1ot?oc=5",
+      "publishedAt": "2026-12-09T11:24:27.000Z",
+      "severity": "info",
+      "titleZh": "罗斯尼苏布瓦火灾：什么着火了？应避开的区域",
+      "content": null
+    },
+    {
+      "title": "Des appels à la grève lancés dans les aéroports de Paris et chez Air France avant Noël",
+      "source": "franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOUhrTDVHbWlUWEV3MkpXMHJRXzBuZEJBYUtwLUN4eFJsMjZTR3ZJTTgtcWNCNWJZUmEzcm5WelFFQTFMYzU4dl91TWVPbVVSRmNRRm1TeTNWYUdzV3o0c0hjS0FFVDlmWGFLRmQ4MG5saUd4UUFYRk1FX3ZKZ2VhcHJWV0hqdTZ3cTBUODUyV3VpdmJja1d4YWhNSDdxMTRPWTMtYkhHLWpORVo3VlZlSzZXdS1vOEQtNUVwQTNyOFp6NzFIc1RWS1RPOTlMTEc1R2NtbHJCOA?oc=5",
+      "publishedAt": "2026-12-09T11:13:57.000Z",
+      "severity": "medium",
+      "titleZh": "呼吁圣诞节前在巴黎机场和法航发起罢工",
+      "content": null
+    },
+    {
+      "title": "La ligne L perturbée la semaine prochaine par un mouvement de grève ?",
+      "source": "mesinfos",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQU9Ic0hGUVdlVVpwR1N0Nm4xeUhjRnE4Wk9ZYkJOSjB5RVVqcG1ZTlFfQ2RaU3dkZ3Y3WndsdWdnaDlpM2xaNFB1NmNzUGp4RWVVY29DbHU1aFFUVFl2SnNEM2hIanhVSkIxc1pzRk1DVHRNVkVSLS1xTUNTV3ZSNGVwTEtfeEh6UHg2cll1aE1lcmhzR1FVVzlZTi1XUXYyZDd1MWNZR3QzRFpWZWFQaw?oc=5",
+      "publishedAt": "2026-12-09T11:04:00.000Z",
+      "severity": "medium",
+      "titleZh": "L 线下周因罢工而中断？",
+      "content": null
+    },
+    {
+      "title": "France : RSF recense 83 atteintes au travail des journalistes lors de manifestations",
+      "source": "BENIN WEB TV",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUHFPRFozN0pTRGk5QVJteGRieW9iS0Flc1dPYXBmeDloTTYybVNnSENacHpLSDhkU2tER2RZbWhPVUt2N2ROel9EQlJIeHdCcnQ2OE5sZ3RLSkdlc0RvaEVnZnN2N3hvMTVHakVwNUE3ZktKVTg1WGhUQzFOM3VFN05NekJMcjQ?oc=5",
+      "publishedAt": "2026-12-09T10:52:09.000Z",
+      "severity": "medium",
+      "titleZh": "法国：无国界记者组织记录了示威期间发生的 83 起针对记者工作的袭击事件",
       "content": null
     }
   ]
