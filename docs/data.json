@@ -1,30 +1,20 @@
 {
   "success": true,
-  "today": "2026-12-17",
-  "updatedAt": "2026-12-17T23:02:04.499Z",
+  "today": "2026-12-18",
+  "updatedAt": "2026-12-18T02:08:30.436Z",
   "events": [
-    {
-      "date": "2026-12-18",
-      "articles": [
-        {
-          "title": "Grève ligne L et RER A : quel trafic ce jeudi 17 et vendredi 18 décembre ?",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSWdiby1TMjFrcW1YS1VKRWVnbTJSYmR1bzliNmJIT05IRTRYMmZLM21xblpac3dGX19CemZrMGFPVUNuTnVlZndJdTVCbkFhSkJNUUF3Z08xUjlqUUJ6ajdVanI5bUlXdWpRclE5YmF5QURvdHBGb3JZZ3FrV2VCakg1UlFObW85N2dBUVdweFZKMlRhaUJGMEMyOV9Qb2pTaThleG9NNzdyeFdJZm1tbkhlQl93RVVhMG9aeWJfVm1KLXR2ZHI0VWl0UlkzNkk?oc=5",
-          "publishedAt": "2026-12-17T19:39:41.000Z",
-          "severity": "medium",
-          "titleZh": "L 线和 RER A 线罢工：12 月 17 日星期四和 12 月 18 日星期五的交通情况如何？",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
     {
       "date": "2026-12-19",
       "articles": [
+        {
+          "title": "Manifestation du 19 décembre à Paris : à quoi s’attendre ?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVNWY3pNQXZRYzdVTzBXNnVTM3RLRi1NbDF0QzFmekNJdVp4LXVpaTRGNlNxRHlPRzNXbWhpbmxQRWM4UDBhSUVJTE5vMkVFYW1fUkJrWDQzZnlFQ0Y2RHFRRllYNnU1QmVIb2JMdXgtVkN3VGNhVDN1SnJSeE9tX2JXVUhHTW1nQ2ZUaFJPUEhkU0I4RWlPMnRvME9GWHNxS1l6a2c0SVJOaWNVUzRTM3FOOW0xdEF2bGc?oc=5",
+          "publishedAt": "2026-12-18T00:46:40.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 19 日巴黎示威：会发生什么？",
+          "content": null
+        },
         {
           "title": "Interdiction du parcours samedi dans Paris : les Gilets jaunes dénoncent «une déclaration de guerre»",
           "source": "CNews",
@@ -44,12 +34,12 @@
           "content": null
         },
         {
-          "title": "Manifestation du 19 décembre à Paris : à quoi s’attendre ?",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVNWY3pNQXZRYzdVTzBXNnVTM3RLRi1NbDF0QzFmekNJdVp4LXVpaTRGNlNxRHlPRzNXbWhpbmxQRWM4UDBhSUVJTE5vMkVFYW1fUkJrWDQzZnlFQ0Y2RHFRRllYNnU1QmVIb2JMdXgtVkN3VGNhVDN1SnJSeE9tX2JXVUhHTW1nQ2ZUaFJPUEhkU0I4RWlPMnRvME9GWHNxS1l6a2c0SVJOaWNVUzRTM3FOOW0xdEF2bGc?oc=5",
-          "publishedAt": "2026-12-17T21:45:58.000Z",
+          "title": "Manifestations du 19 décembre : « Une déclaration de guerre »… Les gilets jaunes dénoncent l’interdiction de défiler",
+          "source": "Yahoo Actualités",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXV1ZG85REhtTkhCNk9IWFk2RDZHV2xITG5udjA2Rm1CLWhPdWVGQ0IzQlZBaGQtcjlUZTJvWGZubjVzUTVOZzgxZTlhaXdkVHgtWFp4N0tMZlBxWkxjU1ptWXlVRTk3RlhmUDRqdmJsRW93V3kwaThxZFMtZjdSUW1uMERudW1hUU9wZ1dyRmw1WkZtbGRPNkZuU1N1bkFGN2ZEXw?oc=5",
+          "publishedAt": "2026-12-17T21:47:10.000Z",
           "severity": "medium",
-          "titleZh": "12 月 19 日巴黎示威：会发生什么？",
+          "titleZh": "12月19日示威：“宣战”……黄背心谴责游行禁令",
           "content": null
         },
         {
@@ -62,21 +52,12 @@
           "content": null
         },
         {
-          "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
-          "source": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPNGdlWW9fcEZjRmNuY2hIai15cWRWQUFrZ0g4eTRQcjhPYmxXZWlXRzNFNE85OTY0RS1pM1FzMU44M2RhczVRVXJTSWUxWHg2UUdzUjBla1dsaGQ2bWlRZ2ttSGdfQXktMXI0THA2SDRMbGtlWWk5ZnhMQktELUF0cnk5STVEbEZsaG1vdmIyc2N2TXZUWUgyMUlneG5DR2xjMDRIR3FSM04zVHBLX201cjlYN3hXaWIyQ3BkRVVaZmlzZ21EUjl5blBLTWF5d1ZXUkFFdTJxeldMazNNZHZXZWIzMGZrUFh2ZFl3M1dCQnZoQ3RHd01ycFp6cTdLeThjSC1zMWxpRzZ4cko0MEJxX3RtaXlkamFRMGZXOXQtR21LcklOQ1FoSmFraXFRUQ?oc=5",
-          "publishedAt": "2026-12-17T21:36:45.000Z",
-          "severity": "medium",
-          "titleZh": "12月19日示威：巴黎禁止共和民族路线；全国动员了7万名警察和宪兵",
-          "content": null
-        },
-        {
           "title": "Manifestation du 19 décembre: à Paris, mobilisation \"statique\" et \"au niveau du cours de Vincennes\"",
           "source": "BFM",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdDhSQk1oTmdxdFZROUdzR2NYRndPZWxabUZ1ajEyLUlHVDRNNGF0cmdvR1ljZ3FnbTZpQVJyN0JjeXNjbUFiR0tLNW9Ub2pPZmJ0eEpNVkVVY2FLcTFSUGZ5S3lxeDJfNm5ZckNNb05WaTZOZF80MkUxT3Q4ak9zMVUyMVVsX3oxdUEzLUdHY21KdURCTWFXX25yTEp2UmZacWNOU0xDWlJyM0REdThOLU9HdGF3TlpMcFVkOXQydExOQjQ1MHJOT2hpaDBqLXJqclRyak1EOURjQTdxNlpiMDZLNjhDZnBzZ1V6NjJ3?oc=5",
           "publishedAt": "2026-12-17T19:24:09.000Z",
           "severity": "medium",
-          "titleZh": "Manifestation du 19 décembre: à Paris, mobilisation \"statique\" et \"au niveau du cours de Vincennes\"",
+          "titleZh": "12月19日示威：巴黎“静态”和“文森球场水平”动员",
           "content": null
         },
         {
@@ -132,42 +113,6 @@
           "severity": "medium",
           "titleZh": "12月19日巴黎示威：路线禁止、静态聚集，法律怎么说",
           "content": null
-        },
-        {
-          "title": "19 décembre : aucune manifestation autorisée dans les centres-villes",
-          "source": "Le Journal des Français",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjBCcFBobHNsaVdJc1hRRllmMEJmUDNlNXd6U2x3eU54VFY0T1doVWs2bnU4NGwxcWlvM3NaSHphMWhNcVRTWWI0WEtwV0haMjNVMk5LZE9ZRXZSdFZka2p4S1JwbWh4VFRWd2hEWnh3QkdHMWFyeW5vUktrNEZ2QVMyRXNHekUxRk9iUER1UQ?oc=5",
-          "publishedAt": "2026-12-17T15:32:09.000Z",
-          "severity": "medium",
-          "titleZh": "12 月 19 日：市中心不允许示威",
-          "content": null
-        },
-        {
-          "title": "Un dispositif de sécurité massif reconduit pour un samedi classé à \"haut risque\"",
-          "source": "tv5monde",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaGV4LU5iZElSLUZ6bllDb2pHTjRzVmtEZjZqaEh6c1F0NkRKRUlXejBpdDhwNzBQOThDLTU4QVdDZVhEblgzRHFCRkpYUmhveG01T3V6VllYaWpLZ3ktblpPdDdnSlJIOEkyakdSZXkyZXhnaGY2MW9pcFEtR1U2SEUybzRNbS10c0s4Q0ZDd2M4andCaTRJYlNjZldTeWRkaWNvekVJX0djOWRKNWoxN3Z1REQwR0JBdFhUUjJCUWZKdw?oc=5",
-          "publishedAt": "2026-12-17T15:32:00.000Z",
-          "severity": "info",
-          "titleZh": "周六更新的大规模安全系统被列为“高风险”",
-          "content": null
-        },
-        {
-          "title": "Manifestations du 19 décembre : Laurent Nuñez peut-il vraiment interdire tous les centres-villes ?",
-          "source": "Juriguide",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOWlXdkFnV0JLYXlRZzBsMkFEUHl6dEd6eVREcDVhNDh1SXBBRmkxS3hIVk5PNk1sQm1WZ0RvWUlLTm1jeTdiMWU0ZEFIU2ZucEdiNDYwVEVLMk1fS3ltWTJqWElkbGx1MUNXRVk5Wk5wYWxPZC1FV0FISnhabjZ3blFoV1VwVUstVTlUVXFxNFV5YmkxUkFua3laZVVNOUE?oc=5",
-          "publishedAt": "2026-12-17T15:25:00.000Z",
-          "severity": "medium",
-          "titleZh": "12 月 19 日示威：洛朗·努涅斯真的能禁止所有市中心吗？",
-          "content": null
-        },
-        {
-          "title": "Manifestation du 19 décembre à Paris : pourquoi la préfecture interdit le parcours République-Nation",
-          "source": "Le Figaro",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFNKS3ZocnlXUGJhODMwakZMQXRTdFFZSGFJNkJJYk41cWhUc1FZYkJURk9wY05IaVc5UngwOFFycXpQU3FTRFctWm5KOGpNZHpNZ2ZlT3dGb05yeHVGSXlwbDE3VTRtZkQ2RVI2Rk83Q19YQVhUd0M4Y2l2cFJGaWkwSU9wNGV4dWtRenJKeTdzS2pWTmc1N2wxcXQ0c201Qno4N252ZmllcDgwVzlmT1cwOV9FUGtPaXFFRnYyRURSeE93YzFTTA?oc=5",
-          "publishedAt": "2026-12-17T15:08:49.000Z",
-          "severity": "medium",
-          "titleZh": "12月19日巴黎示威：为何该县禁止共和民族路线",
-          "content": null
         }
       ],
       "places": [
@@ -177,7 +122,7 @@
         11,
         12
       ],
-      "articleCount": 16,
+      "articleCount": 12,
       "clashCount": 0,
       "status": "recent"
     },
@@ -188,7 +133,7 @@
           "title": "Week-end du 18 au 20 décembre à Paris : le programme des sorties à ne pas manquer",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX2g1Z0JXR0RpZWtPVW9zWl9GV3VOa01NRlBpRTF4UVNaLWhVT0lZTmptbmJaU3BabVR0LXcxaUFVN2ptVG5CS3JwOThpaWgxalRNOS1XZEJyQ1ZqQ2hBWEJWb0lxSDdDTjZfdnpvMzR3djh1UDFnazQ5Yk5XS1BLa3hpNW83NnZYZ1NvQk5jV3lTWFhWRjQ2RFpobzd0TDFNSFRHZ08zN253dXFtUUtfc2ZLMzVodzFZejZpOVNlbFQyazAxcWtCQkJtM09XZTRyWUZMdEJfOA?oc=5",
-          "publishedAt": "2026-12-17T20:34:53.000Z",
+          "publishedAt": "2026-12-17T23:36:13.000Z",
           "severity": "info",
           "titleZh": "12月18日至20日巴黎周末：不容错过的郊游计划",
           "content": null
@@ -203,15 +148,6 @@
     {
       "date": "2026-12-21",
       "articles": [
-        {
-          "title": "SNCF : la grève sur la ligne L, en banlieue ouest de Paris, reconduite jusqu’à lundi",
-          "source": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFJiWGdOVG9vWFJqWjVUenZuemt6Wk1tMExROTE1V01qNm51QVBTQ1JZQkJHWjJSTkY2Z2MybHpzbUR5aDAyN05EX2Q4UnBkVHBLV0lqSUEtVERBVWZwSG0zTHFHQl9oemI0UDZ2Y2RocjkwUkFMTUkzbG0zVWtaWHhjTkVtdkkzZ3h2Uk95RlMtUFRsOFpEbTVsa01yWHFzY3dKdWhxdzFweldjTmpIbloyUnVmazRDSkdKcllyU0lSV0VYLW5kendMdU9NT0pnc3lhS05EY0hWYUpBTDAwbXQzSQ?oc=5",
-          "publishedAt": "2026-12-17T21:43:23.000Z",
-          "severity": "medium",
-          "titleZh": "SNCF：巴黎西郊L线罢工延长至周一",
-          "content": null
-        },
         {
           "title": "Transports en Île-de-France : La grève reconduite jusqu’à lundi, des perturbations à prévoir en banlieue ouest de Paris - Les détails ICI",
           "source": "Jean-Marc Morandini",
@@ -247,33 +183,43 @@
           "severity": "medium",
           "titleZh": "巴黎西郊L线罢工延长至周一",
           "content": null
-        },
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 4,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2026-12-25",
+      "articles": [
         {
-          "title": "Grève reconduite jusqu'à lundi sur la ligne L, en banlieue ouest de Paris...",
-          "source": "Fortuneo",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05aeDNneC1LX2k1cWFxWjhVakJsVElNYm5uUE1PTmpBTDRLYWNnUkthREFVMHh6XzlzSDU0b3hVUU5tVHRkckgwR0NhdmRDcGxUUUdfZEFzTDZoNXliemNZc0FkZWtpSmE2RmJFRzJvLTJ4TDIyNHVnRnppWG9jalhCOG5idHZ2ZnZVemdTcklQSDdWcVZoOWxhYlBVZVpGOHVEZE42SDBBY1h1NEtoUVpOdWt4WnVSSXfSAb8BQVVfeXFMTVY4cnhMbWhaeEdiWUQ4WjZSQW5aZUNNZVhBZERCaGJuQ1RTNHViMVcyRFpjUUlZMFlxcU1wdzJYdXhuTEgtTktkNjhTMTlDTmNad2U1WFdkUl9ZcVQta1VLVk5vQVRsV0RRWHp3dXoyMkVoWXdrT3YzQUVId1ZtTXpjZy05SVVUM25FTlNfTndjSG5wNGJPZUlId2JJak1mWHRHeUR5WnJiRzFfWVFZN1pwcjU3LTZpRUplMVlBaTA?oc=5",
-          "publishedAt": "2026-12-17T15:10:00.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎西郊L线的罢工一直持续到周一……",
+          "title": "Les expositions ouvertes le 25 décembre 2026 à Paris",
+          "source": "Arts in the City",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWnNpc0RCR3Z1d2NyZk9xUzVVVlpWQkQxYmFNdWw2cTBHWEZ5X1VqSV9COHBsQjJtdkFoT25wenhuN25uamNTQ1d6eTAzY1J3NHVuT0o3NGMtb2hBSGZfYjJEcDJtdk9ueUtleS1jY2NZRlhtVy0xbHBMRGFlSEx0WXRDODlxZ2NZd1E?oc=5",
+          "publishedAt": "2026-12-17T22:25:37.000Z",
+          "severity": "info",
+          "titleZh": "展览将于 2026 年 12 月 25 日在巴黎开幕",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 6,
+      "articleCount": 1,
       "clashCount": 0,
       "status": "recent"
     },
     {
-      "date": "2026-12-24",
+      "date": "2027-12-18",
       "articles": [
         {
-          "title": "Roissy et Orly : un accord évite la grève prévue dès jeudi dans les aéroports parisiens",
-          "source": "Citoyens.com",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUthZ3RKaUd6T3g3RGdRREhudzduT25oOU9SVERnSmt6TUhWbjNQakZ3Qm5ZMmV1UkZJZXNWMXdoTXBtYUd4Tm5sSzNtRFZpUzlrN3QtVm9jR2Z5Qmt5LVZZQXkzNnVxN2R5V2Ztejlyel9YR0FEYUVVS0o0ay1sRjVjR2pIZnpadzlaUHZ2QmhaNmpIMENNSmpVTEJ1ZXVLRUIyM1Q1eV9wTTJkbGxpWXdGUzhwM2M5RGN3OWhJN2JhQTd5VXc?oc=5",
-          "publishedAt": "2026-12-17T15:43:03.000Z",
+          "title": "Grève ligne L et RER A : quel trafic ce jeudi 17 et vendredi 18 décembre ?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSWdiby1TMjFrcW1YS1VKRWVnbTJSYmR1bzliNmJIT05IRTRYMmZLM21xblpac3dGX19CemZrMGFPVUNuTnVlZndJdTVCbkFhSkJNUUF3Z08xUjlqUUJ6ajdVanI5bUlXdWpRclE5YmF5QURvdHBGb3JZZ3FrV2VCakg1UlFObW85N2dBUVdweFZKMlRhaUJGMEMyOV9Qb2pTaThleG9NNzdyeFdJZm1tbkhlQl93RVVhMG9aeWJfVm1KLXR2ZHI0VWl0UlkzNkk?oc=5",
+          "publishedAt": "2026-12-17T19:39:41.000Z",
           "severity": "medium",
-          "titleZh": "鲁瓦西和奥利：达成协议避免计划于周四巴黎机场举行的罢工",
+          "titleZh": "L 线和 RER A 线罢工：12 月 17 日星期四和 12 月 18 日星期五的交通情况如何？",
           "content": null
         }
       ],
@@ -287,12 +233,75 @@
       "date": "unknown",
       "articles": [
         {
+          "title": "France: Laurent Nuñez mobilise 70000 forces de l'ordre et interdit les manifestations dans le centre-ville",
+          "source": "RFI",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRGdSN2NMc0Jra3djby0wWm9pbkVxV1hwWl9jRkJuQ2h1NkdLczVhenNjenB3aXJHWkZFdDN6ejBnWUluRlZXLUlYYUpuNkFOaFVpZHE1aTVlbmZIZGdqb3N0UWtJZW9DNzJrRlVqTS0xZndFVWF6TXA4WV8xd0V2Y24wdFF4SklPNndBdzBJSkZWSWtUQTRrQXdaZ05xVXJOYzNNaENvMnZFQVJ0YjZidmlOSHpEWTgwWVZob0Z0UkRhSFlwS2R0ZE82S3AyR0p5czFRaFBuQ09jVU9wVVhsR0J3?oc=5",
+          "publishedAt": "2026-12-17T23:18:00.000Z",
+          "severity": "medium",
+          "titleZh": "法国：洛朗·努涅斯动员7万名执法人员，禁止市中心示威",
+          "content": null
+        },
+        {
+          "title": "France in Turmoil | Rachel Donadio",
+          "source": "The New York Review of Books",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFp6UlB3UVVHYVdTTkZTYWdNRmJzazZSSDdOZm9FVmZCZE14ZF8yOTlZbDBtSHdVM3lKdGhheUF5TjhkOFNwd0x2Z0R5M2kzYVZIV3lGekpKTk5UMmd6cGdhb3pNRnRLUmwtSHI0T3NFY1BkODhaZ1dCdXBEN1FHTGUxUV83UQ?oc=5",
+          "publishedAt": "2026-12-17T21:28:10.000Z",
+          "severity": "info",
+          "titleZh": "动荡中的法国|雷切尔·多纳迪奥",
+          "content": null
+        },
+        {
           "title": "Affaire Bétharram : la fille de François Bayrou révèle avoir été victime de violences quand elle était élève",
           "source": "Marie Claire",
           "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYlJHRjN6Tkg2SV9xZE9OSzJ3U3VTVGwyVUFGOXVhOVlDZkYtSkl0MWRMa1RNUHVyLThudWdkcFhXSTl0MGloRWg1OXh5WWszN1NQek1EdWFjV01oV1NOcjdaSmNlUWRCaDVOeHloeGwtMnVvdDFOeFBTSkU4SFZiVG1WY0ItaHRqemtweHU4X0U0cmhkSnRUakIwUTN4aFdzQlpQMjdWZHJKc19SSTN6ZllnQVdRR1BNRDlHbzV4a1dpMTktUXJEWkFQTUl2cWQ2QWxwbUhzR1E1NmluM0FHdEY4SHdpNlMzejVzTDNTTlkySGQzUTRaRVI2dFFIUl9xVEJPZUdLbUIydw?oc=5",
           "publishedAt": "2026-12-17T19:21:19.000Z",
           "severity": "high",
-          "titleZh": "Affaire Bétharram : la fille de François Bayrou révèle avoir été victime de violences quand elle était élève",
+          "titleZh": "贝塔拉姆事件：弗朗索瓦·贝鲁的女儿透露，她在学生时代曾是暴力受害者",
+          "content": null
+        },
+        {
+          "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+          "source": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUhjanFXMkRLYmxuaERxMGxvOUVGeFhWa2dLTXNfdl9qM0wzRVdLNlNQQjZ1bUVKUXRDeEd6ZXE1em5qX29yTU85ejl5NV9iNjdZY0ZoX21Qa0FRb0VUVEdlLUZlWlp1c3diNjhSR0RSdVFVU2RsMjBpVlNHZTBQaGhnb2ZXdFVjZHJxMDl2Nm5VLUZYQXRNdXFQQVlWWTRLTTltaUZwdWpyNVdla1ZV?oc=5",
+          "publishedAt": "2026-12-17T18:54:00.000Z",
+          "severity": "info",
+          "titleZh": "马克龙在大屠杀幸存者仪式上谴责勒庞的父亲",
+          "content": null
+        },
+        {
+          "title": "Affaire Lyhanna, attentat de Trappes, Céline Dion à Paris : 10 événements marquants de 2026 en France",
+          "source": "La Provence",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbC11NEI4YmpDV3JUTmxHZGFOT0RnMHphTkhDenVDUmhMU3F0TGxGUEo5ZnJQU0otNEVZSEtDMkxROUs4ODdVV3hSRE91TExqR0JUbUl6VWRZNHdqYzJTN3liUXEweWs3Uk9Lb3IyMjhWZ1BOY3NQblVDTlVnWWhyTThrX3ZtZ09WVmVwNlRlVnhnVXI2elh4MWFEZHFESDcwczdnbGFkd28ySUFOVUVHYzJmSEI0STNVT1VvWjAwV3ZUZ2Q4ek9ocDZQa1FNcnhSTllIS2lLWnJhR19iRkFxQlNjLUg1dU8temItbk1yS1RXQQ?oc=5",
+          "publishedAt": "2026-12-17T18:41:10.000Z",
+          "severity": "info",
+          "titleZh": "莱哈娜事件、特拉普袭击、席琳迪翁在巴黎：2026 年法国 10 件值得注意的事件",
+          "content": null
+        },
+        {
+          "title": "December 19 demonstration in Paris: What should we expect?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVdJdWVmZnBhT29UN1JLbk5Qc2RVX3lTbmQ3WjAwR2RZeGNTNHRadVZBMmxONGtud1JkcnJYX1VCbW12RklNbF9VMmE5clRRSUhLS25QZFFsLWpUdXd5eWFIUTVmMjJ3UWJPaXRzZmNtMlRzT3dlNWVJOXFPZ2RiQkx4XzFTa3U5LXl6WmxBS3BIVy1tM3NZOEozajJFeExCbDBsblJyeUc?oc=5",
+          "publishedAt": "2026-12-17T18:33:20.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 19 日巴黎示威：我们应该期待什么？",
+          "content": null
+        },
+        {
+          "title": "Weekend of fiery protests in France raises questions, costs millions",
+          "source": "DW.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
+          "publishedAt": "2026-12-17T18:25:57.000Z",
+          "severity": "medium",
+          "titleZh": "法国周末激烈抗议引发问题，造成数百万美元损失",
+          "content": null
+        },
+        {
+          "title": "Saturday, December 19 demonstration in Paris: What is the route?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczhzRG1fNHJ2blJ2TmtVMXNQMzJGdk43SWdFN0xpUzNzbzJSOUdqSTd4bDhkT2NGcWprNFB1QzdiYkY5TFRQTEUtdG1EUGVoVHFTRTVsR3pjdVJwYmJSVnRjYlpPUWtHNnJZd1pOSXpPSWUwUEpBam96dHVTMGlMMDRhNFNQSGRRc0FxQkJ0eHZMLXpFeXZFN0puY1BxT0V3MjJOcXpPZ1RFVlE3azBiUEdsbC1fZDdFUTRrUDBadHQ?oc=5",
+          "publishedAt": "2026-12-17T18:17:50.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 19 日星期六巴黎示威：路线是什么？",
           "content": null
         },
         {
@@ -305,12 +314,12 @@
           "content": null
         },
         {
-          "title": "Hamza «la Douane» croise Emmanuel Macron sur les Champs-Elysées et lui réclame un stage, le chef de l'Etat lui propose de venir le faire à l'Elysée",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWTkwQVJodjBmcmljbC1KdFU0UVJybWdZRklfaksyQXIyWmlNVERGNEJnVmxDRi1BZkQ5cEt1c1JLOUEzdy1ad010TDNwbzJrcWd4ZWhZay1fMmQyYWZ0SFlfYWVRTG80cXc0MWxPR1NSQ1Zna3k3dmJLdkRMWlhtcFZ4aEx4ZEFWeVdvVEhxampYLTQ1NjNnLWlGbTA4VWhCVmxWS09NMzI0Vi1YUjhaMEJtZS1FX3pKUGc?oc=5",
-          "publishedAt": "2026-12-17T17:22:59.000Z",
+          "title": "Fausses procurations à Clichy : un procès fin avril pour une affaire qui « empoisonne la vie politique » locale",
+          "source": "L'Humanité",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNY2tsdUJrRVRZbXBuN2VFNWMzel9aRTZCMlVfWVJPbXVUNUlwZldhZVhEUHdVb1E1RnhZVWJiaE9KNEg1M005V3BSRENMTUJxbk1PX0pkUDN2bm41NTl6TkQ4UUdVM2pnQnpIWkd0RWdOZFF1bkluaWI2OUR6SlVPa0dRckRYTWZpZGlzazU0M3pGSEFRNE1RalFlVXNYOEZKZkhySkFIelQ4WDJKWm0zczZoS195dzNIcUF4THpUZTc5WHZrdnBTMEIxeGpFZGFDSHZrRUh0OFpEUms1UFhzSzNNdVNJNWtpVk1hSU1ZU1BRZmN6V0Q3NzFsd2dST050b045OHZ0QQ?oc=5",
+          "publishedAt": "2026-12-17T17:43:00.000Z",
           "severity": "info",
-          "titleZh": "Hamza «la Douane» croise Emmanuel Macron sur les Champs-Elysées et lui réclame un stage, le chef de l'Etat lui propose de venir le faire à l'Elysée",
+          "titleZh": "克利希的虚假代理人：四月底对“毒害当地政治生活”的案件进行审判",
           "content": null
         },
         {
@@ -328,7 +337,16 @@
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV1NfWkRrXzFMb0RwSEdUcXhIQ2x4ZzFndEMxbi02TkZpcmc0VkxWaG14endmbjE5bEcwLVhJMlJjSTJCdWVpWkhXNmF4MlJEWnZnUFhIdVRRV0Raby1jM3F1b21wQ0hLN0FqN0NYRzc1MUF1ajE0UkxGM2hobUhaX2tVQjcxdVJwa2dkWDFmZ25mbkI1NlJRNTktbUdHOS10Slp3cWFyNEZFa3pmMzlXRHhHT09rSTJ3VHJPZlB1aEt3WXpNSW9lN2J0dWJad2ZFeHNTa1ZR?oc=5",
           "publishedAt": "2026-12-17T17:17:00.000Z",
           "severity": "info",
-          "titleZh": "Var : Trois blessés graves après des tirs de policiers près de Toulon… Ce q…",
+          "titleZh": "瓦尔：警察在土伦附近开枪，造成三人重伤……什么……",
+          "content": null
+        },
+        {
+          "title": "France braces for potential unrest ahead of December 19 protests",
+          "source": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczN4VGRaRV84T0U5YXVtWmVabzZMVjhJWUtSaWlNdTZDcEpoeHg1SS1nUE1Wc0Y3eGZnbXNVcEk4Y2d2Q2tiT0ZJalJiWHNTb1g0VUJDSXVpNGExRlFDOGJvQV9YTG9NcC1INjVZV1dWTWRZUnBGU3F1aUpqMVRPYVdvWk5VVDA?oc=5",
+          "publishedAt": "2026-12-17T17:02:03.000Z",
+          "severity": "medium",
+          "titleZh": "法国为 12 月 19 日抗议活动前潜在的骚乱做好准备",
           "content": null
         },
         {
@@ -395,48 +413,59 @@
           "content": null
         },
         {
-          "title": "Jordan de Luxe : Accusé d’agression sexuelle, l’animateur « dément catégoriquement les faits » et menace",
-          "source": "Yahoo Actualités",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWFueGltaUR2c3dvUWdSclA1c3o4OGRSNWk4eG9zcEx2ZGhoUTh6RkdUU1ZOSmxNZjU3eUFvbTdlaFRPTDB1UTBrbldhUk1XdmxEb2dZLTI2THp6WTl4MHhueldLREgyVVRkRnk4OVZNQXRNY2dGZExONXJ5NHgyZEpB?oc=5",
-          "publishedAt": "2026-12-17T15:45:04.000Z",
+          "title": "PFUJ chief gives 48 hours to restore Green TV broadcasts",
+          "source": "Journalism Pakistan",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQk5jTzktYU5MdzhjS2tjbk5WQV9YX3FMbXlGSHVnZmpUTzNMUHRYMTNySy1pcXpZaGgzb1J4MGozb29ObUJyYkgtR3h2N2xBMDdqVi1NcElicDF5RlZMdFRBYlpZblpUblZCODFiSDFZWTJxZGxGRjdzaXRMbUlPcXJQZC1qTzlJVEdodzNpbnNSY3F3TGc?oc=5",
+          "publishedAt": "2026-12-17T15:49:37.000Z",
           "severity": "info",
-          "titleZh": "Jordan de Luxe : Accusé d’agression sexuelle, l’animateur « dément catégoriquement les faits » et menace",
-          "content": null
-        },
-        {
-          "title": "Les commerçants du 11e arrondissement de Paris confient leur \"soulagement\" après l'interdiction de la manifestation entre République et Nation",
-          "source": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOR2VocF9tYmhKQkJFZTA4RG9YaTk5WXZPRlBWRnk2SDAtSHlSV2oxSEhqVktROXlFMi1XdnNHNUc4U2lQT3Zwb2NXQW12d2laLUpQdXVSQ2FhV2ZidHFkTV9hTm54b1lKanBZQk11WTJBNEtLRFBRcWhfdGVNekVQcGJBLTg5YnVSeTBoT0RiLXdhTmdYTmF6enRkSDhxdWp5VEVXTXg0RjZCczdaMXRDaTE5WjZ3eWxuNkZMd1RSWWJkNEZEWC1Jakh2LU5BeDkySHVuUW8tRHFZVUpzTFJINmxGTmdYVndHc2xYd0c1RUxQazhwRWthOTluMS02NW5JSkMxTkRtVkp4NXdnYnpPc3dEUGF3aG5oZk5BelFiNzZyTWd1TWtQVzln?oc=5",
-          "publishedAt": "2026-12-17T15:37:15.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎第���一区的商人们在共和国与民族之间的示威禁令被禁止后表示“松了口气”",
-          "content": null
-        },
-        {
-          "title": "Le Havre, une minute pour tout comprendre : Grève des agents, la fin de la crise des poubelles",
-          "source": "Paris Normandie",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHBYQ2w1anl6R0RrcWxsMWFsQllQbTZid3JuR3lIcTZWSDkwaUZVcEtRai1YZWtkQUdrdWpYV05iVk1IYWFIRkh3MFhBRFlQUGl3Y0hrc285LUlUWHFQNHRQWXlrWmZ5ZmdkX2tLcWdpakRTdlNwNGVrNFZHcE5mWGtncGdLc25iT1N3Q2NNWUpjRloxak5RZ2w1Wm9PUHNPRVJINVFFSTl2SnJTdXlpbUowVGlkcUhnYlBRV2sxRVdFZzA4OGRqeVZPMGIwY2Q5amtBTXF3?oc=5",
-          "publishedAt": "2026-12-17T15:11:22.000Z",
-          "severity": "medium",
-          "titleZh": "勒阿弗尔，一分钟了解一切：特工罢工，垃圾危机的结束",
+          "titleZh": "PFUJ 主席给了 48 小时时间恢复绿色电视广播",
           "content": null
         }
       ],
-      "places": [
-        "香榭丽舍 Champs-Élysées",
-        "民族广场 Nation"
-      ],
-      "districts": [
-        8,
-        11,
-        12
-      ],
-      "articleCount": 15,
+      "places": [],
+      "districts": [],
+      "articleCount": 21,
       "clashCount": 3,
       "status": "unknown"
     }
   ],
   "latest": [
+    {
+      "title": "Manifestation du 19 décembre à Paris : à quoi s’attendre ?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVNWY3pNQXZRYzdVTzBXNnVTM3RLRi1NbDF0QzFmekNJdVp4LXVpaTRGNlNxRHlPRzNXbWhpbmxQRWM4UDBhSUVJTE5vMkVFYW1fUkJrWDQzZnlFQ0Y2RHFRRllYNnU1QmVIb2JMdXgtVkN3VGNhVDN1SnJSeE9tX2JXVUhHTW1nQ2ZUaFJPUEhkU0I4RWlPMnRvME9GWHNxS1l6a2c0SVJOaWNVUzRTM3FOOW0xdEF2bGc?oc=5",
+      "publishedAt": "2026-12-18T00:46:40.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 19 日巴黎示威：会发生什么？",
+      "content": null
+    },
+    {
+      "title": "Week-end du 18 au 20 décembre à Paris : le programme des sorties à ne pas manquer",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX2g1Z0JXR0RpZWtPVW9zWl9GV3VOa01NRlBpRTF4UVNaLWhVT0lZTmptbmJaU3BabVR0LXcxaUFVN2ptVG5CS3JwOThpaWgxalRNOS1XZEJyQ1ZqQ2hBWEJWb0lxSDdDTjZfdnpvMzR3djh1UDFnazQ5Yk5XS1BLa3hpNW83NnZYZ1NvQk5jV3lTWFhWRjQ2RFpobzd0TDFNSFRHZ08zN253dXFtUUtfc2ZLMzVodzFZejZpOVNlbFQyazAxcWtCQkJtM09XZTRyWUZMdEJfOA?oc=5",
+      "publishedAt": "2026-12-17T23:36:13.000Z",
+      "severity": "info",
+      "titleZh": "12月18日至20日巴黎周末：不容错过的郊游计划",
+      "content": null
+    },
+    {
+      "title": "France: Laurent Nuñez mobilise 70000 forces de l'ordre et interdit les manifestations dans le centre-ville",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRGdSN2NMc0Jra3djby0wWm9pbkVxV1hwWl9jRkJuQ2h1NkdLczVhenNjenB3aXJHWkZFdDN6ejBnWUluRlZXLUlYYUpuNkFOaFVpZHE1aTVlbmZIZGdqb3N0UWtJZW9DNzJrRlVqTS0xZndFVWF6TXA4WV8xd0V2Y24wdFF4SklPNndBdzBJSkZWSWtUQTRrQXdaZ05xVXJOYzNNaENvMnZFQVJ0YjZidmlOSHpEWTgwWVZob0Z0UkRhSFlwS2R0ZE82S3AyR0p5czFRaFBuQ09jVU9wVVhsR0J3?oc=5",
+      "publishedAt": "2026-12-17T23:18:00.000Z",
+      "severity": "medium",
+      "titleZh": "法国：洛朗·努涅斯动员7万名执法人员，禁止市中心示威",
+      "content": null
+    },
+    {
+      "title": "Les expositions ouvertes le 25 décembre 2026 à Paris",
+      "source": "Arts in the City",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWnNpc0RCR3Z1d2NyZk9xUzVVVlpWQkQxYmFNdWw2cTBHWEZ5X1VqSV9COHBsQjJtdkFoT25wenhuN25uamNTQ1d6eTAzY1J3NHVuT0o3NGMtb2hBSGZfYjJEcDJtdk9ueUtleS1jY2NZRlhtVy0xbHBMRGFlSEx0WXRDODlxZ2NZd1E?oc=5",
+      "publishedAt": "2026-12-17T22:25:37.000Z",
+      "severity": "info",
+      "titleZh": "展览将于 2026 年 12 月 25 日在巴黎开幕",
+      "content": null
+    },
     {
       "title": "Interdiction du parcours samedi dans Paris : les Gilets jaunes dénoncent «une déclaration de guerre»",
       "source": "CNews",
@@ -456,21 +485,12 @@
       "content": null
     },
     {
-      "title": "Manifestation du 19 décembre à Paris : à quoi s’attendre ?",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVNWY3pNQXZRYzdVTzBXNnVTM3RLRi1NbDF0QzFmekNJdVp4LXVpaTRGNlNxRHlPRzNXbWhpbmxQRWM4UDBhSUVJTE5vMkVFYW1fUkJrWDQzZnlFQ0Y2RHFRRllYNnU1QmVIb2JMdXgtVkN3VGNhVDN1SnJSeE9tX2JXVUhHTW1nQ2ZUaFJPUEhkU0I4RWlPMnRvME9GWHNxS1l6a2c0SVJOaWNVUzRTM3FOOW0xdEF2bGc?oc=5",
-      "publishedAt": "2026-12-17T21:45:58.000Z",
+      "title": "Manifestations du 19 décembre : « Une déclaration de guerre »… Les gilets jaunes dénoncent l’interdiction de défiler",
+      "source": "Yahoo Actualités",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXV1ZG85REhtTkhCNk9IWFk2RDZHV2xITG5udjA2Rm1CLWhPdWVGQ0IzQlZBaGQtcjlUZTJvWGZubjVzUTVOZzgxZTlhaXdkVHgtWFp4N0tMZlBxWkxjU1ptWXlVRTk3RlhmUDRqdmJsRW93V3kwaThxZFMtZjdSUW1uMERudW1hUU9wZ1dyRmw1WkZtbGRPNkZuU1N1bkFGN2ZEXw?oc=5",
+      "publishedAt": "2026-12-17T21:47:10.000Z",
       "severity": "medium",
-      "titleZh": "12 月 19 日巴黎示威：会发生什么？",
-      "content": null
-    },
-    {
-      "title": "SNCF : la grève sur la ligne L, en banlieue ouest de Paris, reconduite jusqu’à lundi",
-      "source": "Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFJiWGdOVG9vWFJqWjVUenZuemt6Wk1tMExROTE1V01qNm51QVBTQ1JZQkJHWjJSTkY2Z2MybHpzbUR5aDAyN05EX2Q4UnBkVHBLV0lqSUEtVERBVWZwSG0zTHFHQl9oemI0UDZ2Y2RocjkwUkFMTUkzbG0zVWtaWHhjTkVtdkkzZ3h2Uk95RlMtUFRsOFpEbTVsa01yWHFzY3dKdWhxdzFweldjTmpIbloyUnVmazRDSkdKcllyU0lSV0VYLW5kendMdU9NT0pnc3lhS05EY0hWYUpBTDAwbXQzSQ?oc=5",
-      "publishedAt": "2026-12-17T21:43:23.000Z",
-      "severity": "medium",
-      "titleZh": "SNCF：巴黎西郊L线罢工延长至周一",
+      "titleZh": "12月19日示威：“宣战”……黄背心谴责游行禁令",
       "content": null
     },
     {
@@ -483,21 +503,12 @@
       "content": null
     },
     {
-      "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
-      "source": "Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPNGdlWW9fcEZjRmNuY2hIai15cWRWQUFrZ0g4eTRQcjhPYmxXZWlXRzNFNE85OTY0RS1pM1FzMU44M2RhczVRVXJTSWUxWHg2UUdzUjBla1dsaGQ2bWlRZ2ttSGdfQXktMXI0THA2SDRMbGtlWWk5ZnhMQktELUF0cnk5STVEbEZsaG1vdmIyc2N2TXZUWUgyMUlneG5DR2xjMDRIR3FSM04zVHBLX201cjlYN3hXaWIyQ3BkRVVaZmlzZ21EUjl5blBLTWF5d1ZXUkFFdTJxeldMazNNZHZXZWIzMGZrUFh2ZFl3M1dCQnZoQ3RHd01ycFp6cTdLeThjSC1zMWxpRzZ4cko0MEJxX3RtaXlkamFRMGZXOXQtR21LcklOQ1FoSmFraXFRUQ?oc=5",
-      "publishedAt": "2026-12-17T21:36:45.000Z",
-      "severity": "medium",
-      "titleZh": "12月19日示威：巴黎禁止共和民族路线；全国动员了7万名警察和宪兵",
-      "content": null
-    },
-    {
-      "title": "Week-end du 18 au 20 décembre à Paris : le programme des sorties à ne pas manquer",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX2g1Z0JXR0RpZWtPVW9zWl9GV3VOa01NRlBpRTF4UVNaLWhVT0lZTmptbmJaU3BabVR0LXcxaUFVN2ptVG5CS3JwOThpaWgxalRNOS1XZEJyQ1ZqQ2hBWEJWb0lxSDdDTjZfdnpvMzR3djh1UDFnazQ5Yk5XS1BLa3hpNW83NnZYZ1NvQk5jV3lTWFhWRjQ2RFpobzd0TDFNSFRHZ08zN253dXFtUUtfc2ZLMzVodzFZejZpOVNlbFQyazAxcWtCQkJtM09XZTRyWUZMdEJfOA?oc=5",
-      "publishedAt": "2026-12-17T20:34:53.000Z",
+      "title": "France in Turmoil | Rachel Donadio",
+      "source": "The New York Review of Books",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFp6UlB3UVVHYVdTTkZTYWdNRmJzazZSSDdOZm9FVmZCZE14ZF8yOTlZbDBtSHdVM3lKdGhheUF5TjhkOFNwd0x2Z0R5M2kzYVZIV3lGekpKTk5UMmd6cGdhb3pNRnRLUmwtSHI0T3NFY1BkODhaZ1dCdXBEN1FHTGUxUV83UQ?oc=5",
+      "publishedAt": "2026-12-17T21:28:10.000Z",
       "severity": "info",
-      "titleZh": "12月18日至20日巴黎周末：不容错过的郊游计划",
+      "titleZh": "动荡中的法国|雷切尔·多纳迪奥",
       "content": null
     },
     {
@@ -515,7 +526,7 @@
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdDhSQk1oTmdxdFZROUdzR2NYRndPZWxabUZ1ajEyLUlHVDRNNGF0cmdvR1ljZ3FnbTZpQVJyN0JjeXNjbUFiR0tLNW9Ub2pPZmJ0eEpNVkVVY2FLcTFSUGZ5S3lxeDJfNm5ZckNNb05WaTZOZF80MkUxT3Q4ak9zMVUyMVVsX3oxdUEzLUdHY21KdURCTWFXX25yTEp2UmZacWNOU0xDWlJyM0REdThOLU9HdGF3TlpMcFVkOXQydExOQjQ1MHJOT2hpaDBqLXJqclRyak1EOURjQTdxNlpiMDZLNjhDZnBzZ1V6NjJ3?oc=5",
       "publishedAt": "2026-12-17T19:24:09.000Z",
       "severity": "medium",
-      "titleZh": "Manifestation du 19 décembre: à Paris, mobilisation \"statique\" et \"au niveau du cours de Vincennes\"",
+      "titleZh": "12月19日示威：巴黎“静态”和“文森球场水平”动员",
       "content": null
     },
     {
@@ -524,7 +535,34 @@
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYlJHRjN6Tkg2SV9xZE9OSzJ3U3VTVGwyVUFGOXVhOVlDZkYtSkl0MWRMa1RNUHVyLThudWdkcFhXSTl0MGloRWg1OXh5WWszN1NQek1EdWFjV01oV1NOcjdaSmNlUWRCaDVOeHloeGwtMnVvdDFOeFBTSkU4SFZiVG1WY0ItaHRqemtweHU4X0U0cmhkSnRUakIwUTN4aFdzQlpQMjdWZHJKc19SSTN6ZllnQVdRR1BNRDlHbzV4a1dpMTktUXJEWkFQTUl2cWQ2QWxwbUhzR1E1NmluM0FHdEY4SHdpNlMzejVzTDNTTlkySGQzUTRaRVI2dFFIUl9xVEJPZUdLbUIydw?oc=5",
       "publishedAt": "2026-12-17T19:21:19.000Z",
       "severity": "high",
-      "titleZh": "Affaire Bétharram : la fille de François Bayrou révèle avoir été victime de violences quand elle était élève",
+      "titleZh": "贝塔拉姆事件：弗朗索瓦·贝鲁的女儿透露，她在学生时代曾是暴力受害者",
+      "content": null
+    },
+    {
+      "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUhjanFXMkRLYmxuaERxMGxvOUVGeFhWa2dLTXNfdl9qM0wzRVdLNlNQQjZ1bUVKUXRDeEd6ZXE1em5qX29yTU85ejl5NV9iNjdZY0ZoX21Qa0FRb0VUVEdlLUZlWlp1c3diNjhSR0RSdVFVU2RsMjBpVlNHZTBQaGhnb2ZXdFVjZHJxMDl2Nm5VLUZYQXRNdXFQQVlWWTRLTTltaUZwdWpyNVdla1ZV?oc=5",
+      "publishedAt": "2026-12-17T18:54:00.000Z",
+      "severity": "info",
+      "titleZh": "马克龙在大屠杀幸存者仪式上谴责勒庞的父亲",
+      "content": null
+    },
+    {
+      "title": "Affaire Lyhanna, attentat de Trappes, Céline Dion à Paris : 10 événements marquants de 2026 en France",
+      "source": "La Provence",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbC11NEI4YmpDV3JUTmxHZGFOT0RnMHphTkhDenVDUmhMU3F0TGxGUEo5ZnJQU0otNEVZSEtDMkxROUs4ODdVV3hSRE91TExqR0JUbUl6VWRZNHdqYzJTN3liUXEweWs3Uk9Lb3IyMjhWZ1BOY3NQblVDTlVnWWhyTThrX3ZtZ09WVmVwNlRlVnhnVXI2elh4MWFEZHFESDcwczdnbGFkd28ySUFOVUVHYzJmSEI0STNVT1VvWjAwV3ZUZ2Q4ek9ocDZQa1FNcnhSTllIS2lLWnJhR19iRkFxQlNjLUg1dU8temItbk1yS1RXQQ?oc=5",
+      "publishedAt": "2026-12-17T18:41:10.000Z",
+      "severity": "info",
+      "titleZh": "莱哈娜事件、特拉普袭击、席琳迪翁在巴黎：2026 年法国 10 件值得注意的事件",
+      "content": null
+    },
+    {
+      "title": "December 19 demonstration in Paris: What should we expect?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVdJdWVmZnBhT29UN1JLbk5Qc2RVX3lTbmQ3WjAwR2RZeGNTNHRadVZBMmxONGtud1JkcnJYX1VCbW12RklNbF9VMmE5clRRSUhLS25QZFFsLWpUdXd5eWFIUTVmMjJ3UWJPaXRzZmNtMlRzT3dlNWVJOXFPZ2RiQkx4XzFTa3U5LXl6WmxBS3BIVy1tM3NZOEozajJFeExCbDBsblJyeUc?oc=5",
+      "publishedAt": "2026-12-17T18:33:20.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 19 日巴黎示威：我们应该期待什么？",
       "content": null
     },
     {
@@ -537,12 +575,30 @@
       "content": null
     },
     {
+      "title": "Weekend of fiery protests in France raises questions, costs millions",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
+      "publishedAt": "2026-12-17T18:25:57.000Z",
+      "severity": "medium",
+      "titleZh": "法国周末激烈抗议引发问题，造成数百万美元损失",
+      "content": null
+    },
+    {
       "title": "Manifestation du samedi 19 décembre à Paris : quel parcours ?",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVy1GeFllU0tULUkxblJRaWI2MFBtbzJRamt6N181OHBRSllrbVdGN0hDSU8wLXJyaUI5eGpkdklWUWJTa1kzQXlaWGNva1QyTmdENWpYcFNTSUs5SFczTVV5dDdmM1JQbWdiT0E0YnM0VXNxR0VvOHFkSmFjeEtkODB0Yl8zSTU3b2xWaFR4d283TXViUGIzb0lzTGdqUlNxQmo3dTNFSFU5OWlNbGNRSG5kNHdEbjc5Z01oVDJn?oc=5",
       "publishedAt": "2026-12-17T18:17:50.000Z",
       "severity": "medium",
       "titleZh": "12 月 19 日星期六在巴黎举行示威：哪条路线？",
+      "content": null
+    },
+    {
+      "title": "Saturday, December 19 demonstration in Paris: What is the route?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczhzRG1fNHJ2blJ2TmtVMXNQMzJGdk43SWdFN0xpUzNzbzJSOUdqSTd4bDhkT2NGcWprNFB1QzdiYkY5TFRQTEUtdG1EUGVoVHFTRTVsR3pjdVJwYmJSVnRjYlpPUWtHNnJZd1pOSXpPSWUwUEpBam96dHVTMGlMMDRhNFNQSGRRc0FxQkJ0eHZMLXpFeXZFN0puY1BxT0V3MjJOcXpPZ1RFVlE3azBiUEdsbC1fZDdFUTRrUDBadHQ?oc=5",
+      "publishedAt": "2026-12-17T18:17:50.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 19 日星期六巴黎示威：路线是什么？",
       "content": null
     },
     {
@@ -564,21 +620,21 @@
       "content": null
     },
     {
+      "title": "Fausses procurations à Clichy : un procès fin avril pour une affaire qui « empoisonne la vie politique » locale",
+      "source": "L'Humanité",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNY2tsdUJrRVRZbXBuN2VFNWMzel9aRTZCMlVfWVJPbXVUNUlwZldhZVhEUHdVb1E1RnhZVWJiaE9KNEg1M005V3BSRENMTUJxbk1PX0pkUDN2bm41NTl6TkQ4UUdVM2pnQnpIWkd0RWdOZFF1bkluaWI2OUR6SlVPa0dRckRYTWZpZGlzazU0M3pGSEFRNE1RalFlVXNYOEZKZkhySkFIelQ4WDJKWm0zczZoS195dzNIcUF4THpUZTc5WHZrdnBTMEIxeGpFZGFDSHZrRUh0OFpEUms1UFhzSzNNdVNJNWtpVk1hSU1ZU1BRZmN6V0Q3NzFsd2dST050b045OHZ0QQ?oc=5",
+      "publishedAt": "2026-12-17T17:43:00.000Z",
+      "severity": "info",
+      "titleZh": "克利希的虚假代理人：四月底对“毒害当地政治生活”的案件进行审判",
+      "content": null
+    },
+    {
       "title": "Transports en Île-de-France : La grève reconduite jusqu’à lundi, des perturbations à prévoir en banlieue ouest de Paris - Les détails ICI",
       "source": "Jean-Marc Morandini",
       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOVGJCcnh3dTZvYktsZmthbWg4Ym5lSGJXQVVzRTZGaS1OQko1N0JNVHhkUFdkQXA1QXF3VFI1UVEyZFBXNDU0cW5FWVhDNEpzZmdKMTBFMGswT1BkejZhZUQtTjJwaldSTXdZS3A5TlR5aWRFMl94RGxxMlQybjBHSUtpWTNOdWh1eU16SE5EeUptLWVDUnpSN1JPUl9KdXFBS2Eza2pPdTEyZDJSbWVnV1ZtWTBQODJTZ0VqMzVTdjRTMkJOZ3NJLXFYaDlMbHlpenVGOF9ZTjN4S05scHVFakwxTkk4RVdKMGNpMXlEeXRkcjZwRzg4SUdwckh1ZTBKTE1teVdCNHpmeHloTS1oTU82SFI?oc=5",
       "publishedAt": "2026-12-17T17:35:05.000Z",
       "severity": "medium",
       "titleZh": "法兰西岛交通：罢工延长至周一，巴黎西郊预计将出现中断 - 详情请点击此处",
-      "content": null
-    },
-    {
-      "title": "Hamza «la Douane» croise Emmanuel Macron sur les Champs-Elysées et lui réclame un stage, le chef de l'Etat lui propose de venir le faire à l'Elysée",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWTkwQVJodjBmcmljbC1KdFU0UVJybWdZRklfaksyQXIyWmlNVERGNEJnVmxDRi1BZkQ5cEt1c1JLOUEzdy1ad010TDNwbzJrcWd4ZWhZay1fMmQyYWZ0SFlfYWVRTG80cXc0MWxPR1NSQ1Zna3k3dmJLdkRMWlhtcFZ4aEx4ZEFWeVdvVEhxampYLTQ1NjNnLWlGbTA4VWhCVmxWS09NMzI0Vi1YUjhaMEJtZS1FX3pKUGc?oc=5",
-      "publishedAt": "2026-12-17T17:22:59.000Z",
-      "severity": "info",
-      "titleZh": "Hamza «la Douane» croise Emmanuel Macron sur les Champs-Elysées et lui réclame un stage, le chef de l'Etat lui propose de venir le faire à l'Elysée",
       "content": null
     },
     {
@@ -596,7 +652,7 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV1NfWkRrXzFMb0RwSEdUcXhIQ2x4ZzFndEMxbi02TkZpcmc0VkxWaG14endmbjE5bEcwLVhJMlJjSTJCdWVpWkhXNmF4MlJEWnZnUFhIdVRRV0Raby1jM3F1b21wQ0hLN0FqN0NYRzc1MUF1ajE0UkxGM2hobUhaX2tVQjcxdVJwa2dkWDFmZ25mbkI1NlJRNTktbUdHOS10Slp3cWFyNEZFa3pmMzlXRHhHT09rSTJ3VHJPZlB1aEt3WXpNSW9lN2J0dWJad2ZFeHNTa1ZR?oc=5",
       "publishedAt": "2026-12-17T17:17:00.000Z",
       "severity": "info",
-      "titleZh": "Var : Trois blessés graves après des tirs de policiers près de Toulon… Ce q…",
+      "titleZh": "瓦尔：警察在土伦附近开枪，造成三人重伤……什么……",
       "content": null
     },
     {
@@ -615,6 +671,15 @@
       "publishedAt": "2026-12-17T17:03:02.000Z",
       "severity": "medium",
       "titleZh": "12月19日示威：路线改道，县里提议静态集会",
+      "content": null
+    },
+    {
+      "title": "France braces for potential unrest ahead of December 19 protests",
+      "source": "AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczN4VGRaRV84T0U5YXVtWmVabzZMVjhJWUtSaWlNdTZDcEpoeHg1SS1nUE1Wc0Y3eGZnbXNVcEk4Y2d2Q2tiT0ZJalJiWHNTb1g0VUJDSXVpNGExRlFDOGJvQV9YTG9NcC1INjVZV1dWTWRZUnBGU3F1aUpqMVRPYVdvWk5VVDA?oc=5",
+      "publishedAt": "2026-12-17T17:02:03.000Z",
+      "severity": "medium",
+      "titleZh": "法国为 12 月 19 日抗议活动前潜在的骚乱做好准备",
       "content": null
     },
     {
@@ -717,84 +782,12 @@
       "content": null
     },
     {
-      "title": "Jordan de Luxe : Accusé d’agression sexuelle, l’animateur « dément catégoriquement les faits » et menace",
-      "source": "Yahoo Actualités",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWFueGltaUR2c3dvUWdSclA1c3o4OGRSNWk4eG9zcEx2ZGhoUTh6RkdUU1ZOSmxNZjU3eUFvbTdlaFRPTDB1UTBrbldhUk1XdmxEb2dZLTI2THp6WTl4MHhueldLREgyVVRkRnk4OVZNQXRNY2dGZExONXJ5NHgyZEpB?oc=5",
-      "publishedAt": "2026-12-17T15:45:04.000Z",
+      "title": "PFUJ chief gives 48 hours to restore Green TV broadcasts",
+      "source": "Journalism Pakistan",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQk5jTzktYU5MdzhjS2tjbk5WQV9YX3FMbXlGSHVnZmpUTzNMUHRYMTNySy1pcXpZaGgzb1J4MGozb29ObUJyYkgtR3h2N2xBMDdqVi1NcElicDF5RlZMdFRBYlpZblpUblZCODFiSDFZWTJxZGxGRjdzaXRMbUlPcXJQZC1qTzlJVEdodzNpbnNSY3F3TGc?oc=5",
+      "publishedAt": "2026-12-17T15:49:37.000Z",
       "severity": "info",
-      "titleZh": "Jordan de Luxe : Accusé d’agression sexuelle, l’animateur « dément catégoriquement les faits » et menace",
-      "content": null
-    },
-    {
-      "title": "Roissy et Orly : un accord évite la grève prévue dès jeudi dans les aéroports parisiens",
-      "source": "Citoyens.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUthZ3RKaUd6T3g3RGdRREhudzduT25oOU9SVERnSmt6TUhWbjNQakZ3Qm5ZMmV1UkZJZXNWMXdoTXBtYUd4Tm5sSzNtRFZpUzlrN3QtVm9jR2Z5Qmt5LVZZQXkzNnVxN2R5V2Ztejlyel9YR0FEYUVVS0o0ay1sRjVjR2pIZnpadzlaUHZ2QmhaNmpIMENNSmpVTEJ1ZXVLRUIyM1Q1eV9wTTJkbGxpWXdGUzhwM2M5RGN3OWhJN2JhQTd5VXc?oc=5",
-      "publishedAt": "2026-12-17T15:43:03.000Z",
-      "severity": "medium",
-      "titleZh": "鲁瓦西和奥利：达成协议避免计划于周四巴黎机场举行的罢工",
-      "content": null
-    },
-    {
-      "title": "Les commerçants du 11e arrondissement de Paris confient leur \"soulagement\" après l'interdiction de la manifestation entre République et Nation",
-      "source": "franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOR2VocF9tYmhKQkJFZTA4RG9YaTk5WXZPRlBWRnk2SDAtSHlSV2oxSEhqVktROXlFMi1XdnNHNUc4U2lQT3Zwb2NXQW12d2laLUpQdXVSQ2FhV2ZidHFkTV9hTm54b1lKanBZQk11WTJBNEtLRFBRcWhfdGVNekVQcGJBLTg5YnVSeTBoT0RiLXdhTmdYTmF6enRkSDhxdWp5VEVXTXg0RjZCczdaMXRDaTE5WjZ3eWxuNkZMd1RSWWJkNEZEWC1Jakh2LU5BeDkySHVuUW8tRHFZVUpzTFJINmxGTmdYVndHc2xYd0c1RUxQazhwRWthOTluMS02NW5JSkMxTkRtVkp4NXdnYnpPc3dEUGF3aG5oZk5BelFiNzZyTWd1TWtQVzln?oc=5",
-      "publishedAt": "2026-12-17T15:37:15.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎第���一区的商人们在共和国与民族之间的示威禁令被禁止后表示“松了口气”",
-      "content": null
-    },
-    {
-      "title": "19 décembre : aucune manifestation autorisée dans les centres-villes",
-      "source": "Le Journal des Français",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjBCcFBobHNsaVdJc1hRRllmMEJmUDNlNXd6U2x3eU54VFY0T1doVWs2bnU4NGwxcWlvM3NaSHphMWhNcVRTWWI0WEtwV0haMjNVMk5LZE9ZRXZSdFZka2p4S1JwbWh4VFRWd2hEWnh3QkdHMWFyeW5vUktrNEZ2QVMyRXNHekUxRk9iUER1UQ?oc=5",
-      "publishedAt": "2026-12-17T15:32:09.000Z",
-      "severity": "medium",
-      "titleZh": "12 月 19 日：市中心不允许示威",
-      "content": null
-    },
-    {
-      "title": "Un dispositif de sécurité massif reconduit pour un samedi classé à \"haut risque\"",
-      "source": "tv5monde",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaGV4LU5iZElSLUZ6bllDb2pHTjRzVmtEZjZqaEh6c1F0NkRKRUlXejBpdDhwNzBQOThDLTU4QVdDZVhEblgzRHFCRkpYUmhveG01T3V6VllYaWpLZ3ktblpPdDdnSlJIOEkyakdSZXkyZXhnaGY2MW9pcFEtR1U2SEUybzRNbS10c0s4Q0ZDd2M4andCaTRJYlNjZldTeWRkaWNvekVJX0djOWRKNWoxN3Z1REQwR0JBdFhUUjJCUWZKdw?oc=5",
-      "publishedAt": "2026-12-17T15:32:00.000Z",
-      "severity": "info",
-      "titleZh": "周六更新的大规模安全系统被列为“高风险”",
-      "content": null
-    },
-    {
-      "title": "Manifestations du 19 décembre : Laurent Nuñez peut-il vraiment interdire tous les centres-villes ?",
-      "source": "Juriguide",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOWlXdkFnV0JLYXlRZzBsMkFEUHl6dEd6eVREcDVhNDh1SXBBRmkxS3hIVk5PNk1sQm1WZ0RvWUlLTm1jeTdiMWU0ZEFIU2ZucEdiNDYwVEVLMk1fS3ltWTJqWElkbGx1MUNXRVk5Wk5wYWxPZC1FV0FISnhabjZ3blFoV1VwVUstVTlUVXFxNFV5YmkxUkFua3laZVVNOUE?oc=5",
-      "publishedAt": "2026-12-17T15:25:00.000Z",
-      "severity": "medium",
-      "titleZh": "12 月 19 日示威：洛朗·努涅斯真的能禁止所有市中心吗？",
-      "content": null
-    },
-    {
-      "title": "Le Havre, une minute pour tout comprendre : Grève des agents, la fin de la crise des poubelles",
-      "source": "Paris Normandie",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHBYQ2w1anl6R0RrcWxsMWFsQllQbTZid3JuR3lIcTZWSDkwaUZVcEtRai1YZWtkQUdrdWpYV05iVk1IYWFIRkh3MFhBRFlQUGl3Y0hrc285LUlUWHFQNHRQWXlrWmZ5ZmdkX2tLcWdpakRTdlNwNGVrNFZHcE5mWGtncGdLc25iT1N3Q2NNWUpjRloxak5RZ2w1Wm9PUHNPRVJINVFFSTl2SnJTdXlpbUowVGlkcUhnYlBRV2sxRVdFZzA4OGRqeVZPMGIwY2Q5amtBTXF3?oc=5",
-      "publishedAt": "2026-12-17T15:11:22.000Z",
-      "severity": "medium",
-      "titleZh": "勒阿弗尔，一分钟了解一切：特工罢工，垃圾危机的结束",
-      "content": null
-    },
-    {
-      "title": "Grève reconduite jusqu'à lundi sur la ligne L, en banlieue ouest de Paris...",
-      "source": "Fortuneo",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05aeDNneC1LX2k1cWFxWjhVakJsVElNYm5uUE1PTmpBTDRLYWNnUkthREFVMHh6XzlzSDU0b3hVUU5tVHRkckgwR0NhdmRDcGxUUUdfZEFzTDZoNXliemNZc0FkZWtpSmE2RmJFRzJvLTJ4TDIyNHVnRnppWG9jalhCOG5idHZ2ZnZVemdTcklQSDdWcVZoOWxhYlBVZVpGOHVEZE42SDBBY1h1NEtoUVpOdWt4WnVSSXfSAb8BQVVfeXFMTVY4cnhMbWhaeEdiWUQ4WjZSQW5aZUNNZVhBZERCaGJuQ1RTNHViMVcyRFpjUUlZMFlxcU1wdzJYdXhuTEgtTktkNjhTMTlDTmNad2U1WFdkUl9ZcVQta1VLVk5vQVRsV0RRWHp3dXoyMkVoWXdrT3YzQUVId1ZtTXpjZy05SVVUM25FTlNfTndjSG5wNGJPZUlId2JJak1mWHRHeUR5WnJiRzFfWVFZN1pwcjU3LTZpRUplMVlBaTA?oc=5",
-      "publishedAt": "2026-12-17T15:10:00.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎西郊L线的罢工一直持续到周一……",
-      "content": null
-    },
-    {
-      "title": "Manifestation du 19 décembre à Paris : pourquoi la préfecture interdit le parcours République-Nation",
-      "source": "Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFNKS3ZocnlXUGJhODMwakZMQXRTdFFZSGFJNkJJYk41cWhUc1FZYkJURk9wY05IaVc5UngwOFFycXpQU3FTRFctWm5KOGpNZHpNZ2ZlT3dGb05yeHVGSXlwbDE3VTRtZkQ2RVI2Rk83Q19YQVhUd0M4Y2l2cFJGaWkwSU9wNGV4dWtRenJKeTdzS2pWTmc1N2wxcXQ0c201Qno4N252ZmllcDgwVzlmT1cwOV9FUGtPaXFFRnYyRURSeE93YzFTTA?oc=5",
-      "publishedAt": "2026-12-17T15:08:49.000Z",
-      "severity": "medium",
-      "titleZh": "12月19日巴黎示威：为何该县禁止共和民族路线",
+      "titleZh": "PFUJ 主席给了 48 小时时间恢复绿色电视广播",
       "content": null
     }
   ]
