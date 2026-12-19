@@ -1,27 +1,65 @@
 {
   "success": true,
   "today": "2026-12-19",
-  "updatedAt": "2026-12-19T10:40:29.276Z",
+  "updatedAt": "2026-12-19T15:50:48.316Z",
   "events": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-19",
       "articles": [
         {
-          "title": "Grève ligne L et RER A : quel trafic ce vendredi 18 et ce week-end des 19 et 20 décembre ?",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOE51dGRTN2JDTFZ0dGQwdW1JbG5iMUdUVllINEVKN2NzNDIzNndYeEttcjY0T01NLW1pbzlCYTAxYy1kVzhBTERYaGF5MDlfMHI1Szl6bVAwLVBEYThlNmEwLWhZNnIzc0ZVdDVpMnpRR0JUNXZPamIzem5OZzB2N1dtSURPUHpEMlBsTWFxUnl0QUFRVlNKNGpJQmhqRF9DWGYtQTFXS016c0g0bGFnVnpCUjNPVTJpMnY1Z2dsTGpzTkJHWlJwV0VCQl9yN1EzbUlhaDl2VEF6aGllc3p2TVAzbU0?oc=5",
-          "publishedAt": "2026-12-19T10:03:33.000Z",
+          "title": "Are there protests in Paris today? Marches are banned, 70,000 police are out and metro stations are shut",
+          "source": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1BaRlJER1I0cjY0VTJQZXhLODUtX0hGaUE2SXRoRnh5QVB5LUdLcUpJZi1DUVE1SGNuaWJJMHN5Wng5Slh0YWxFWkpZMFpoVzRwTzV1dW12R280UUNielUtX0JXUUtKUEFNOE5DTXNobkhadmhxQWNiQkFNMmExWmFrS2hxYWk3bmpLVVdPelhDb3QtM0JLTnNWenBCa1V0a1p1bThEU3BQOEhJOXRzWEY3OVN4YXM?oc=5",
+          "publishedAt": "2026-12-19T14:26:33.000Z",
           "severity": "medium",
-          "titleZh": "L 线和 RER A 线罢工：18 日星期五以及 12 月 19 日和 20 日这周末���交通情况如何？",
+          "titleZh": "Are there protests in Paris today? Marches are banned, 70,000 police are out and metro stations are shut",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-10-17",
+      "articles": [
+        {
+          "title": "« Surveiller des figurines, c’est lunaire » : pillées le 17 octobre, les boutiques « geek » de Paris rouvrent malgré la manifestation",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0FRb3p5M01Kb3p4ZFEzZ0tHTGRoTmxrZEZxdmZaVXZLRnp6SUtUZ1JlTERCSHlUbXJZSUd1dmhGT05FQy16ZVRIMFJnQmxfNTZyVjh2ejVoTUxQeWhNUHR6ZWVGbHNjRVN1WXd5ck90NW9sdWtQcC01TjRpb3RxeUJ2QTd3Y3EwNE5qR0FXdm9jU09ZNXpsNXI5MVpyaWFrSTEyUmRTN0l1SFFzc0JLSDJsNDU2R0FMd3pCX2pyWUZGVUc1UHItSWVQOXE1Z3I0X2VKT1R2Znlmci14enJkdFVaNmNrSWRQTm52Nlhfel9yUkltZjNRNGNzMi1lcTBkWlVJVWNKdlliRkJGa3RXWC1rbWpUUHJ1M05velEwcVRvaEU?oc=5",
+          "publishedAt": "2026-12-19T15:38:54.000Z",
+          "severity": "medium",
+          "titleZh": "« Surveiller des figurines, c’est lunaire » : pillées le 17 octobre, les boutiques « geek » de Paris rouvrent malgré la manifestation",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-10-19",
+      "articles": [
+        {
+          "title": "VIDÉO. Manifestations du 19 octobre : l'Union étudiante souhaite poursuivre la mobilisation",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTlxTEwwZ3RlMHYxeW50OEZ5OU5hZlY1R3VlV09mSXZpbGc0VzRCd1FpMjQ3WEYwRlRlV1V0NGt4SEQ0Ylh0NGJ5VmkyS2tLSVNYVVFNUWNZckF4dWlvbFlCUzIzRVZrVktHSFZ6WWJCeTBBS0NpZEVnSlBteDFMa2NaR0F0cGRfQ0hXaXhjTWxwZk8wZWFZSVAyMGM5OENyWktiYlJMYlJ5ZXFoa0J4Z1BOZEtUV1gtSmJzY29B?oc=5",
+          "publishedAt": "2026-12-19T14:47:21.000Z",
+          "severity": "medium",
+          "titleZh": "VIDÉO. Manifestations du 19 octobre : l'Union étudiante souhaite poursuivre la mobilisation",
           "content": null
         },
         {
-          "title": "Grève des dentistes : un chirurgien-dentiste peut-il refuser la garde du dimanche, et le préfet peut-il le réquisitionner",
-          "source": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHpQRUI0UkxUdVBQTDhHQ0EtWnVETEFGM1ExN24tNnpIN05OZFEtU3cyUklIN3hvdmhwTmJBXzRPRjBqc29tOTI2bEE0SVZMNnpHM2JoZ0E3TEhEbk1pVUR2d3E5T1FEMTBJVlRxNGVxSWxKQmpSUEpzelRZcUVqakxlOUVhSFFZck5NX0dTS2U?oc=5",
-          "publishedAt": "2026-12-19T05:39:00.000Z",
+          "title": "VIDÉO. Manifestations du 19 octobre : le rassemblement statique autorisé à Paris démarre",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUszT0tmV2NQd2JCeDVxZzJsLXZQdlNBTzlGZS1kYVd5VGpjakNwWjZMYXVVUV9aR1kzNUNzMFVNc09XQlZ2MFdvYmRCQU45bmlfNVdVcm5VTnZING5ydExZaUlrc3dqR0l6SG5PYVZkdkEzMldMNVIta3h0MHJmWVdYcGE4MHE4SWg0VF9Sd2RJaTFsLXRLeVpYY0J4VXhoVUlMTDd1ZnRUNUZVcllmaDBPUXduYWhHNHFvTUt0UGRoUWZvOXUzMjNQYkZyYnJEQnFlaThlT1U?oc=5",
+          "publishedAt": "2026-12-19T13:55:49.000Z",
           "severity": "medium",
-          "titleZh": "牙医罢工：牙科医生可以拒绝周日值班吗？省长可以征用他吗？",
+          "titleZh": "VIDÉO. Manifestations du 19 octobre : le rassemblement statique autorisé à Paris démarre",
           "content": null
         }
       ],
@@ -32,746 +70,717 @@
       "status": "recent"
     },
     {
-      "date": "2026-12-26",
-      "articles": [
-        {
-          "title": "Manifestations en France : à Paris, Châtelet et Les Halles ferment dès 10 h ce samedi",
-          "source": "Tunisie Numerique",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEctczFpWTlBMlN0RWdHeElKNGd4SzhTTlJoQ3pSZU1LOFhrWklrOGZ6c25MV09VbDBieWxWMXZkRHhSa0wyTXpwYy00dlNHSWVuRHVNbDVMbWZraWhLMTdBeTQtSms5bWxIdzdEMUpIY0VITUhUMkg3SVNBaFJjRjdLX2dEWWozUzlrRDZlSjY0dXZhQUdBTVZWWWJydw?oc=5",
-          "publishedAt": "2026-12-19T07:50:29.000Z",
-          "severity": "medium",
-          "titleZh": "法国示威活动：巴黎夏特莱和巴黎大堂本周六上午 10 点关闭",
-          "content": null
-        },
-        {
-          "title": "Manifestation samedi : Paris cantonne le rassemblement au cours de Vincennes, Lille ferme son centre",
-          "source": "Stéphane Larue News",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRXFOWXdIZDNGTDBGYVplWHpVT2FncTdiTi1CSkNZMmpwWW9DZnlIdFZpaFhGNDd3UzduczA4RHd6c3JyYUFDQ3YwMm1ZVWVxRndGVW5yZXFGT0d5UDhEN0docEQxSFFCSTlTMnZKbXN4TXpxcVk5ZjNDOU1fUUlla3VaaXFOaVotVFJua3VWNW42TFJUeXFZYU44bkdTbWtmQ21rZEVUSXMyam42SWxNTTJMLTNGeEdEeEwwdzlRZjY1QQ?oc=5",
-          "publishedAt": "2026-12-19T05:18:55.000Z",
-          "severity": "medium",
-          "titleZh": "周六示威：巴黎将集会限制在文森期间，里尔关闭市中心",
-          "content": null
-        },
-        {
-          "title": "Manifestations: la crainte d'un samedi à \"haut risque\"",
-          "source": "BFM",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1FFaDctMFROWVRrZjVrTFNYOURPTERUeWY3ZU45all6YkVaLVU0U3VJbDJYQ3RHZ2NtdGhWTDRYVWU0Q1E5UG1xOHF3TXgwcHhhRGM0RDRRVHRBNEd3cFJxT09KN0RxZ1hiMFZZX2hsNWNUc0dseW91S2k2T3VIT09fOFNBbXhKUTB4WDg1RG9nZkYtYWdldk1xa0tEZDJ1T0d3bXhCZjhqemhGQm1iNDVtZFlvTFg3bzJRWnZTcnI?oc=5",
-          "publishedAt": "2026-12-19T05:09:41.000Z",
-          "severity": "medium",
-          "titleZh": "示威：周六“高风险”的恐惧",
-          "content": null
-        }
-      ],
-      "places": [
-        "夏特雷 Châtelet"
-      ],
-      "districts": [
-        1,
-        4
-      ],
-      "articleCount": 3,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
       "date": "2027-12-19",
       "articles": [
         {
-          "title": "Manifestation du 19 décembre à Paris : la CGT refuse de rejoindre le rassemblement statique",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeTk1TV9tY2lxSElnSGsyc1dhdXk5TTFqSXpiR2dVOVd2ODBPczJQUXRQSlpBa05lYk5MckFoMmtlcjVhRGFrQ0N0ai1OUnpVUG5NdFhJZmlkSmNmOGtVYm1BWUlkQWxJeDYxTEwyRFV4Rm5iMVQtcXRFcDk4aWVBaDBOR1BZTGtBMDFRemZSQWx4QTFuQ2RPUUZJaVplMVFBSGoza05JRmwxVE1nVzNtbWRKaWpxendneXVXOFdra1ZKcnBVMDFhbFBKR0NoYTFJU09DMVdYY2U5bldadmc?oc=5",
-          "publishedAt": "2026-12-19T10:13:12.000Z",
-          "severity": "medium",
-          "titleZh": "12月19日巴黎示威：CGT拒绝参加静态集会",
-          "content": null
-        },
-        {
-          "title": "Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?",
-          "source": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbDhtNVcyekpNOEhlWjdxdnpJNmdwVFo5ZHZqYVF3RE54ZjkxR2NwcGU4Z096UFRWWEpYUEduOGI3R0JoVDZwMXZIN3BMTVVDTXFlV3B1N01fUW5OZnNNbUtMaF9vVjR1dlJ2WUY3ODVBUEJ3TU52WVJxbVdqTUpSZXNOMG1QeWR5UUJpUVJGcmJNTW5qem9FMkp6VmF2eEhhT0RqeDkycVFBZUw0S0FYZDg1cHNfc2pRMFNVOFFCdFBmZW5aSnQtZTFCeWs5YTNuUXB6cHdnYzh1dXktMk91bEJEdWtQU2NqM3FMRzJ1UjdpT3ZNMlE?oc=5",
-          "publishedAt": "2026-12-19T10:03:52.000Z",
-          "severity": "medium",
-          "titleZh": "12 月 19 日示威：对于新的动员日有何期待？",
-          "content": null
-        },
-        {
-          "title": "DIRECT. Manifestation du 19 décembre à Paris : suivez les événements minute par minute de cette journée classée à haut risque",
-          "source": "France 3 Régions",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeDVyUWFEUG9GWFFfVGN2alZPb0lvY2dhT09oT1BUcHgxV3dSV1Z6NTY0MFNydms4XzQ5WGFTWC1EdTBMRjVHcFQ1WTNZTENPR041UklwaU5KLURtdlJpbHFBeldWT04yRHU5SEtaZmZROHJ3YzNFU0VwLW5VOVNjUTFDeWtUNVk4RE0yVk9XWWtzYTktaDJwTnVjcmVBaVFoTHNHR2lza1ZhcHNlMmZwM1pPWHF4bHV0LUVIZEZjZlVtM296LU9rNHczMjB5ZU10YjhQUzlKTzBBUFdTd05hYjhIMTBCeU5RTE9lckNrazF5VE81dWM5NENPN0dLam51OWtKRUdIT2kxb19UWXZyTTBkVDVQeWZRcHR5TFF3?oc=5",
-          "publishedAt": "2026-12-19T09:52:27.000Z",
-          "severity": "medium",
-          "titleZh": "直接的。 12 月 19 日巴黎示威：关注当天被列为高风险的事件",
-          "content": null
-        },
-        {
-          "title": "Manifestation du 19 décembre : la CGT \"n'appelle pas\" à rejoindre le rassemblement à Paris",
-          "source": "La Provence",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYTV2WWVsTGZkdjB6eW9kVV9XWnRvR1V5TVBjb0ZQZGZfQm1CRkljT1dIeHRlMS1Vek9tTVFwaExzZVJHSjlscC1lQ3pWTFMxcU1iZzBwUmxqbmNpdUxjeXY0RXV3Yl92ZThyMmlOeko4T0Vud3huU0plZE1IRnRNRE5COEJXZ0hhLTRkaGxNSEdIT0V0UlE5TmRNcXptb1UzWjNHODZyQ0tmRGpadk5MNjN5VVZVczdDQ0s1aVNxRHV2UENleF8zSXpBMzZVc0E1aldsWU04RTRLOW9Fdnc?oc=5",
-          "publishedAt": "2026-12-19T09:34:23.000Z",
-          "severity": "medium",
-          "titleZh": "12月19日示威：总工会“不号召”参加巴黎集会",
-          "content": null
-        },
-        {
-          "title": "Mobilisation du 19 décembre : voici les stations de métro fermées ce samedi à Paris",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmpaM3ljN1dLd0s1b1VlbldWVEE1dHRQQkVtU3ZTS3RqT21hdVlfdXVmd2JuOUpyalhNT1dsZUt0dUtKYzNzelBxSEdMczZsUldEbmZnWmJJRWNwWFZoeWl4NmZBaWd5a0FlT3FCNkw3UTNJb0NTeE4tZjhmcDJsT1N4WjJhZ2huV2MwN3lOTFprcUx1UGlYcERXRXpYYVdFZGVBNE14eUhhLTRrWWFPT2ZqWkxnQkRxZlE?oc=5",
-          "publishedAt": "2026-12-19T08:05:33.000Z",
+          "title": "URGENT - Manifs du 19 décembre : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+          "source": "Jean-Marc Morandini",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPX180YUtWYlNzMU1BNnZ0QVBhTEJVNm9qaU9kZ0xxeWJWVW9uSmw3LWR4eWpBRV9wYklFMncxQ2NLZnJRVklqTEhnLS1FRXF5ZEx0OEpzVmJkbmU4SWVWckl5YVBLMVRwZ0c0bUU3bUZHenRNQVFmWDFQd0JqVTRHblQ0bEFidEhsakRrTExkVjVMRzAtb0ZSVzJJME1ocEZHampiV01MTW0yRF9fTEN1SktFSFRXRmpjU3lpT0dJM1pNZzBfUWxseHd1OWx2X2xtN21PTlE5Y2VlMUFJZDlXeWdaaVdhZ0NuZ0dxTURMb1k2TTU2eUF0RlZTSEhaaW40cHdJdUlsN3ZUUGRSMW9nZll2bkg3RXhlMjAyV3Fhd0M1UjZBbDVwa2s5M1hqZDNudTVHQTVLWURsTExON05iVjdPRFpjaWpTYmlBS1lvOWZybmFC?oc=5",
+          "publishedAt": "2026-12-19T15:45:41.000Z",
           "severity": "info",
-          "titleZh": "12月19日动员：巴黎本周六关闭的地铁站如下",
+          "titleZh": "URGENT - Manifs du 19 décembre : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
           "content": null
         },
         {
-          "title": "Manifestation du 19 décembre à Paris : à quoi s’attendre ce samedi ?",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNajl3TE1ud0o5SGI1a0dENko3bmVUaDNXRUhyOTl0TGtNRlpGbFdDa3MyQTBqa1RweFhJYnViZXlHUmFOZkFaNGcxREV6Vkd6QVJZM184cXNwNUJMdGF4V2p1OHEzbkFJeFh6VkdTQXJRLXN3MlkwZmVwSjJ5ZFBXQ0I5LUxlSVFSWE56R0RoaVM4RlVETF90X2xxUHNYWmExQ3d5UlFvSXBlTFVvR3hPTEZlLTlQaHYyckQ5aHE4ZEhiaGwwblpN?oc=5",
-          "publishedAt": "2026-12-19T07:47:37.000Z",
-          "severity": "medium",
-          "titleZh": "12 月 19 日巴黎示威：本周六会发生什么？",
+          "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
+          "source": "franceinfo",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSkNUTEtTdF9odFAtWVlTR2ZYMFRBUlhWX3FiQk81UFliNG9qZlVSZVliRkIzQjktQkZYX1VISEhJdmdXaXhLNlZuRWFiZW5yY1E2Y0dmcnZJWk1Na0d5Z0FPLWRFZ19xX1RCN2hYUEdldVNmQ3BYU1FtMmdXRFJ5SlVPZUhTSXI3Q1BLeEJwSm1TMDQ3X1hfZm1PQ3hHVEo2R25BbkJFbFF6Y1NsLUZndmVXMGNWNEJNSF9sejFJTDhGVFQ5aHJlUFBBc082NWZMX1ZSRUU1bVAzaktndFgyNmxWZXpsZw?oc=5",
+          "publishedAt": "2026-12-19T14:46:04.000Z",
+          "severity": "info",
+          "titleZh": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
           "content": null
         },
         {
-          "title": "Manifestation du 19 décembre à Paris : interdits de défiler, les gilets jaunes dénoncent « une déclaration de guerre",
-          "source": "21News",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS2pYRy1KYmNOc21HeGlrVDVfVmhfTFcwMHpvME9vb1dxTkFyQ0dXZ2VqZHZUTlJlS0VJdGtHVTZOaE5ZTUs3OVhPNGhraUtfSERxekd6UHVKVHBlX0kzRHR2RU5STDc2UEJUaGRMeVE1Rmt6aV9zSlRSYzJ2a0Zjcmk2SV9vUGxOTzlmQkd5ZVI2U2lDVXBCdXFwSGhaRHExYkp6dTl0NWJSQnYyeXhQSWRSenRzU1VRa2t3d2NnblB5bTZfUF81ZzFyRVQ4X3M?oc=5",
-          "publishedAt": "2026-12-19T07:31:00.000Z",
+          "title": "Manifestation du 19 décembre : plusieurs gares RER fermées ce samedi, « on s’en prend encore aux banlieusards",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNZ0c4TGtLaE9DcUExZ2JBRDRKZ2xiU3hKd3dIN3hxdVBza2tHZHlXV0ltTktJRkRXd2pQX2xjbjFUYlhvU0xqbmMyQ2FWcWJZWnFsYU1GQ0V3QnZucjc5TEFNZnh1bTNPY1RIVnpDMFNyeG14NXpDWGJxeDd1azVvd0EzQWY3c1IteW4yMmtPRjNVWTA1Tmc4V3p3amtmTC1BRHhvNG82N19sRkxjaFlqdG5ZeVZEMzJ4THJmWDRSQkk0bHNwYXhXZkFhY1UxYkpiQXVrQ2NkVDg3WXFuSXhyM3R5SXRhVXd4ZlVWeHhUSFNVUEpfVS1XSlpWRDczaS1aZUJqM2UtaVB2a1JSMmRLWEZKU2kxMXFkNkZxOHNhQWdOekszNkhqVEZrRk43TTYzRVJrRXRJTQ?oc=5",
+          "publishedAt": "2026-12-19T14:25:25.000Z",
           "severity": "medium",
-          "titleZh": "巴黎12月19日示威：禁止游行，黄背心谴责“宣战”",
+          "titleZh": "Manifestation du 19 décembre : plusieurs gares RER fermées ce samedi, « on s’en prend encore aux banlieusards",
+          "content": null
+        },
+        {
+          "title": "Bonne humeur dans le cortège parisien au début de la manifestation du 19 décembre cours de Vincennes",
+          "source": "Le Progrès",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVnFmRGdOWjV5MGVWODJ6eGxPWW5kV2pfNTJ1empuUWxoTDJsUW5jSlNQY2NuNVJOYk1tZm9wc2tZZ0Y0V0hXeG5QRWFTRUxOcU9VZUtUNWRLajZ1NzVONzVwRXA5WEc3SlVyVHBDSzI3b1JGamJra0FwV1B1dC1zcGhYSUtaUnhxMU9xcUxIa1pyV3VfMEJScmlBUnAyN3NNOGg0MXJKWUhKV1NNZTNaZmFnQXpSR3NCdm1iUXVEMXA3UjBDWDVlbGkzNUo4enl1TEdhaDFZOA?oc=5",
+          "publishedAt": "2026-12-19T14:19:34.000Z",
+          "severity": "medium",
+          "titleZh": "Bonne humeur dans le cortège parisien au début de la manifestation du 19 décembre cours de Vincennes",
+          "content": null
+        },
+        {
+          "title": "Mobilisation du 19 décembre : à Rouen, environ 300 personnes se sont élancées de la place Joffre",
+          "source": "Paris Normandie",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV3lKdDVLeENpdGJYdms1MFUybXJydHJUTG5FbGZRbnVybEpFN3ZxRmRSaWNYUVoxUnpLcGNOdk9uSnY5TWlxTEdsVHp3aGdfMzZwSGZYSDJKUTBsUkhuQ3FvcnFOWHI4MFVVVGh3amkxNVBMb1k3b2ZuR3dTd2tDSTlmUXJ6cUYtdzBVRWZqdWZ4TnFtazN5ZFVVVmVuX0pJMENzZkNSd25IWFd3QzBxZVJCZ2pldU1XMFIzWUQwSmxRLUNDRWJ0eC1yVlhqZ3AxSkE4?oc=5",
+          "publishedAt": "2026-12-19T14:14:25.000Z",
+          "severity": "info",
+          "titleZh": "Mobilisation du 19 décembre : à Rouen, environ 300 personnes se sont élancées de la place Joffre",
+          "content": null
+        },
+        {
+          "title": "Mobilisation du 19 décembre : \"Les manifestants sont appelés à se disperser\" dans le centre-ville de Nantes, où aucune manifestation n'a été déclarée en préfecture",
+          "source": "Orange Actualités",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOTm5EaFk5akFaS0pXUmVxeEw5Tlo3ZTJkNEZKNy1LQ3NvejgzM082VlN0RFlzaUFRbmtMZUg2TU9uOGpUTGM2dGFNWTktRjc2LTBzUm1iUFkxTmZRRThnZUNUNW51alliNkFzN0dVLXBUbWpzZU5rMk9IZHU2dXpHNVJESTk2NS1kMXNXTHI2elM4TjZTSjFkMjB0VE4tVHlIUXc3RTl6N3BRMWlBams4aHZIeFp3R2lpZG54OHEwdGdVZS1mYkRPdnlkdHlmWlV1UEhpRTg2U2tLb29NOXk0S016VmtjRFg5elRaTGVFUS1OWjR6RkpyX0xjeHFxa1ppVFF6YzlNSHdQSURRUklMVnJPVGplQXhGcFl6WndxMlB0MzdtQVFnM3p3Y0JrUFlvb1RUcUU0TDhJTTA?oc=5",
+          "publishedAt": "2026-12-19T13:34:18.000Z",
+          "severity": "medium",
+          "titleZh": "Mobilisation du 19 décembre : \"Les manifestants sont appelés à se disperser\" dans le centre-ville de Nantes, où aucune manifestation n'a été déclarée en préfecture",
+          "content": null
+        },
+        {
+          "title": "Mobilisation du 19 décembre: un rassemblement sauvage dans les rues de Montmartre à Paris, une intervention policière est en cours",
+          "source": "BFM",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZGYxMW92ZUNJcTJLS21qQWlTMFdDU1Q2WlBRSW1WTS11eldBZzZfR1YtOFhiYzFGWnQyVjJoTjBhaGFFc1ZfSmFaeTNsYXlFT0lOZzhXY19qZm9rM19DMHFSY1Y4cVY0RXRDektYdk5KczRqV0Q3NkNUTkx0Z3RaR21PZUVfWUxITXExT1QzZEpwZEVvR2VnS2QzUkx0RG1kMVlSeTFhRHJYcWlFVzJvelhFaEpwQXVvS2FIZGlMV2FZdDZuM0dqVUtYamE0LTE1Ml9lR0hTc0RxZDhWSW16YVAzb2NfZGFpTEtaT2JYLWhXSHRJNmZzU2JhVnhOSkk5QjIycU12QlZDcXRrVmdmN2oyUVpPWVMwMDFTNg?oc=5",
+          "publishedAt": "2026-12-19T12:38:44.000Z",
+          "severity": "info",
+          "titleZh": "Mobilisation du 19 décembre: un rassemblement sauvage dans les rues de Montmartre à Paris, une intervention policière est en cours",
           "content": null
         },
         {
           "title": "Manifestations et blocages du samedi 19 décembre 2026 : la carte, dépôts de carburant, péages, villes et horaires",
           "source": "Les Voitures",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMdHVNbXE1bFdYcWliNWJkSE0yR0RKYmJNRXQ1cDVWZmNvT1JLUlpDUVp5U2xIV3hiWlpHRjN1cXRScEdjMzZrV3dlVzFjX0ZUZnJNMjYtN0NRaVZK?oc=5",
-          "publishedAt": "2026-12-19T06:29:23.000Z",
+          "publishedAt": "2026-12-19T12:28:56.000Z",
           "severity": "medium",
           "titleZh": "2026 年 12 月 19 日星期六的示威和封锁：地图、加油站、收费站、城市和时间",
-          "content": null
-        },
-        {
-          "title": "«Ça ne nous rassure pas» : face aux appels aux pillages ce 19 décembre, les commerçants parisiens craignent le pire",
-          "source": "Europe 1",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdHJROENsdm1tanJRMnI2d1hoLUFMR3hENFdzTHZaUHJ0UlFXNG1RRWVyckZxLURzU0hYQnBIYXlyN3M3Z1JCb3pobVRmN3BiSGw1MXp1SFhrTWx5Y1Jja0Fmd3Z0WnlBYTdvMXExQzczZTFYQ1ZDUlhBT3VESVpEXzV6cTBzUHhZcmN4U1pSNk96cVNzSGNRTllRaXRYZDUwWS1vVGhJaXh6YlRxM2IwSEs0a1NXU01PX3lGb1RPSGFYVFNtdlNOMnQ3MTBMU21BZ2FIVU14Y2lVd1ZtT0Fmdm10NA?oc=5",
-          "publishedAt": "2026-12-19T06:27:00.000Z",
-          "severity": "info",
-          "titleZh": "“这并不能让我们放心”：面对今年 12 月 19 日的抢劫呼声，巴黎商人担心最坏的情况发生",
-          "content": null
-        },
-        {
-          "title": "EN DIRECT - Manifestations du 19 décembre : Craintes d’un nouveau 17 octobre partout en France juste avant Noël, avec des pillages, des scènes de violence...",
-          "source": "Jean-Marc Morandini",
-          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNbUdFSjRNaXBOenR3ODd3NWVRc0o3UEc0YU5ScXptaU5PT0FqR214ZTFUOWVVbzA5WmhMNDA1LUMyRVQzRjR4RGVWTnVCS3Q5ZTJ6c0wxY09maHlObWpRZkdyb1JtTFVtQXJlWjRBb09KQ2FDM28tRHJoR2lzaHg2STVzcW15UDlubnBWOHRYWW1uVlBvMEIxNUJXRjJaSGpaRmFUM21hWWhNa0xaRllKc0pycWRSUl9nN1NtWTU5NkRYSG14UVZBSnhHRlg2WUxISUFQQ1lwazJDQ243LTI4QzRfMWlORV83TkQ3NVRBdFVtYmxoOTBkZ0JkVnVqZl91elhTTnRTMHk5VzhpdVFObmhrN3JFZlNSUWZ2c0xGVFZpdk5PR3ZINWZn?oc=5",
-          "publishedAt": "2026-12-19T06:20:28.000Z",
-          "severity": "high",
-          "titleZh": "现场直播 - 12 月 19 日的示威活动：人们担心圣诞节前夕法国各地会再次发生 10 月 17 日的示威活动，其中包括抢劫、暴力场面……",
-          "content": null
-        },
-        {
-          "title": "Station Grand Nord, rap en famille et rugby samedi 19 décembre",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa3NxSE15cFBtZE9nbUliNTNPc1k0aWs3cF9qcU5QN3M0T0lZMU41MnJybVlwaDVCT2k1aWxWWEFHczNWUkFxZlNOa3pFWmNNV3R4V0Q2NlJpUVJzOWI3al81LVV2UzBjOXN0b0pzUUU1MjhNcTNvV3o1WXpweTJDUUdqU0hsMzYxUGpSb3hrX01lNDRaaHQtNnI3YXVyajdEYTlUbVVWbnh0TXN2TVNINzRnRGJNU1pqRUxZMElGblVEdC1D?oc=5",
-          "publishedAt": "2026-12-19T04:00:00.000Z",
-          "severity": "info",
-          "titleZh": "Station Grand Nord，家庭说唱和橄榄球，12 月 19 日星期六",
-          "content": null
-        },
-        {
-          "title": "Interdiction de la manifestation du 19 décembre à Paris : Réactions et enjeux",
-          "source": "actu-locale.fr",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVBIdW91cHhJQ05TUVlqRlBaOVlURVZ4STJDamkweTNNR3Y4bWRTRDlUVjBYTEZFQk5aQU4xOXk0azVzQkFlOGxOZk95aUdZS1h4Tnh0Z2xTV0pYZHBoNG5JY3BJODVnV2RsS2JtTTBmOHpHcmoxd1ZxNUFYOUY2Q25tMW5uekQtWnN1NnZzMlVyZGdHRG00bmdLM1BWRElJRl9tMzNxVQ?oc=5",
-          "publishedAt": "2026-12-19T01:39:52.000Z",
-          "severity": "medium",
-          "titleZh": "禁止 12 月 19 日巴黎示威：反应和问题",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 12,
-      "clashCount": 1,
+      "articleCount": 8,
+      "clashCount": 0,
       "status": "recent"
     },
     {
       "date": "unknown",
       "articles": [
         {
+          "title": "Paris protesters demand lower living costs, more education funding",
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQanRPcXJHNjlhcTExaThsQTFqYVBab3ZWRzhkUXpsYVBPaDluaXVVTmVxQm9Sak5tMkhsNHhsbjUzNE5jRy1vanZNMi1mQ0VMSkw1c1hXMlE2TkxSSWkydXdSVDNVRkZSeWVNZTA4UDFxbjNtN2tCOU1qMnZLMEtpdTM4eXRMTWpwaFdZeS0zM3RQWkxPNV82Yk45b19DUWdJNmpZRWRqdW1TWHNBbGVWWVNWS20?oc=5",
+          "publishedAt": "2026-12-19T15:47:14.000Z",
+          "severity": "medium",
+          "titleZh": "Paris protesters demand lower living costs, more education funding",
+          "content": null
+        },
+        {
+          "title": "Protests in France force the closure of metro stations in Paris",
+          "source": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0xNQkdKUHNvM2h3cjFpLVlQbFM3YV9EWDV2WVQ2N2JISXFJTnJjME1GLTRKaHVObkVKNXdHRlRyUnRnT2pWTmR6cTVEZXIxN1pFb3l6SHREcjZ1QzVlXzU5QlNUc2gxZlFMcWRFdmpkRkMwMjV1ekwxODdoY0RKSk1GZ1BoR1ZkaXY2VndtVmhhZ21HbDhHLUpmNEtWa3g3WWtsV3ZQSjdrcjDSAbABQVVfeXFMT1V0SHZ0VjlEejRpOVF4NnpxeGVKMV9aZkdQV3BRV0hXZlQ1eEVTMVNNNlA1R1RqUkRzazk4RTlSLThuS2h3VzBPVnNYZ2JZY05tNUk5UVg0MksxU0ZyQjJmdG9XVWJIbWhvb1l6WWxJcVpqakFoNjctdlFZel9HcXBvS05YTWFtWEllV181cVlRYWpDNVU2WG9wS0Z1RkZCeWJxRllwWFpra0lNWHVtOUc?oc=5",
+          "publishedAt": "2026-12-19T15:38:41.000Z",
+          "severity": "medium",
+          "titleZh": "Protests in France force the closure of metro stations in Paris",
+          "content": null
+        },
+        {
+          "title": "France deploys mass police presence for new protests in Christmas rush",
+          "source": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOGJsT3pXclNvV1l4T3J3ZHA3RHN2Rko5bjUyVVA3c2Z6c1dSUkVDR3lUMGVCV0RJNnFoVzhuUzhJNXpkTEtieG11Wk5QTFI0aEZRZEZwMmJsbFJKdDlGd3JFckVDX0tDQXhJQnFkQTZ1WGJib2hrZDEySE9iaEZFaU83djF6S0tPbXItS3EwZVpteFZJc3pEcmg0eE9odC1vd18wRTA5bDdDNGtYdEJpdkliS0hRaEs4?oc=5",
+          "publishedAt": "2026-12-19T15:17:35.000Z",
+          "severity": "medium",
+          "titleZh": "France deploys mass police presence for new protests in Christmas rush",
+          "content": null
+        },
+        {
+          "title": "France Prepares for Nationwide Protests as Retailers Board Up Paris Shops",
+          "source": "Legit.ng",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFl6eERtUGx4aFJBR0ZCNG1LeE93M1ZkMU5hTm9jWFRTUktTUWhWOXowSkRoTGpsUnYxWll4RU5aMmZ1c05DLTBiT1ZoY0F4cUctd3hSX3BDS3V4eTc5elpYY1pDdDVLSkt6THpZVEJMZ21OTmNVR3d5dVV0YWtJcy16Vm94QUhEMkkwd0tDTF9zSFU0UTJvWG80NVVBNW9W?oc=5",
+          "publishedAt": "2026-12-19T14:55:47.000Z",
+          "severity": "medium",
+          "titleZh": "France Prepares for Nationwide Protests as Retailers Board Up Paris Shops",
+          "content": null
+        },
+        {
+          "title": "URGENT - Manifs : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+          "source": "Jean-Marc Morandini",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQa3A2NC1JMG5CWkhJZTN4eThLbjI3ZzA3TS1aQVc4ejU3d05qVjI2ejJjR3V3S09HdFI2UUdHcnNHTEQyM3BOQ1dSOExpcDFLRjVrTHl3UWo2c25abjdoS3dOaFFQTWtOcmYzMkNERnBrcmVvVTlfMWhjaDVqUHk1M3VUWmhSZ205SHpQQUo0cS1Kcmw3UkRxVWtjTVhMT2o2djUtTmR3Ui05Yk91Y21ZV1djcUFGdGtTTmtXdml3OUVKMGZRNlIzMUJkRWllTkVpSjI1VXY4aDB4VDRyQ1dCdkpJU2tJX2hfaFFWUm1ybUcxNXRIN29yVHpGVU1JdnJsTldxRkFyVVV4YkkyOHFnVU4tS3pqQVp5S3p1a1NIWEEyWWRhdEpZd2NZWkhVWnlpOU50Z3JQX1Vjd3hvRFI2Qg?oc=5",
+          "publishedAt": "2026-12-19T14:55:41.000Z",
+          "severity": "info",
+          "titleZh": "URGENT - Manifs : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+          "content": null
+        },
+        {
+          "title": "EN DIRECT - Manifs : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+          "source": "Jean-Marc Morandini",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxObTh0eklDRFhXRm1sWnlHTDMyaFFjM0hzZjBsckVQNVNBeUpFYTNkX2R0Ul9rOUd5c3RXNmdXMm56ekdZUnZQNDhDaXljdGdrdk05akcwc0ZHRGVuNlp3bWwxc0pWM21MZEg2SldwNktBZHRGSVdBXzFWRWdTSFlJYU9PM05qM2lZTWdHcWdtZV9YNjhLTnRDdW40R3dkYkd3X2I5QWdiUlFwOUllVVA5Q3gxbGx3MDNWd2hXdjZJYWpILWo3dDlpV2t1LUVHN1gzOVN3eGx5Unl5bG1TYTE3U3ZfTkZmWmNXY1RSSjgtNkM3RkhaZk9kOUpkMDZCcFZ0ODltcExkV0RmblJDaGR1c1ZmX1c3VmZqb3lkblZRb3pkc1dtcTB4VUFidnJKV1d0RVRIcFBKS2JSQmxHUGViQ2JrWkw?oc=5",
+          "publishedAt": "2026-12-19T14:50:41.000Z",
+          "severity": "info",
+          "titleZh": "EN DIRECT - Manifs : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+          "content": null
+        },
+        {
+          "title": "EN DIRECT - Manifs du 19 dec : Incidents en cours à Marseille sur le Vieux-Port, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris, des interpellations à Montpellier",
+          "source": "Jean-Marc Morandini",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOMWIxZkowX3hZSmI2dEJoNHFUekZXMk5tMHpGRFM0ODFQZ3J5bnlad0UxTDBldzdWaFBydXltRjZTVDNyQXF6WThFR1AxSWF1a002emlQNVNYdEg2X3RWMV9ueWhfUERIYy0tWDR5YXZVRE9FcDF6T0lhRzFXZmhuSnU2VDlDeTRfS1EtR2NtNkRzN2w0WUJVcFdZMDVGRmpKZFpseWJBN1l0Z3lhanNZX3J2YTV6TnA1cy1FcTNVTHhmOTJnV0xXeXNjQTc1akhOOGVQVVVkNkNTZUkxOUMwUjFRaGdIZ004Z190RXo5WVhmaGxPQi02SUFIWWV6dW1TeVlXTkNmY2NfMVJXZ3l5czRtNjVTRlI4elJRZTFIcVA3Y2RFME9raURlRnRzTWg0b3hPLTkxOEY0R2I1cFVxM0ZVOWpieUlwVXpFOC1aUUdPLTg?oc=5",
+          "publishedAt": "2026-12-19T14:45:41.000Z",
+          "severity": "high",
+          "titleZh": "EN DIRECT - Manifs du 19 dec : Incidents en cours à Marseille sur le Vieux-Port, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris, des interpellations à Montpellier",
+          "content": null
+        },
+        {
+          "title": "France deploys 70,000 police and imposes restrictions on cost of living protests",
+          "source": "Post Register",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUXprcXNHYnpvNGpSR0Y2TWZtSE84NkJvU3o0TThOMEIzT1JYUUxMTTdScjJnbTlYN0s4dVUwYmEtWGFNWXlMMll2dEs4VUZ5MkdnSlFrdXdhQXpXbFdfemhmdzAxbC0zOGdhR0xrZE9rVDMtV0lMQ2VJSS1Bc1o5d1Y0SGQ3a3JCWEJlUWNjYXNnY2UzZFluazhwQmRRWmhabDhET3dzTHIycW5wRXRteXhXdDNla2dHbjhCbXhOTGJIWElFZjlMWW0wbmc4U3dQcGFQU1h0YUtobWI3eWtFS0VsVzlkZ2djWmJFU3dfQmlQWFg4cWx3aWdJVDk?oc=5",
+          "publishedAt": "2026-12-19T14:42:35.000Z",
+          "severity": "medium",
+          "titleZh": "France deploys 70,000 police and imposes restrictions on cost of living protests",
+          "content": null
+        },
+        {
+          "title": "France December 19 protests: Low turnout so far despite 70,000 police deployment",
+          "source": "The Connexion",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGNaUEtrMjJkdllEc3Z0V3JLUFluMl9GdzNIQlRhS1ROVWdtam1iUjVnai1BRmY5RVN6djc4MWotNjBPRUdwSzY4M21Kd0hXS3JPOXRWRXZYeDctc1NaSWRVZ3dsZHAyUmpjR0ZEMGdlY2xzZkVNYlZydVVFaXB1RWFCUjlFT2NzLXZTY2F3OGtaSFhlekVOaG1lOXVBY1FnSGlTaHBJSHBYSVhLRnExUHgwYTVValZmRG9BVzNRMA?oc=5",
+          "publishedAt": "2026-12-19T14:34:23.000Z",
+          "severity": "medium",
+          "titleZh": "France December 19 protests: Low turnout so far despite 70,000 police deployment",
+          "content": null
+        },
+        {
+          "title": "France deploys heavy security for new nationwide protests",
+          "source": "RTE.ie",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiVlJiZGdQYTFldlgtTmlpaVZ5NkNDVHNBTjduX2E0XzFIVnZtTkRkbEctVFo2Rk0zS1Jsd0M0bmZvaUV0OHJQTC0ybXk1V1YxRE8xZ1FZbng3NHVKdzRnZ2NmOTlNUkNVcDcxdDgzZFBWQQ?oc=5",
+          "publishedAt": "2026-12-19T14:30:28.000Z",
+          "severity": "medium",
+          "titleZh": "France deploys heavy security for new nationwide protests",
+          "content": null
+        },
+        {
+          "title": "Nouvelle journée de mobilisation en France : la tension monte, plusieurs villes sous haute surveillance",
+          "source": "RTL Info",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFFYX2t1Y0hTZ1laQU1HOUdYUVBXanVWREdFRDNGejhPVThqVGUwdHU2bUJSRkhuRl9ndUJWT01CQ1hjNUhSbkhlNFFGT3NBTEZ6TzNKVmJuTXJFVzJ0SWJ0UVRaWGtpbDNQTkhXSG9qbG9Ua18yVVdBRld0dXZnZjVTdFNZOGVQWUtsYV9lV2NObVZ3QjFmLUdfWDFmdDRFWFpFN1UzblFvWXVSaGNraUVYWWZlWFkwalVDOVU2NzV2aUhwakdXREt0dTd1V2tPRW9WaGZR?oc=5",
+          "publishedAt": "2026-12-19T14:27:12.000Z",
+          "severity": "info",
+          "titleZh": "Nouvelle journée de mobilisation en France : la tension monte, plusieurs villes sous haute surveillance",
+          "content": null
+        },
+        {
+          "title": "EN DIRECT - Manifs du 19 dec : Des barricades anti-émeutes ont été installées aux abords de l'Elysée pour bloquer les accès aux manifestants - La CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
+          "source": "Jean-Marc Morandini",
+          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPNGItOWR5aXhkSVYyNXo2MnlFbjNTcnd2ZnBnSkh6ekd5SGY5NDVBNkpHS1RjZDJRZmxObzhHM0JoODRWMjVyQ1pIeTN3Z1F4bDczOFZSek9yRVhuOVNYaXY0eXVCel9YX1ZCc1RfMVhQc3hjMGIxNjhpdDNBeTJUTVpXOF9MNHQzcEJQd1M4aHNVTG1KUTBmdG5CMkZtdGlhNjBNYmxCaTNNRHJnaUlPVVViX3F4ekl2ME5YbDF2dVZpSnRrRC1fTHVvQXJ1SVZGV1hhOVZYeTd4cDczSjdJZW42SW0xZmVpQU1UcExKbmVDRVE4ZHJzQ1Q4OHo4dkRybDItRERLU1J4NnBjaWgxa2xMaThLaHBuSkpOMGJZdzBMRFltVU5ZclY4SjYxOEo2dnhtempvSUJEM3JKQkVjV1FJSnh0OUpqM1RjSEhZM0d1RXl3QjZwOXJvb2FsQm1Fbzg0ZmVodU4?oc=5",
+          "publishedAt": "2026-12-19T14:26:15.000Z",
+          "severity": "info",
+          "titleZh": "EN DIRECT - Manifs du 19 dec : Des barricades anti-émeutes ont été installées aux abords de l'Elysée pour bloquer les accès aux manifestants - La CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
+          "content": null
+        },
+        {
           "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
-          "source": "Internazionale",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWFkN3dJUW1NaGdMRDJ2UmJjb2ZHbkN2eUs0SXBSa0JoV25WbHplcjVsbmRUZk82dHVXMDk0dEU1Rkt0VzViZmpUUTFRQnBPNkFPVGItVlhOZlNSOGVWR24zTkQyMXdLZjFrOHZlcmtzODZjQ0t3WWVWTjVBcWhHR2x5SnJuQVlRQ19rOGI3XzF0UGdCdVpTX0tHSkN4SHY5S2N1ZG5UTUVTem9kT3QxOEdIRG8wT25QWWNVMjNSbk1DeHBsWE16SWdHcHdlcVVIM1NfTHk3ODF2U1FxU2ZXMk9vNA?oc=5",
-          "publishedAt": "2026-12-19T10:15:39.000Z",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+          "publishedAt": "2026-12-19T14:24:21.000Z",
           "severity": "info",
           "titleZh": "法国各城市加强防御，担心新的骚乱可能会扰乱圣诞购物",
           "content": null
         },
         {
-          "title": "Les manifestations interdites par le préfet ce week-end au Village de marques McArthurGlen Paris-Giverny",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLW5ob0dMTFVGUTVKbERJM0lweEdER3N0VWt5NHhMb1FBUGtJU2N4Zzlqbm1nUUtMSmd6V3IzTHFLMHBsZXFWWm9xNTFmdnh3cExkdDNpS1FSazdmVlRoQ1dYOEdWSWo4TXNOYUJSTmtxSmtKdHFlS2cydTJpZjRlM3dhTzVNUFFuZ3B0TEJKcU9ucWExamZmemxTUUZMZTZzM2VTTTJ5TVFzYWRCZThfSnYyY1AwbDIyMkl0bUZqMi14UXUyOUZBWW1RY1psRVhJODljdXBnWXZjZ19x?oc=5",
-          "publishedAt": "2026-12-19T09:45:23.000Z",
+          "title": "Paris on high alert as students and ‘yellow vests’ take to the streets to protest against the high cost of living and the government",
+          "source": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMXdPdnVadURvOHdKVld2ZDAxR2lkS3c4ZXFJOW9SbU1rYm55cGQtS1BjYmFvelpTbDU1ZUNTMXBqZ0hOMURkd3c3QkNDaFBHclJkbFhQLTFrbzVkSk10Tm9OaVotU3RRajNtdXVfLURfQllDVlk0ME5iNFgtT1l4c1JzeHR2bHFteHYwSXhUdi1ZUWVmVHR0UEZPSU43dnpYdFlLVTZHeFNJRW5Nd2tReDlDNGtFT1BaMzRkZlRrYlBzc2pFTm93Z1E3RWp5bG5IdHktZmNVcmUyU1d1U1ZsMHUyaDYtMmdpT2pmdl9sSlF2UWZqaGVGbmlFZWNCV2VkRnZNWFk3NWZqR3UwVTBQdkZwTQ?oc=5",
+          "publishedAt": "2026-12-19T14:11:00.000Z",
           "severity": "medium",
-          "titleZh": "本周末，州长禁止在 McArthurGlen Paris-Giverny Brand Village 举行示威活动",
+          "titleZh": "Paris on high alert as students and ‘yellow vests’ take to the streets to protest against the high cost of living and the government",
           "content": null
         },
         {
-          "title": "Grand-père condamné pour agression sexuelle incestueuse : peine du code pénal, appel et visites des petits-enfants",
-          "source": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFJuVzN0YTFOSFpTUHZYdFkyOTlpQmw0cGhoMmJhUWhvVVdZNEVuak9tV3pxNjdfdmpyOTJYaEpUUE8zVEtCYWdCWjR5ajEyRU9Wb1gtVnB2Y09BUjBOc1hqNDVhbnZEYlFTcnhwUTUtX3lyNnRhRE1XNHRLQ3lMSVI2QlB1c2l3QWpQallkY19oWkNGVG83OFdHNFd0ZVBtUE1hM1RuSlJxVnFlZnFZcg?oc=5",
-          "publishedAt": "2026-12-19T09:37:00.000Z",
+          "title": "France deploys 70,000 police, bans rallies in major city centers",
+          "source": "Inquisitr",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTbG84QWlTb25ELXlwQVkzdDI4NFU1b041cUlZb1N3bTdOby1BVDYtOE85aHhYdUpzTURqT1l2dUQ1aDFLa2dKejR0bVc2Q255TjBNbllneEFzZ1BRNU5WdnVMMVVHbl81dzVfdkpIUkc0YWx6?oc=5",
+          "publishedAt": "2026-12-19T14:09:20.000Z",
           "severity": "info",
-          "titleZh": "祖父被判乱伦性侵犯：刑法判决、上诉和孙辈探望",
+          "titleZh": "France deploys 70,000 police, bans rallies in major city centers",
           "content": null
         },
         {
-          "title": "Paris locks down as France braces for riots the weekend before Christmas amid calls for mass protests to return",
-          "source": "Daily Mail",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdEVHLXJFdW01WlBMbUNaUGtTNnR3ZjJSOHozS1Z1NV9xX1l1cVF4YTJQNEt4dE1sV05YbEc0N1UzcXhMZDBvdEdGUXM0aVIzSjhadFY4Z2RuRE9rU1ljME96U3RreUwxaV94LS1OMW1ORDBYRGxxbGxRY08tSm5UQ19jdmY5QlVuVDkxZHlyTksxYTRNNE1QYVdFbml2UUpqZTFtOA?oc=5",
-          "publishedAt": "2026-12-19T09:14:18.000Z",
+          "title": "Une sandale, un mari qui filme et 1h30 de calvaire : la vengeance d'une épouse trompée jugée à Paris",
+          "source": "Le Tribunal du Net",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPblMwNVJ2Y0Q0SFlhbXp5aHo2OXhfbVItMjMwaVhxRmpaLU8wV216RHlrMWltNUNuMmlPRUhXa2x2TzNoUkVFd0tFbFlNdU1oUlBPMzdVRy13ZGg5eDhhdG4yeVY3MF9iOEw4NTJCdjlGdUN6UEdoYlM0V29jNUptX2hQaHVwdHdXaW51LTN5dUgtRTlvM3Z1UHVBNE4weEdvT0E?oc=5",
+          "publishedAt": "2026-12-19T14:08:00.000Z",
+          "severity": "info",
+          "titleZh": "Une sandale, un mari qui filme et 1h30 de calvaire : la vengeance d'une épouse trompée jugée à Paris",
+          "content": null
+        },
+        {
+          "title": "Paris : l'État interdit les manifestations et ferme des gares pour empêcher la mobilisation en centre-ville",
+          "source": "Revolution Permanente",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWEhrYlByTjl6b2xTbkpKdHNyYWVIeFZuVEl6THFNYkxabDJlSkxrMjE2RUNnQjRyYWdDaFJYeFdncXAtbGhZX0RUc1UzYVZPWW5ndEtoeW82Q0FZeXcxbDNuYzY0R0xpaFczbFJSSXVLZkxtZmV5bWpEa0E1bHFvWUVxU1Jzam1CZ3YxY2FHT0dwMDBPS3NxV3NIMzRGOEpzVmxibG9PTGc1VDNLMG9wTUxMTkdSTUJWNW96cGZLejV2ZW1YRXFqb0pLd3JKUzFM0gHYAUFVX3lxTFBReW9FbERaZ212dUVJa2JaYjNuUVlUM2xTSnduS0didjVPclBZUjc4YUtkZkxOQ1QzcFhwaUh2RjdwQ0o0MUhEUTV5eDZRZEpQakc0U2lkSlpkMlpEX1dRSWlLbEZBMm9CQ1doX1BWcTBKaDZWWTc1QzFTTzZLYm9RRExrQWNGZkVPV1BiSEFGMFRxa1hwRU42eUVYME9CNFpoZ2pyeHVkVE51ZFU3S1BlNzVpNGI2ZFdxNllwS2dZcEkySXlBSXp4X2c3N2dRMEFINmdZYWwzSA?oc=5",
+          "publishedAt": "2026-12-19T13:44:56.000Z",
           "severity": "medium",
-          "titleZh": "巴黎封锁，法国为圣诞节前周末的骚乱做好准备，呼吁大规模抗议活动卷土重来",
+          "titleZh": "Paris : l'État interdit les manifestations et ferme des gares pour empêcher la mobilisation en centre-ville",
           "content": null
         },
         {
-          "title": "France’s Yellow Vests Condemn Paris Protest Ban as ‘Declaration of War’",
-          "source": "اسلام تايمز",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZkRJaVU5WGtxSDhvQ2tsc3RsZTlkcWRBSWdIQnE1TV9xMnRRRzFsSmdQbXFwdnJRVlc2ekZQS0h6UFB6Z094S2VqeExteXk1YnhHblRIdXNxSXRrRklHUmxrUFh1NUc3bkFGUUVwWTE2NjNvVEhaVl9MMVMzMHpxZVJnTTJheUUxbEN4QjNXTEpRV1hhTl96RVJzM01FUUZnTEhPVTVBVVNINXlnZ1JoLWN3?oc=5",
-          "publishedAt": "2026-12-19T08:54:14.000Z",
+          "title": "Plusieurs villes de France sous haute surveillance en marge des manifestations",
+          "source": "Le Soir",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFY0RzRRME91dTZhbWxYNFUxZW1Md2JMUE45NUNJM3VEUlRwU3Y5cmtxaDlYZlZZQ1NQS1ZsUFhXemRncVRzc2s3TGlPSmdTQ20ybi1VRzRNLXN1XzlJbTllcGUxc2xvRG42R2UwaElLM29EVHNMODJFd3ItcG5MRENJdWpza2pUbGtIRktWaGpnSmhnU1hNNHJjb3NJdElDZUhLOHdObi1aOHFlWUpvRGU3el9IUWlXdVZIRldyWF9iRzNX?oc=5",
+          "publishedAt": "2026-12-19T13:43:40.000Z",
           "severity": "medium",
-          "titleZh": "法国黄背心谴责巴黎抗议禁令是“宣战”",
+          "titleZh": "Plusieurs villes de France sous haute surveillance en marge des manifestations",
           "content": null
         },
         {
-          "title": "Number of musicians in Paris protest orchestra rises to 1,000 — France 24",
-          "source": "UA.NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTWtFV3c0VnJLdDRKSkxSa2wzNDRRNXFQQXQxOVAzY3VNWUFFQnRKZ0h4Z2dFQXNtbC1Mei1ud0VKUl9zNjczM2l6cUhxMzYzdGdaMDlLSzZvQW1PRjk4SXlhcHFUSVFhYV9WWlNxZDQzdnJxZTVVTkEySUtZbS14N0lTSmQtMEx2cy1YaWRwaFo3QTRRSURXSVRON1ZaQi05QWhyQlRZbkFacHM?oc=5",
-          "publishedAt": "2026-12-19T08:41:37.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎抗议乐团的音乐家人数增至1000人 — France 24",
-          "content": null
-        },
-        {
-          "title": "EN DIRECT - Manifs du 19 dec : La CGT \"n'appelle pas\" à rejoindre le rassemblement parisien - Craintes d’un nouveau 17 oct juste avant Noël, avec des pillages, des scènes de violence...",
-          "source": "Jean-Marc Morandini",
-          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQTFBpVk8wc3BWbWdISzN6aXlWWm5UQVBIcEMzVXlobGZ2UjhQWlVldUVLZldYb2Flcjd4R1M4VU9oNVNoa0REMDJDcmZMY0pJNjZJVTBpd2JhU25LR1pOMlRaNEREX1U2Z2xhRmdFWGtnaG5NZXVOR0d1WE4zYUNjWnJwbHBXenliTEdjVWtROE1mWXZDa2tkUUppelhTcGctcHZNaU9uMWVCdlpCbGNCc1FIVzRqX1NRY1VkaFNDSGJnX2hsUEo3WUNCNlRlWmpQc1RoQ0VUTFJTY0l2MGF4LTRyUW1DSEd1bkMzTGtGSU1aOE9lVXMtTURCcHdwOUJycjFwX2hLdmxENnNEdkFOY2hoNVA2cGpKU1JsQ1J5XzBUMmlSVUVVNlpNMVNjUGtsVURCNk1CQTRMWnhtUE1iNWNpVXlXWGVBUWc?oc=5",
-          "publishedAt": "2026-12-19T08:39:00.000Z",
-          "severity": "high",
-          "titleZh": "现场直播 - 12 月 19 日的示威活动：总工会“不号召”参加巴黎集会 - 担心圣诞节前夕又会出现 10 月 17 日的示威活动，其中会出现抢劫、暴力场面……",
-          "content": null
-        },
-        {
-          "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+          "title": "Fresh nationwide protests in France, thousands of police officers deployed",
           "source": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmdndzJwUVR6MzJ0MWw1ajVnSnN1SG44NGRVOHItMWlWcHJRTlJXN3RFV2lfeWZjQkVBaklfWUdwak9uUGRZU3ZPR3ZwWUNxaVdweVE2ZG9XNzZqTlFYUGJPN2NNZ2sxeEQ5eEJ3MW9PNlVFX3h6S0ZmaUt0Z0lXaDlvSUtlWWRnRjR2YXpUNlhkWEUyOEJWNi1wTHI2NTZaT0FCTl9Oakw3OWs4cTU3Y1pWWDYwc1ZSVG9YWTVTWkJ0bVpiUFpVZmIxY2Z0NGM?oc=5",
-          "publishedAt": "2026-12-19T08:32:07.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnE2YjdsMkFNTVJQai13S3hpa2xfaEwwbzMzMkVXblN1R2h5R2xrV256MEx5REFqemJQTE5OcW5ZN1hCckJERmdOM0c2WnhZUERGMGozdTZlYVAtT0FXUTRaRWJCc1JWS1VPT3c4U3BOLXR4S0JIS2p6UWF4dzl2eHkxSUQwSTMzQW84OW5lUXBvOEpLS2ktbVNmU3pKMzVGdldF?oc=5",
+          "publishedAt": "2026-12-19T13:43:34.000Z",
           "severity": "medium",
-          "titleZh": "“音乐可以给斗争带来欢乐”：巴黎交响乐团为法国学生抗议提供动力",
+          "titleZh": "Fresh nationwide protests in France, thousands of police officers deployed",
           "content": null
         },
         {
-          "title": "France Deploys 70,000 Police As Fresh Protests Threaten Christmas Shopping",
-          "source": "WE News English",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlp1eEFhbm41TmhxTzkwbW5naWpyYlc5VmV0bldQb1JEMThQdVl3Qm00UGNWTmltcW5KRndvQWZtRU1JNXR2LVpsZnp3d0JKcEFCSF80bjR0ZDlMN2kwUzlOUjhSa2JoZ21LUjVPNWxnNmd5Y0hfMjN2RFBLZV9KZW1VWWRfbmZZX20zYWRRZjExQkNUajVHWmEwcWVZUEE5alE?oc=5",
-          "publishedAt": "2026-12-19T08:29:21.000Z",
+          "title": "France Deploys 70000 Officers as Pre Christmas Protests Loom",
+          "source": "bsinews.id",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aSnBsMEZtcnFuYmN1X2ZpWTg5LW42RlN6Zzc2SkxPbUxLZGtnRjFHdG1NSGpSYUx4NGNQSkFVdnZHZGVLR3h4RTRCMG00ZXVoT2lRYzBtNEkzSnJPV3VsTg?oc=5",
+          "publishedAt": "2026-12-19T13:31:10.000Z",
           "severity": "medium",
-          "titleZh": "法国部署 70,000 名警察，应对新的抗议活动威胁圣诞购物",
+          "titleZh": "France Deploys 70000 Officers as Pre Christmas Protests Loom",
           "content": null
         },
         {
-          "title": "France tightens security in crackdown on final pre-Christmas protests",
-          "source": "RFI",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0R2LXNySWJkUjdDRmptXy1FWjQ3cFg3RXlIU3hDcWlRRXA2Y2VDaExiYWpOUGlwOVBWZ3ZNWFpxV3E0Z2ZQYzhQRHJnT3hMS2dTd1QyMHNGTzFJd05yTVotTGF4RHNYS2V2VzJDWC1pdlNZYzQ3bE9fVWVvOVF4eGxoTFRLNlVTNzR2b0VITDN5aUgyQ1VTTUttX0Y4ZDNvY3dDdzVlSDByN2s?oc=5",
-          "publishedAt": "2026-12-19T08:25:57.000Z",
+          "title": "France deploys 70,000 police as shops board up for Saturday protests",
+          "source": "MLQ.ai",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE9MeUxaaWFyNHZfRWxkV0swTUl5TkFjbDhUejJxb3VWa2ZUdTZiSG0wMDdiVWRzSnhfS0IwWC1ieUFlTUxmU0VmNjRXbTlvdWc3Nm4tYjN5WGtmZ2l3VHd2bmZPbW9ueXpyNVI0QjQ5bzJ5bWxBcGVwSjJ6RDdWRno4ZktCYnIxWTE3VUlxbmpHQQ?oc=5",
+          "publishedAt": "2026-12-19T13:28:46.000Z",
           "severity": "medium",
-          "titleZh": "法国加强安全镇压圣诞节前的最后抗议活动",
+          "titleZh": "France deploys 70,000 police as shops board up for Saturday protests",
           "content": null
         },
         {
-          "title": "Acquitté de viol mais condamné pour agression sexuelle : que signifie ce verdict et faut-il faire appel",
+          "title": "Extorsion de fonds pour une dette : menacé par votre créancier, que faire et l'argent reste-t-il dû ?",
           "source": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHZHbXNybGNNQ3VSZ1MzQTdnOE5ka2tXZlFmcUxlUnFTR0s5am1FNzJvOFBHR01VdkN0RGd1Mm9Tc01YWm5aX3NUN2g5ZFMxa2tHcWdnOXBJRk9KNnQwNzFQdExvNWg4a1JyZ0UtZngxdWlMUzZfZy1pWGRQM1lwY3lBSEhZMERROTQ2X1JrNVg?oc=5",
-          "publishedAt": "2026-12-19T08:19:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTI0ak5USjJ3XzRHRTJqQTRyLWtWY2d6UmtEcm5OeXFxVWpUTnE3Wjczc3gtLVkwVnUwNWI1NUxlcTI2QnRXQjZGaE5JcmZBeFdnNHlLY0NiT2UwYnNZZVpWRWNaNFlReDRfOFE2ZU9GYUVSNE1yNzYzT2RYMTRXZF84bFpDQ3JVTkE?oc=5",
+          "publishedAt": "2026-12-19T13:20:00.000Z",
           "severity": "info",
-          "titleZh": "强奸罪被宣告无罪，但性侵犯罪被定罪：这个判决意味着什么以及我们是否应该上诉",
+          "titleZh": "Extorsion de fonds pour une dette : menacé par votre créancier, que faire et l'argent reste-t-il dû ?",
           "content": null
         },
         {
-          "title": "Disneyland Paris posts guards at its castle as cleaning crews strike",
-          "source": "Pirates and Princesses",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0tDNHZYSHYyN0xTeTdWRWxaelBtdThOZG0wQ05FUkZZNVJPLWxyVXZoY3NvOXMxaV9hUnlDSEFYLTd4QzdzbldCU0t2VktuLUE4NHlrSDktWWV3b0YtZ2VNTmZHTmJtTW1rNjlHbm1nSnJlWlhUdWpaSHpkZjVlUXBzZGJQSktQLXZ6Mk5CUGUxOG1rXzVMY0VON2pOT2JFal9lbw?oc=5",
-          "publishedAt": "2026-12-19T08:04:44.000Z",
+          "title": "France imposes restrictions, deploys 70,000 police ahead of more protests",
+          "source": "The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmxBU2tteHVzRTJRQ29mVUFMMTVWd2c1X0NhV0NZb3E1N3FqaGZCM2wwSEJOVlJoaU4ybXFzNmJpWWZoNlc5clVGYk9kSlNIMXV3ZXVUcm9jaEJTblBzOFdoZC1JTzhuVE1Yb01lTmt4ZTh1NkU4S3ZuMG5UbVVBT1ZvMU44bWFLcVNLMHRnY0FOSEFMQ3VrQmlLYw?oc=5",
+          "publishedAt": "2026-12-19T13:15:22.000Z",
           "severity": "medium",
-          "titleZh": "巴黎迪士尼乐园在城堡内派出警卫，清洁人员罢工",
+          "titleZh": "France imposes restrictions, deploys 70,000 police ahead of more protests",
           "content": null
         },
         {
-          "title": "Grève Tour Eiffel : le BAPS au cœur de la polémique à Paris",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemRTMXVuY1FLYWdkZG44dnJMV3Bvdzl0bkd0MC1MWllTeEF0YkxtLWNRX044Z2JKTG16RnhsRFY3MkZTUG5xb2ZDb3NQR2lUZzQ3bVZIakkySndqR2Zabl83TEVraVRiMlVNaDN1QWlMbXAyZ1JUVWpJNmZVcWNhLWRB?oc=5",
-          "publishedAt": "2026-12-19T07:58:08.000Z",
+          "title": "Retailers fear shopping disruption as France braces for pre-Christmas protests",
+          "source": "CNN",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yZWdzRGxVOTNhczNqTEgxVTJYTlRUZzNteVJRTzNadG9WSEcxM2dWZ2JjcnczYTVOUFVVY3M2RVhFem9uOXVKdnQxcG1Ia2ZzbzBSS0lZaGJ0MlFYQ2dMdXRCMTlBbC03RF94dlZ4RE9wMEx4?oc=5",
+          "publishedAt": "2026-12-19T13:08:54.000Z",
           "severity": "medium",
-          "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
+          "titleZh": "Retailers fear shopping disruption as France braces for pre-Christmas protests",
           "content": null
         },
         {
-          "title": "Manifestation à Paris: des contrôles préventifs en cours à la gare du Nord",
-          "source": "BFM",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZXhDWnpuRDFUTWJWemxPRURvQWlWUWtRb05zTDJRemdaV1RobUwyRjE1QVB2TnV1aDVhdFh1YTMtS3ZpazUwaWhsenAta19ORVRhSURWeXdZOS1fQ2hBaVIwTlltMXlrWTNoeTJPZnljNHFlakJUZ29ieEUwR2owalpUM1luSG5VSWhSU3pFRnpzUWZjSmMtRjhiMmFpRUFuWFlUTkd1OG5xa09WakpjUjVCUGJES3BqSVhYRXlsUWgycFhYUEdNNUh1bjBacjhlZzBV?oc=5",
-          "publishedAt": "2026-12-19T07:41:18.000Z",
+          "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnlBMUY2ZVF5S0JNZWRwNXpBQllXQkpyZmJIMTRlOXpVOHhQUzRNQWMtUlgtdHRnQUlKbXo1eC1tcHh4d0twY0JGdHVHWmZUQV84Tm8wMmlxWEpIYjI3NHpRNFFXTGx0blJnNGFfYkEyZ0RzT3Vvck9pU3JzUVBwSGNvZGNvQzYtMzd0VGJnX3VicVBpREppV2RQY0FnNGJ4ZFV6dXFIWi14Mm1FQnNVQmE1c9IBuAFBVV95cUxQQV91c2E5TG1OMVRsRjVkRXZMNlF1bVF3VWRHTEdUMDhuNFNqTUZGN1dzU1k1V0NRVFp4T1I2aUpsZVVsZVVLRHNRY1Jwc21lTWRlUFpvZGxETW5EUXVxemhSLW84NlRfS3ZLSUN4Umkxak1UbUVQS1FUVmZBb09FNjZ4VEF3TmE1WXR6RkRaSGpqcDg0ZmU4TFJDWThhUGY3ejZXMWVFdEJUWHhacjhQOVhFSFpsckY5?oc=5",
+          "publishedAt": "2026-12-19T13:01:40.000Z",
           "severity": "medium",
-          "titleZh": "巴黎示威：巴黎北站正在进行预防性检查",
+          "titleZh": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
           "content": null
         },
         {
-          "title": "Manifestations: les commerces se barricadent sur les Champs-Élysées",
-          "source": "BFM",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUVFoU3BndE54WnpPaVBGUzJpam9ZelVMWFYyQzUxTUZPN3dzdVhrRm1HV1JFbWVxclNwejFtRUZNTWtKT2h0OERTQnlXN2VFY2h1bURTZlNXUFNmQ3NOc2x0Y3dMNjliaDRJUVg2T29YaHFzOHc3enl5M2VUX0pzYjZ4Y0FSUXgtbG1LUWFZTDlYbVZFYThEVDBCcEVobF8wZl9LN3RiYWVmRTNrcTl5Ul8tdmRxNi1hTm5jRGM5MXpEZl92MzI5OXdzSW9CUjdmSGk3eQ?oc=5",
-          "publishedAt": "2026-12-19T07:19:10.000Z",
+          "title": "Grève à l’Opéra de Paris : les annulations continuent",
+          "source": "ResMusica",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFhnaTB6TmF4M253ZHBSaUFRVmlDdnNyOVh2MU5sbFZoSG1FYWdzMUlMRVhLLVIxV05LM09MblJBVWw3UU1iWWxrUVRmajdBYXhlZFdSUlhtenltRnNXZUpPQTFmR2huejRfYlM0TGRoemJscG9Sb1NYOC1EcnhDQ3cyRV93TGtXakM2VWxpYkJrQQ?oc=5",
+          "publishedAt": "2026-12-19T12:34:12.000Z",
           "severity": "medium",
-          "titleZh": "示威活动：企业在香榭丽舍大街设置路障",
+          "titleZh": "Grève à l’Opéra de Paris : les annulations continuent",
           "content": null
         },
         {
-          "title": "France deploys 70,000 officers ahead of fresh Christmas shopping protests",
-          "source": "Daily Times",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGNGaTVVQ2h5QWNJVURlWmhUdnpCdVFfdnFTTEl0N21fUW5uU2JmSE1lSUJWUTNTend6MUM5MGVkS2tseDZaVXpOVW11ZmVNMTlYMTd4MGRpWUNqakZyY2xxeFBiTTZMV1BPeU1iOHlIWmZKbml6RjVfNHRPVTJfdlZQNUpyQzV5X05xUFozMVE2LV80RUh4T0xNcHNmLVBkQXp3T3NiOGgtS2M?oc=5",
-          "publishedAt": "2026-12-19T06:04:46.000Z",
-          "severity": "medium",
-          "titleZh": "法国在新一轮圣诞购物抗议前部署了 7 万名警察",
+          "title": "France Deploys 70000 Police to Guard Against Protest Violence",
+          "source": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uckFibkFRaTZjaHljS3VSdEQya3pwUll0cDVsZTRsNGxPNlZiRzJrRzR0SmdlRUVYWGdsY3BySVQtR193cHhhcEtyME5haENONWtsWWJSdVc2bXF0MkpRZ2EtMjdQYkM1c2lmUFprSzd3Y3VGTFNlUzg2dw?oc=5",
+          "publishedAt": "2026-12-19T12:30:24.000Z",
+          "severity": "high",
+          "titleZh": "France Deploys 70000 Police to Guard Against Protest Violence",
           "content": null
         },
         {
-          "title": "France Deploys 70,000 Security Personnel Ahead of Fresh Protests, Bans Paris City Centre Demonstrations",
-          "source": "Dainik Jagran MP CG",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMnQ0S2tnWWRDbi1KdUxtRHdPNDJVcjMzUHotbUpjMXhnajIyRmttWklwOGh3bDlNeDU3QUtJdFJTVFp0UjRnUGhmME1iSnJHWTlzSllFOFlEN3RnUU9EYkNxNGl3aFdZeHVBQ25VSDNDejdoeWFXSTlWNk9UeHRQcEN6LTdRT1VKQTItVC1KbnF1OHROME93bVVDaG4zZjJ0SHdlbVI1OFZScW9wTkUycTRONFRQYzVvX1lGbHNRVEl4SXBHLWVYMlVBQ3NWZw?oc=5",
-          "publishedAt": "2026-12-19T05:08:55.000Z",
-          "severity": "medium",
-          "titleZh": "法国在新的抗议之前部署了 70,000 名安全人员，禁止巴黎市中心示威活动",
-          "content": null
-        },
-        {
-          "title": "India, US, France lead world in protest activity in 2026: report",
-          "source": "The Express Tribune",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVNPR1FNSmw2OWNGOFphTUpKUF9SRGhaMWg1aFdhMHVNdjBLdEktYjBXcHlRbXZqcWRWM2JmOG1CUGZTdzhEaThnR3AzQjdOMWZqckZLTlRNUWVOa0ZFWEZTR1UyMDAyWVYxTG1hVXIxZFB1THlvTV9WcHRkR1lPd3hjMXhDRVJvR1VCa0R3bk1TUV9HM1ZHSWtvYXJzejQ?oc=5",
-          "publishedAt": "2026-12-19T04:38:46.000Z",
-          "severity": "medium",
-          "titleZh": "报告称印度、美国、法国2026年抗议活动领先世界",
-          "content": null
-        },
-        {
-          "title": "France deploys 70,000 police against cost-of-living protests in Paris",
-          "source": "NewsBytes",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHNLcS1aa2NNbXlmV3VtbXd1SXhuWHFaZUc1MWp5NUIzWnNsczlrdFU5Z3JfUm1DZnJveW8xa01qY3BybnZTUV80eFIzYldhWi1GS1VsZU1SWEhia21hdGpkTnRYaUhpZEhCWkpLUU55Q2NDZUlLU0hEWHlZeUZOOHVVTV9vUFAybU5JNWJhemFRMXhBUGthTmc3eEowTm42cU9TS29SM1M2YUhqQ05rOEhvTQ?oc=5",
-          "publishedAt": "2026-12-19T02:59:01.000Z",
-          "severity": "medium",
-          "titleZh": "法国出动7万名警察镇压巴黎的生活费抗议活动",
-          "content": null
-        },
-        {
-          "title": "France deploys 70,000 officers ahead of fresh protests, bans demonstrations in Paris city centre",
-          "source": "Firstpost",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnJMRW5jMEgteDFkV2FieVVLRFRYOS1sa3JOU1luZGN4aFRaUVpUT2Z1Mld2cHhuZjdra2tNMm1BWE95d1VTQlFBTlBVeWJSSE5VV0dJMjZqZVlweWNlb2xoYjA1SVlxaFM2b0VFcVlhaWdPTldLUlhTQ1ZKSzNadzVkTHp5NXE1bkJFaURSM2IxUURtZWVRVDhENUdEN014YVF5VUFOQVpvSW5laGc4Mkdlck5kUE1XTVFpWURNZmc3ZVlMNTBtcU9WeFBkNnNNTDB5VENEONIB3AFBVV95cUxPTkZHQy1PbnF0TGpEMXRBbE9zeWJlMl9NdjBvWmtmZnFmSk40ZXl3SDIzaHB3YmgycXJCQXRSQzVYOVhaNGllLXM4Vk9iVS1vN1RHNDhfZXJpSTdUSjEyZVlsMGRLNXNiR3FDa09SOFFYMURYemJwbzB5dm95Z2ZtNFdRVmpfVFJoUW9jMHRULUtUZDhWU1g4a1oyWVA4UVNzRjF1aGZwX1o2QXBTdUF1RHpzSERyNHU3bk9iam81dThwMzZEc1VRSXhpRG1tV296a00zQ2xGQ0tnQjRW?oc=5",
-          "publishedAt": "2026-12-19T02:46:33.000Z",
-          "severity": "medium",
-          "titleZh": "法国在新的抗议活动之前部署了 70,000 名警察，禁止巴黎市中心的示威活动",
-          "content": null
-        },
-        {
-          "title": "France faces fresh protests amid Christmas shopping rush",
-          "source": "The Straits Times",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUJEQkdtYXQyb0ZCWDVibmx0T2hFQm16SDR1SkowWXY5WHh2RXE1dVZtUGtoU0prb19JNWFlcnY0Si1CdEdrT0JKa1ZPS1RyTUNSelNHcU41VklZemk1RW5EakZhVkJMT0RnX1BmSWo5Q3dmdWVMamRYWjV2R2hJMUlXZ2NmREhZdjNjekpBTlM5WXdZRzdLNlpabUFiU2s?oc=5",
-          "publishedAt": "2026-12-19T02:00:00.000Z",
-          "severity": "medium",
-          "titleZh": "法国在圣诞购物高峰中面临新的抗议",
-          "content": null
-        },
-        {
-          "title": "France deploys 70,000 police to prevent repeat of October riots",
-          "source": "South China Morning Post",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEMtOThmV0tzNGNCTTA5dE5DZzIzcllkM0VHYnU2OVY5VHgwajlLMURRbTVnQ3hKVFhQaWg0V0hTTm5yRFppNHFSemFFTTdlcGJYUzNNTDVNVS0wUWtFWGp5MWRDZktHWkNqbXZmRTdCZDJ1MVhYcWVKQU5NUG92VzNpVzRoVE5qVFdQTWt0V2RCQkN3NEJnd1VmeDhkNkl6QjJFOHM3UjVOX25nNnJlNNIBsAFBVV95cUxPTUxBUDlmNDFhZUdkNktrZDlQVE9PVjdHbTVxMEVWMDRqRl8yamY3eEN5NHRMNkZqazBpZFViTWxPbkMzdjUxUTIxTVhLYnpQWHNpcUVUY0tzSGZfcUhEQWFkZTN1QndFUzlfYUNEUnc4T1dhOHVyX3UyLVRwX1ZSSEQ0aXNuMm1WWUl0M2RSenNFaFgxUGFLbW1kTGdSWFc2c2szVWhYLWNFUmRmUklQMA?oc=5",
-          "publishedAt": "2026-12-19T01:47:26.000Z",
+          "title": "Le guide des courses à pied solidaires en 2026 à Paris et en Île-de-France",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWVp3ZnlDREM5ajFNMmFwNVZEX1NaV3lhcmZaVk15UnUwVlJIYkZibjlqTUY4RFU2cUthTjhEeFFtR0tqZW4xVl9HUDNmUFZ0WWh6Ym12UEhydjY5ZU54NGdWWmVkeDdRTVBnTWItc0ZOekdiR2duWGJHa1Ftem05NlFIRmFPLXlBS05VNjdMNEc1b1hpZ21zd0dlUFNmc05KSC16bUk5U3VlY3JuQ0tzUjJycXF0bW1VZm5yelR5bUctb2hVQWhKRVUzOA?oc=5",
+          "publishedAt": "2026-12-19T12:27:40.000Z",
           "severity": "info",
-          "titleZh": "法国部署7万名警察防止10月骚乱重演",
-          "content": null
-        },
-        {
-          "title": "From Hormuz to Paris, conflict's human side captured",
-          "source": "The Express Tribune",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXZrd2xmaHBIT2c0N29lcG5qQUZPNko5cXhCRDNGU0d5ODZGb09SOHcyblFVVVppTHVXbk0tdldFb2s5dm5hU0FuVC1XOV9FQzNRa0FCWTUwakVfNjlqRDRuaS1xblJqdDlWbFRKT24wbHVrT0tjWUNzcjRWUnVkRkZCVFhxN3dwNXhVUmRGQXDSAZgBQVVfeXFMTXBuVzdMdUUtZ1FxdU1tdmk4ZVp0dE0wRi1USDRVMVdjNXBVanBuSGZTSl9KRnFHaFVzZEQ1R0diRk5EMlFpNEpqaDdRRGdELTIzVnYwQnFNSS1yYWFjQ095S2J3blpxRllaejZzdzZWZU5FVUFHZWJSbGRJUzFYaG5HRExuM2lHZWp5ZUl5TlEzZ0FGbmpSbDQ?oc=5",
-          "publishedAt": "2026-12-19T01:02:26.000Z",
-          "severity": "info",
-          "titleZh": "从霍尔木兹到巴黎，冲突中人性的一面被抓住",
+          "titleZh": "Le guide des courses à pied solidaires en 2026 à Paris et en Île-de-France",
           "content": null
         }
       ],
       "places": [
-        "香榭丽舍 Champs-Élysées"
+        "民族广场 Nation",
+        "歌剧院 Opéra"
       ],
       "districts": [
-        8
+        2,
+        9,
+        11,
+        12
       ],
-      "articleCount": 23,
-      "clashCount": 1,
+      "articleCount": 28,
+      "clashCount": 2,
       "status": "unknown"
     }
   ],
   "latest": [
     {
+      "title": "Paris protesters demand lower living costs, more education funding",
+      "source": "Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQanRPcXJHNjlhcTExaThsQTFqYVBab3ZWRzhkUXpsYVBPaDluaXVVTmVxQm9Sak5tMkhsNHhsbjUzNE5jRy1vanZNMi1mQ0VMSkw1c1hXMlE2TkxSSWkydXdSVDNVRkZSeWVNZTA4UDFxbjNtN2tCOU1qMnZLMEtpdTM4eXRMTWpwaFdZeS0zM3RQWkxPNV82Yk45b19DUWdJNmpZRWRqdW1TWHNBbGVWWVNWS20?oc=5",
+      "publishedAt": "2026-12-19T15:47:14.000Z",
+      "severity": "medium",
+      "titleZh": "Paris protesters demand lower living costs, more education funding",
+      "content": null
+    },
+    {
+      "title": "URGENT - Manifs du 19 décembre : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+      "source": "Jean-Marc Morandini",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPX180YUtWYlNzMU1BNnZ0QVBhTEJVNm9qaU9kZ0xxeWJWVW9uSmw3LWR4eWpBRV9wYklFMncxQ2NLZnJRVklqTEhnLS1FRXF5ZEx0OEpzVmJkbmU4SWVWckl5YVBLMVRwZ0c0bUU3bUZHenRNQVFmWDFQd0JqVTRHblQ0bEFidEhsakRrTExkVjVMRzAtb0ZSVzJJME1ocEZHampiV01MTW0yRF9fTEN1SktFSFRXRmpjU3lpT0dJM1pNZzBfUWxseHd1OWx2X2xtN21PTlE5Y2VlMUFJZDlXeWdaaVdhZ0NuZ0dxTURMb1k2TTU2eUF0RlZTSEhaaW40cHdJdUlsN3ZUUGRSMW9nZll2bkg3RXhlMjAyV3Fhd0M1UjZBbDVwa2s5M1hqZDNudTVHQTVLWURsTExON05iVjdPRFpjaWpTYmlBS1lvOWZybmFC?oc=5",
+      "publishedAt": "2026-12-19T15:45:41.000Z",
+      "severity": "info",
+      "titleZh": "URGENT - Manifs du 19 décembre : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+      "content": null
+    },
+    {
+      "title": "« Surveiller des figurines, c’est lunaire » : pillées le 17 octobre, les boutiques « geek » de Paris rouvrent malgré la manifestation",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0FRb3p5M01Kb3p4ZFEzZ0tHTGRoTmxrZEZxdmZaVXZLRnp6SUtUZ1JlTERCSHlUbXJZSUd1dmhGT05FQy16ZVRIMFJnQmxfNTZyVjh2ejVoTUxQeWhNUHR6ZWVGbHNjRVN1WXd5ck90NW9sdWtQcC01TjRpb3RxeUJ2QTd3Y3EwNE5qR0FXdm9jU09ZNXpsNXI5MVpyaWFrSTEyUmRTN0l1SFFzc0JLSDJsNDU2R0FMd3pCX2pyWUZGVUc1UHItSWVQOXE1Z3I0X2VKT1R2Znlmci14enJkdFVaNmNrSWRQTm52Nlhfel9yUkltZjNRNGNzMi1lcTBkWlVJVWNKdlliRkJGa3RXWC1rbWpUUHJ1M05velEwcVRvaEU?oc=5",
+      "publishedAt": "2026-12-19T15:38:54.000Z",
+      "severity": "medium",
+      "titleZh": "« Surveiller des figurines, c’est lunaire » : pillées le 17 octobre, les boutiques « geek » de Paris rouvrent malgré la manifestation",
+      "content": null
+    },
+    {
+      "title": "Protests in France force the closure of metro stations in Paris",
+      "source": "Demócrata",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0xNQkdKUHNvM2h3cjFpLVlQbFM3YV9EWDV2WVQ2N2JISXFJTnJjME1GLTRKaHVObkVKNXdHRlRyUnRnT2pWTmR6cTVEZXIxN1pFb3l6SHREcjZ1QzVlXzU5QlNUc2gxZlFMcWRFdmpkRkMwMjV1ekwxODdoY0RKSk1GZ1BoR1ZkaXY2VndtVmhhZ21HbDhHLUpmNEtWa3g3WWtsV3ZQSjdrcjDSAbABQVVfeXFMT1V0SHZ0VjlEejRpOVF4NnpxeGVKMV9aZkdQV3BRV0hXZlQ1eEVTMVNNNlA1R1RqUkRzazk4RTlSLThuS2h3VzBPVnNYZ2JZY05tNUk5UVg0MksxU0ZyQjJmdG9XVWJIbWhvb1l6WWxJcVpqakFoNjctdlFZel9HcXBvS05YTWFtWEllV181cVlRYWpDNVU2WG9wS0Z1RkZCeWJxRllwWFpra0lNWHVtOUc?oc=5",
+      "publishedAt": "2026-12-19T15:38:41.000Z",
+      "severity": "medium",
+      "titleZh": "Protests in France force the closure of metro stations in Paris",
+      "content": null
+    },
+    {
+      "title": "France deploys mass police presence for new protests in Christmas rush",
+      "source": "France 24",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOGJsT3pXclNvV1l4T3J3ZHA3RHN2Rko5bjUyVVA3c2Z6c1dSUkVDR3lUMGVCV0RJNnFoVzhuUzhJNXpkTEtieG11Wk5QTFI0aEZRZEZwMmJsbFJKdDlGd3JFckVDX0tDQXhJQnFkQTZ1WGJib2hrZDEySE9iaEZFaU83djF6S0tPbXItS3EwZVpteFZJc3pEcmg0eE9odC1vd18wRTA5bDdDNGtYdEJpdkliS0hRaEs4?oc=5",
+      "publishedAt": "2026-12-19T15:17:35.000Z",
+      "severity": "medium",
+      "titleZh": "France deploys mass police presence for new protests in Christmas rush",
+      "content": null
+    },
+    {
+      "title": "France Prepares for Nationwide Protests as Retailers Board Up Paris Shops",
+      "source": "Legit.ng",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFl6eERtUGx4aFJBR0ZCNG1LeE93M1ZkMU5hTm9jWFRTUktTUWhWOXowSkRoTGpsUnYxWll4RU5aMmZ1c05DLTBiT1ZoY0F4cUctd3hSX3BDS3V4eTc5elpYY1pDdDVLSkt6THpZVEJMZ21OTmNVR3d5dVV0YWtJcy16Vm94QUhEMkkwd0tDTF9zSFU0UTJvWG80NVVBNW9W?oc=5",
+      "publishedAt": "2026-12-19T14:55:47.000Z",
+      "severity": "medium",
+      "titleZh": "France Prepares for Nationwide Protests as Retailers Board Up Paris Shops",
+      "content": null
+    },
+    {
+      "title": "URGENT - Manifs : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+      "source": "Jean-Marc Morandini",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQa3A2NC1JMG5CWkhJZTN4eThLbjI3ZzA3TS1aQVc4ejU3d05qVjI2ejJjR3V3S09HdFI2UUdHcnNHTEQyM3BOQ1dSOExpcDFLRjVrTHl3UWo2c25abjdoS3dOaFFQTWtOcmYzMkNERnBrcmVvVTlfMWhjaDVqUHk1M3VUWmhSZ205SHpQQUo0cS1Kcmw3UkRxVWtjTVhMT2o2djUtTmR3Ui05Yk91Y21ZV1djcUFGdGtTTmtXdml3OUVKMGZRNlIzMUJkRWllTkVpSjI1VXY4aDB4VDRyQ1dCdkpJU2tJX2hfaFFWUm1ybUcxNXRIN29yVHpGVU1JdnJsTldxRkFyVVV4YkkyOHFnVU4tS3pqQVp5S3p1a1NIWEEyWWRhdEpZd2NZWkhVWnlpOU50Z3JQX1Vjd3hvRFI2Qg?oc=5",
+      "publishedAt": "2026-12-19T14:55:41.000Z",
+      "severity": "info",
+      "titleZh": "URGENT - Manifs : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+      "content": null
+    },
+    {
+      "title": "EN DIRECT - Manifs : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+      "source": "Jean-Marc Morandini",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxObTh0eklDRFhXRm1sWnlHTDMyaFFjM0hzZjBsckVQNVNBeUpFYTNkX2R0Ul9rOUd5c3RXNmdXMm56ekdZUnZQNDhDaXljdGdrdk05akcwc0ZHRGVuNlp3bWwxc0pWM21MZEg2SldwNktBZHRGSVdBXzFWRWdTSFlJYU9PM05qM2lZTWdHcWdtZV9YNjhLTnRDdW40R3dkYkd3X2I5QWdiUlFwOUllVVA5Q3gxbGx3MDNWd2hXdjZJYWpILWo3dDlpV2t1LUVHN1gzOVN3eGx5Unl5bG1TYTE3U3ZfTkZmWmNXY1RSSjgtNkM3RkhaZk9kOUpkMDZCcFZ0ODltcExkV0RmblJDaGR1c1ZmX1c3VmZqb3lkblZRb3pkc1dtcTB4VUFidnJKV1d0RVRIcFBKS2JSQmxHUGViQ2JrWkw?oc=5",
+      "publishedAt": "2026-12-19T14:50:41.000Z",
+      "severity": "info",
+      "titleZh": "EN DIRECT - Manifs : Incidents en cours à Marseille sur le Vieux-Port, situations compliquée à Toulouse, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris",
+      "content": null
+    },
+    {
+      "title": "VIDÉO. Manifestations du 19 octobre : l'Union étudiante souhaite poursuivre la mobilisation",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTlxTEwwZ3RlMHYxeW50OEZ5OU5hZlY1R3VlV09mSXZpbGc0VzRCd1FpMjQ3WEYwRlRlV1V0NGt4SEQ0Ylh0NGJ5VmkyS2tLSVNYVVFNUWNZckF4dWlvbFlCUzIzRVZrVktHSFZ6WWJCeTBBS0NpZEVnSlBteDFMa2NaR0F0cGRfQ0hXaXhjTWxwZk8wZWFZSVAyMGM5OENyWktiYlJMYlJ5ZXFoa0J4Z1BOZEtUV1gtSmJzY29B?oc=5",
+      "publishedAt": "2026-12-19T14:47:21.000Z",
+      "severity": "medium",
+      "titleZh": "VIDÉO. Manifestations du 19 octobre : l'Union étudiante souhaite poursuivre la mobilisation",
+      "content": null
+    },
+    {
+      "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
+      "source": "franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSkNUTEtTdF9odFAtWVlTR2ZYMFRBUlhWX3FiQk81UFliNG9qZlVSZVliRkIzQjktQkZYX1VISEhJdmdXaXhLNlZuRWFiZW5yY1E2Y0dmcnZJWk1Na0d5Z0FPLWRFZ19xX1RCN2hYUEdldVNmQ3BYU1FtMmdXRFJ5SlVPZUhTSXI3Q1BLeEJwSm1TMDQ3X1hfZm1PQ3hHVEo2R25BbkJFbFF6Y1NsLUZndmVXMGNWNEJNSF9sejFJTDhGVFQ5aHJlUFBBc082NWZMX1ZSRUU1bVAzaktndFgyNmxWZXpsZw?oc=5",
+      "publishedAt": "2026-12-19T14:46:04.000Z",
+      "severity": "info",
+      "titleZh": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
+      "content": null
+    },
+    {
+      "title": "EN DIRECT - Manifs du 19 dec : Incidents en cours à Marseille sur le Vieux-Port, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris, des interpellations à Montpellier",
+      "source": "Jean-Marc Morandini",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOMWIxZkowX3hZSmI2dEJoNHFUekZXMk5tMHpGRFM0ODFQZ3J5bnlad0UxTDBldzdWaFBydXltRjZTVDNyQXF6WThFR1AxSWF1a002emlQNVNYdEg2X3RWMV9ueWhfUERIYy0tWDR5YXZVRE9FcDF6T0lhRzFXZmhuSnU2VDlDeTRfS1EtR2NtNkRzN2w0WUJVcFdZMDVGRmpKZFpseWJBN1l0Z3lhanNZX3J2YTV6TnA1cy1FcTNVTHhmOTJnV0xXeXNjQTc1akhOOGVQVVVkNkNTZUkxOUMwUjFRaGdIZ004Z190RXo5WVhmaGxPQi02SUFIWWV6dW1TeVlXTkNmY2NfMVJXZ3l5czRtNjVTRlI4elJRZTFIcVA3Y2RFME9raURlRnRzTWg0b3hPLTkxOEY0R2I1cFVxM0ZVOWpieUlwVXpFOC1aUUdPLTg?oc=5",
+      "publishedAt": "2026-12-19T14:45:41.000Z",
+      "severity": "high",
+      "titleZh": "EN DIRECT - Manifs du 19 dec : Incidents en cours à Marseille sur le Vieux-Port, affrontements à Bordeaux, des cortèges sauvages dans les rues de Paris, des interpellations à Montpellier",
+      "content": null
+    },
+    {
+      "title": "France deploys 70,000 police and imposes restrictions on cost of living protests",
+      "source": "Post Register",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUXprcXNHYnpvNGpSR0Y2TWZtSE84NkJvU3o0TThOMEIzT1JYUUxMTTdScjJnbTlYN0s4dVUwYmEtWGFNWXlMMll2dEs4VUZ5MkdnSlFrdXdhQXpXbFdfemhmdzAxbC0zOGdhR0xrZE9rVDMtV0lMQ2VJSS1Bc1o5d1Y0SGQ3a3JCWEJlUWNjYXNnY2UzZFluazhwQmRRWmhabDhET3dzTHIycW5wRXRteXhXdDNla2dHbjhCbXhOTGJIWElFZjlMWW0wbmc4U3dQcGFQU1h0YUtobWI3eWtFS0VsVzlkZ2djWmJFU3dfQmlQWFg4cWx3aWdJVDk?oc=5",
+      "publishedAt": "2026-12-19T14:42:35.000Z",
+      "severity": "medium",
+      "titleZh": "France deploys 70,000 police and imposes restrictions on cost of living protests",
+      "content": null
+    },
+    {
+      "title": "France December 19 protests: Low turnout so far despite 70,000 police deployment",
+      "source": "The Connexion",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGNaUEtrMjJkdllEc3Z0V3JLUFluMl9GdzNIQlRhS1ROVWdtam1iUjVnai1BRmY5RVN6djc4MWotNjBPRUdwSzY4M21Kd0hXS3JPOXRWRXZYeDctc1NaSWRVZ3dsZHAyUmpjR0ZEMGdlY2xzZkVNYlZydVVFaXB1RWFCUjlFT2NzLXZTY2F3OGtaSFhlekVOaG1lOXVBY1FnSGlTaHBJSHBYSVhLRnExUHgwYTVValZmRG9BVzNRMA?oc=5",
+      "publishedAt": "2026-12-19T14:34:23.000Z",
+      "severity": "medium",
+      "titleZh": "France December 19 protests: Low turnout so far despite 70,000 police deployment",
+      "content": null
+    },
+    {
+      "title": "France deploys heavy security for new nationwide protests",
+      "source": "RTE.ie",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiVlJiZGdQYTFldlgtTmlpaVZ5NkNDVHNBTjduX2E0XzFIVnZtTkRkbEctVFo2Rk0zS1Jsd0M0bmZvaUV0OHJQTC0ybXk1V1YxRE8xZ1FZbng3NHVKdzRnZ2NmOTlNUkNVcDcxdDgzZFBWQQ?oc=5",
+      "publishedAt": "2026-12-19T14:30:28.000Z",
+      "severity": "medium",
+      "titleZh": "France deploys heavy security for new nationwide protests",
+      "content": null
+    },
+    {
+      "title": "Nouvelle journée de mobilisation en France : la tension monte, plusieurs villes sous haute surveillance",
+      "source": "RTL Info",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFFYX2t1Y0hTZ1laQU1HOUdYUVBXanVWREdFRDNGejhPVThqVGUwdHU2bUJSRkhuRl9ndUJWT01CQ1hjNUhSbkhlNFFGT3NBTEZ6TzNKVmJuTXJFVzJ0SWJ0UVRaWGtpbDNQTkhXSG9qbG9Ua18yVVdBRld0dXZnZjVTdFNZOGVQWUtsYV9lV2NObVZ3QjFmLUdfWDFmdDRFWFpFN1UzblFvWXVSaGNraUVYWWZlWFkwalVDOVU2NzV2aUhwakdXREt0dTd1V2tPRW9WaGZR?oc=5",
+      "publishedAt": "2026-12-19T14:27:12.000Z",
+      "severity": "info",
+      "titleZh": "Nouvelle journée de mobilisation en France : la tension monte, plusieurs villes sous haute surveillance",
+      "content": null
+    },
+    {
+      "title": "Are there protests in Paris today? Marches are banned, 70,000 police are out and metro stations are shut",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1BaRlJER1I0cjY0VTJQZXhLODUtX0hGaUE2SXRoRnh5QVB5LUdLcUpJZi1DUVE1SGNuaWJJMHN5Wng5Slh0YWxFWkpZMFpoVzRwTzV1dW12R280UUNielUtX0JXUUtKUEFNOE5DTXNobkhadmhxQWNiQkFNMmExWmFrS2hxYWk3bmpLVVdPelhDb3QtM0JLTnNWenBCa1V0a1p1bThEU3BQOEhJOXRzWEY3OVN4YXM?oc=5",
+      "publishedAt": "2026-12-19T14:26:33.000Z",
+      "severity": "medium",
+      "titleZh": "Are there protests in Paris today? Marches are banned, 70,000 police are out and metro stations are shut",
+      "content": null
+    },
+    {
+      "title": "EN DIRECT - Manifs du 19 dec : Des barricades anti-émeutes ont été installées aux abords de l'Elysée pour bloquer les accès aux manifestants - La CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
+      "source": "Jean-Marc Morandini",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPNGItOWR5aXhkSVYyNXo2MnlFbjNTcnd2ZnBnSkh6ekd5SGY5NDVBNkpHS1RjZDJRZmxObzhHM0JoODRWMjVyQ1pIeTN3Z1F4bDczOFZSek9yRVhuOVNYaXY0eXVCel9YX1ZCc1RfMVhQc3hjMGIxNjhpdDNBeTJUTVpXOF9MNHQzcEJQd1M4aHNVTG1KUTBmdG5CMkZtdGlhNjBNYmxCaTNNRHJnaUlPVVViX3F4ekl2ME5YbDF2dVZpSnRrRC1fTHVvQXJ1SVZGV1hhOVZYeTd4cDczSjdJZW42SW0xZmVpQU1UcExKbmVDRVE4ZHJzQ1Q4OHo4dkRybDItRERLU1J4NnBjaWgxa2xMaThLaHBuSkpOMGJZdzBMRFltVU5ZclY4SjYxOEo2dnhtempvSUJEM3JKQkVjV1FJSnh0OUpqM1RjSEhZM0d1RXl3QjZwOXJvb2FsQm1Fbzg0ZmVodU4?oc=5",
+      "publishedAt": "2026-12-19T14:26:15.000Z",
+      "severity": "info",
+      "titleZh": "EN DIRECT - Manifs du 19 dec : Des barricades anti-émeutes ont été installées aux abords de l'Elysée pour bloquer les accès aux manifestants - La CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
+      "content": null
+    },
+    {
+      "title": "Manifestation du 19 décembre : plusieurs gares RER fermées ce samedi, « on s’en prend encore aux banlieusards",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNZ0c4TGtLaE9DcUExZ2JBRDRKZ2xiU3hKd3dIN3hxdVBza2tHZHlXV0ltTktJRkRXd2pQX2xjbjFUYlhvU0xqbmMyQ2FWcWJZWnFsYU1GQ0V3QnZucjc5TEFNZnh1bTNPY1RIVnpDMFNyeG14NXpDWGJxeDd1azVvd0EzQWY3c1IteW4yMmtPRjNVWTA1Tmc4V3p3amtmTC1BRHhvNG82N19sRkxjaFlqdG5ZeVZEMzJ4THJmWDRSQkk0bHNwYXhXZkFhY1UxYkpiQXVrQ2NkVDg3WXFuSXhyM3R5SXRhVXd4ZlVWeHhUSFNVUEpfVS1XSlpWRDczaS1aZUJqM2UtaVB2a1JSMmRLWEZKU2kxMXFkNkZxOHNhQWdOekszNkhqVEZrRk43TTYzRVJrRXRJTQ?oc=5",
+      "publishedAt": "2026-12-19T14:25:25.000Z",
+      "severity": "medium",
+      "titleZh": "Manifestation du 19 décembre : plusieurs gares RER fermées ce samedi, « on s’en prend encore aux banlieusards",
+      "content": null
+    },
+    {
       "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
-      "source": "Internazionale",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWFkN3dJUW1NaGdMRDJ2UmJjb2ZHbkN2eUs0SXBSa0JoV25WbHplcjVsbmRUZk82dHVXMDk0dEU1Rkt0VzViZmpUUTFRQnBPNkFPVGItVlhOZlNSOGVWR24zTkQyMXdLZjFrOHZlcmtzODZjQ0t3WWVWTjVBcWhHR2x5SnJuQVlRQ19rOGI3XzF0UGdCdVpTX0tHSkN4SHY5S2N1ZG5UTUVTem9kT3QxOEdIRG8wT25QWWNVMjNSbk1DeHBsWE16SWdHcHdlcVVIM1NfTHk3ODF2U1FxU2ZXMk9vNA?oc=5",
-      "publishedAt": "2026-12-19T10:15:39.000Z",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+      "publishedAt": "2026-12-19T14:24:21.000Z",
       "severity": "info",
       "titleZh": "法国各城市加强防御，担心新的骚乱可能会扰乱圣诞购物",
       "content": null
     },
     {
-      "title": "Manifestation du 19 décembre à Paris : la CGT refuse de rejoindre le rassemblement statique",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeTk1TV9tY2lxSElnSGsyc1dhdXk5TTFqSXpiR2dVOVd2ODBPczJQUXRQSlpBa05lYk5MckFoMmtlcjVhRGFrQ0N0ai1OUnpVUG5NdFhJZmlkSmNmOGtVYm1BWUlkQWxJeDYxTEwyRFV4Rm5iMVQtcXRFcDk4aWVBaDBOR1BZTGtBMDFRemZSQWx4QTFuQ2RPUUZJaVplMVFBSGoza05JRmwxVE1nVzNtbWRKaWpxendneXVXOFdra1ZKcnBVMDFhbFBKR0NoYTFJU09DMVdYY2U5bldadmc?oc=5",
-      "publishedAt": "2026-12-19T10:13:12.000Z",
+      "title": "Bonne humeur dans le cortège parisien au début de la manifestation du 19 décembre cours de Vincennes",
+      "source": "Le Progrès",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVnFmRGdOWjV5MGVWODJ6eGxPWW5kV2pfNTJ1empuUWxoTDJsUW5jSlNQY2NuNVJOYk1tZm9wc2tZZ0Y0V0hXeG5QRWFTRUxOcU9VZUtUNWRLajZ1NzVONzVwRXA5WEc3SlVyVHBDSzI3b1JGamJra0FwV1B1dC1zcGhYSUtaUnhxMU9xcUxIa1pyV3VfMEJScmlBUnAyN3NNOGg0MXJKWUhKV1NNZTNaZmFnQXpSR3NCdm1iUXVEMXA3UjBDWDVlbGkzNUo4enl1TEdhaDFZOA?oc=5",
+      "publishedAt": "2026-12-19T14:19:34.000Z",
       "severity": "medium",
-      "titleZh": "12月19日巴黎示威：CGT拒绝参加静态集会",
+      "titleZh": "Bonne humeur dans le cortège parisien au début de la manifestation du 19 décembre cours de Vincennes",
       "content": null
     },
     {
-      "title": "Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?",
-      "source": "Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbDhtNVcyekpNOEhlWjdxdnpJNmdwVFo5ZHZqYVF3RE54ZjkxR2NwcGU4Z096UFRWWEpYUEduOGI3R0JoVDZwMXZIN3BMTVVDTXFlV3B1N01fUW5OZnNNbUtMaF9vVjR1dlJ2WUY3ODVBUEJ3TU52WVJxbVdqTUpSZXNOMG1QeWR5UUJpUVJGcmJNTW5qem9FMkp6VmF2eEhhT0RqeDkycVFBZUw0S0FYZDg1cHNfc2pRMFNVOFFCdFBmZW5aSnQtZTFCeWs5YTNuUXB6cHdnYzh1dXktMk91bEJEdWtQU2NqM3FMRzJ1UjdpT3ZNMlE?oc=5",
-      "publishedAt": "2026-12-19T10:03:52.000Z",
-      "severity": "medium",
-      "titleZh": "12 月 19 日示威：对于新的动员日有何期待？",
-      "content": null
-    },
-    {
-      "title": "Grève ligne L et RER A : quel trafic ce vendredi 18 et ce week-end des 19 et 20 décembre ?",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOE51dGRTN2JDTFZ0dGQwdW1JbG5iMUdUVllINEVKN2NzNDIzNndYeEttcjY0T01NLW1pbzlCYTAxYy1kVzhBTERYaGF5MDlfMHI1Szl6bVAwLVBEYThlNmEwLWhZNnIzc0ZVdDVpMnpRR0JUNXZPamIzem5OZzB2N1dtSURPUHpEMlBsTWFxUnl0QUFRVlNKNGpJQmhqRF9DWGYtQTFXS016c0g0bGFnVnpCUjNPVTJpMnY1Z2dsTGpzTkJHWlJwV0VCQl9yN1EzbUlhaDl2VEF6aGllc3p2TVAzbU0?oc=5",
-      "publishedAt": "2026-12-19T10:03:33.000Z",
-      "severity": "medium",
-      "titleZh": "L 线和 RER A 线罢工：18 日星期五以及 12 月 19 日和 20 日这周末���交通情况如何？",
-      "content": null
-    },
-    {
-      "title": "DIRECT. Manifestation du 19 décembre à Paris : suivez les événements minute par minute de cette journée classée à haut risque",
-      "source": "France 3 Régions",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeDVyUWFEUG9GWFFfVGN2alZPb0lvY2dhT09oT1BUcHgxV3dSV1Z6NTY0MFNydms4XzQ5WGFTWC1EdTBMRjVHcFQ1WTNZTENPR041UklwaU5KLURtdlJpbHFBeldWT04yRHU5SEtaZmZROHJ3YzNFU0VwLW5VOVNjUTFDeWtUNVk4RE0yVk9XWWtzYTktaDJwTnVjcmVBaVFoTHNHR2lza1ZhcHNlMmZwM1pPWHF4bHV0LUVIZEZjZlVtM296LU9rNHczMjB5ZU10YjhQUzlKTzBBUFdTd05hYjhIMTBCeU5RTE9lckNrazF5VE81dWM5NENPN0dLam51OWtKRUdIT2kxb19UWXZyTTBkVDVQeWZRcHR5TFF3?oc=5",
-      "publishedAt": "2026-12-19T09:52:27.000Z",
-      "severity": "medium",
-      "titleZh": "直接的。 12 月 19 日巴黎示威：关注当天被列为高风险的事件",
-      "content": null
-    },
-    {
-      "title": "Les manifestations interdites par le préfet ce week-end au Village de marques McArthurGlen Paris-Giverny",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLW5ob0dMTFVGUTVKbERJM0lweEdER3N0VWt5NHhMb1FBUGtJU2N4Zzlqbm1nUUtMSmd6V3IzTHFLMHBsZXFWWm9xNTFmdnh3cExkdDNpS1FSazdmVlRoQ1dYOEdWSWo4TXNOYUJSTmtxSmtKdHFlS2cydTJpZjRlM3dhTzVNUFFuZ3B0TEJKcU9ucWExamZmemxTUUZMZTZzM2VTTTJ5TVFzYWRCZThfSnYyY1AwbDIyMkl0bUZqMi14UXUyOUZBWW1RY1psRVhJODljdXBnWXZjZ19x?oc=5",
-      "publishedAt": "2026-12-19T09:45:23.000Z",
-      "severity": "medium",
-      "titleZh": "本周末，州长禁止在 McArthurGlen Paris-Giverny Brand Village 举行示威活动",
-      "content": null
-    },
-    {
-      "title": "Grand-père condamné pour agression sexuelle incestueuse : peine du code pénal, appel et visites des petits-enfants",
-      "source": "Hassan KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFJuVzN0YTFOSFpTUHZYdFkyOTlpQmw0cGhoMmJhUWhvVVdZNEVuak9tV3pxNjdfdmpyOTJYaEpUUE8zVEtCYWdCWjR5ajEyRU9Wb1gtVnB2Y09BUjBOc1hqNDVhbnZEYlFTcnhwUTUtX3lyNnRhRE1XNHRLQ3lMSVI2QlB1c2l3QWpQallkY19oWkNGVG83OFdHNFd0ZVBtUE1hM1RuSlJxVnFlZnFZcg?oc=5",
-      "publishedAt": "2026-12-19T09:37:00.000Z",
+      "title": "Mobilisation du 19 décembre : à Rouen, environ 300 personnes se sont élancées de la place Joffre",
+      "source": "Paris Normandie",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV3lKdDVLeENpdGJYdms1MFUybXJydHJUTG5FbGZRbnVybEpFN3ZxRmRSaWNYUVoxUnpLcGNOdk9uSnY5TWlxTEdsVHp3aGdfMzZwSGZYSDJKUTBsUkhuQ3FvcnFOWHI4MFVVVGh3amkxNVBMb1k3b2ZuR3dTd2tDSTlmUXJ6cUYtdzBVRWZqdWZ4TnFtazN5ZFVVVmVuX0pJMENzZkNSd25IWFd3QzBxZVJCZ2pldU1XMFIzWUQwSmxRLUNDRWJ0eC1yVlhqZ3AxSkE4?oc=5",
+      "publishedAt": "2026-12-19T14:14:25.000Z",
       "severity": "info",
-      "titleZh": "祖父被判乱伦性侵犯：刑法判决、上诉和孙辈探望",
+      "titleZh": "Mobilisation du 19 décembre : à Rouen, environ 300 personnes se sont élancées de la place Joffre",
       "content": null
     },
     {
-      "title": "Manifestation du 19 décembre : la CGT \"n'appelle pas\" à rejoindre le rassemblement à Paris",
-      "source": "La Provence",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYTV2WWVsTGZkdjB6eW9kVV9XWnRvR1V5TVBjb0ZQZGZfQm1CRkljT1dIeHRlMS1Vek9tTVFwaExzZVJHSjlscC1lQ3pWTFMxcU1iZzBwUmxqbmNpdUxjeXY0RXV3Yl92ZThyMmlOeko4T0Vud3huU0plZE1IRnRNRE5COEJXZ0hhLTRkaGxNSEdIT0V0UlE5TmRNcXptb1UzWjNHODZyQ0tmRGpadk5MNjN5VVZVczdDQ0s1aVNxRHV2UENleF8zSXpBMzZVc0E1aldsWU04RTRLOW9Fdnc?oc=5",
-      "publishedAt": "2026-12-19T09:34:23.000Z",
+      "title": "Paris on high alert as students and ‘yellow vests’ take to the streets to protest against the high cost of living and the government",
+      "source": "la Repubblica",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMXdPdnVadURvOHdKVld2ZDAxR2lkS3c4ZXFJOW9SbU1rYm55cGQtS1BjYmFvelpTbDU1ZUNTMXBqZ0hOMURkd3c3QkNDaFBHclJkbFhQLTFrbzVkSk10Tm9OaVotU3RRajNtdXVfLURfQllDVlk0ME5iNFgtT1l4c1JzeHR2bHFteHYwSXhUdi1ZUWVmVHR0UEZPSU43dnpYdFlLVTZHeFNJRW5Nd2tReDlDNGtFT1BaMzRkZlRrYlBzc2pFTm93Z1E3RWp5bG5IdHktZmNVcmUyU1d1U1ZsMHUyaDYtMmdpT2pmdl9sSlF2UWZqaGVGbmlFZWNCV2VkRnZNWFk3NWZqR3UwVTBQdkZwTQ?oc=5",
+      "publishedAt": "2026-12-19T14:11:00.000Z",
       "severity": "medium",
-      "titleZh": "12月19日示威：总工会“不号召”参加巴黎集会",
+      "titleZh": "Paris on high alert as students and ‘yellow vests’ take to the streets to protest against the high cost of living and the government",
       "content": null
     },
     {
-      "title": "Paris locks down as France braces for riots the weekend before Christmas amid calls for mass protests to return",
-      "source": "Daily Mail",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdEVHLXJFdW01WlBMbUNaUGtTNnR3ZjJSOHozS1Z1NV9xX1l1cVF4YTJQNEt4dE1sV05YbEc0N1UzcXhMZDBvdEdGUXM0aVIzSjhadFY4Z2RuRE9rU1ljME96U3RreUwxaV94LS1OMW1ORDBYRGxxbGxRY08tSm5UQ19jdmY5QlVuVDkxZHlyTksxYTRNNE1QYVdFbml2UUpqZTFtOA?oc=5",
-      "publishedAt": "2026-12-19T09:14:18.000Z",
+      "title": "France deploys 70,000 police, bans rallies in major city centers",
+      "source": "Inquisitr",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTbG84QWlTb25ELXlwQVkzdDI4NFU1b041cUlZb1N3bTdOby1BVDYtOE85aHhYdUpzTURqT1l2dUQ1aDFLa2dKejR0bVc2Q255TjBNbllneEFzZ1BRNU5WdnVMMVVHbl81dzVfdkpIUkc0YWx6?oc=5",
+      "publishedAt": "2026-12-19T14:09:20.000Z",
+      "severity": "info",
+      "titleZh": "France deploys 70,000 police, bans rallies in major city centers",
+      "content": null
+    },
+    {
+      "title": "Une sandale, un mari qui filme et 1h30 de calvaire : la vengeance d'une épouse trompée jugée à Paris",
+      "source": "Le Tribunal du Net",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPblMwNVJ2Y0Q0SFlhbXp5aHo2OXhfbVItMjMwaVhxRmpaLU8wV216RHlrMWltNUNuMmlPRUhXa2x2TzNoUkVFd0tFbFlNdU1oUlBPMzdVRy13ZGg5eDhhdG4yeVY3MF9iOEw4NTJCdjlGdUN6UEdoYlM0V29jNUptX2hQaHVwdHdXaW51LTN5dUgtRTlvM3Z1UHVBNE4weEdvT0E?oc=5",
+      "publishedAt": "2026-12-19T14:08:00.000Z",
+      "severity": "info",
+      "titleZh": "Une sandale, un mari qui filme et 1h30 de calvaire : la vengeance d'une épouse trompée jugée à Paris",
+      "content": null
+    },
+    {
+      "title": "VIDÉO. Manifestations du 19 octobre : le rassemblement statique autorisé à Paris démarre",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUszT0tmV2NQd2JCeDVxZzJsLXZQdlNBTzlGZS1kYVd5VGpjakNwWjZMYXVVUV9aR1kzNUNzMFVNc09XQlZ2MFdvYmRCQU45bmlfNVdVcm5VTnZING5ydExZaUlrc3dqR0l6SG5PYVZkdkEzMldMNVIta3h0MHJmWVdYcGE4MHE4SWg0VF9Sd2RJaTFsLXRLeVpYY0J4VXhoVUlMTDd1ZnRUNUZVcllmaDBPUXduYWhHNHFvTUt0UGRoUWZvOXUzMjNQYkZyYnJEQnFlaThlT1U?oc=5",
+      "publishedAt": "2026-12-19T13:55:49.000Z",
       "severity": "medium",
-      "titleZh": "巴黎封锁，法国为圣诞节前周末的骚乱做好准备，呼吁大规模抗议活动卷土重来",
+      "titleZh": "VIDÉO. Manifestations du 19 octobre : le rassemblement statique autorisé à Paris démarre",
       "content": null
     },
     {
-      "title": "France’s Yellow Vests Condemn Paris Protest Ban as ‘Declaration of War’",
-      "source": "اسلام تايمز",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZkRJaVU5WGtxSDhvQ2tsc3RsZTlkcWRBSWdIQnE1TV9xMnRRRzFsSmdQbXFwdnJRVlc2ekZQS0h6UFB6Z094S2VqeExteXk1YnhHblRIdXNxSXRrRklHUmxrUFh1NUc3bkFGUUVwWTE2NjNvVEhaVl9MMVMzMHpxZVJnTTJheUUxbEN4QjNXTEpRV1hhTl96RVJzM01FUUZnTEhPVTVBVVNINXlnZ1JoLWN3?oc=5",
-      "publishedAt": "2026-12-19T08:54:14.000Z",
+      "title": "Paris : l'État interdit les manifestations et ferme des gares pour empêcher la mobilisation en centre-ville",
+      "source": "Revolution Permanente",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWEhrYlByTjl6b2xTbkpKdHNyYWVIeFZuVEl6THFNYkxabDJlSkxrMjE2RUNnQjRyYWdDaFJYeFdncXAtbGhZX0RUc1UzYVZPWW5ndEtoeW82Q0FZeXcxbDNuYzY0R0xpaFczbFJSSXVLZkxtZmV5bWpEa0E1bHFvWUVxU1Jzam1CZ3YxY2FHT0dwMDBPS3NxV3NIMzRGOEpzVmxibG9PTGc1VDNLMG9wTUxMTkdSTUJWNW96cGZLejV2ZW1YRXFqb0pLd3JKUzFM0gHYAUFVX3lxTFBReW9FbERaZ212dUVJa2JaYjNuUVlUM2xTSnduS0didjVPclBZUjc4YUtkZkxOQ1QzcFhwaUh2RjdwQ0o0MUhEUTV5eDZRZEpQakc0U2lkSlpkMlpEX1dRSWlLbEZBMm9CQ1doX1BWcTBKaDZWWTc1QzFTTzZLYm9RRExrQWNGZkVPV1BiSEFGMFRxa1hwRU42eUVYME9CNFpoZ2pyeHVkVE51ZFU3S1BlNzVpNGI2ZFdxNllwS2dZcEkySXlBSXp4X2c3N2dRMEFINmdZYWwzSA?oc=5",
+      "publishedAt": "2026-12-19T13:44:56.000Z",
       "severity": "medium",
-      "titleZh": "法国黄背心谴责巴黎抗议禁令是“宣战”",
+      "titleZh": "Paris : l'État interdit les manifestations et ferme des gares pour empêcher la mobilisation en centre-ville",
       "content": null
     },
     {
-      "title": "Number of musicians in Paris protest orchestra rises to 1,000 — France 24",
-      "source": "UA.NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTWtFV3c0VnJLdDRKSkxSa2wzNDRRNXFQQXQxOVAzY3VNWUFFQnRKZ0h4Z2dFQXNtbC1Mei1ud0VKUl9zNjczM2l6cUhxMzYzdGdaMDlLSzZvQW1PRjk4SXlhcHFUSVFhYV9WWlNxZDQzdnJxZTVVTkEySUtZbS14N0lTSmQtMEx2cy1YaWRwaFo3QTRRSURXSVRON1ZaQi05QWhyQlRZbkFacHM?oc=5",
-      "publishedAt": "2026-12-19T08:41:37.000Z",
+      "title": "Plusieurs villes de France sous haute surveillance en marge des manifestations",
+      "source": "Le Soir",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFY0RzRRME91dTZhbWxYNFUxZW1Md2JMUE45NUNJM3VEUlRwU3Y5cmtxaDlYZlZZQ1NQS1ZsUFhXemRncVRzc2s3TGlPSmdTQ20ybi1VRzRNLXN1XzlJbTllcGUxc2xvRG42R2UwaElLM29EVHNMODJFd3ItcG5MRENJdWpza2pUbGtIRktWaGpnSmhnU1hNNHJjb3NJdElDZUhLOHdObi1aOHFlWUpvRGU3el9IUWlXdVZIRldyWF9iRzNX?oc=5",
+      "publishedAt": "2026-12-19T13:43:40.000Z",
       "severity": "medium",
-      "titleZh": "巴黎抗议乐团的音乐家人数增至1000人 — France 24",
+      "titleZh": "Plusieurs villes de France sous haute surveillance en marge des manifestations",
       "content": null
     },
     {
-      "title": "EN DIRECT - Manifs du 19 dec : La CGT \"n'appelle pas\" à rejoindre le rassemblement parisien - Craintes d’un nouveau 17 oct juste avant Noël, avec des pillages, des scènes de violence...",
-      "source": "Jean-Marc Morandini",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQTFBpVk8wc3BWbWdISzN6aXlWWm5UQVBIcEMzVXlobGZ2UjhQWlVldUVLZldYb2Flcjd4R1M4VU9oNVNoa0REMDJDcmZMY0pJNjZJVTBpd2JhU25LR1pOMlRaNEREX1U2Z2xhRmdFWGtnaG5NZXVOR0d1WE4zYUNjWnJwbHBXenliTEdjVWtROE1mWXZDa2tkUUppelhTcGctcHZNaU9uMWVCdlpCbGNCc1FIVzRqX1NRY1VkaFNDSGJnX2hsUEo3WUNCNlRlWmpQc1RoQ0VUTFJTY0l2MGF4LTRyUW1DSEd1bkMzTGtGSU1aOE9lVXMtTURCcHdwOUJycjFwX2hLdmxENnNEdkFOY2hoNVA2cGpKU1JsQ1J5XzBUMmlSVUVVNlpNMVNjUGtsVURCNk1CQTRMWnhtUE1iNWNpVXlXWGVBUWc?oc=5",
-      "publishedAt": "2026-12-19T08:39:00.000Z",
-      "severity": "high",
-      "titleZh": "现场直播 - 12 月 19 日的示威活动：总工会“不号召”参加巴黎集会 - 担心圣诞节前夕又会出现 10 月 17 日的示威活动，其中会出现抢劫、暴力场面……",
-      "content": null
-    },
-    {
-      "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+      "title": "Fresh nationwide protests in France, thousands of police officers deployed",
       "source": "France 24",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmdndzJwUVR6MzJ0MWw1ajVnSnN1SG44NGRVOHItMWlWcHJRTlJXN3RFV2lfeWZjQkVBaklfWUdwak9uUGRZU3ZPR3ZwWUNxaVdweVE2ZG9XNzZqTlFYUGJPN2NNZ2sxeEQ5eEJ3MW9PNlVFX3h6S0ZmaUt0Z0lXaDlvSUtlWWRnRjR2YXpUNlhkWEUyOEJWNi1wTHI2NTZaT0FCTl9Oakw3OWs4cTU3Y1pWWDYwc1ZSVG9YWTVTWkJ0bVpiUFpVZmIxY2Z0NGM?oc=5",
-      "publishedAt": "2026-12-19T08:32:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnE2YjdsMkFNTVJQai13S3hpa2xfaEwwbzMzMkVXblN1R2h5R2xrV256MEx5REFqemJQTE5OcW5ZN1hCckJERmdOM0c2WnhZUERGMGozdTZlYVAtT0FXUTRaRWJCc1JWS1VPT3c4U3BOLXR4S0JIS2p6UWF4dzl2eHkxSUQwSTMzQW84OW5lUXBvOEpLS2ktbVNmU3pKMzVGdldF?oc=5",
+      "publishedAt": "2026-12-19T13:43:34.000Z",
       "severity": "medium",
-      "titleZh": "“音乐可以给斗争带来欢乐”：巴黎交响乐团为法国学生抗议提供动力",
+      "titleZh": "Fresh nationwide protests in France, thousands of police officers deployed",
       "content": null
     },
     {
-      "title": "France Deploys 70,000 Police As Fresh Protests Threaten Christmas Shopping",
-      "source": "WE News English",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlp1eEFhbm41TmhxTzkwbW5naWpyYlc5VmV0bldQb1JEMThQdVl3Qm00UGNWTmltcW5KRndvQWZtRU1JNXR2LVpsZnp3d0JKcEFCSF80bjR0ZDlMN2kwUzlOUjhSa2JoZ21LUjVPNWxnNmd5Y0hfMjN2RFBLZV9KZW1VWWRfbmZZX20zYWRRZjExQkNUajVHWmEwcWVZUEE5alE?oc=5",
-      "publishedAt": "2026-12-19T08:29:21.000Z",
+      "title": "Mobilisation du 19 décembre : \"Les manifestants sont appelés à se disperser\" dans le centre-ville de Nantes, où aucune manifestation n'a été déclarée en préfecture",
+      "source": "Orange Actualités",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOTm5EaFk5akFaS0pXUmVxeEw5Tlo3ZTJkNEZKNy1LQ3NvejgzM082VlN0RFlzaUFRbmtMZUg2TU9uOGpUTGM2dGFNWTktRjc2LTBzUm1iUFkxTmZRRThnZUNUNW51alliNkFzN0dVLXBUbWpzZU5rMk9IZHU2dXpHNVJESTk2NS1kMXNXTHI2elM4TjZTSjFkMjB0VE4tVHlIUXc3RTl6N3BRMWlBams4aHZIeFp3R2lpZG54OHEwdGdVZS1mYkRPdnlkdHlmWlV1UEhpRTg2U2tLb29NOXk0S016VmtjRFg5elRaTGVFUS1OWjR6RkpyX0xjeHFxa1ppVFF6YzlNSHdQSURRUklMVnJPVGplQXhGcFl6WndxMlB0MzdtQVFnM3p3Y0JrUFlvb1RUcUU0TDhJTTA?oc=5",
+      "publishedAt": "2026-12-19T13:34:18.000Z",
       "severity": "medium",
-      "titleZh": "法国部署 70,000 名警察，应对新的抗议活动威胁圣诞购物",
+      "titleZh": "Mobilisation du 19 décembre : \"Les manifestants sont appelés à se disperser\" dans le centre-ville de Nantes, où aucune manifestation n'a été déclarée en préfecture",
       "content": null
     },
     {
-      "title": "France tightens security in crackdown on final pre-Christmas protests",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0R2LXNySWJkUjdDRmptXy1FWjQ3cFg3RXlIU3hDcWlRRXA2Y2VDaExiYWpOUGlwOVBWZ3ZNWFpxV3E0Z2ZQYzhQRHJnT3hMS2dTd1QyMHNGTzFJd05yTVotTGF4RHNYS2V2VzJDWC1pdlNZYzQ3bE9fVWVvOVF4eGxoTFRLNlVTNzR2b0VITDN5aUgyQ1VTTUttX0Y4ZDNvY3dDdzVlSDByN2s?oc=5",
-      "publishedAt": "2026-12-19T08:25:57.000Z",
+      "title": "France Deploys 70000 Officers as Pre Christmas Protests Loom",
+      "source": "bsinews.id",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aSnBsMEZtcnFuYmN1X2ZpWTg5LW42RlN6Zzc2SkxPbUxLZGtnRjFHdG1NSGpSYUx4NGNQSkFVdnZHZGVLR3h4RTRCMG00ZXVoT2lRYzBtNEkzSnJPV3VsTg?oc=5",
+      "publishedAt": "2026-12-19T13:31:10.000Z",
       "severity": "medium",
-      "titleZh": "法国加强安全镇压圣诞节前的最后抗议活动",
+      "titleZh": "France Deploys 70000 Officers as Pre Christmas Protests Loom",
       "content": null
     },
     {
-      "title": "Acquitté de viol mais condamné pour agression sexuelle : que signifie ce verdict et faut-il faire appel",
+      "title": "France deploys 70,000 police as shops board up for Saturday protests",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE9MeUxaaWFyNHZfRWxkV0swTUl5TkFjbDhUejJxb3VWa2ZUdTZiSG0wMDdiVWRzSnhfS0IwWC1ieUFlTUxmU0VmNjRXbTlvdWc3Nm4tYjN5WGtmZ2l3VHd2bmZPbW9ueXpyNVI0QjQ5bzJ5bWxBcGVwSjJ6RDdWRno4ZktCYnIxWTE3VUlxbmpHQQ?oc=5",
+      "publishedAt": "2026-12-19T13:28:46.000Z",
+      "severity": "medium",
+      "titleZh": "France deploys 70,000 police as shops board up for Saturday protests",
+      "content": null
+    },
+    {
+      "title": "Extorsion de fonds pour une dette : menacé par votre créancier, que faire et l'argent reste-t-il dû ?",
       "source": "Hassan KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHZHbXNybGNNQ3VSZ1MzQTdnOE5ka2tXZlFmcUxlUnFTR0s5am1FNzJvOFBHR01VdkN0RGd1Mm9Tc01YWm5aX3NUN2g5ZFMxa2tHcWdnOXBJRk9KNnQwNzFQdExvNWg4a1JyZ0UtZngxdWlMUzZfZy1pWGRQM1lwY3lBSEhZMERROTQ2X1JrNVg?oc=5",
-      "publishedAt": "2026-12-19T08:19:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTI0ak5USjJ3XzRHRTJqQTRyLWtWY2d6UmtEcm5OeXFxVWpUTnE3Wjczc3gtLVkwVnUwNWI1NUxlcTI2QnRXQjZGaE5JcmZBeFdnNHlLY0NiT2UwYnNZZVpWRWNaNFlReDRfOFE2ZU9GYUVSNE1yNzYzT2RYMTRXZF84bFpDQ3JVTkE?oc=5",
+      "publishedAt": "2026-12-19T13:20:00.000Z",
       "severity": "info",
-      "titleZh": "强奸罪被宣告无罪，但性侵犯罪被定罪：这个判决意味着什么以及我们是否应该上诉",
+      "titleZh": "Extorsion de fonds pour une dette : menacé par votre créancier, que faire et l'argent reste-t-il dû ?",
       "content": null
     },
     {
-      "title": "Mobilisation du 19 décembre : voici les stations de métro fermées ce samedi à Paris",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmpaM3ljN1dLd0s1b1VlbldWVEE1dHRQQkVtU3ZTS3RqT21hdVlfdXVmd2JuOUpyalhNT1dsZUt0dUtKYzNzelBxSEdMczZsUldEbmZnWmJJRWNwWFZoeWl4NmZBaWd5a0FlT3FCNkw3UTNJb0NTeE4tZjhmcDJsT1N4WjJhZ2huV2MwN3lOTFprcUx1UGlYcERXRXpYYVdFZGVBNE14eUhhLTRrWWFPT2ZqWkxnQkRxZlE?oc=5",
-      "publishedAt": "2026-12-19T08:05:33.000Z",
+      "title": "France imposes restrictions, deploys 70,000 police ahead of more protests",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmxBU2tteHVzRTJRQ29mVUFMMTVWd2c1X0NhV0NZb3E1N3FqaGZCM2wwSEJOVlJoaU4ybXFzNmJpWWZoNlc5clVGYk9kSlNIMXV3ZXVUcm9jaEJTblBzOFdoZC1JTzhuVE1Yb01lTmt4ZTh1NkU4S3ZuMG5UbVVBT1ZvMU44bWFLcVNLMHRnY0FOSEFMQ3VrQmlLYw?oc=5",
+      "publishedAt": "2026-12-19T13:15:22.000Z",
+      "severity": "medium",
+      "titleZh": "France imposes restrictions, deploys 70,000 police ahead of more protests",
+      "content": null
+    },
+    {
+      "title": "Retailers fear shopping disruption as France braces for pre-Christmas protests",
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yZWdzRGxVOTNhczNqTEgxVTJYTlRUZzNteVJRTzNadG9WSEcxM2dWZ2JjcnczYTVOUFVVY3M2RVhFem9uOXVKdnQxcG1Ia2ZzbzBSS0lZaGJ0MlFYQ2dMdXRCMTlBbC03RF94dlZ4RE9wMEx4?oc=5",
+      "publishedAt": "2026-12-19T13:08:54.000Z",
+      "severity": "medium",
+      "titleZh": "Retailers fear shopping disruption as France braces for pre-Christmas protests",
+      "content": null
+    },
+    {
+      "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnlBMUY2ZVF5S0JNZWRwNXpBQllXQkpyZmJIMTRlOXpVOHhQUzRNQWMtUlgtdHRnQUlKbXo1eC1tcHh4d0twY0JGdHVHWmZUQV84Tm8wMmlxWEpIYjI3NHpRNFFXTGx0blJnNGFfYkEyZ0RzT3Vvck9pU3JzUVBwSGNvZGNvQzYtMzd0VGJnX3VicVBpREppV2RQY0FnNGJ4ZFV6dXFIWi14Mm1FQnNVQmE1c9IBuAFBVV95cUxQQV91c2E5TG1OMVRsRjVkRXZMNlF1bVF3VWRHTEdUMDhuNFNqTUZGN1dzU1k1V0NRVFp4T1I2aUpsZVVsZVVLRHNRY1Jwc21lTWRlUFpvZGxETW5EUXVxemhSLW84NlRfS3ZLSUN4Umkxak1UbUVQS1FUVmZBb09FNjZ4VEF3TmE1WXR6RkRaSGpqcDg0ZmU4TFJDWThhUGY3ejZXMWVFdEJUWHhacjhQOVhFSFpsckY5?oc=5",
+      "publishedAt": "2026-12-19T13:01:40.000Z",
+      "severity": "medium",
+      "titleZh": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+      "content": null
+    },
+    {
+      "title": "Mobilisation du 19 décembre: un rassemblement sauvage dans les rues de Montmartre à Paris, une intervention policière est en cours",
+      "source": "BFM",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZGYxMW92ZUNJcTJLS21qQWlTMFdDU1Q2WlBRSW1WTS11eldBZzZfR1YtOFhiYzFGWnQyVjJoTjBhaGFFc1ZfSmFaeTNsYXlFT0lOZzhXY19qZm9rM19DMHFSY1Y4cVY0RXRDektYdk5KczRqV0Q3NkNUTkx0Z3RaR21PZUVfWUxITXExT1QzZEpwZEVvR2VnS2QzUkx0RG1kMVlSeTFhRHJYcWlFVzJvelhFaEpwQXVvS2FIZGlMV2FZdDZuM0dqVUtYamE0LTE1Ml9lR0hTc0RxZDhWSW16YVAzb2NfZGFpTEtaT2JYLWhXSHRJNmZzU2JhVnhOSkk5QjIycU12QlZDcXRrVmdmN2oyUVpPWVMwMDFTNg?oc=5",
+      "publishedAt": "2026-12-19T12:38:44.000Z",
       "severity": "info",
-      "titleZh": "12月19日动员：巴黎本周六关闭的地铁站如下",
+      "titleZh": "Mobilisation du 19 décembre: un rassemblement sauvage dans les rues de Montmartre à Paris, une intervention policière est en cours",
       "content": null
     },
     {
-      "title": "Disneyland Paris posts guards at its castle as cleaning crews strike",
-      "source": "Pirates and Princesses",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0tDNHZYSHYyN0xTeTdWRWxaelBtdThOZG0wQ05FUkZZNVJPLWxyVXZoY3NvOXMxaV9hUnlDSEFYLTd4QzdzbldCU0t2VktuLUE4NHlrSDktWWV3b0YtZ2VNTmZHTmJtTW1rNjlHbm1nSnJlWlhUdWpaSHpkZjVlUXBzZGJQSktQLXZ6Mk5CUGUxOG1rXzVMY0VON2pOT2JFal9lbw?oc=5",
-      "publishedAt": "2026-12-19T08:04:44.000Z",
+      "title": "Grève à l’Opéra de Paris : les annulations continuent",
+      "source": "ResMusica",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFhnaTB6TmF4M253ZHBSaUFRVmlDdnNyOVh2MU5sbFZoSG1FYWdzMUlMRVhLLVIxV05LM09MblJBVWw3UU1iWWxrUVRmajdBYXhlZFdSUlhtenltRnNXZUpPQTFmR2huejRfYlM0TGRoemJscG9Sb1NYOC1EcnhDQ3cyRV93TGtXakM2VWxpYkJrQQ?oc=5",
+      "publishedAt": "2026-12-19T12:34:12.000Z",
       "severity": "medium",
-      "titleZh": "巴黎迪士尼乐园在城堡内派出警卫，清洁人员罢工",
+      "titleZh": "Grève à l’Opéra de Paris : les annulations continuent",
       "content": null
     },
     {
-      "title": "Grève Tour Eiffel : le BAPS au cœur de la polémique à Paris",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemRTMXVuY1FLYWdkZG44dnJMV3Bvdzl0bkd0MC1MWllTeEF0YkxtLWNRX044Z2JKTG16RnhsRFY3MkZTUG5xb2ZDb3NQR2lUZzQ3bVZIakkySndqR2Zabl83TEVraVRiMlVNaDN1QWlMbXAyZ1JUVWpJNmZVcWNhLWRB?oc=5",
-      "publishedAt": "2026-12-19T07:58:08.000Z",
-      "severity": "medium",
-      "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
-      "content": null
-    },
-    {
-      "title": "Manifestations en France : à Paris, Châtelet et Les Halles ferment dès 10 h ce samedi",
-      "source": "Tunisie Numerique",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEctczFpWTlBMlN0RWdHeElKNGd4SzhTTlJoQ3pSZU1LOFhrWklrOGZ6c25MV09VbDBieWxWMXZkRHhSa0wyTXpwYy00dlNHSWVuRHVNbDVMbWZraWhLMTdBeTQtSms5bWxIdzdEMUpIY0VITUhUMkg3SVNBaFJjRjdLX2dEWWozUzlrRDZlSjY0dXZhQUdBTVZWWWJydw?oc=5",
-      "publishedAt": "2026-12-19T07:50:29.000Z",
-      "severity": "medium",
-      "titleZh": "法国示威活动：巴黎夏特莱和巴黎大堂本周六上午 10 点关闭",
-      "content": null
-    },
-    {
-      "title": "Manifestation du 19 décembre à Paris : à quoi s’attendre ce samedi ?",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNajl3TE1ud0o5SGI1a0dENko3bmVUaDNXRUhyOTl0TGtNRlpGbFdDa3MyQTBqa1RweFhJYnViZXlHUmFOZkFaNGcxREV6Vkd6QVJZM184cXNwNUJMdGF4V2p1OHEzbkFJeFh6VkdTQXJRLXN3MlkwZmVwSjJ5ZFBXQ0I5LUxlSVFSWE56R0RoaVM4RlVETF90X2xxUHNYWmExQ3d5UlFvSXBlTFVvR3hPTEZlLTlQaHYyckQ5aHE4ZEhiaGwwblpN?oc=5",
-      "publishedAt": "2026-12-19T07:47:37.000Z",
-      "severity": "medium",
-      "titleZh": "12 月 19 日巴黎示威：本周六会发生什么？",
-      "content": null
-    },
-    {
-      "title": "Manifestation à Paris: des contrôles préventifs en cours à la gare du Nord",
-      "source": "BFM",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZXhDWnpuRDFUTWJWemxPRURvQWlWUWtRb05zTDJRemdaV1RobUwyRjE1QVB2TnV1aDVhdFh1YTMtS3ZpazUwaWhsenAta19ORVRhSURWeXdZOS1fQ2hBaVIwTlltMXlrWTNoeTJPZnljNHFlakJUZ29ieEUwR2owalpUM1luSG5VSWhSU3pFRnpzUWZjSmMtRjhiMmFpRUFuWFlUTkd1OG5xa09WakpjUjVCUGJES3BqSVhYRXlsUWgycFhYUEdNNUh1bjBacjhlZzBV?oc=5",
-      "publishedAt": "2026-12-19T07:41:18.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎示威：巴黎北站正在进行预防性检查",
-      "content": null
-    },
-    {
-      "title": "Manifestation du 19 décembre à Paris : interdits de défiler, les gilets jaunes dénoncent « une déclaration de guerre",
-      "source": "21News",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS2pYRy1KYmNOc21HeGlrVDVfVmhfTFcwMHpvME9vb1dxTkFyQ0dXZ2VqZHZUTlJlS0VJdGtHVTZOaE5ZTUs3OVhPNGhraUtfSERxekd6UHVKVHBlX0kzRHR2RU5STDc2UEJUaGRMeVE1Rmt6aV9zSlRSYzJ2a0Zjcmk2SV9vUGxOTzlmQkd5ZVI2U2lDVXBCdXFwSGhaRHExYkp6dTl0NWJSQnYyeXhQSWRSenRzU1VRa2t3d2NnblB5bTZfUF81ZzFyRVQ4X3M?oc=5",
-      "publishedAt": "2026-12-19T07:31:00.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎12月19日示威：禁止游行，黄背心谴责“宣战”",
-      "content": null
-    },
-    {
-      "title": "Manifestations: les commerces se barricadent sur les Champs-Élysées",
-      "source": "BFM",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUVFoU3BndE54WnpPaVBGUzJpam9ZelVMWFYyQzUxTUZPN3dzdVhrRm1HV1JFbWVxclNwejFtRUZNTWtKT2h0OERTQnlXN2VFY2h1bURTZlNXUFNmQ3NOc2x0Y3dMNjliaDRJUVg2T29YaHFzOHc3enl5M2VUX0pzYjZ4Y0FSUXgtbG1LUWFZTDlYbVZFYThEVDBCcEVobF8wZl9LN3RiYWVmRTNrcTl5Ul8tdmRxNi1hTm5jRGM5MXpEZl92MzI5OXdzSW9CUjdmSGk3eQ?oc=5",
-      "publishedAt": "2026-12-19T07:19:10.000Z",
-      "severity": "medium",
-      "titleZh": "示威活动：企业在香榭丽舍大街设置路障",
+      "title": "France Deploys 70000 Police to Guard Against Protest Violence",
+      "source": "BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uckFibkFRaTZjaHljS3VSdEQya3pwUll0cDVsZTRsNGxPNlZiRzJrRzR0SmdlRUVYWGdsY3BySVQtR193cHhhcEtyME5haENONWtsWWJSdVc2bXF0MkpRZ2EtMjdQYkM1c2lmUFprSzd3Y3VGTFNlUzg2dw?oc=5",
+      "publishedAt": "2026-12-19T12:30:24.000Z",
+      "severity": "high",
+      "titleZh": "France Deploys 70000 Police to Guard Against Protest Violence",
       "content": null
     },
     {
       "title": "Manifestations et blocages du samedi 19 décembre 2026 : la carte, dépôts de carburant, péages, villes et horaires",
       "source": "Les Voitures",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMdHVNbXE1bFdYcWliNWJkSE0yR0RKYmJNRXQ1cDVWZmNvT1JLUlpDUVp5U2xIV3hiWlpHRjN1cXRScEdjMzZrV3dlVzFjX0ZUZnJNMjYtN0NRaVZK?oc=5",
-      "publishedAt": "2026-12-19T06:29:23.000Z",
+      "publishedAt": "2026-12-19T12:28:56.000Z",
       "severity": "medium",
       "titleZh": "2026 年 12 月 19 日星期六的示威和封锁：地图、加油站、收费站、城市和时间",
       "content": null
     },
     {
-      "title": "«Ça ne nous rassure pas» : face aux appels aux pillages ce 19 décembre, les commerçants parisiens craignent le pire",
-      "source": "Europe 1",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdHJROENsdm1tanJRMnI2d1hoLUFMR3hENFdzTHZaUHJ0UlFXNG1RRWVyckZxLURzU0hYQnBIYXlyN3M3Z1JCb3pobVRmN3BiSGw1MXp1SFhrTWx5Y1Jja0Fmd3Z0WnlBYTdvMXExQzczZTFYQ1ZDUlhBT3VESVpEXzV6cTBzUHhZcmN4U1pSNk96cVNzSGNRTllRaXRYZDUwWS1vVGhJaXh6YlRxM2IwSEs0a1NXU01PX3lGb1RPSGFYVFNtdlNOMnQ3MTBMU21BZ2FIVU14Y2lVd1ZtT0Fmdm10NA?oc=5",
-      "publishedAt": "2026-12-19T06:27:00.000Z",
-      "severity": "info",
-      "titleZh": "“这并不能让我们放心”：面对今年 12 月 19 日的抢劫呼声，巴黎商人担心最坏的情况发生",
-      "content": null
-    },
-    {
-      "title": "EN DIRECT - Manifestations du 19 décembre : Craintes d’un nouveau 17 octobre partout en France juste avant Noël, avec des pillages, des scènes de violence...",
-      "source": "Jean-Marc Morandini",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNbUdFSjRNaXBOenR3ODd3NWVRc0o3UEc0YU5ScXptaU5PT0FqR214ZTFUOWVVbzA5WmhMNDA1LUMyRVQzRjR4RGVWTnVCS3Q5ZTJ6c0wxY09maHlObWpRZkdyb1JtTFVtQXJlWjRBb09KQ2FDM28tRHJoR2lzaHg2STVzcW15UDlubnBWOHRYWW1uVlBvMEIxNUJXRjJaSGpaRmFUM21hWWhNa0xaRllKc0pycWRSUl9nN1NtWTU5NkRYSG14UVZBSnhHRlg2WUxISUFQQ1lwazJDQ243LTI4QzRfMWlORV83TkQ3NVRBdFVtYmxoOTBkZ0JkVnVqZl91elhTTnRTMHk5VzhpdVFObmhrN3JFZlNSUWZ2c0xGVFZpdk5PR3ZINWZn?oc=5",
-      "publishedAt": "2026-12-19T06:20:28.000Z",
-      "severity": "high",
-      "titleZh": "现场直播 - 12 月 19 日的示威活动：人们担心圣诞节前夕法国各地会再次发生 10 月 17 日的示威活动，其中包括抢劫、暴力场面……",
-      "content": null
-    },
-    {
-      "title": "France deploys 70,000 officers ahead of fresh Christmas shopping protests",
-      "source": "Daily Times",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGNGaTVVQ2h5QWNJVURlWmhUdnpCdVFfdnFTTEl0N21fUW5uU2JmSE1lSUJWUTNTend6MUM5MGVkS2tseDZaVXpOVW11ZmVNMTlYMTd4MGRpWUNqakZyY2xxeFBiTTZMV1BPeU1iOHlIWmZKbml6RjVfNHRPVTJfdlZQNUpyQzV5X05xUFozMVE2LV80RUh4T0xNcHNmLVBkQXp3T3NiOGgtS2M?oc=5",
-      "publishedAt": "2026-12-19T06:04:46.000Z",
-      "severity": "medium",
-      "titleZh": "法国在新一轮圣诞购物抗议前部署了 7 万名警察",
-      "content": null
-    },
-    {
-      "title": "Grève des dentistes : un chirurgien-dentiste peut-il refuser la garde du dimanche, et le préfet peut-il le réquisitionner",
-      "source": "Hassan KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHpQRUI0UkxUdVBQTDhHQ0EtWnVETEFGM1ExN24tNnpIN05OZFEtU3cyUklIN3hvdmhwTmJBXzRPRjBqc29tOTI2bEE0SVZMNnpHM2JoZ0E3TEhEbk1pVUR2d3E5T1FEMTBJVlRxNGVxSWxKQmpSUEpzelRZcUVqakxlOUVhSFFZck5NX0dTS2U?oc=5",
-      "publishedAt": "2026-12-19T05:39:00.000Z",
-      "severity": "medium",
-      "titleZh": "牙医罢工：牙科医生可以拒绝周日值班吗？省长可以征用他吗？",
-      "content": null
-    },
-    {
-      "title": "Manifestation samedi : Paris cantonne le rassemblement au cours de Vincennes, Lille ferme son centre",
-      "source": "Stéphane Larue News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRXFOWXdIZDNGTDBGYVplWHpVT2FncTdiTi1CSkNZMmpwWW9DZnlIdFZpaFhGNDd3UzduczA4RHd6c3JyYUFDQ3YwMm1ZVWVxRndGVW5yZXFGT0d5UDhEN0docEQxSFFCSTlTMnZKbXN4TXpxcVk5ZjNDOU1fUUlla3VaaXFOaVotVFJua3VWNW42TFJUeXFZYU44bkdTbWtmQ21rZEVUSXMyam42SWxNTTJMLTNGeEdEeEwwdzlRZjY1QQ?oc=5",
-      "publishedAt": "2026-12-19T05:18:55.000Z",
-      "severity": "medium",
-      "titleZh": "周六示威：巴黎将集会限制在文森期间，里尔关闭市中心",
-      "content": null
-    },
-    {
-      "title": "Manifestations: la crainte d'un samedi à \"haut risque\"",
-      "source": "BFM",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1FFaDctMFROWVRrZjVrTFNYOURPTERUeWY3ZU45all6YkVaLVU0U3VJbDJYQ3RHZ2NtdGhWTDRYVWU0Q1E5UG1xOHF3TXgwcHhhRGM0RDRRVHRBNEd3cFJxT09KN0RxZ1hiMFZZX2hsNWNUc0dseW91S2k2T3VIT09fOFNBbXhKUTB4WDg1RG9nZkYtYWdldk1xa0tEZDJ1T0d3bXhCZjhqemhGQm1iNDVtZFlvTFg3bzJRWnZTcnI?oc=5",
-      "publishedAt": "2026-12-19T05:09:41.000Z",
-      "severity": "medium",
-      "titleZh": "示威：周六“高风险”的恐惧",
-      "content": null
-    },
-    {
-      "title": "France Deploys 70,000 Security Personnel Ahead of Fresh Protests, Bans Paris City Centre Demonstrations",
-      "source": "Dainik Jagran MP CG",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMnQ0S2tnWWRDbi1KdUxtRHdPNDJVcjMzUHotbUpjMXhnajIyRmttWklwOGh3bDlNeDU3QUtJdFJTVFp0UjRnUGhmME1iSnJHWTlzSllFOFlEN3RnUU9EYkNxNGl3aFdZeHVBQ25VSDNDejdoeWFXSTlWNk9UeHRQcEN6LTdRT1VKQTItVC1KbnF1OHROME93bVVDaG4zZjJ0SHdlbVI1OFZScW9wTkUycTRONFRQYzVvX1lGbHNRVEl4SXBHLWVYMlVBQ3NWZw?oc=5",
-      "publishedAt": "2026-12-19T05:08:55.000Z",
-      "severity": "medium",
-      "titleZh": "法国在新的抗议之前部署了 70,000 名安全人员，禁止巴黎市中心示威活动",
-      "content": null
-    },
-    {
-      "title": "India, US, France lead world in protest activity in 2026: report",
-      "source": "The Express Tribune",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVNPR1FNSmw2OWNGOFphTUpKUF9SRGhaMWg1aFdhMHVNdjBLdEktYjBXcHlRbXZqcWRWM2JmOG1CUGZTdzhEaThnR3AzQjdOMWZqckZLTlRNUWVOa0ZFWEZTR1UyMDAyWVYxTG1hVXIxZFB1THlvTV9WcHRkR1lPd3hjMXhDRVJvR1VCa0R3bk1TUV9HM1ZHSWtvYXJzejQ?oc=5",
-      "publishedAt": "2026-12-19T04:38:46.000Z",
-      "severity": "medium",
-      "titleZh": "报告称印度、美国、法国2026年抗议活动领先世界",
-      "content": null
-    },
-    {
-      "title": "Station Grand Nord, rap en famille et rugby samedi 19 décembre",
+      "title": "Le guide des courses à pied solidaires en 2026 à Paris et en Île-de-France",
       "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa3NxSE15cFBtZE9nbUliNTNPc1k0aWs3cF9qcU5QN3M0T0lZMU41MnJybVlwaDVCT2k1aWxWWEFHczNWUkFxZlNOa3pFWmNNV3R4V0Q2NlJpUVJzOWI3al81LVV2UzBjOXN0b0pzUUU1MjhNcTNvV3o1WXpweTJDUUdqU0hsMzYxUGpSb3hrX01lNDRaaHQtNnI3YXVyajdEYTlUbVVWbnh0TXN2TVNINzRnRGJNU1pqRUxZMElGblVEdC1D?oc=5",
-      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWVp3ZnlDREM5ajFNMmFwNVZEX1NaV3lhcmZaVk15UnUwVlJIYkZibjlqTUY4RFU2cUthTjhEeFFtR0tqZW4xVl9HUDNmUFZ0WWh6Ym12UEhydjY5ZU54NGdWWmVkeDdRTVBnTWItc0ZOekdiR2duWGJHa1Ftem05NlFIRmFPLXlBS05VNjdMNEc1b1hpZ21zd0dlUFNmc05KSC16bUk5U3VlY3JuQ0tzUjJycXF0bW1VZm5yelR5bUctb2hVQWhKRVUzOA?oc=5",
+      "publishedAt": "2026-12-19T12:27:40.000Z",
       "severity": "info",
-      "titleZh": "Station Grand Nord，家庭说唱和橄榄球，12 月 19 日星期六",
-      "content": null
-    },
-    {
-      "title": "France deploys 70,000 police against cost-of-living protests in Paris",
-      "source": "NewsBytes",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHNLcS1aa2NNbXlmV3VtbXd1SXhuWHFaZUc1MWp5NUIzWnNsczlrdFU5Z3JfUm1DZnJveW8xa01qY3BybnZTUV80eFIzYldhWi1GS1VsZU1SWEhia21hdGpkTnRYaUhpZEhCWkpLUU55Q2NDZUlLU0hEWHlZeUZOOHVVTV9vUFAybU5JNWJhemFRMXhBUGthTmc3eEowTm42cU9TS29SM1M2YUhqQ05rOEhvTQ?oc=5",
-      "publishedAt": "2026-12-19T02:59:01.000Z",
-      "severity": "medium",
-      "titleZh": "法国出动7万名警察镇压巴黎的生活费抗议活动",
-      "content": null
-    },
-    {
-      "title": "France deploys 70,000 officers ahead of fresh protests, bans demonstrations in Paris city centre",
-      "source": "Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnJMRW5jMEgteDFkV2FieVVLRFRYOS1sa3JOU1luZGN4aFRaUVpUT2Z1Mld2cHhuZjdra2tNMm1BWE95d1VTQlFBTlBVeWJSSE5VV0dJMjZqZVlweWNlb2xoYjA1SVlxaFM2b0VFcVlhaWdPTldLUlhTQ1ZKSzNadzVkTHp5NXE1bkJFaURSM2IxUURtZWVRVDhENUdEN014YVF5VUFOQVpvSW5laGc4Mkdlck5kUE1XTVFpWURNZmc3ZVlMNTBtcU9WeFBkNnNNTDB5VENEONIB3AFBVV95cUxPTkZHQy1PbnF0TGpEMXRBbE9zeWJlMl9NdjBvWmtmZnFmSk40ZXl3SDIzaHB3YmgycXJCQXRSQzVYOVhaNGllLXM4Vk9iVS1vN1RHNDhfZXJpSTdUSjEyZVlsMGRLNXNiR3FDa09SOFFYMURYemJwbzB5dm95Z2ZtNFdRVmpfVFJoUW9jMHRULUtUZDhWU1g4a1oyWVA4UVNzRjF1aGZwX1o2QXBTdUF1RHpzSERyNHU3bk9iam81dThwMzZEc1VRSXhpRG1tV296a00zQ2xGQ0tnQjRW?oc=5",
-      "publishedAt": "2026-12-19T02:46:33.000Z",
-      "severity": "medium",
-      "titleZh": "法国在新的抗议活动之前部署了 70,000 名警察，禁止巴黎市中心的示威活动",
-      "content": null
-    },
-    {
-      "title": "France faces fresh protests amid Christmas shopping rush",
-      "source": "The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUJEQkdtYXQyb0ZCWDVibmx0T2hFQm16SDR1SkowWXY5WHh2RXE1dVZtUGtoU0prb19JNWFlcnY0Si1CdEdrT0JKa1ZPS1RyTUNSelNHcU41VklZemk1RW5EakZhVkJMT0RnX1BmSWo5Q3dmdWVMamRYWjV2R2hJMUlXZ2NmREhZdjNjekpBTlM5WXdZRzdLNlpabUFiU2s?oc=5",
-      "publishedAt": "2026-12-19T02:00:00.000Z",
-      "severity": "medium",
-      "titleZh": "法国在圣诞购物高峰中面临新的抗议",
-      "content": null
-    },
-    {
-      "title": "France deploys 70,000 police to prevent repeat of October riots",
-      "source": "South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEMtOThmV0tzNGNCTTA5dE5DZzIzcllkM0VHYnU2OVY5VHgwajlLMURRbTVnQ3hKVFhQaWg0V0hTTm5yRFppNHFSemFFTTdlcGJYUzNNTDVNVS0wUWtFWGp5MWRDZktHWkNqbXZmRTdCZDJ1MVhYcWVKQU5NUG92VzNpVzRoVE5qVFdQTWt0V2RCQkN3NEJnd1VmeDhkNkl6QjJFOHM3UjVOX25nNnJlNNIBsAFBVV95cUxPTUxBUDlmNDFhZUdkNktrZDlQVE9PVjdHbTVxMEVWMDRqRl8yamY3eEN5NHRMNkZqazBpZFViTWxPbkMzdjUxUTIxTVhLYnpQWHNpcUVUY0tzSGZfcUhEQWFkZTN1QndFUzlfYUNEUnc4T1dhOHVyX3UyLVRwX1ZSSEQ0aXNuMm1WWUl0M2RSenNFaFgxUGFLbW1kTGdSWFc2c2szVWhYLWNFUmRmUklQMA?oc=5",
-      "publishedAt": "2026-12-19T01:47:26.000Z",
-      "severity": "info",
-      "titleZh": "法国部署7万名警察防止10月骚乱重演",
-      "content": null
-    },
-    {
-      "title": "Interdiction de la manifestation du 19 décembre à Paris : Réactions et enjeux",
-      "source": "actu-locale.fr",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVBIdW91cHhJQ05TUVlqRlBaOVlURVZ4STJDamkweTNNR3Y4bWRTRDlUVjBYTEZFQk5aQU4xOXk0azVzQkFlOGxOZk95aUdZS1h4Tnh0Z2xTV0pYZHBoNG5JY3BJODVnV2RsS2JtTTBmOHpHcmoxd1ZxNUFYOUY2Q25tMW5uekQtWnN1NnZzMlVyZGdHRG00bmdLM1BWRElJRl9tMzNxVQ?oc=5",
-      "publishedAt": "2026-12-19T01:39:52.000Z",
-      "severity": "medium",
-      "titleZh": "禁止 12 月 19 日巴黎示威：反应和问题",
-      "content": null
-    },
-    {
-      "title": "From Hormuz to Paris, conflict's human side captured",
-      "source": "The Express Tribune",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXZrd2xmaHBIT2c0N29lcG5qQUZPNko5cXhCRDNGU0d5ODZGb09SOHcyblFVVVppTHVXbk0tdldFb2s5dm5hU0FuVC1XOV9FQzNRa0FCWTUwakVfNjlqRDRuaS1xblJqdDlWbFRKT24wbHVrT0tjWUNzcjRWUnVkRkZCVFhxN3dwNXhVUmRGQXDSAZgBQVVfeXFMTXBuVzdMdUUtZ1FxdU1tdmk4ZVp0dE0wRi1USDRVMVdjNXBVanBuSGZTSl9KRnFHaFVzZEQ1R0diRk5EMlFpNEpqaDdRRGdELTIzVnYwQnFNSS1yYWFjQ095S2J3blpxRllaejZzdzZWZU5FVUFHZWJSbGRJUzFYaG5HRExuM2lHZWp5ZUl5TlEzZ0FGbmpSbDQ?oc=5",
-      "publishedAt": "2026-12-19T01:02:26.000Z",
-      "severity": "info",
-      "titleZh": "从霍尔木兹到巴黎，冲突中人性的一面被抓住",
+      "titleZh": "Le guide des courses à pied solidaires en 2026 à Paris et en Île-de-France",
       "content": null
     }
   ]
