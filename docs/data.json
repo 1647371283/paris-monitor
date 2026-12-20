@@ -1,11 +1,20 @@
 {
   "success": true,
-  "today": "2026-12-19",
-  "updatedAt": "2026-12-19T22:57:42.898Z",
+  "today": "2026-12-20",
+  "updatedAt": "2026-12-20T01:50:10.791Z",
   "events": [
     {
       "date": "2026-12-26",
       "articles": [
+        {
+          "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+          "publishedAt": "2026-12-19T21:42:45.000Z",
+          "severity": "medium",
+          "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
+          "content": null
+        },
         {
           "title": "Shopping de Noël d’un côté, manif contre la vie chère de l’autre… À Paris, le récit d’un étrange samedi",
           "source": "Le Parisien",
@@ -23,15 +32,6 @@
           "severity": "medium",
           "titleZh": "法国示威：本周六动员了 73,000 至 100,000 人",
           "content": null
-        },
-        {
-          "title": "Mobilisation contre la vie chère : 73 000 manifestants samedi, Paris tombe à 5 500",
-          "source": "Stéphane Larue News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzVITWRSVU5FUUdpZ1VJRWhWX3FkMVYwWGFRNVFvZkdJRVRoNnBzNnJqanMwbFRGa2pFY0l1bFBEc1p0eHRrcHY2eUxERVZRUmVQVEpCcmVwMXJfWml4YXRod0F0c0FVYVlKNnVGNVNwSWNLdmRPY0RuM1NLZFdQa3htNFkzWHVWcGVTSG5McTdYS2dTQUczb3ZmR2N3anJnUGEtdHpHTWFIUQ?oc=5",
-          "publishedAt": "2026-12-19T18:14:08.000Z",
-          "severity": "info",
-          "titleZh": "动员起来反对高生活成本：周六73,000名示威者，巴黎降至5,500人",
-          "content": null
         }
       ],
       "places": [],
@@ -44,12 +44,12 @@
       "date": "2027-12-19",
       "articles": [
         {
-          "title": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
-          "source": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdzhLSHFFMlRfRVJTSDdFMzBoQTM5eXNsYVcyN1VSZzlJV2ZfUndEdmI0dGxheXduUERLdzVpUXdaM0thZnBUeEg5bkdFYmVoVlBMLWJYTkpTRzFENmFRRHE2UWRmdmtBbEFGSkFIVWZoWjVVeFZ2RTRBT2tFOE1tSGlVU051d0FCWjNKM3VZR3h6ZUw0c3g2WHhJbElpdlhCU2E5MktkX2FYX2twWWxmN3RtLU1XQmp0Z2VHcENTcXdiZUlORHZDTEtGeWlKR0xlTFozZEV5MTdjT1dZbXNZMFVrYkdfaFZ1ZWwxLUtBa01FMlM2anBBMVNOVTNEbkZ6cW9Gbnp6c2QtandYa2RqRmtkMWxtdTJTa09BcjE1dlY?oc=5",
-          "publishedAt": "2026-12-19T22:35:48.000Z",
-          "severity": "info",
-          "titleZh": "12 月 19 日的动员：洛朗·努涅斯 (Laurent Nuñez) 认为，对警方来说“这非常复杂”，但“系统运行得很好”",
+          "title": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+          "source": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbTNHaVJfWFRBZGsySDdRd0VnMy1MSGEwY1l2RHJVV1JabFIzZGJQck9tT0gxSWlPbHBRNkZnRVlPN3Rtb0xoZ1U4OFlpRnJ0cHFmNkdQLU5RMW9zWUhBV050NVpZTlU5V1VBTV91UERsY2g4LUFRTTJoNE5LSGZscUNhNk41UDdYMDJseURMaElDd2c0S3pCUGh1UE9sMWpUMVVnMkliM3NfVGhUZHplbE1lWlh4ZmN0Z25qQ1RTTWJpaWhwbUUxb0tMczZkdnVnREVZWDYwVzFvdkIzUEtXTDZKUjlzVjFXYTF3RFlJcTNiRWdkRklXZTJZTHVqQUMxcm5JVFdPQmpPenZicUE?oc=5",
+          "publishedAt": "2026-12-19T23:25:51.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 19 日的动员：法国各地示威活动遭到阻止，并分成自发游行",
           "content": null
         },
         {
@@ -71,6 +71,15 @@
           "content": null
         },
         {
+          "title": "Manifestations du 19 décembre : des cortèges sous haute surveillance, 662 personnes interpellées en France",
+          "source": "franceinfo",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTUs1VENQUVV1NWN5N3pHTHh0NnJ0WXJJTGkxd2gwdVRUY2tTYjBqVlQzTFlVMXdwOEF1Q0lKSDB3Qkd1X3dXYk1tR1N1NFdQOF9EaExiY1VoRExYOFROanJKNFFKeXdsTTN0WlE1MkgwMHlCaHREdm4wSmZDczVWZFhQakFPS2RvMVFrNWtWN1l6blJBUGdUSTNnUU1VbW1ITUdRUXJUUXlyN1hhU3BmTTNhZ0JnbGtUMkRvTG9oNkRxdHVqREV2NU5SN0UwV3hVVjdfbTZleHdzYXNIZEl6UTdVNjExb1QzeHprelZJLTlNZE4zVEFz?oc=5",
+          "publishedAt": "2026-12-19T19:29:16.000Z",
+          "severity": "medium",
+          "titleZh": "12月19日示威：游行受到严密监视，法国662人被捕",
+          "content": null
+        },
+        {
           "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
           "source": "Le Figaro",
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONlE2aUtKSjh6TWs3OXlFbVBCOXYxcVVsX2RUcHdTeURFMWhLN1FaS1RqaVlyVERTZDE3TE9JRVNWSFYzelp6dG9ITHExZVN4dktnMTJidWEwdXBENEdjX25rSFBxcUFhTE5WbnlmU25pSF81aWNqUWc5T1VwMkI5ZE9UQ1RoLWNINHhnNkJ3TG01dW9JWm9EQTFDLUduWWppdUdfUDBvMTFwRlBsLXBJUEozQWRVTTk4VllHdnNHR2NUMzBfdWJCY1gyeWl2U1RIOUQxNzRqSUFMdXhpRmU4WUdNQ3hpaEx4dlZBRFU5bWtnaUN1b3piMWQ5Y0hTWHJJdGtiNzd2cWRRS2s?oc=5",
@@ -78,40 +87,89 @@
           "severity": "medium",
           "titleZh": "12 月 19 日的示威活动：动员率的下降和警察部队的强大使得避免“10 月 17 日之二”成为可能",
           "content": null
-        },
-        {
-          "title": "Mobilisation du 19 décembre : \"C'est un triste constat pour la démocratie\", selon la Coordination nationale des Gilets jaunes",
-          "source": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTFJ2ZUFpNFRyRzFFNnpuMnNaSF9UeWtxY3JsSmtqXy1YX1BVbGFveVdPRTk3WDVXS05OdGcyUS1JUmd3cmFwN09QOWx4ZXlQR0tDbGxFLUo1ZEZEZ3FQUy1BUkpkTVk0NTdGb1JleEpLQ09FOGY2NUVldmxYMWpTLTVHcGJFUjF5TnEtLVdERUoxY1IzVTZzcXRhZUduVkF6dVdPWXpCWWtfLVlHRlRiVTJENlNwbGZ3NDR0UklsNGI4T0lJYW1zUWVFUFQtM3AwZXJCVFRvTDI5WWN2aTlQUExsMHBRU3ZkZWRWbldnRWhLWWpzZnctRW9XY251RnVUZXJ2eVhkU2dsZ1Z5OFRj?oc=5",
-          "publishedAt": "2026-12-19T19:19:41.000Z",
-          "severity": "info",
-          "titleZh": "12 月 19 日的动员：根据全国黄背心协调组织的说法，“这对民主来说是一个悲伤的观察”",
-          "content": null
-        },
-        {
-          "title": "Manifestation du 19 décembre : 73 000 personnes mobilisées dont 5 500 à Paris, 662 personnes interpellées",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeVVCeldrZDk1VEhLaEtwMEcwVzdWcjBvaWJ1YlFBTVlPWFpTUnpEM1JYU2VCazdjUlc2dU4wLTdsUVhkOURzRjA4Nk5GaWJ0VVlQeEh3VUplZ1hOMjFWaENBX0VuTG9pVXlLUW1jZXBGRWN2WGc5WkJCN0VKNG1lTWMwWHA4d29RMm9yWTBfX0NSTlllSENqdkRmdVRYeVRibEVkQWVWb1ZZMFNsdUF1UXZISTRPaFNHc2Z0VldpLVl3LTcxVGs0MDA1VWtaUW1QeVJqMUdPRThocHJyd2hUeUJhWm5Vd3BxZGtVMlBUX0ExaTM3VXZWZlZtYXJXS0oyUVlTcGFiQWhlQQ?oc=5",
-          "publishedAt": "2026-12-19T18:57:32.000Z",
-          "severity": "medium",
-          "titleZh": "12月19日示威：7.3万人动员，其中巴黎5500人，662人被捕",
-          "content": null
         }
       ],
-      "places": [
-        "民族广场 Nation"
-      ],
-      "districts": [
-        11,
-        12
-      ],
-      "articleCount": 6,
+      "places": [],
+      "districts": [],
+      "articleCount": 5,
       "clashCount": 0,
       "status": "recent"
     },
     {
       "date": "unknown",
       "articles": [
+        {
+          "title": "DW News. . More than 70,000 people rallied across France over the rising cost of living. Protest bans and a massive police operation failed to stop the demonstrations, disrupting one of the busiest shopping days before Christmas. #dwnews​ #france",
+          "source": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2x0NWx4TVhQQnRTSEJHdHcyM2xtNEoyWU1KV01JLXpmSDM4eUEyRjZPcWR0QVpaQ1g4Q2FrUVFjS0oxN2ZmNkhhNUJ2eklUQlVlc3ViTU9UR2JrR1dCWk9nanU1UGpUNExUWU5McTdxRFZBSDg0YUZtaHVMa3d0SjV3bGJTdFFxbmU1Mk1IM2ZwMEV3X2RURndFTmd0VjZWTmw2SDZhWDV6RGFWa05Ya0l3dTdub3dYQzFuMW93LVdSeVQwMG1nUEtaWk9GLTh1OENzWWtNV0ZZU2tmSEZwYVpR?oc=5",
+          "publishedAt": "2026-12-20T01:30:10.000Z",
+          "severity": "medium",
+          "titleZh": "德国之声新闻。 。超过 70,000 人在法国各地集会抗议生活成本上涨。抗议禁令和大规模的警察行动未能阻止示威活动，扰乱了圣诞节前最繁忙的购物日之一。 #dwnews #法国",
+          "content": null
+        },
+        {
+          "title": "Hundreds arrested in France anti-govt protests",
+          "source": "The Express Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS25YalA2SFRRMzNQa0VGZHpCU205U1E5em4zZWpOZnF0cmMtbldQVW5mNGhrS3NKbk1ON2EydzZvbTk3M2VRR2RxT1NWTndmQkNpTEVnS2pMWlBjUkMzbE96YW85YU1rZmpSM2xYY0twMklCWV85UG5FelpuM1IxV1dEa0xaTmV5NWZF0gGTAUFVX3lxTE9FNFk2N285c3pudXM1dC1OMEFwdVZHaEhremJGMXJ0TnVCU1hZZUYyVUVlLWFCRTRUZDNNdFZrMXhGMWFFMWZfTUQxbzNfdXFwR085T3NZRTlsTGN4LW1VR1FOX2lxRlJqRDdQWVN3NFAtYlNQQmhraUd3M3pCTzlkRUJjeTVsTW9iYmtuNE9ZRmtBMA?oc=5",
+          "publishedAt": "2026-12-20T01:22:39.000Z",
+          "severity": "high",
+          "titleZh": "法国反政府抗议活动数百人被捕",
+          "content": null
+        },
+        {
+          "title": "Protesters defy ban on demonstrations as more than 70,000 people march across France",
+          "source": "Nine.com.au",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUEwSERqXzFTVkRKZmotWGdSWTRRVkhFRWloZTUzVWxKaVBnbTFrQ3RXSERLT2gwQnFNYjJRa1lYWEluYjFkdWVYVWZjU3kyUWxNTU5nbFh1TG14T0ZZeVFKX3hWTzhmREJBOXZxRlJlTG14enI4cFduRFRPV3FLN0w0bkZKNVlLN0d6dV9LS1dsdk9Ja3ppQV94VjZqaW96Q29sVW5CdFhuSmViVGFubjZMaExYQ0hOVWppNXJWakV4Smk3azRXd2RTN3Y0ZTNxb1pMQzJqM2JsbnM?oc=5",
+          "publishedAt": "2026-12-20T01:07:49.000Z",
+          "severity": "medium",
+          "titleZh": "超过 7 万人在法国各地游行，���议者无视示威禁令",
+          "content": null
+        },
+        {
+          "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
+          "source": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVhNVUpJN0hZMWV1Xy0xLUxLaXE2Q3lKb1lWaXJHal9ldzdOaXdFSTV5dmNhblBOYlNQd2tMdzY3bU85NC04elN4b2FZaTFKakhTM2J2MkN1YWhVTXlkWnI4ejFVMFdXZFJRRlVUZy1raXkxZTBXdXAzazJINEJEUG94aDg0OFZxdU1hZVJYWkgzdFQ5RVBSMVMtT2JRRlltRTBYZ3dqN0ZEQmpTelA4U04tdFVMQ2F3MnA2d3ZJbEZPVUNI?oc=5",
+          "publishedAt": "2026-12-20T01:02:01.000Z",
+          "severity": "medium",
+          "titleZh": "法国部署7万名警察参加全国抗议活动，禁止市中心示威",
+          "content": null
+        },
+        {
+          "title": "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris",
+          "source": "Khabarhub",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTzl5cE80Qjl6a0dkOHl1OXZWT2ZnUEV1UE9zSjBQWUJ6TVVuRFU4UndlcHhrWTNKQ0VOLUd4NTJHQk1Lb1dsNzRVaWxyQkFNNUtlSUp0NDA?oc=5",
+          "publishedAt": "2026-12-20T00:37:58.000Z",
+          "severity": "high",
+          "titleZh": "巴黎7万多人抗议，警方施放催泪瓦斯逮捕数百人",
+          "content": null
+        },
+        {
+          "title": "Police intervention against a protester in Paris! Two police officers pinned the protester to the ground and detained them.",
+          "source": "Haberler.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeWNrbEU3SnFBTXN2YnB3NmRmZlU0UUtsSWN6UDVlb1U1aElVTk1YeFE0RmRHaEFjWGVENXRRZVZjM0lWdWxYOEY0WXd5U1NsLW1VVmpWeUsxVEY2OUtXZjdmX2ZRa0Y3eVhFdzAxakdqU0tXdU9PdnZWZ0NTZzFIQWxyMXhoaXVJ?oc=5",
+          "publishedAt": "2026-12-19T23:43:11.000Z",
+          "severity": "medium",
+          "titleZh": "巴黎警方干预抗议者！两名警察将抗议者按在地上并拘留。",
+          "content": null
+        },
+        {
+          "title": "French police arrest 662 as cost-of-living protests disrupt Christmas shopping",
+          "source": "联合早报",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2lud3RqOHU4djFTN3RKZ0RmRVEzTGVYV3pIalB5bUI2SVRsLXNLZ0JiNHk0T2hzZnR6R2RnS25OU1p5TTNEQUFGM3F1UEw5QjZhMDlIZk1wUWlmbVZCOWs2RFdVc1dVUkZjRkxhclc1SS0tb2l6TTZNU0RNN0JOUTVpWl9NUVJfMmMyMGtKSllDNHVnaVNCT0M0dDlWQnkzTGo0U25oUE85cGRpTXpCX1lR?oc=5",
+          "publishedAt": "2026-12-19T23:15:53.000Z",
+          "severity": "high",
+          "titleZh": "因生活费抗议扰乱圣诞购物，法国警方逮捕 662 人",
+          "content": null
+        },
+        {
+          "title": "Police, courts, crack down on France's pre-Christmas protests",
+          "source": "CNA",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWlNcjRKbG14RmhvREJOVmt4Ynh2ZmNFLUFtTlFoeE9pbWlPSUJnck1kWFVOdjNlTFZfWnByM0tnbDNCb3FHajVIRkdNUU1qNWE1Ui1PXzczbWNsd2VaY3E4SmQtYVluZWowTHNEc3J6cENUZVpOZmxKUlZDbVlkOEtyUXF0OVYyS2RjY1lCZmtWbGFiNjVKbEp1RVBmbXVWVEI3MjhBUzVseUpVNTRjTg?oc=5",
+          "publishedAt": "2026-12-19T23:15:23.000Z",
+          "severity": "medium",
+          "titleZh": "警察、法院镇压法国圣诞节前的抗议活动",
+          "content": null
+        },
         {
           "title": "French police arrest hundreds as cost-of-living protests sweep country",
           "source": "Al Jazeera",
@@ -134,9 +192,18 @@
           "title": "France’s Cost-of-Living Protests Fizzle as Police Nearly Match Crowds",
           "source": "The Eastern Herald",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3RWTjZFSGhoRFljWnFkamItbXFVQm9zSjBJMk1QRXVPVndQTGRjR2VVTWN5eE1DMkdWeVlMQllqNHZmV2MzdXl3Qzc4aHBXZXNOUW9rdFJseGtQQjlSX3I1SkRseExxU1EydUJjWVZaTWppVjgtc2V6OE0xZDRMajl2cHpPQQ?oc=5",
-          "publishedAt": "2026-12-19T22:20:19.000Z",
+          "publishedAt": "2026-12-19T22:29:50.000Z",
           "severity": "medium",
           "titleZh": "法国的生活费抗议活动因警察几乎与人群相匹配而失败",
+          "content": null
+        },
+        {
+          "title": "France presses crackdown as protesters defying restrictions in Paris",
+          "source": "PressTV",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYWpTcTlONkdBaVFkS2ZpVHFnRXU5SDBESjF5QUdpQ1h3LUFFR3dHRHdqSGQ1NVA2bXBrcFZ6MlJlaFNKdEh4R21aWkdYRUFUVndnUUNXLWhaX1J2SlJFcVhnR1RLMjRhMnNHZ0hzc2lKc2puUlZnbDBkWmlmeFlJemkyREpDU1JzbEhmR1M2QThMWHRXTVNjbGNGaUN6WmlwOEhnVVVTdDByZGFmT25URmd2ckNlbk9pMmJj?oc=5",
+          "publishedAt": "2026-12-19T22:27:39.000Z",
+          "severity": "medium",
+          "titleZh": "巴黎抗议者无视限制，法国加大镇压力度",
           "content": null
         },
         {
@@ -146,15 +213,6 @@
           "publishedAt": "2026-12-19T22:18:00.000Z",
           "severity": "high",
           "titleZh": "老人家庭暴力：妈妈是爸爸的受害者，孩子能做什么",
-          "content": null
-        },
-        {
-          "title": "France: Hundreds arrested in fresh cost-of-living protests before Christmas",
-          "source": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eU15aWN5VHI0MFFsWF9zN2JEV3R0cWRxRGt1MURhTGxGNkdOcDkzT20tX0J1TkJ0ME5GRzdlQThLb1ZEVUNGQl84bnNtUW11RlF4ZXoxb3lfT1Y2TG13bnRyM1NkeXlLUHNjNjZ30gFuQVVfeXFMTzVlcTNTRnVxQS1kRFpJQnBJMy0tZkJDa1N0LWFyUTEzQ0dYSGsxZmVtRXlmVzlYRFFBaHZsNFp2a2YyMmYyQi1nc0JjbTlITEhiTlA0WHlEeWJ4STlsZERhOXpGay1JZzdZYVE5UWc?oc=5",
-          "publishedAt": "2026-12-19T22:17:19.000Z",
-          "severity": "high",
-          "titleZh": "法国：圣诞节前新一轮生活费抗议活动导致数百人被捕",
           "content": null
         },
         {
@@ -176,12 +234,12 @@
           "content": null
         },
         {
-          "title": "France Deploys 70,000 Police, Hundreds of Leftist Rioters Arrested",
-          "source": "Breitbart",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWdBSEw3OTU3TnlXaWpWTzBiSzdRT1RycVprSTdhQ0tBSVBIdXdIQ0RGSnhpZHNpa3p2QTIxU1lWaGpwTzBpQk9oOHk4NXZ0bFRjcngxV0NrVDhNYlJFY1psQzZjbzV0X3QzREllbldUeXFDdkpnY1JscG9SaUdhd2QxR25zOGFSZk5qV0UtX1hYaENOZVFaRTRtNzJoaE0xSllV?oc=5",
-          "publishedAt": "2026-12-19T21:47:06.000Z",
+          "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
+          "source": "inkl",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0xaOTBsU0pMVnhlYlhKQzFxYmNfekg5RERZT1E5S0tEV3N1OEIta2lJSTFiekR3RnoyajRPREJaWnV2WHd1cktfbENJTkJua1l3WWVyWXJwU3NpZk5UWGIxaTNIdzVMbTJpNURpV2w1emJ0QU01ajdhYWNTWGR5Z202S3U3RTlYYlI1Wnh3OC1zUUNWSFF3aC13R0NEY3Rh?oc=5",
+          "publishedAt": "2026-12-19T21:30:09.000Z",
           "severity": "high",
-          "titleZh": "法国出动7万警察逮捕数百名左翼暴徒",
+          "titleZh": "法国抗议者与警察发生冲突，数百人被捕",
           "content": null
         },
         {
@@ -190,7 +248,16 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbS12WXZqUDlSVC1XNnIxRGRHYlRLdkU2NFdwNmlEcGdrMHlKVzNIWmJ0a3hxQkJ2OXMySzBrVTBUMXlQeHQ2X0o0WVRsc2Y1SGFKa0pNakQxcUYyam53dC1WZ1dkbTdkSXBrUU9jR2syX3VtN3FVVFc4M3lyczhkblR2OXNRS1FrTnhlS0pmNU5Bd0NKWVdZZGZsNldjRVhiODFkWG44TjVWdw?oc=5",
           "publishedAt": "2026-12-19T21:30:00.000Z",
           "severity": "info",
-          "titleZh": "实习生或学徒受到主管性骚扰或性侵犯：肇事者面临哪些风险以及如何提出投诉",
+          "titleZh": "实习生或学徒受到主管��骚扰或性侵犯：肇事者面临哪些风险以及如何提出投诉",
+          "content": null
+        },
+        {
+          "title": "France On Edge Before Christmas: Tear Gas, Barricades And Arrests As Protests Erupt",
+          "source": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMElfZzdNRnd6cVo5V010MW1XUUdvSDE4eUowa1huWGNGUFFvZVJuNmh5ME1ZR3EyNF9xOTNhaFB2d3p1QWV5REhmWHFQTWZORmpYNTdtWG1GWGlKaUVFRjdTb0tydDIzQzZJekNOZTB6a29QdTNNdXFybjFYTkNLNTBlN1VPTVBuV2pZM1kwcVBxVWphR09QcU1CWDNzODJfMS1QeTlEU3Y0T0phNGV4cVZaeUFid9IBuwFBVV95cUxQT0VuTjUyZlU0N3M5LWtlSUE0MnVNWDcxdkdCNl9TVEtYQXZVRGNCY3h6S3BfdlNQNUFrU0pIZGpvcElWR1VXYlFaVGo1WGhUZExtZm9aQmRRWE1qQUEtTTBhRVk3eGFrOFRyTkpwSGxGbVhzMUJ0c1ZSX1ZuOWptMG5GSnZyLWxtaXRJUXZiTFN2b21hNzR5S253WHRQcVl6X2tWa3dLZWlwU2JpOXpvZ09WdmZKZ2loQ3RN?oc=5",
+          "publishedAt": "2026-12-19T21:27:26.000Z",
+          "severity": "high",
+          "titleZh": "法国圣诞节前紧张局势：抗议活动爆发，催泪瓦斯、路障和逮捕",
           "content": null
         },
         {
@@ -200,24 +267,6 @@
           "publishedAt": "2026-12-19T21:25:00.000Z",
           "severity": "medium",
           "titleZh": "巴黎市中心在圣诞假期第一天封锁；部署7万人参加全国抗议活动",
-          "content": null
-        },
-        {
-          "title": "Protesters defy ban on demonstrations as more than 70,000 people march across France",
-          "source": "Nine.com.au",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUEwSERqXzFTVkRKZmotWGdSWTRRVkhFRWloZTUzVWxKaVBnbTFrQ3RXSERLT2gwQnFNYjJRa1lYWEluYjFkdWVYVWZjU3kyUWxNTU5nbFh1TG14T0ZZeVFKX3hWTzhmREJBOXZxRlJlTG14enI4cFduRFRPV3FLN0w0bkZKNVlLN0d6dV9LS1dsdk9Ja3ppQV94VjZqaW96Q29sVW5CdFhuSmViVGFubjZMaExYQ0hOVWppNXJWakV4Smk3azRXd2RTN3Y0ZTNxb1pMQzJqM2JsbnM?oc=5",
-          "publishedAt": "2026-12-19T21:03:17.000Z",
-          "severity": "medium",
-          "titleZh": "超过 7 万人在法国各地游行，抗议者无视示威禁令",
-          "content": null
-        },
-        {
-          "title": "Manifestations en France : affluence réduite et tensions dans plusieurs villes",
-          "source": "TNTV News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0NmZEZDMUoyZHRxTnJyakxPVnpmam5IU19NcmxCQWRseDBQRlZzY0Z0NzJNTTh4Q0FQNDhXNXQ4ZkFadEkyZGdIUXl1RnNhRVl4QndxUUZyRFpzc01CMlM3b2x6NHQwWjdyQklscHMwZENRMnhuRVhOb0Rhb2ZDckNCbFVSYzBEUzR6UFpwcHZkMTRxTkNpX0czUm9FLV9IT3NSNnJCMHBIN0k?oc=5",
-          "publishedAt": "2026-12-19T20:57:23.000Z",
-          "severity": "medium",
-          "titleZh": "法国示威：出席人数减少，多个城市局势紧张",
           "content": null
         },
         {
@@ -266,15 +315,6 @@
           "content": null
         },
         {
-          "title": "Police arrest hundreds as anti-government protests erupt across France",
-          "source": "Japan Today",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMlNTZWV5MXFwTFczc3oxN1puZEh1eXdIM09QOElqZWdTVnhiaXpOOU1lblkyY01QSWdIclZIak41NzEzbGRRVUhiaEx5Y04zdGNDV0ExM3pSQjFPZER1WHZuRFRwdHE5WUhsMklGdHFJTjZnQW1qV2pqdDM1SVIzWDNhMzh3TC1FMzFObktjMHdjQkduQzN0ZXhnNFdYRGZyWVZNNm91RklkaEJjNEN6UHR1d0JFQXA0SEo5T3BsVnBEZ29MYzN3?oc=5",
-          "publishedAt": "2026-12-19T20:10:00.000Z",
-          "severity": "high",
-          "titleZh": "法国各地爆发反政府抗议活动，警方逮捕数百人",
-          "content": null
-        },
-        {
           "title": "Hundreds arrested in cost-of-living protests in France",
           "source": "Sky News",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObmkzNjhxYzVEXzBzeW5DdC02cFlkM1RKQ29pVVo2SUlJOGUyZFRNc0Y3bW5jQXNRNW05SEJmNXN4bGVxQjFhTm1wVWo4TUpnUmZ2TllTa0lveV9uTUFvQzVaTi1sTmFNdnVaNXgzM0NIMGJpUUNDdnVHZkp3WjEtdWNHUkVOVUhUUDNwWGdHeXliRW1RTGVfbU4zVmc3aFJLal9ua3o0T0xWS1RZNHRFMlRTamtVTHhWWFZSUVVFaWs0azZPa0E?oc=5",
@@ -290,6 +330,24 @@
           "publishedAt": "2026-12-19T19:48:25.000Z",
           "severity": "medium",
           "titleZh": "法国7.3万人走上街头抗议物价上涨",
+          "content": null
+        },
+        {
+          "title": "France : 73 000 personnes mobilisées lors des manifestations contre la vie chère",
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFdPZExpRUVlR1hpb1lsOWF0NjVRZDFjN2hzb2loRzhyWU1OVFlmVzY2SlVGemlmVXE0ZlNLb3NrSGp3VXNtaEstbkxqUWpWdldGbFA2MnlfR2pmdUttU3ZvMGh5WjBwczF5ZkJ6dmNYSDBuT0lseU4xSTZnM3BTTHBiWGl6TnBDRVhPbGlTVm83MWpvcE5CdTB0amtlRVN5MEJSQ1NMalh5UVNjOF9Mb1NvU2VNenN6YVdELUFlWmJaaDFVem04?oc=5",
+          "publishedAt": "2026-12-19T19:42:07.000Z",
+          "severity": "medium",
+          "titleZh": "法国：73,000人动员起来抗议高生活成本",
+          "content": null
+        },
+        {
+          "title": "Protesters Return to Disneyland Paris on Final Weekend Before Christmas as Cleaning Dispute Continues",
+          "source": "Inside the Magic",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FblZaMEdxUEFzSUNFbTJmRm1fVDB4cWpBQ1FCdmRaTVlwbDQ5eGdBWEF6eU5LS1Ruc2lsSjZSd3BwdTNQVG5VSE11MkZoVXM5a0ZYWTZycTJILUZaVDBxbDlrakF0R21KamVmcVhNVWVEQVE4M1RrZE84VHRjLWs?oc=5",
+          "publishedAt": "2026-12-19T19:39:45.000Z",
+          "severity": "medium",
+          "titleZh": "由于清洁纠纷仍在继续，抗议者在圣诞节前的最后一个周末返回巴黎迪士尼乐园",
           "content": null
         },
         {
@@ -311,90 +369,27 @@
           "content": null
         },
         {
-          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
-          "publishedAt": "2026-12-19T19:21:33.000Z",
-          "severity": "medium",
-          "titleZh": "饱受抗议和财政危机困扰的法国获得选举年预算",
-          "content": null
-        },
-        {
-          "title": "Tear gas, arrests as France cracks down on pre-Christmas protests",
-          "source": "Gulf News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUU5rOS01NDlKSW5JcW91YS1NX2NDLTNLblJyZE03VXFtVldyeTdCc285UzVNZm1VNEtIb0pOVXF2Y3JNeERrMUdVWjFiT2J1WEtiSnlseVAzYTRNZWZ4MGpBdjMzblYxeVJHOElXZnFtMnRjVGlrSVJkVlMxaFVGZnA0cEY5REF0aVNxSkcyMncySjJUaDJhQ2lpSUxHbHNoSkozSWVLVzVlZkV2b0040gHCAUFVX3lxTFB0eDdkaUl5NEdiUVN4ZGhSa1AtN04tUlVlY0t2NTJJT3ZwOWlqbW9pSktRN1RTZ3FqdmlLVU45NXZNRHRtS25zSzJweTdHZ191UGpoalAyNG1IeWdKZGlaX1dEd2syX0syMFc2Q05TTGtlMTE1aE9JWklvYTMzSHpvU0VzMjh2N0d0dUJKNW8taHVxYTdjRTM0ZW9zalBDUlRYRU9CYWI2ZklybDZ2dWtmV1JXUFJSemJydmpxSzN5Z3VR?oc=5",
-          "publishedAt": "2026-12-19T19:10:22.000Z",
+          "title": "Hundreds arrested at cost of living protests in France",
+          "source": "RTE.ie",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiVlJiZGdQYTFldlgtTmlpaVZ5NkNDVHNBTjduX2E0XzFIVnZtTkRkbEctVFo2Rk0zS1Jsd0M0bmZvaUV0OHJQTC0ybXk1V1YxRE8xZ1FZbng3NHVKdzRnZ2NmOTlNUkNVcDcxdDgzZFBWQQ?oc=5",
+          "publishedAt": "2026-12-19T19:26:00.000Z",
           "severity": "high",
-          "titleZh": "法国镇压圣诞节前的抗议活动，催泪瓦斯、逮捕行动",
+          "titleZh": "法国数百人因生活费抗议活动被捕",
           "content": null
         },
         {
-          "title": "Cost of living protests across France: Police arrest hundreds, use tear gas",
-          "source": "vijesti.me",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWlaWUtaTkFxT3NWTHh0TkxTdjZLMFc5TEc3cUNiUFdDVk9wWkZqUnFzTUh3UHJwTlBMd0FGRmFQaVZxUG1Od2haNDNaYXFWQzlXREJVejA0N2JPT2tkY3FPQ294dXUxbHhQdzRKNHNNdGxFS0ZNcWdxSFc0OXpSWlpJTTNJUndBcnBtbzBWVmNyaDlBUnBhdVVLTlp3ZnNjLWVNbU1XdVNCR2Jyc01qd28tUU81TnZrN2MzMkxVRS1IUdIBswFBVV95cUxQWkR5a2RCYmJSOUxDZ2owZkhtelFEdHNQMnFuM0RVbFlpQktlQkdYYVNlRHhnczFpSEVjQ3RtTXA2OU1YVV9aSXAxQmFCcklPTThqRS1RY21mN3l5NS04VXVrenhob1h4TEhCVmhQTVJYXzNRUFkwUm9lcloyc3FTaHlERVJhLVNNOWVIMDZNV2NLSXhUdGdCN1djQmRKZFd1bjlsczNNR3ZWeE9oMnAzazZHaw?oc=5",
-          "publishedAt": "2026-12-19T19:07:05.000Z",
+          "title": "France: Hundreds arrested in fresh cost-of-living protests before Christmas",
+          "source": "DW.com",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eU15aWN5VHI0MFFsWF9zN2JEV3R0cWRxRGt1MURhTGxGNkdOcDkzT20tX0J1TkJ0ME5GRzdlQThLb1ZEVUNGQl84bnNtUW11RlF4ZXoxb3lfT1Y2TG13bnRyM1NkeXlLUHNjNjZ30gFuQVVfeXFMTzVlcTNTRnVxQS1kRFpJQnBJMy0tZkJDa1N0LWFyUTEzQ0dYSGsxZmVtRXlmVzlYRFFBaHZsNFp2a2YyMmYyQi1nc0JjbTlITEhiTlA0WHlEeWJ4STlsZERhOXpGay1JZzdZYVE5UWc?oc=5",
+          "publishedAt": "2026-12-19T19:23:43.000Z",
           "severity": "high",
-          "titleZh": "法国各地的生活成本抗议活动：警察逮捕数百人并使用催泪瓦斯",
-          "content": null
-        },
-        {
-          "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
-          "source": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVhNVUpJN0hZMWV1Xy0xLUxLaXE2Q3lKb1lWaXJHal9ldzdOaXdFSTV5dmNhblBOYlNQd2tMdzY3bU85NC04elN4b2FZaTFKakhTM2J2MkN1YWhVTXlkWnI4ejFVMFdXZFJRRlVUZy1raXkxZTBXdXAzazJINEJEUG94aDg0OFZxdU1hZVJYWkgzdFQ5RVBSMVMtT2JRRlltRTBYZ3dqN0ZEQmpTelA4U04tdFVMQ2F3MnA2d3ZJbEZPVUNI?oc=5",
-          "publishedAt": "2026-12-19T18:35:54.000Z",
-          "severity": "medium",
-          "titleZh": "法国部署7万名警察参加全国抗议活动，禁止市中心示威",
-          "content": null
-        },
-        {
-          "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
-          "source": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaGhVVVREVjQ3MEdiRFRCOXlsQkNvLS12SjVOXzhOM3FvdmVuV0xHLXpEcHJ6RmlLRXdrZkNjb3lQaWZxLU5oOExOSDJyRWF3UnYyZzdVVUxoU2x1QmNMcnE4QzFva0FTamt2X3Q4a1FOdk40NXYzdWQ3TEdnSG9XNHZaTHJXSTNCOWdNakZPSi13c2ZFM295V0FJRkNERGl3QTcxT3FycnhMTTBidWNoak9jbVZLaFczUC01cUp5U1FSMk1NMWc3a0NObWg1LXhIMnhOaXM2aEpDNjNqUG1iWklpRV9hRkp4WXJrdFc3bUJ6QWhpRVc1N25oLVhRSWpSbTZLdUhxaE13eVBsMEE?oc=5",
-          "publishedAt": "2026-12-19T18:35:29.000Z",
-          "severity": "info",
-          "titleZh": "“我相信我们一直是隐形的”：在巴黎，首都被警察封锁，全国下半旗志哀",
-          "content": null
-        },
-        {
-          "title": "Video | Massive Protests Return To France: Christmas Shopping Weekend Disrupted As Protests Return",
-          "source": "NDTV",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnNvYndFQTBXRy1aQk52M2UwVTN2TjBuWld3WkJVVURnYXhDMnRjOVFkY1p5X01EQ2pmckJRSVBwWHhhcUJzUGNJWmNiTTRwRlFfS2FNaFZXVENyUGZrQ1VpM00wTHd4X2FyYkJneDg3OTBTWGRkVm9zNWtGajFJMnVSdEFHXzdQV2VHbUVqeW1UeUd6b2tQOWZuWnUxOW9MdEs3V1pqQUNqc1hCbHdZVlVPQTZIWG9LdkV3THk3MkkyZw?oc=5",
-          "publishedAt": "2026-12-19T18:31:23.000Z",
-          "severity": "medium",
-          "titleZh": "视频 |大规模抗议活动重返法国：圣诞节购物周末因抗议活动而中断",
-          "content": null
-        },
-        {
-          "title": "Colère sociale: 73.000 personnes ont manifesté en France, dont 5.500 à Paris selon le ministère de l'Intérieur, l'Union étudiante annonce plus 100.000 participants en France",
-          "source": "BFM",
-          "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNRjRqZUtVbmUwRjBrTksySWdRRnlmQ0gwNXFkNlRGYkI5MkJmN0VpMzY5NDlGdGFVeURQT1RLaEt6TjZUYkVmekI0SGpaOEtObGhjbXNZdlh3NnpTR2E5M3FudGJJVm9zcmVwdFA5OG1rN01lUkFuYVJBM1BsODVqTkRGVzZXVWtLR0k1VzZxejBNWjNITmFDSFZXWnFLVDNCNE1xOGpxQWFuem1iNGd3YkFxM3FSZ2pKdngxd3hpWDJIdTBSRW1ldlRvRFJiVVd0UUk1UE9nUjBzMDg0by1RbU9Ud1BiQ1FmcU5FblAwYW1QVzRMdDFaQnNsS0NWWHZmVWo3QnQ4YWpXUjB3RjhaczJJMmJMaF9Hc0Fxc0J6LXdDVWZtWHBKVU9HMHlIRjhCRldZaUZ2emp0ZUJCcGNKSkRmWVNPWW1OcjBoNWxZelFSY0FvQW9V?oc=5",
-          "publishedAt": "2026-12-19T18:31:01.000Z",
-          "severity": "info",
-          "titleZh": "社会愤怒：法国7.3万人示威，其中巴黎5500人 据内政部称，法国学生会公布参与人数超过10万人",
-          "content": null
-        },
-        {
-          "title": "Grève à l’Opéra de Paris : les annulations continuent",
-          "source": "ResMusica",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFhnaTB6TmF4M253ZHBSaUFRVmlDdnNyOVh2MU5sbFZoSG1FYWdzMUlMRVhLLVIxV05LM09MblJBVWw3UU1iWWxrUVRmajdBYXhlZFdSUlhtenltRnNXZUpPQTFmR2huejRfYlM0TGRoemJscG9Sb1NYOC1EcnhDQ3cyRV93TGtXakM2VWxpYkJrQQ?oc=5",
-          "publishedAt": "2026-12-19T18:27:07.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎歌剧院罢工：取消仍在继续",
-          "content": null
-        },
-        {
-          "title": "Protesters gather in Paris over the rising cost of living and other issues,",
-          "source": "Al Arabiya English",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNWpVeko1Z3ZIVjBjX19ETkJvNEpuT2kzYmhwcV81cVVCVnBkNHRnMkdLS21KQXRpWS0xdGhuYjh0bC1feVRETGs0UmtSLXJSdEFBR3RILXBZU1ZTbjFILW9NazJpSTdEWGZkeFNOX3BJN3VHUk95WGs4QzZIUXYtbVM3T2d2WklHNXNta19LUEgzeVExa2hXTXEzWTRmdENkOUdKam9Dc2hMWkJvV1pHR09zVzRENUhQQ1RtN0VBYnNXY0NtQVHSAcsBQVVfeXFMTkVodmVBV09FVDk2UzJaUjQyanNoZkQ3QkZBR01icHBCMk9oTUhzTWY3ZVUtZXJra0gzRnpPTXRNT0VUdldhdUtELThrZUtKR3l1eUhrUTBuYi1DLW81UEQ4Ym9oM1hDX0pzRGNGQmVQQnJIMWpRX3lweWtLVUFjUnJhTjFiYVRqcjVBZnllVi0wcEdMX2lnczRpZnB0c2FQRFVnWjQ0cHQwbW54dkY0cC1GUEYtN0tOdVJZRVVHWHBWT0FyUVozcWFwcG8?oc=5",
-          "publishedAt": "2026-12-19T18:22:19.000Z",
-          "severity": "medium",
-          "titleZh": "抗议者聚集在巴黎，抗议生活成本上涨和其他问题，",
+          "titleZh": "法国：圣诞节前新一轮生活费抗议活动导致数百人被捕",
           "content": null
         }
       ],
       "places": [
-        "民族广场 Nation",
-        "歌剧院 Opéra"
+        "歌剧院 Opéra",
+        "民族广场 Nation"
       ],
       "districts": [
         2,
@@ -402,12 +397,93 @@
         11,
         12
       ],
-      "articleCount": 31,
-      "clashCount": 11,
+      "articleCount": 32,
+      "clashCount": 13,
       "status": "unknown"
     }
   ],
   "latest": [
+    {
+      "title": "DW News. . More than 70,000 people rallied across France over the rising cost of living. Protest bans and a massive police operation failed to stop the demonstrations, disrupting one of the busiest shopping days before Christmas. #dwnews​ #france",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2x0NWx4TVhQQnRTSEJHdHcyM2xtNEoyWU1KV01JLXpmSDM4eUEyRjZPcWR0QVpaQ1g4Q2FrUVFjS0oxN2ZmNkhhNUJ2eklUQlVlc3ViTU9UR2JrR1dCWk9nanU1UGpUNExUWU5McTdxRFZBSDg0YUZtaHVMa3d0SjV3bGJTdFFxbmU1Mk1IM2ZwMEV3X2RURndFTmd0VjZWTmw2SDZhWDV6RGFWa05Ya0l3dTdub3dYQzFuMW93LVdSeVQwMG1nUEtaWk9GLTh1OENzWWtNV0ZZU2tmSEZwYVpR?oc=5",
+      "publishedAt": "2026-12-20T01:30:10.000Z",
+      "severity": "medium",
+      "titleZh": "德国之声新闻。 。超过 70,000 人在法国各地集会抗议生活成本上涨。抗议禁令和大规模的警察行动未能阻止示威活动，扰乱了圣诞节前最繁忙的购物日之一。 #dwnews #法国",
+      "content": null
+    },
+    {
+      "title": "Hundreds arrested in France anti-govt protests",
+      "source": "The Express Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS25YalA2SFRRMzNQa0VGZHpCU205U1E5em4zZWpOZnF0cmMtbldQVW5mNGhrS3NKbk1ON2EydzZvbTk3M2VRR2RxT1NWTndmQkNpTEVnS2pMWlBjUkMzbE96YW85YU1rZmpSM2xYY0twMklCWV85UG5FelpuM1IxV1dEa0xaTmV5NWZF0gGTAUFVX3lxTE9FNFk2N285c3pudXM1dC1OMEFwdVZHaEhremJGMXJ0TnVCU1hZZUYyVUVlLWFCRTRUZDNNdFZrMXhGMWFFMWZfTUQxbzNfdXFwR085T3NZRTlsTGN4LW1VR1FOX2lxRlJqRDdQWVN3NFAtYlNQQmhraUd3M3pCTzlkRUJjeTVsTW9iYmtuNE9ZRmtBMA?oc=5",
+      "publishedAt": "2026-12-20T01:22:39.000Z",
+      "severity": "high",
+      "titleZh": "法国反政府抗议活动数百人被捕",
+      "content": null
+    },
+    {
+      "title": "Protesters defy ban on demonstrations as more than 70,000 people march across France",
+      "source": "Nine.com.au",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUEwSERqXzFTVkRKZmotWGdSWTRRVkhFRWloZTUzVWxKaVBnbTFrQ3RXSERLT2gwQnFNYjJRa1lYWEluYjFkdWVYVWZjU3kyUWxNTU5nbFh1TG14T0ZZeVFKX3hWTzhmREJBOXZxRlJlTG14enI4cFduRFRPV3FLN0w0bkZKNVlLN0d6dV9LS1dsdk9Ja3ppQV94VjZqaW96Q29sVW5CdFhuSmViVGFubjZMaExYQ0hOVWppNXJWakV4Smk3azRXd2RTN3Y0ZTNxb1pMQzJqM2JsbnM?oc=5",
+      "publishedAt": "2026-12-20T01:07:49.000Z",
+      "severity": "medium",
+      "titleZh": "超过 7 万人在法国各地游行，���议者无视示威禁令",
+      "content": null
+    },
+    {
+      "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
+      "source": "Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVhNVUpJN0hZMWV1Xy0xLUxLaXE2Q3lKb1lWaXJHal9ldzdOaXdFSTV5dmNhblBOYlNQd2tMdzY3bU85NC04elN4b2FZaTFKakhTM2J2MkN1YWhVTXlkWnI4ejFVMFdXZFJRRlVUZy1raXkxZTBXdXAzazJINEJEUG94aDg0OFZxdU1hZVJYWkgzdFQ5RVBSMVMtT2JRRlltRTBYZ3dqN0ZEQmpTelA4U04tdFVMQ2F3MnA2d3ZJbEZPVUNI?oc=5",
+      "publishedAt": "2026-12-20T01:02:01.000Z",
+      "severity": "medium",
+      "titleZh": "法国部署7万名警察参加全国抗议活动，禁止市中心示威",
+      "content": null
+    },
+    {
+      "title": "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris",
+      "source": "Khabarhub",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTzl5cE80Qjl6a0dkOHl1OXZWT2ZnUEV1UE9zSjBQWUJ6TVVuRFU4UndlcHhrWTNKQ0VOLUd4NTJHQk1Lb1dsNzRVaWxyQkFNNUtlSUp0NDA?oc=5",
+      "publishedAt": "2026-12-20T00:37:58.000Z",
+      "severity": "high",
+      "titleZh": "巴黎7万多人抗议，警方施放催泪瓦斯逮捕数百人",
+      "content": null
+    },
+    {
+      "title": "Police intervention against a protester in Paris! Two police officers pinned the protester to the ground and detained them.",
+      "source": "Haberler.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeWNrbEU3SnFBTXN2YnB3NmRmZlU0UUtsSWN6UDVlb1U1aElVTk1YeFE0RmRHaEFjWGVENXRRZVZjM0lWdWxYOEY0WXd5U1NsLW1VVmpWeUsxVEY2OUtXZjdmX2ZRa0Y3eVhFdzAxakdqU0tXdU9PdnZWZ0NTZzFIQWxyMXhoaXVJ?oc=5",
+      "publishedAt": "2026-12-19T23:43:11.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎警方干预抗议者！两名警察将抗议者按在地上并拘留。",
+      "content": null
+    },
+    {
+      "title": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+      "source": "Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbTNHaVJfWFRBZGsySDdRd0VnMy1MSGEwY1l2RHJVV1JabFIzZGJQck9tT0gxSWlPbHBRNkZnRVlPN3Rtb0xoZ1U4OFlpRnJ0cHFmNkdQLU5RMW9zWUhBV050NVpZTlU5V1VBTV91UERsY2g4LUFRTTJoNE5LSGZscUNhNk41UDdYMDJseURMaElDd2c0S3pCUGh1UE9sMWpUMVVnMkliM3NfVGhUZHplbE1lWlh4ZmN0Z25qQ1RTTWJpaWhwbUUxb0tMczZkdnVnREVZWDYwVzFvdkIzUEtXTDZKUjlzVjFXYTF3RFlJcTNiRWdkRklXZTJZTHVqQUMxcm5JVFdPQmpPenZicUE?oc=5",
+      "publishedAt": "2026-12-19T23:25:51.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 19 日的动员：法国各地示威活动遭到阻止，并分成自发游行",
+      "content": null
+    },
+    {
+      "title": "French police arrest 662 as cost-of-living protests disrupt Christmas shopping",
+      "source": "联合早报",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2lud3RqOHU4djFTN3RKZ0RmRVEzTGVYV3pIalB5bUI2SVRsLXNLZ0JiNHk0T2hzZnR6R2RnS25OU1p5TTNEQUFGM3F1UEw5QjZhMDlIZk1wUWlmbVZCOWs2RFdVc1dVUkZjRkxhclc1SS0tb2l6TTZNU0RNN0JOUTVpWl9NUVJfMmMyMGtKSllDNHVnaVNCT0M0dDlWQnkzTGo0U25oUE85cGRpTXpCX1lR?oc=5",
+      "publishedAt": "2026-12-19T23:15:53.000Z",
+      "severity": "high",
+      "titleZh": "因生活费抗议扰乱圣诞购物，法国警方逮捕 662 人",
+      "content": null
+    },
+    {
+      "title": "Police, courts, crack down on France's pre-Christmas protests",
+      "source": "CNA",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWlNcjRKbG14RmhvREJOVmt4Ynh2ZmNFLUFtTlFoeE9pbWlPSUJnck1kWFVOdjNlTFZfWnByM0tnbDNCb3FHajVIRkdNUU1qNWE1Ui1PXzczbWNsd2VaY3E4SmQtYVluZWowTHNEc3J6cENUZVpOZmxKUlZDbVlkOEtyUXF0OVYyS2RjY1lCZmtWbGFiNjVKbEp1RVBmbXVWVEI3MjhBUzVseUpVNTRjTg?oc=5",
+      "publishedAt": "2026-12-19T23:15:23.000Z",
+      "severity": "medium",
+      "titleZh": "警察、法院镇压法国圣诞节前的抗议活动",
+      "content": null
+    },
     {
       "title": "French police arrest hundreds as cost-of-living protests sweep country",
       "source": "Al Jazeera",
@@ -415,15 +491,6 @@
       "publishedAt": "2026-12-19T22:45:47.000Z",
       "severity": "high",
       "titleZh": "生活成本抗议席卷全国，法国警方逮捕数百人",
-      "content": null
-    },
-    {
-      "title": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
-      "source": "franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdzhLSHFFMlRfRVJTSDdFMzBoQTM5eXNsYVcyN1VSZzlJV2ZfUndEdmI0dGxheXduUERLdzVpUXdaM0thZnBUeEg5bkdFYmVoVlBMLWJYTkpTRzFENmFRRHE2UWRmdmtBbEFGSkFIVWZoWjVVeFZ2RTRBT2tFOE1tSGlVU051d0FCWjNKM3VZR3h6ZUw0c3g2WHhJbElpdlhCU2E5MktkX2FYX2twWWxmN3RtLU1XQmp0Z2VHcENTcXdiZUlORHZDTEtGeWlKR0xlTFozZEV5MTdjT1dZbXNZMFVrYkdfaFZ1ZWwxLUtBa01FMlM2anBBMVNOVTNEbkZ6cW9Gbnp6c2QtandYa2RqRmtkMWxtdTJTa09BcjE1dlY?oc=5",
-      "publishedAt": "2026-12-19T22:35:48.000Z",
-      "severity": "info",
-      "titleZh": "12 月 19 日的动员：洛朗·努涅斯 (Laurent Nuñez) 认为，对警方来说“这非常复杂”，但“系统运行得很好”",
       "content": null
     },
     {
@@ -439,9 +506,18 @@
       "title": "France’s Cost-of-Living Protests Fizzle as Police Nearly Match Crowds",
       "source": "The Eastern Herald",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3RWTjZFSGhoRFljWnFkamItbXFVQm9zSjBJMk1QRXVPVndQTGRjR2VVTWN5eE1DMkdWeVlMQllqNHZmV2MzdXl3Qzc4aHBXZXNOUW9rdFJseGtQQjlSX3I1SkRseExxU1EydUJjWVZaTWppVjgtc2V6OE0xZDRMajl2cHpPQQ?oc=5",
-      "publishedAt": "2026-12-19T22:20:19.000Z",
+      "publishedAt": "2026-12-19T22:29:50.000Z",
       "severity": "medium",
       "titleZh": "法国的生活费抗议活动因警察几乎与人群相匹配而失败",
+      "content": null
+    },
+    {
+      "title": "France presses crackdown as protesters defying restrictions in Paris",
+      "source": "PressTV",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYWpTcTlONkdBaVFkS2ZpVHFnRXU5SDBESjF5QUdpQ1h3LUFFR3dHRHdqSGQ1NVA2bXBrcFZ6MlJlaFNKdEh4R21aWkdYRUFUVndnUUNXLWhaX1J2SlJFcVhnR1RLMjRhMnNHZ0hzc2lKc2puUlZnbDBkWmlmeFlJemkyREpDU1JzbEhmR1M2QThMWHRXTVNjbGNGaUN6WmlwOEhnVVVTdDByZGFmT25URmd2ckNlbk9pMmJj?oc=5",
+      "publishedAt": "2026-12-19T22:27:39.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎抗议者无视限制，法国加大镇压力度",
       "content": null
     },
     {
@@ -451,15 +527,6 @@
       "publishedAt": "2026-12-19T22:18:00.000Z",
       "severity": "high",
       "titleZh": "老人家庭暴力：妈妈是爸爸的受害者，孩子能做什么",
-      "content": null
-    },
-    {
-      "title": "France: Hundreds arrested in fresh cost-of-living protests before Christmas",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eU15aWN5VHI0MFFsWF9zN2JEV3R0cWRxRGt1MURhTGxGNkdOcDkzT20tX0J1TkJ0ME5GRzdlQThLb1ZEVUNGQl84bnNtUW11RlF4ZXoxb3lfT1Y2TG13bnRyM1NkeXlLUHNjNjZ30gFuQVVfeXFMTzVlcTNTRnVxQS1kRFpJQnBJMy0tZkJDa1N0LWFyUTEzQ0dYSGsxZmVtRXlmVzlYRFFBaHZsNFp2a2YyMmYyQi1nc0JjbTlITEhiTlA0WHlEeWJ4STlsZERhOXpGay1JZzdZYVE5UWc?oc=5",
-      "publishedAt": "2026-12-19T22:17:19.000Z",
-      "severity": "high",
-      "titleZh": "法国：圣诞节前新一轮生活费抗议活动导致数百人被捕",
       "content": null
     },
     {
@@ -481,12 +548,12 @@
       "content": null
     },
     {
-      "title": "France Deploys 70,000 Police, Hundreds of Leftist Rioters Arrested",
-      "source": "Breitbart",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWdBSEw3OTU3TnlXaWpWTzBiSzdRT1RycVprSTdhQ0tBSVBIdXdIQ0RGSnhpZHNpa3p2QTIxU1lWaGpwTzBpQk9oOHk4NXZ0bFRjcngxV0NrVDhNYlJFY1psQzZjbzV0X3QzREllbldUeXFDdkpnY1JscG9SaUdhd2QxR25zOGFSZk5qV0UtX1hYaENOZVFaRTRtNzJoaE0xSllV?oc=5",
-      "publishedAt": "2026-12-19T21:47:06.000Z",
-      "severity": "high",
-      "titleZh": "法国出动7万警察逮捕数百名左翼暴徒",
+      "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+      "publishedAt": "2026-12-19T21:42:45.000Z",
+      "severity": "medium",
+      "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
       "content": null
     },
     {
@@ -499,12 +566,30 @@
       "content": null
     },
     {
+      "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
+      "source": "inkl",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0xaOTBsU0pMVnhlYlhKQzFxYmNfekg5RERZT1E5S0tEV3N1OEIta2lJSTFiekR3RnoyajRPREJaWnV2WHd1cktfbENJTkJua1l3WWVyWXJwU3NpZk5UWGIxaTNIdzVMbTJpNURpV2w1emJ0QU01ajdhYWNTWGR5Z202S3U3RTlYYlI1Wnh3OC1zUUNWSFF3aC13R0NEY3Rh?oc=5",
+      "publishedAt": "2026-12-19T21:30:09.000Z",
+      "severity": "high",
+      "titleZh": "法国抗议者与警察发生冲突，数百人被捕",
+      "content": null
+    },
+    {
       "title": "Stagiaire ou apprenti harcelé ou agressé sexuellement par son maître de stage : que risque l’auteur et comment porter plainte",
       "source": "Hassan KOHEN",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbS12WXZqUDlSVC1XNnIxRGRHYlRLdkU2NFdwNmlEcGdrMHlKVzNIWmJ0a3hxQkJ2OXMySzBrVTBUMXlQeHQ2X0o0WVRsc2Y1SGFKa0pNakQxcUYyam53dC1WZ1dkbTdkSXBrUU9jR2syX3VtN3FVVFc4M3lyczhkblR2OXNRS1FrTnhlS0pmNU5Bd0NKWVdZZGZsNldjRVhiODFkWG44TjVWdw?oc=5",
       "publishedAt": "2026-12-19T21:30:00.000Z",
       "severity": "info",
-      "titleZh": "实习生或学徒受到主管性骚扰或性侵犯：肇事者面临哪些风险以及如何提出投诉",
+      "titleZh": "实习生或学徒受到主管��骚扰或性侵犯：肇事者面临哪些风险以及如何提出投诉",
+      "content": null
+    },
+    {
+      "title": "France On Edge Before Christmas: Tear Gas, Barricades And Arrests As Protests Erupt",
+      "source": "Times Now",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMElfZzdNRnd6cVo5V010MW1XUUdvSDE4eUowa1huWGNGUFFvZVJuNmh5ME1ZR3EyNF9xOTNhaFB2d3p1QWV5REhmWHFQTWZORmpYNTdtWG1GWGlKaUVFRjdTb0tydDIzQzZJekNOZTB6a29QdTNNdXFybjFYTkNLNTBlN1VPTVBuV2pZM1kwcVBxVWphR09QcU1CWDNzODJfMS1QeTlEU3Y0T0phNGV4cVZaeUFid9IBuwFBVV95cUxQT0VuTjUyZlU0N3M5LWtlSUE0MnVNWDcxdkdCNl9TVEtYQXZVRGNCY3h6S3BfdlNQNUFrU0pIZGpvcElWR1VXYlFaVGo1WGhUZExtZm9aQmRRWE1qQUEtTTBhRVk3eGFrOFRyTkpwSGxGbVhzMUJ0c1ZSX1ZuOWptMG5GSnZyLWxtaXRJUXZiTFN2b21hNzR5S253WHRQcVl6X2tWa3dLZWlwU2JpOXpvZ09WdmZKZ2loQ3RN?oc=5",
+      "publishedAt": "2026-12-19T21:27:26.000Z",
+      "severity": "high",
+      "titleZh": "法国圣诞节前紧张局势：抗议活动爆发，催泪瓦斯、路障和逮捕",
       "content": null
     },
     {
@@ -523,24 +608,6 @@
       "publishedAt": "2026-12-19T21:15:04.000Z",
       "severity": "medium",
       "titleZh": "12 月 19 日的示威活动：一些紧张局势和有限的动员",
-      "content": null
-    },
-    {
-      "title": "Protesters defy ban on demonstrations as more than 70,000 people march across France",
-      "source": "Nine.com.au",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUEwSERqXzFTVkRKZmotWGdSWTRRVkhFRWloZTUzVWxKaVBnbTFrQ3RXSERLT2gwQnFNYjJRa1lYWEluYjFkdWVYVWZjU3kyUWxNTU5nbFh1TG14T0ZZeVFKX3hWTzhmREJBOXZxRlJlTG14enI4cFduRFRPV3FLN0w0bkZKNVlLN0d6dV9LS1dsdk9Ja3ppQV94VjZqaW96Q29sVW5CdFhuSmViVGFubjZMaExYQ0hOVWppNXJWakV4Smk3azRXd2RTN3Y0ZTNxb1pMQzJqM2JsbnM?oc=5",
-      "publishedAt": "2026-12-19T21:03:17.000Z",
-      "severity": "medium",
-      "titleZh": "超过 7 万人在法国各地游行，抗议者无视示威禁令",
-      "content": null
-    },
-    {
-      "title": "Manifestations en France : affluence réduite et tensions dans plusieurs villes",
-      "source": "TNTV News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0NmZEZDMUoyZHRxTnJyakxPVnpmam5IU19NcmxCQWRseDBQRlZzY0Z0NzJNTTh4Q0FQNDhXNXQ4ZkFadEkyZGdIUXl1RnNhRVl4QndxUUZyRFpzc01CMlM3b2x6NHQwWjdyQklscHMwZENRMnhuRVhOb0Rhb2ZDckNCbFVSYzBEUzR6UFpwcHZkMTRxTkNpX0czUm9FLV9IT3NSNnJCMHBIN0k?oc=5",
-      "publishedAt": "2026-12-19T20:57:23.000Z",
-      "severity": "medium",
-      "titleZh": "法国示威：出席人数减少，多个城市局势紧张",
       "content": null
     },
     {
@@ -589,15 +656,6 @@
       "content": null
     },
     {
-      "title": "Police arrest hundreds as anti-government protests erupt across France",
-      "source": "Japan Today",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMlNTZWV5MXFwTFczc3oxN1puZEh1eXdIM09QOElqZWdTVnhiaXpOOU1lblkyY01QSWdIclZIak41NzEzbGRRVUhiaEx5Y04zdGNDV0ExM3pSQjFPZER1WHZuRFRwdHE5WUhsMklGdHFJTjZnQW1qV2pqdDM1SVIzWDNhMzh3TC1FMzFObktjMHdjQkduQzN0ZXhnNFdYRGZyWVZNNm91RklkaEJjNEN6UHR1d0JFQXA0SEo5T3BsVnBEZ29MYzN3?oc=5",
-      "publishedAt": "2026-12-19T20:10:00.000Z",
-      "severity": "high",
-      "titleZh": "法国各地爆发反政府抗议活动，警方逮捕数百人",
-      "content": null
-    },
-    {
       "title": "Hundreds arrested in cost-of-living protests in France",
       "source": "Sky News",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObmkzNjhxYzVEXzBzeW5DdC02cFlkM1RKQ29pVVo2SUlJOGUyZFRNc0Y3bW5jQXNRNW05SEJmNXN4bGVxQjFhTm1wVWo4TUpnUmZ2TllTa0lveV9uTUFvQzVaTi1sTmFNdnVaNXgzM0NIMGJpUUNDdnVHZkp3WjEtdWNHUkVOVUhUUDNwWGdHeXliRW1RTGVfbU4zVmc3aFJLal9ua3o0T0xWS1RZNHRFMlRTamtVTHhWWFZSUVVFaWs0azZPa0E?oc=5",
@@ -625,12 +683,39 @@
       "content": null
     },
     {
+      "title": "France : 73 000 personnes mobilisées lors des manifestations contre la vie chère",
+      "source": "Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFdPZExpRUVlR1hpb1lsOWF0NjVRZDFjN2hzb2loRzhyWU1OVFlmVzY2SlVGemlmVXE0ZlNLb3NrSGp3VXNtaEstbkxqUWpWdldGbFA2MnlfR2pmdUttU3ZvMGh5WjBwczF5ZkJ6dmNYSDBuT0lseU4xSTZnM3BTTHBiWGl6TnBDRVhPbGlTVm83MWpvcE5CdTB0amtlRVN5MEJSQ1NMalh5UVNjOF9Mb1NvU2VNenN6YVdELUFlWmJaaDFVem04?oc=5",
+      "publishedAt": "2026-12-19T19:42:07.000Z",
+      "severity": "medium",
+      "titleZh": "法国：73,000人动员起来抗议高生活成本",
+      "content": null
+    },
+    {
+      "title": "Protesters Return to Disneyland Paris on Final Weekend Before Christmas as Cleaning Dispute Continues",
+      "source": "Inside the Magic",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FblZaMEdxUEFzSUNFbTJmRm1fVDB4cWpBQ1FCdmRaTVlwbDQ5eGdBWEF6eU5LS1Ruc2lsSjZSd3BwdTNQVG5VSE11MkZoVXM5a0ZYWTZycTJILUZaVDBxbDlrakF0R21KamVmcVhNVWVEQVE4M1RrZE84VHRjLWs?oc=5",
+      "publishedAt": "2026-12-19T19:39:45.000Z",
+      "severity": "medium",
+      "titleZh": "由于清洁纠纷仍在继续，抗议者在圣诞节前的最后一个周末返回巴黎迪士尼乐园",
+      "content": null
+    },
+    {
       "title": "French police fire tear gas and charge at protesters in Paris",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UZklrN2NJNjk3WGkxZmJRZUJEeWJpdlJ3RndUSkh3QzVYdFhXb09rdW1WdzlVNThwNEp2SEhjNUIwWEtGclVxbjNHWmNjeUtLV3d2NFBiM2M1WkFhcXZzOWRBMWRiZW8?oc=5",
       "publishedAt": "2026-12-19T19:30:00.000Z",
       "severity": "medium",
       "titleZh": "法国警方向巴黎抗议者发射催泪弹并冲锋",
+      "content": null
+    },
+    {
+      "title": "Manifestations du 19 décembre : des cortèges sous haute surveillance, 662 personnes interpellées en France",
+      "source": "franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTUs1VENQUVV1NWN5N3pHTHh0NnJ0WXJJTGkxd2gwdVRUY2tTYjBqVlQzTFlVMXdwOEF1Q0lKSDB3Qkd1X3dXYk1tR1N1NFdQOF9EaExiY1VoRExYOFROanJKNFFKeXdsTTN0WlE1MkgwMHlCaHREdm4wSmZDczVWZFhQakFPS2RvMVFrNWtWN1l6blJBUGdUSTNnUU1VbW1ITUdRUXJUUXlyN1hhU3BmTTNhZ0JnbGtUMkRvTG9oNkRxdHVqREV2NU5SN0UwV3hVVjdfbTZleHdzYXNIZEl6UTdVNjExb1QzeHprelZJLTlNZE4zVEFz?oc=5",
+      "publishedAt": "2026-12-19T19:29:16.000Z",
+      "severity": "medium",
+      "titleZh": "12月19日示威：游行受到严密监视，法国662人被捕",
       "content": null
     },
     {
@@ -652,6 +737,15 @@
       "content": null
     },
     {
+      "title": "Hundreds arrested at cost of living protests in France",
+      "source": "RTE.ie",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiVlJiZGdQYTFldlgtTmlpaVZ5NkNDVHNBTjduX2E0XzFIVnZtTkRkbEctVFo2Rk0zS1Jsd0M0bmZvaUV0OHJQTC0ybXk1V1YxRE8xZ1FZbng3NHVKdzRnZ2NmOTlNUkNVcDcxdDgzZFBWQQ?oc=5",
+      "publishedAt": "2026-12-19T19:26:00.000Z",
+      "severity": "high",
+      "titleZh": "法国数百人因生活费抗议活动被捕",
+      "content": null
+    },
+    {
       "title": "Manifestations en France : entre 73 000 et 100 000 personnes mobilisées ce samedi",
       "source": "Euronews.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1dnUzY3UV83ZERUTjRrZFo4ajRsaG15T21wSkZQTjMzRW5XV0xPTFA0aDRzX3pDalE1MVFEa3UydEJOMmdzZkwwZEgtMWw0WnlLTlpwYjlaRjIzQm1RTEZoNXJKbXgyNHBsYk1CRmN6RktIQmZXQXhGYzVIR1pEcXVkLW1UTmNwUldnaFBqdEFpdzFvemVPUUpubnFURFcwZ0dhRncteHZTMlhJdTFQMzVsNnY?oc=5",
@@ -661,111 +755,12 @@
       "content": null
     },
     {
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
-      "publishedAt": "2026-12-19T19:21:33.000Z",
-      "severity": "medium",
-      "titleZh": "饱受抗议和财政危机困扰的法国获得选举年预算",
-      "content": null
-    },
-    {
-      "title": "Mobilisation du 19 décembre : \"C'est un triste constat pour la démocratie\", selon la Coordination nationale des Gilets jaunes",
-      "source": "franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTFJ2ZUFpNFRyRzFFNnpuMnNaSF9UeWtxY3JsSmtqXy1YX1BVbGFveVdPRTk3WDVXS05OdGcyUS1JUmd3cmFwN09QOWx4ZXlQR0tDbGxFLUo1ZEZEZ3FQUy1BUkpkTVk0NTdGb1JleEpLQ09FOGY2NUVldmxYMWpTLTVHcGJFUjF5TnEtLVdERUoxY1IzVTZzcXRhZUduVkF6dVdPWXpCWWtfLVlHRlRiVTJENlNwbGZ3NDR0UklsNGI4T0lJYW1zUWVFUFQtM3AwZXJCVFRvTDI5WWN2aTlQUExsMHBRU3ZkZWRWbldnRWhLWWpzZnctRW9XY251RnVUZXJ2eVhkU2dsZ1Z5OFRj?oc=5",
-      "publishedAt": "2026-12-19T19:19:41.000Z",
-      "severity": "info",
-      "titleZh": "12 月 19 日的动员：根据全国黄背心协调组织的说法，“这对民主来说是一个悲伤的观察”",
-      "content": null
-    },
-    {
-      "title": "Tear gas, arrests as France cracks down on pre-Christmas protests",
-      "source": "Gulf News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUU5rOS01NDlKSW5JcW91YS1NX2NDLTNLblJyZE03VXFtVldyeTdCc285UzVNZm1VNEtIb0pOVXF2Y3JNeERrMUdVWjFiT2J1WEtiSnlseVAzYTRNZWZ4MGpBdjMzblYxeVJHOElXZnFtMnRjVGlrSVJkVlMxaFVGZnA0cEY5REF0aVNxSkcyMncySjJUaDJhQ2lpSUxHbHNoSkozSWVLVzVlZkV2b0040gHCAUFVX3lxTFB0eDdkaUl5NEdiUVN4ZGhSa1AtN04tUlVlY0t2NTJJT3ZwOWlqbW9pSktRN1RTZ3FqdmlLVU45NXZNRHRtS25zSzJweTdHZ191UGpoalAyNG1IeWdKZGlaX1dEd2syX0syMFc2Q05TTGtlMTE1aE9JWklvYTMzSHpvU0VzMjh2N0d0dUJKNW8taHVxYTdjRTM0ZW9zalBDUlRYRU9CYWI2ZklybDZ2dWtmV1JXUFJSemJydmpxSzN5Z3VR?oc=5",
-      "publishedAt": "2026-12-19T19:10:22.000Z",
+      "title": "France: Hundreds arrested in fresh cost-of-living protests before Christmas",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eU15aWN5VHI0MFFsWF9zN2JEV3R0cWRxRGt1MURhTGxGNkdOcDkzT20tX0J1TkJ0ME5GRzdlQThLb1ZEVUNGQl84bnNtUW11RlF4ZXoxb3lfT1Y2TG13bnRyM1NkeXlLUHNjNjZ30gFuQVVfeXFMTzVlcTNTRnVxQS1kRFpJQnBJMy0tZkJDa1N0LWFyUTEzQ0dYSGsxZmVtRXlmVzlYRFFBaHZsNFp2a2YyMmYyQi1nc0JjbTlITEhiTlA0WHlEeWJ4STlsZERhOXpGay1JZzdZYVE5UWc?oc=5",
+      "publishedAt": "2026-12-19T19:23:43.000Z",
       "severity": "high",
-      "titleZh": "法国镇压圣诞节前的抗议活动，催泪瓦斯、逮捕行动",
-      "content": null
-    },
-    {
-      "title": "Cost of living protests across France: Police arrest hundreds, use tear gas",
-      "source": "vijesti.me",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWlaWUtaTkFxT3NWTHh0TkxTdjZLMFc5TEc3cUNiUFdDVk9wWkZqUnFzTUh3UHJwTlBMd0FGRmFQaVZxUG1Od2haNDNaYXFWQzlXREJVejA0N2JPT2tkY3FPQ294dXUxbHhQdzRKNHNNdGxFS0ZNcWdxSFc0OXpSWlpJTTNJUndBcnBtbzBWVmNyaDlBUnBhdVVLTlp3ZnNjLWVNbU1XdVNCR2Jyc01qd28tUU81TnZrN2MzMkxVRS1IUdIBswFBVV95cUxQWkR5a2RCYmJSOUxDZ2owZkhtelFEdHNQMnFuM0RVbFlpQktlQkdYYVNlRHhnczFpSEVjQ3RtTXA2OU1YVV9aSXAxQmFCcklPTThqRS1RY21mN3l5NS04VXVrenhob1h4TEhCVmhQTVJYXzNRUFkwUm9lcloyc3FTaHlERVJhLVNNOWVIMDZNV2NLSXhUdGdCN1djQmRKZFd1bjlsczNNR3ZWeE9oMnAzazZHaw?oc=5",
-      "publishedAt": "2026-12-19T19:07:05.000Z",
-      "severity": "high",
-      "titleZh": "法国各地的生活成本抗议活动：警察逮捕数百人并使用催泪瓦斯",
-      "content": null
-    },
-    {
-      "title": "Manifestation du 19 décembre : 73 000 personnes mobilisées dont 5 500 à Paris, 662 personnes interpellées",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeVVCeldrZDk1VEhLaEtwMEcwVzdWcjBvaWJ1YlFBTVlPWFpTUnpEM1JYU2VCazdjUlc2dU4wLTdsUVhkOURzRjA4Nk5GaWJ0VVlQeEh3VUplZ1hOMjFWaENBX0VuTG9pVXlLUW1jZXBGRWN2WGc5WkJCN0VKNG1lTWMwWHA4d29RMm9yWTBfX0NSTlllSENqdkRmdVRYeVRibEVkQWVWb1ZZMFNsdUF1UXZISTRPaFNHc2Z0VldpLVl3LTcxVGs0MDA1VWtaUW1QeVJqMUdPRThocHJyd2hUeUJhWm5Vd3BxZGtVMlBUX0ExaTM3VXZWZlZtYXJXS0oyUVlTcGFiQWhlQQ?oc=5",
-      "publishedAt": "2026-12-19T18:57:32.000Z",
-      "severity": "medium",
-      "titleZh": "12月19日示威：7.3万人动员，其中巴黎5500人，662人被捕",
-      "content": null
-    },
-    {
-      "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
-      "source": "Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVhNVUpJN0hZMWV1Xy0xLUxLaXE2Q3lKb1lWaXJHal9ldzdOaXdFSTV5dmNhblBOYlNQd2tMdzY3bU85NC04elN4b2FZaTFKakhTM2J2MkN1YWhVTXlkWnI4ejFVMFdXZFJRRlVUZy1raXkxZTBXdXAzazJINEJEUG94aDg0OFZxdU1hZVJYWkgzdFQ5RVBSMVMtT2JRRlltRTBYZ3dqN0ZEQmpTelA4U04tdFVMQ2F3MnA2d3ZJbEZPVUNI?oc=5",
-      "publishedAt": "2026-12-19T18:35:54.000Z",
-      "severity": "medium",
-      "titleZh": "法国部署7万名警察参加全国抗议活动，禁止市中心示威",
-      "content": null
-    },
-    {
-      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
-      "source": "franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaGhVVVREVjQ3MEdiRFRCOXlsQkNvLS12SjVOXzhOM3FvdmVuV0xHLXpEcHJ6RmlLRXdrZkNjb3lQaWZxLU5oOExOSDJyRWF3UnYyZzdVVUxoU2x1QmNMcnE4QzFva0FTamt2X3Q4a1FOdk40NXYzdWQ3TEdnSG9XNHZaTHJXSTNCOWdNakZPSi13c2ZFM295V0FJRkNERGl3QTcxT3FycnhMTTBidWNoak9jbVZLaFczUC01cUp5U1FSMk1NMWc3a0NObWg1LXhIMnhOaXM2aEpDNjNqUG1iWklpRV9hRkp4WXJrdFc3bUJ6QWhpRVc1N25oLVhRSWpSbTZLdUhxaE13eVBsMEE?oc=5",
-      "publishedAt": "2026-12-19T18:35:29.000Z",
-      "severity": "info",
-      "titleZh": "“我相信我们一直是隐形的”：在巴黎，首都被警察封锁，全国下半旗志哀",
-      "content": null
-    },
-    {
-      "title": "Video | Massive Protests Return To France: Christmas Shopping Weekend Disrupted As Protests Return",
-      "source": "NDTV",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnNvYndFQTBXRy1aQk52M2UwVTN2TjBuWld3WkJVVURnYXhDMnRjOVFkY1p5X01EQ2pmckJRSVBwWHhhcUJzUGNJWmNiTTRwRlFfS2FNaFZXVENyUGZrQ1VpM00wTHd4X2FyYkJneDg3OTBTWGRkVm9zNWtGajFJMnVSdEFHXzdQV2VHbUVqeW1UeUd6b2tQOWZuWnUxOW9MdEs3V1pqQUNqc1hCbHdZVlVPQTZIWG9LdkV3THk3MkkyZw?oc=5",
-      "publishedAt": "2026-12-19T18:31:23.000Z",
-      "severity": "medium",
-      "titleZh": "视频 |大规模抗议活动重返法国：圣诞节购物周末因抗议活动而中断",
-      "content": null
-    },
-    {
-      "title": "Colère sociale: 73.000 personnes ont manifesté en France, dont 5.500 à Paris selon le ministère de l'Intérieur, l'Union étudiante annonce plus 100.000 participants en France",
-      "source": "BFM",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNRjRqZUtVbmUwRjBrTksySWdRRnlmQ0gwNXFkNlRGYkI5MkJmN0VpMzY5NDlGdGFVeURQT1RLaEt6TjZUYkVmekI0SGpaOEtObGhjbXNZdlh3NnpTR2E5M3FudGJJVm9zcmVwdFA5OG1rN01lUkFuYVJBM1BsODVqTkRGVzZXVWtLR0k1VzZxejBNWjNITmFDSFZXWnFLVDNCNE1xOGpxQWFuem1iNGd3YkFxM3FSZ2pKdngxd3hpWDJIdTBSRW1ldlRvRFJiVVd0UUk1UE9nUjBzMDg0by1RbU9Ud1BiQ1FmcU5FblAwYW1QVzRMdDFaQnNsS0NWWHZmVWo3QnQ4YWpXUjB3RjhaczJJMmJMaF9Hc0Fxc0J6LXdDVWZtWHBKVU9HMHlIRjhCRldZaUZ2emp0ZUJCcGNKSkRmWVNPWW1OcjBoNWxZelFSY0FvQW9V?oc=5",
-      "publishedAt": "2026-12-19T18:31:01.000Z",
-      "severity": "info",
-      "titleZh": "社会愤怒：法国7.3万人示威，其中巴黎5500人 据内政部称，法国学生会公布参与人数超过10万人",
-      "content": null
-    },
-    {
-      "title": "Grève à l’Opéra de Paris : les annulations continuent",
-      "source": "ResMusica",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFhnaTB6TmF4M253ZHBSaUFRVmlDdnNyOVh2MU5sbFZoSG1FYWdzMUlMRVhLLVIxV05LM09MblJBVWw3UU1iWWxrUVRmajdBYXhlZFdSUlhtenltRnNXZUpPQTFmR2huejRfYlM0TGRoemJscG9Sb1NYOC1EcnhDQ3cyRV93TGtXakM2VWxpYkJrQQ?oc=5",
-      "publishedAt": "2026-12-19T18:27:07.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎歌剧院罢工：取消仍在继续",
-      "content": null
-    },
-    {
-      "title": "Protesters gather in Paris over the rising cost of living and other issues,",
-      "source": "Al Arabiya English",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNWpVeko1Z3ZIVjBjX19ETkJvNEpuT2kzYmhwcV81cVVCVnBkNHRnMkdLS21KQXRpWS0xdGhuYjh0bC1feVRETGs0UmtSLXJSdEFBR3RILXBZU1ZTbjFILW9NazJpSTdEWGZkeFNOX3BJN3VHUk95WGs4QzZIUXYtbVM3T2d2WklHNXNta19LUEgzeVExa2hXTXEzWTRmdENkOUdKam9Dc2hMWkJvV1pHR09zVzRENUhQQ1RtN0VBYnNXY0NtQVHSAcsBQVVfeXFMTkVodmVBV09FVDk2UzJaUjQyanNoZkQ3QkZBR01icHBCMk9oTUhzTWY3ZVUtZXJra0gzRnpPTXRNT0VUdldhdUtELThrZUtKR3l1eUhrUTBuYi1DLW81UEQ4Ym9oM1hDX0pzRGNGQmVQQnJIMWpRX3lweWtLVUFjUnJhTjFiYVRqcjVBZnllVi0wcEdMX2lnczRpZnB0c2FQRFVnWjQ0cHQwbW54dkY0cC1GUEYtN0tOdVJZRVVHWHBWT0FyUVozcWFwcG8?oc=5",
-      "publishedAt": "2026-12-19T18:22:19.000Z",
-      "severity": "medium",
-      "titleZh": "抗议者聚集在巴黎，抗议生活成本上涨和其他问题，",
-      "content": null
-    },
-    {
-      "title": "Mobilisation contre la vie chère : 73 000 manifestants samedi, Paris tombe à 5 500",
-      "source": "Stéphane Larue News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzVITWRSVU5FUUdpZ1VJRWhWX3FkMVYwWGFRNVFvZkdJRVRoNnBzNnJqanMwbFRGa2pFY0l1bFBEc1p0eHRrcHY2eUxERVZRUmVQVEpCcmVwMXJfWml4YXRod0F0c0FVYVlKNnVGNVNwSWNLdmRPY0RuM1NLZFdQa3htNFkzWHVWcGVTSG5McTdYS2dTQUczb3ZmR2N3anJnUGEtdHpHTWFIUQ?oc=5",
-      "publishedAt": "2026-12-19T18:14:08.000Z",
-      "severity": "info",
-      "titleZh": "动员起来反对高生活成本：周六73,000名示威者，巴黎降至5,500人",
+      "titleZh": "法国：圣诞节前新一轮生活费抗议活动导致数百人被捕",
       "content": null
     }
   ]
