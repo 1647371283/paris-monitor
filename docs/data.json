@@ -1,7 +1,7 @@
 {
   "success": true,
   "today": "2026-12-21",
-  "updatedAt": "2026-12-21T01:31:46.463Z",
+  "updatedAt": "2026-12-21T07:49:37.514Z",
   "events": [
     {
       "date": "2026-12-26",
@@ -10,30 +10,39 @@
           "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
           "source": "horticulture-abadie-pyrenees.com",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
-          "publishedAt": "2026-12-20T17:34:01.000Z",
+          "publishedAt": "2026-12-21T04:52:49.000Z",
           "severity": "medium",
           "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
-          "content": null
-        },
-        {
-          "title": "Manifestations : Les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier",
-          "source": "Yahoo Actualités",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmYxVl9xdE8zS3RxbnVuSHNuMHNBdGdQUWZreUdua1R6YnpuN05KNUhPSXRBY2Nua3JGdEdac1NQT21QSWJGMTNReHJwX2VnaXhrX18ySl9aQzBmM3c0cUZ3czhaZmV0SllpSGFJaEc4ZkZGd1VYM0g5VER3R2pQdkdneExHaWdHWW5aTm1IOUwyZmc?oc=5",
-          "publishedAt": "2026-12-20T12:10:38.000Z",
-          "severity": "medium",
-          "titleZh": "示威：与去年相比，周六交易员损失了 40%",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 2,
+      "articleCount": 1,
       "clashCount": 0,
       "status": "recent"
     },
     {
       "date": "2026-12-27",
       "articles": [
+        {
+          "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 21 au 27 décembre 2026",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeTBKZ3Q2NmxJVzYwTmN3c3V2T2hGbDJ3bXNxZU4wQkpBTmhfSU5tN3R4MExlMGRUb0NGdjhoUnBKU0ZkdG91RW5iZ2FGMngwenNzSmcwYlJMVkZJQnJLT1FNV2VIaXUxQy1NeWxKQzBucDJ0MnBUN1VnV2lnWHN1OXpydVpaMDJwem16MTlBOUdwcTVEVlBvaUFhcGt6N0htc1B3alZiUXJjaTF4ZDFRYlFCRXVCTFJxUW9xMzItdlVvTHhjQ0dsRHdXWkVVczVHZi11aG04amh0cUM3V0Z2YlR0U2VPRW1oSHBjVg?oc=5",
+          "publishedAt": "2026-12-21T06:47:13.000Z",
+          "severity": "info",
+          "titleZh": "地铁、RER：2026 年 12 月 21 日至 27 日，巴黎和法兰西岛本周将出现中断",
+          "content": null
+        },
+        {
+          "title": "Contes à Saint-Denis et Noël péruvien au quai Branly : les bons plans du 21 au 27 décembre",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHhDNDVnYkNPeDE5WjB6WmlYSlpFdkYwNHRzWmZNLU1yR1BZRkZwZ29kdkh2WklDS2syanFDcWw2TERINWhyZk9QZVJHS0h0blRRNzBjR3htVXZyUnRscXB2bjFpVmRxZzdjZXIxT2t6bm8zR0RkcEtzWTVjSE5RZS04YjNLdjN0V3ZiQjQ3MlAwa2RJQnotMG9CMno0aVNIRDhweHVaaTJaUTFzZzY1UFlhVEY4VWRuWk1JVw?oc=5",
+          "publishedAt": "2026-12-20T14:02:01.000Z",
+          "severity": "info",
+          "titleZh": "Quai Branly 的圣但尼故事和秘鲁圣诞节：12 月 21 日至 27 日优惠",
+          "content": null
+        },
         {
           "title": "Transports à Paris et en Île-de-France : les perturbations du 21 au 27 décembre",
           "source": "mesinfos",
@@ -42,51 +51,43 @@
           "severity": "info",
           "titleZh": "巴黎和法兰西岛的交通：12 月 21 日至 27 日中断",
           "content": null
-        },
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 3,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-06-18",
+      "articles": [
         {
-          "title": "Manifestations : la CRS-8, spécialisée dans les violences urbaines, déployée ce dimanche dans le quartier des Halles à Paris",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZDFmNUJfV0NVZFhoUHFSVnBZMS11c3E1LU1UX2VZQjRQRzd1SjVSLXMyN3FPSlFWNGVMYkItYXNKb0dNbmdhOFIxdWFaWF8za1pBd3FvOHJFTGhDQWlnNlFKdm45ZVdNT2d4T1J3VDJtYXUyQTJrcTVvakJWTXJLSmd2azlUWkIwX0RkWkpCTHh4czdLRGJ2R3A5XzZpWUJyakJHbzZPeVNwZkZuSmItR2F0Y1Z4Q1ZlVHJFZzlnWE55cnA4Z2NJbm84di13VUN2QWtvaUJ0X29sd3lVZ2YwRU9FU0hvT2hPbFZxZXZRUmd1alZMOGVxMFg4OGZGdDMwTVkwSGpadm9tRURlSWZRTm01Y181YWtCT3NFend2NFkxZFBvM1BVZlVKZVo5Z1E?oc=5",
-          "publishedAt": "2026-12-20T12:25:58.000Z",
-          "severity": "high",
-          "titleZh": "示威活动：专门针对城市暴力的 CRS-8 于本周日在巴黎哈勒区部署",
-          "content": null
-        },
-        {
-          "title": "Appels aux pillages et à la violence : la CRS 8 déployée à Paris ce dimanche",
-          "source": "Le Figaro",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEhhZFVCX3ZiZzFIeWYzWVVGbVotbVZGTnhRRkVDMmQzdWE1YkJ0SF8xQmpJRWNtUHF3QXhGOHNEbUliX0RIcXlzcmdtQV9TLTRuWENab0pTanlLYjdxRmlNWTBxSzlpZnp5dFF1cldjb2VCYmE4Z2k3MEtSVjQzaDRpRHAzZl9LYXdkVlR4UThVQzEzZ0ZGUW9XQUtMNklrd0Z2eG9wNHRTUDBuaHJOQ3RocV9iMEZtMURj?oc=5",
-          "publishedAt": "2026-12-20T12:05:58.000Z",
-          "severity": "high",
-          "titleZh": "呼吁抢劫和暴力：CRS 8 本周日在巴黎部署",
-          "content": null
-        },
-        {
-          "title": "À Paris, face au risque de pillages, la CRS 8 est attendue aux Halles ce dimanche après-midi",
-          "source": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTTlMX1lvQWtva0d4RURjYkE1M3k5dkl5WVlzZGc4c24wNTFLSGtfREV2RGVlM3FEbFBoNTRJYnhoY09SVE0wQndlMFB5YnhWNmdBTlJ3ck1ITUl2X21Xak5adTQxMldPc3BFb0lsQ2ZyMUxIY0JTSC1ZNks3RmdlVDFhYkkwdEV1Z3NBb2hoQWw0NFNHbWNWMnhXdmVMZ1JHR2RidXY5UDdNcVg0QjhvNVQxNU9aUlh6MVJKVXlhVE1fWlVXQVBCOEpmZk9vQUNrVlRhMWdJUW9Tc2k5aE96RGJWRGxNZ3UxMFNXSUZqdV9ZdkFaSlpiTUpGNERWSklwWk9sMjEwY20?oc=5",
-          "publishedAt": "2026-12-20T12:04:30.000Z",
+          "title": "Que faire à Paris le vendredi 18 juin 2027 ? Les sorties et événements du jour",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcm4xQ0hobjhYNDl2eWVua2RnMnZTdURaa1FPY0JUclh4MUZwTlFLQkt3c2o4QlNnTVZYY2VmWnBZWTdsVU1FeUZhTDhGUUtkQnFYb1F3OW16OXV2ZWRyckp1WWl1RnU4MHN6SjZTZEg3T2lOYlZuOHZaVDVCUEQ0ZUNyc3diSkVKZ1dpM1pIZlNjNjRBRXlUTXFybFVsUFRPOHRhLU9xVFR1NE5PYU52cV9IM2Z0S2g5WllTTjF4YzB6Vk9MNzdXeG55a28wM25DUGVkZQ?oc=5",
+          "publishedAt": "2026-12-20T12:49:00.000Z",
           "severity": "info",
-          "titleZh": "在巴黎，面临抢劫风险，CRS 8 预计将于本周日下午在巴黎大堂举行",
+          "titleZh": "2027 年 6 月 18 日星期五在巴黎可以玩什么？今天的郊游和活动",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 4,
-      "clashCount": 2,
+      "articleCount": 1,
+      "clashCount": 0,
       "status": "recent"
     },
     {
-      "date": "2027-06-21",
+      "date": "2027-06-22",
       "articles": [
         {
-          "title": "Que faire à Paris le lundi 21 juin 2027 ? Les sorties et événements du jour",
+          "title": "Que faire à Paris le mardi 22 juin 2027 ? Les sorties et événements du jour",
           "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0hCZ0UxV3I2bWpaNjNvRHB6NlllTEJuS2hTOXcwd3ZHcm9XZ0JpVkdUcG55VXh5QVVoN3p6VDdDUjJ4eFktaERIdmdWclIzWnhPX0sxd1htQTVFUXlaZEx1T2dTTFpkQ2hSX2hRdGZoM2RPVVJWNFlnZ1dmMzA2dS1MY042YnZOR3g1Q0FIWlRSNlNIR0EwWWhVcVFYWm9CTmx2aVdnYXAxZW52ZF9IdHlOeWRHTk50UEYzcjZiRnhSaFlzUXhjUHJOVWFRVFBU?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHE4WmJCN0lJazVaWFg1UDI0NURKczA0UTNpdzFibV95ak5TSXVya1NhWGk5VVpKakZlTzdLbmxzcnZwV3JQV2M3RlFJYm1oWHhzdDg0Q19uenlZS05TTWZ4OEl5elEyYkFoNllCNHRNMEp6NXoyYXhCNHFGLXByZlo5S0c4RURzSHlRa1JaSE9ZakJFUDY4dUJKQmpRQUdTN3pxQ3dxS3JlYk9fU2ZnNmNpYjN6eWNXbEpDNkxJWXhTcTlORDdfQlRWZXVJQ0Uz?oc=5",
           "publishedAt": "2026-12-20T12:50:00.000Z",
           "severity": "info",
-          "titleZh": "2027 年 6 月 21 日星期一在巴黎可以做什么？今天的郊游和活动",
+          "titleZh": "2027 年 6 月 22 日星期二在巴黎可以玩什么？今天的郊游和活动",
           "content": null
         }
       ],
@@ -97,53 +98,15 @@
       "status": "recent"
     },
     {
-      "date": "2027-06-26",
+      "date": "2027-11-05",
       "articles": [
         {
-          "title": "Que faire à Paris le samedi 26 juin 2027 ? Les sorties et événements du jour",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUjlEc0VyRXh0dE85OUxnMzNkdjhwbGl4SVhLT3lhV2E0cG1PUG1JV2RwX0liTGJEc0g3cGItTmlqM0QzNFl2SHRaTmZFOUZCMDdSQm5idnU5Z1YxM0FkWHNuSEVNYTJZSTlvTDlFMjJDbmIzc0xjdDFWSnZCUW1PVjVNZEVCdmhmUi1hdGVTQ2FTRGZNMzVreldXUEVvalJndmdvVEl1X3BVT1lvVjlNSFZpV2V6dzQtZC1XT29SajBoel9pTFpkQkxBd3ZjaEgyM3c?oc=5",
-          "publishedAt": "2026-12-20T12:51:00.000Z",
-          "severity": "info",
-          "titleZh": "2027 年 6 月 26 日星期六在巴黎可以做什么？今天的郊游和活动",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-06-27",
-      "articles": [
-        {
-          "title": "Que faire à Paris le dimanche 27 juin 2027 ? Les sorties et événements du jour",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN2R4bXZsM1VIV3VOdWh2blNsX01rQnJpNGtUNUtTX3NPdzlQOWFmZVRfSmJsMmJIUUVwbjNQUllVUEN4TS1GNGl2U1laUTdMXzhrd3pJcFh4REkwbDdxTjBHTVBUaFR0RlctQ0hOcWczdkxqNDQ0SzI3RXNCUERLLUpUS0NpaEtOUHRiX3lmRXdreFl1QUt4UmVLZWg1VHpnRE1MRDJZN0dDbjZUOXotd1l4UkhBSFFIV2RqYmc4d0tweWEyUUZfN0ZocWF2Vm5wVWc1RQ?oc=5",
-          "publishedAt": "2026-12-20T12:51:00.000Z",
-          "severity": "info",
-          "titleZh": "2027 年 6 月 27 日星期日在巴黎可以做什么？今天的郊游和活动",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-06-29",
-      "articles": [
-        {
-          "title": "Que faire à Paris le mardi 29 juin 2027 ? Les sorties et événements du jour",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbzAwWG1iYVpwblhSTjZOMzJHeFpUWEpOTkF0dWV2dGNITjVObk5ZVzNBcHFTcll0TVJveHRkYk9MbTNWcU0zWjVRdHUtR3d5Y09hcnE2cG1kTnIwdVdidENKbkk4a1Q4RDBhdjhZd24wcmVZS2F6SDZzdDlnemk0QnQtcU9HdEhaUE1FNUtEZzhBYnJ3c0MyWWlKMFlPWDVJb3RRYnVzWUFmSTQ3cURZYWNOZzVLajFCOWVNb1d2SUloclY0QnZoMzBQWWtueVpf?oc=5",
-          "publishedAt": "2026-12-20T12:52:00.000Z",
-          "severity": "info",
-          "titleZh": "2027 年 6 月 29 日星期二在巴黎可以做什么？今天的郊游和活动",
+          "title": "Grève SNCF : les trains circulent-ils le 5 novembre ?",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeU91VkxhWmhiMlZmbVVWaDdPMXQtbUZTTmtyU09aeEJVcHJmNXd3WHhteUg5MFc4WUpmblIwdWlWNml1TEh1R2RLYXRsUnAtS3dLY0pKZGNGZW80SXllQjkzdnlEbm5uQmVDM255QUFYdUFNMG10dGhPUXJFTEg5OVFudk1vZGJmd1RPQzhTcWhhZw?oc=5",
+          "publishedAt": "2026-12-21T03:57:03.000Z",
+          "severity": "medium",
+          "titleZh": "SNCF罢工：11月5日火车运行吗？",
           "content": null
         }
       ],
@@ -179,37 +142,9 @@
           "title": "Marché artisanal, expo photo et ciné-goûter dimanche 20 décembre",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWTZ6VGNaeXpMb28zbzJuRF9jV2NnSmFpUHF0TlJvY0VpNVFRSWNuRnFZT0hWaG01QlJWLXdSd3ByOWNrbjVHNG9jNFdrTm16ZzRhS1ZWTGFUTDM3RVJEdFlsLVNoRlZfdnEtQVlWbzlCMy1TanJBMFVTYkZ0NGJUR1pyVUwxdkxnMTJxTy1XaU9ZWnRCU0Q5amVMeUlNMU01UmFQcDhWcVZwSVdlcmpGRm9UUnhBOFdiclhBWkZWSlR5WWJTcmlv?oc=5",
-          "publishedAt": "2026-12-21T01:25:39.000Z",
+          "publishedAt": "2026-12-21T06:17:38.000Z",
           "severity": "info",
           "titleZh": "工艺品市场、图片展和电影小吃 12 月 20 日（星期日）",
-          "content": null
-        },
-        {
-          "title": "Que faire à Paris aujourd’hui, dimanche 20 décembre 2026 ? Nos idées de sorties",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVUxczFfMm1NMlM5Vm5UNmNIY2hpSmFybkMwQTlSdlZia2xaVU9tLUtNdHVWQ05oREw1OE9zdFg0ZVVGZkVUSWU3emFwb3c3cm9yQnRib3QzVkhHT251OUFQamY0WTc2MElaQllXTEQ0emIteVFIVGJ0aVB2VXdiZGVQYWl5UnZHUl9NTkZVUFNBWk93eTA5Y3NfYWJZblA0Q3lCNFRjY1h6S0I0bGlkS1BHSUlRTU8zVzctZ3VON3VBc3QwaE5oR1VYcU11TUdPd1o0?oc=5",
-          "publishedAt": "2026-12-20T21:59:52.000Z",
-          "severity": "info",
-          "titleZh": "2026 年 12 月 20 日星期日，今天在巴黎可以做什么？我们的郊游想法",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 2,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-12-21",
-      "articles": [
-        {
-          "title": "Grève à la SNCF : la ligne L et le RER A toujours perturbés ce lundi 21 décembre, à quatre jours de Noël",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNaXI4bVR5YkhNUmg5WGpsanQ5QUVyTGxUdnFuamhHOWJ1czhKYnd4VTJ1UXZ5d0otMWU1Uk1DNmpNdkNweGU5emNoR3hOcXplNlhSR1hvQnJ1WnhtMlFVU0RXa2trWTFTbm51TzNZbjZ2a3ptcHJ0SGJBTmMyX0xMYkVULWxZRWpMRExld3NJTTNJbnhuZ2xtQzRHRUJKLTFiZEpNYTZHUnBJVTlweU1SdjFzZWJvbU1BUVNMdEdoWm1BS2lJNGtsbHlvdkZEZGo3OU5NQmxLWFBMTEZ5aHYtQ0lhWEpOWlJSazJ5MTREVmttblZRaDhxbjdZM0phcUx6WGRlM2xJeHQtYl9fWEozNGowcXBlcEYySDVtRnBtdnFvRTR2Ulp3QVR5c21NNTZwUHR5Rg?oc=5",
-          "publishedAt": "2026-12-20T15:37:48.000Z",
-          "severity": "medium",
-          "titleZh": "SNCF 罢工：12 月 21 日星期一，圣诞节前四天，L 线和 RER A 线仍然中断",
           "content": null
         }
       ],
@@ -220,15 +155,92 @@
       "status": "recent"
     },
     {
+      "date": "2027-12-21",
+      "articles": [
+        {
+          "title": "Grève ligne L ce lundi 21 décembre : 1 train sur 2, et 3 sur 4 sur le RER A à quatre jours de Noël",
+          "source": "Itransports",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mTkJTaFJmcWo0VmdEVTc4UGFpT2FlUHlQVmRRM1E4ZWNPT0tDOG1qYmlMeGdma0U1LU5RZ2M5MU05VnM0Q1VWSzJkN1ZHWVVJOHlrODJtQzl0OFZoME1uanRXMWZDR0dVV010TW1icDU2QQ?oc=5",
+          "publishedAt": "2026-12-21T06:20:00.000Z",
+          "severity": "medium",
+          "titleZh": "L 线将于 12 月 21 日星期一罢工：圣诞节前四天，RER A 上 2 趟列车中的 1 趟和 4 趟列车中的 3 趟",
+          "content": null
+        },
+        {
+          "title": "Playmobil aux Invalides, marché à La Villette et concert à Paris lundi 21 décembre",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzB5UmlLc3NzVk9YM1lhaGN6dDdfMnBsNXQ5b2JuMEozcUh3b01mdG4yUkVRRk41d3hRUTdPZWNUS0ljQ25BTjltVDdiWWVSUl9RdFkyMXFXLUl4YzhxMHVnaU9kRXpCTGJxZzUwWm1oOGFNenpmNWpQdGtkb2hNeWsyUzZoUnItcmxJejR4RnNOZjAwcWstNW1mTlZiRU5xNW5WdGFpUnVjcWRsRkNaU0ZzdHI1VkdrVV9YTTdfUXFjS00?oc=5",
+          "publishedAt": "2026-12-21T04:01:24.000Z",
+          "severity": "info",
+          "titleZh": "Playmobil 于荣军院、拉维莱特市场以及巴黎音乐会于 12 月 21 日星期一",
+          "content": null
+        },
+        {
+          "title": "Grève à la SNCF : la ligne L et le RER A toujours perturbés ce lundi 21 décembre, à quatre jours de Noël",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNaXI4bVR5YkhNUmg5WGpsanQ5QUVyTGxUdnFuamhHOWJ1czhKYnd4VTJ1UXZ5d0otMWU1Uk1DNmpNdkNweGU5emNoR3hOcXplNlhSR1hvQnJ1WnhtMlFVU0RXa2trWTFTbm51TzNZbjZ2a3ptcHJ0SGJBTmMyX0xMYkVULWxZRWpMRExld3NJTTNJbnhuZ2xtQzRHRUJKLTFiZEpNYTZHUnBJVTlweU1SdjFzZWJvbU1BUVNMdEdoWm1BS2lJNGtsbHlvdkZEZGo3OU5NQmxLWFBMTEZ5aHYtQ0lhWEpOWlJSazJ5MTREVmttblZRaDhxbjdZM0phcUx6WGRlM2xJeHQtYl9fWEozNGowcXBlcEYySDVtRnBtdnFvRTR2Ulp3QVR5c21NNTZwUHR5Rg?oc=5",
+          "publishedAt": "2026-12-20T15:37:48.000Z",
+          "severity": "medium",
+          "titleZh": "SNCF 罢工：12 月 21 日星期一，圣诞节前四天，L 线和 RER A 线仍然中断",
+          "content": null
+        }
+      ],
+      "places": [
+        "荣军院 Invalides"
+      ],
+      "districts": [
+        7
+      ],
+      "articleCount": 3,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
       "date": "unknown",
       "articles": [
         {
-          "title": "Police in France arrested more than 650 people Saturday, according to the country’s interior minister, as more than 70,000 people took to the streets to protest rising costs in the days before Christmas. https://wapo.st/4aabwlQ",
-          "source": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04MHVjUGFBN3F3UTN1bGVpSTRlM3luVzFtNkhGYWlKVHU0Vk9HY0hiU0M0SHdaTVRtMVllLTY2OVROUUtraE1YTkcwSHZGSDFNYkJxbGp6TXU0STE1dS1tLVVRTHdfZ2xiak01UGpYa3JuZw?oc=5",
-          "publishedAt": "2026-12-20T22:30:10.000Z",
+          "title": "Cisjordanie occupée: Paris dénonce les violences “terroristes” des colons israéliens",
+          "source": "TRT Français",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqNTJ3YWMtLV9SZjVfUTFUNkJPaW9vQkduaXJNQzI3RFhhSzlDUUFaV1B2NkpQeksxdkRRTVAyVXRaYWJoQ2ZMZ0hiTTdTazFSWXI2Qzh5NXNROTJ2?oc=5",
+          "publishedAt": "2026-12-21T06:58:16.000Z",
           "severity": "high",
-          "titleZh": "据法国内政部长称，法国警方周六逮捕了 650 多人，圣诞节前几天有超过 70,000 人走上街头抗议成本上涨。 https://wapo.st/4aabwlQ",
+          "titleZh": "被占领的约旦河西岸：巴黎谴责以色列定居者的“恐怖”暴力",
+          "content": null
+        },
+        {
+          "title": "France's Protest Turnout Drops Sharply, but Clashes and 662 Arrests Follow Across the Country",
+          "source": "Latin Times",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTEVqT3hNeGk3T2l2RkM4ZjMxN3JEODdqanlEZENyU09lN0hoTnIzaldCMWxLc0U5NExhakFZUmNwNVVzSmhXS3dDSkFCS1JHN3JwN1ZyODBmaktWMHZxZXJVUzh3Ny1Rd2l4M2g0TWNaNEZURFFtblhlV1Vjajg2U2ZpMUhiVTI1?oc=5",
+          "publishedAt": "2026-12-21T04:22:01.000Z",
+          "severity": "high",
+          "titleZh": "法国抗议投票率大幅下降，但全国各地仍发生冲突并有 662 人被捕",
+          "content": null
+        },
+        {
+          "title": "Social Risk Monitor | Protest movement splinters in Paris",
+          "source": "Crisis Monitor",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFdOa25BUVhPQ0l0VkZEN3NDY1F0MExIVkZFaHppb3VQUmpQaV91RFlLNTFiUmdndkNwRGYyb1lGMENaZHFEbW5SR2ZHVjlXaThVRklHaW8zMXltZF9Yc2RMWHBHOFZ0aTNEZ2VXNUVzVFdrc3FiTnRzQVkzZDNoclZDVTAwWWk2ZGxiS0s4cjFvZ1F1YmlYSzBlTQ?oc=5",
+          "publishedAt": "2026-12-20T22:09:53.000Z",
+          "severity": "medium",
+          "titleZh": "社会风险监测|巴黎抗议运动分裂",
+          "content": null
+        },
+        {
+          "title": "Social Risk Monitor | Paris protests fragment",
+          "source": "Crisis Monitor",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmRmUTJBeTdQSmlVQUgtLXZFbEk5WXBDaHB2enNBbmdlazRDRU1hMU81MDNIdVktci0tbVBDTzlOeHo4ZUFTd09lV2hDV2hFWnotMU5JYm9CNGVlOUxReWdtdjU1aE1XckFjSFVIZGpaYTE0UElHbC1lNUpVOXZ0MVd1X0tMcFNQYzc0Mk5pZzV2bGw1?oc=5",
+          "publishedAt": "2026-12-20T22:09:52.000Z",
+          "severity": "medium",
+          "titleZh": "社会风险监测|巴黎抗议片段",
+          "content": null
+        },
+        {
+          "title": "Maintien de l’ordre : la France confrontée à une nouvelle forme de violence urbaine",
+          "source": "L-Post",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVW41U19EWmp0dkUzUjNsaEVZSEk4c2ZNeHNNOGQyNF8wOVh4dFg1R21wT3c0ZDdacXBQdlRtTDV2RVU2UWlOTjhvMDl3MGtuWk5iYV9fWjJmSkV1VnBzZm0wSHV4LWdyRWE5U0JUWWFaWmhZQTgxTmlwTnZLUzgtaV9WX29oN3pLVTRzQXlTYmxscUVtZUktRnZnaFIySknSAaQBQVVfeXFMTjh6aGUyaXQ1bTM0S0owTF9RNnNCcWdYUGZJQnQ5dDgzWHV6YUVmWkVrZmhiUHBrRFFQTHQtQ1dYSXF0dkhaR3F2VkJINnVzVmF6eDZ3WUhYTXV3Um5TbjMxY2FIOFI5SlR5dTdURkhnVTd5Q0Z2bG9HZ2VocXdtX2RqcU1KSm8tdDMtZUV0X3E3b1k1UHlMbVlPX3VkN0pmcXBUX2w?oc=5",
+          "publishedAt": "2026-12-20T22:00:00.000Z",
+          "severity": "high",
+          "titleZh": "维持秩序：法国面临新形式的城市暴力",
           "content": null
         },
         {
@@ -244,7 +256,7 @@
           "title": "News : Le dernier concert de The Cure à Paris décliné en album live",
           "source": "Sound Of Violence",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGJwZTdqZkVrbkZ4eVhSNHI4Tl9OM1B5dzVfUmdnMUliN3BfXy03eHhRN1lfS292RzBEZ0p2TzB4ZDNfbFRmRFdKb2F0eWJWeTF3c3lXaUk1UjlLMWowOWRabHRxNU1uVGVPSDZhMFBGdGFXcTVoM0Q0LUx1c2w4aWhjOGoxQk1NbEJ5M3BwcWJvdTNLS0hTdUV2QkhtZTR5ZWJZaGcxQTBSOUZBbDVHMVdLSQ?oc=5",
-          "publishedAt": "2026-12-20T20:35:03.000Z",
+          "publishedAt": "2026-12-20T20:37:59.000Z",
           "severity": "info",
           "titleZh": "新闻：The Cure 在巴黎的最后一场音乐会以现场专辑形式推出",
           "content": null
@@ -256,6 +268,15 @@
           "publishedAt": "2026-12-20T20:13:55.000Z",
           "severity": "high",
           "titleZh": "法国警方逮捕数百人并用催泪瓦斯驱散被禁止的游行",
+          "content": null
+        },
+        {
+          "title": "Preavis greve aeroport Paris : deux syndicats visent Roissy et Orly",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGlxcV94cmpfYUV1MmtIb3AxNzYta0N1Z2EzbkZQNVNDdTBjdmZrLVcxVDVLcjNsd2h6bHhkdl9FZGdpLVVXdnlzT2ZVdkR6MGJ4S3pCSTZvc1R1WDhHT2pJeThTeE9UdjEtWEdQRGx2eTMzLVU2bm9IRnB2SGRqQm1xQnNBcS1McXhGbXRLem5MVDZoUTFZ?oc=5",
+          "publishedAt": "2026-12-20T18:56:35.000Z",
+          "severity": "info",
+          "titleZh": "巴黎机场罢工通知：两个工会瞄准鲁瓦西和奥利",
           "content": null
         },
         {
@@ -304,15 +325,6 @@
           "content": null
         },
         {
-          "title": "Vidéo “J’en ai marre” : à Paris, des centaines de personnes dans la rue pour dénoncer le racisme anti-asiatique",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzJqTENjWno1eWxwdS0xbDdfaHhpUzFqalZBTzlBOE1iVS15ejNrTUFZY1NQWEdha0dyN2RteExjeTkxODNCQ3hjSnFkUENVQmxPbEtMS05NRDVQUms0aHVJTUdPazJ0N2N4Zjg1MDVkM0ZkTVllNVVVNk9BUjRpVU0tQ2V0c2tYUnFCMm8xRk1zeWZqRFVXTUoweG5tVmUyVXJLZHBnQnpGS1pLWHNCOEFQbVVnZmtYT2tNY2I1ZWZ4SFBsQk8xM3RsaHZySEtmaFhuVjl6RlZyYlFJdkRPaGNzeHE2VGViTkNuMg?oc=5",
-          "publishedAt": "2026-12-20T17:52:01.000Z",
-          "severity": "info",
-          "titleZh": "“我受够了”视频：巴黎数百人走上街头谴责反亚裔种族主义",
-          "content": null
-        },
-        {
           "title": "Crise du pouvoir d'achat, inflations, manifestations : quelles conséquences pour le commerce de proximité à Paris et en Ile-de-France à l'approche de Noël ?",
           "source": "France 3 Régions",
           "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQX2hMM1FSZm1MSmh1YmpxRGQzaDlWXzZQUDg5SV9IR3EtdWxuTVJWREM1bTVnSlQ1SEl4Vm00M05kdUdWdWdkekplTzZyQy1TS2xaMjcyWmtneDQ3VHFmWTVscWUtc0J0VzJOeU9uN0JEb0RESGVBVWdqczFyVzZaNUZwbmVWUC1lY1N5YkFYWkxORVo2dkVXQS1PYzk1Tmt2YXpFN01pODlDYXVGODFOT1hSdEtiY25lY2YzMkZVSjZod2lVUnhVZVdKeVpGLWFqUUhHa0Mzb29qV1JIbDBqblJZeXNaN3BnRFRqaHlvZGwwOUtNQk1UMFJQbW9hMDVRN0dUelhFYjdraEpOMk9Nby0yZ0prRGg5ZEtGT2VWbEhsVlZfZVhRcEF0VlZjRkJTN0d6aEpqSnJBQ1U4c291azhMNA?oc=5",
@@ -328,6 +340,15 @@
           "publishedAt": "2026-12-20T17:31:25.000Z",
           "severity": "medium",
           "titleZh": "在示威中受伤：哈姆扎·拉杜安在巴黎住院",
+          "content": null
+        },
+        {
+          "title": "Protest Against Talks With Taliban: Woman Burns Group’s Flag Outside French Foreign Ministry",
+          "source": "8AM Media",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcklHYXlGclBLb3pEQ0tVUmptbF9yS1hZeXhGUG5ma3lrZTNZbnplNEhNdHpKT1ZrTzVJaEF2UWdieXhKelhpMW9nVFJpbHV1SGZmajVlV19FVFh4Z3l0UWV2TFhuaVNmSm50MkVhSklvbFpYZUtjd2ZpdjBIb01NVF9IUXhhREJacDVOWDhIek9CX3NncWpKR0NBX0gtSE5NUTR5Vl9YaXpFLUhodWc3T0xlcw?oc=5",
+          "publishedAt": "2026-12-20T17:20:57.000Z",
+          "severity": "medium",
+          "titleZh": "抗议与塔利班谈判：妇女在法国外交部外焚烧组织旗帜",
           "content": null
         },
         {
@@ -367,21 +388,21 @@
           "content": null
         },
         {
-          "title": "Tout interdire : ce degré zéro de la politique du maintien de l’ordre est un danger pour nos libertés",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeUNJVHUzMk9IbjEyenotdFlkMTJIbzFDSnEzdlNBOVhhanV5YmRVbkZJT3lieEN1X3VlY0ZtZGxYcG9qcTRoRXEzN2EzYy1qRGZBWVRlT3F4N2FsNDY0NHVFN3E2eEUzZGdMT0I4RWlDSF9pemVfOG9OX3pBcU1VRlhSNDlGLXYzTjdtV0NKRTRGalRJWXhBeW1TcEpXckxpVkpLSWRsazJoS1NUSWZUNnotS0RHTWNTQXJLX0Y2RF9Wa0Y0U2NyYjlsMlU4bjRGU2xIWmRQQlJPTEp1bW1XYjNId1A0dWlfQUtaaWtLVGlSaHYyUHQ4azNpTlpaLVNm?oc=5",
-          "publishedAt": "2026-12-20T15:39:35.000Z",
-          "severity": "info",
-          "titleZh": "禁止一切：这种零程度的执法政策对我们的自由构成威胁",
-          "content": null
-        },
-        {
           "title": "Manifestations à Paris : cette unité de police spécialisée dans les violences urbaines déployée aux Halles",
           "source": "Actu.fr",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaVhrbE1YRU1NWGpXM2FLV09iRFZFeFZLTzgtNmlPODg4amVXaTdzWThpMFRBUkdVclF2LWt6ek5rVXNrX1N1eS12eFVENlVNSDRtYy1OMHNpZmYxekE1dUxnbE91YzhON3VPQzFlVlZyZVhJbE5kV1lLbUV3c1RaUi1LYUpBamtFTUJoM0FpSHhaajYwOW92M2RWYUVIV1c1ajVGMWtsbElmVmtCeTB5RGd1V3BkQ2RjOTVPOENkQTN2bWRaTXIzYW5ic0l4MzNvVk9WQzdsdHl5U2ItRmhBZlVBamd0RHJRNHp6cGhqTFYxQQ?oc=5",
           "publishedAt": "2026-12-20T15:36:58.000Z",
           "severity": "high",
           "titleZh": "巴黎示威：这支专门处理城市暴力的警察部队部署在巴黎大���",
+          "content": null
+        },
+        {
+          "title": "La situation est très préoccupante » : malgré la sécurité renforcée, les clients désertent les boutiques à la veille de Noël",
+          "source": "Les Echos",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdTNvTm1faXh3ajR0TzJrVHlfelR4RGpEZ2lpUWFyUFBOeTdFN0FlbzVwT2k0ejE2cXFCQXI0d3Y1OHE2djB0SmcydWlxMkRkZy0xWE5vaGJpdkVkYXAzazBualFMOHhKOXhNYURXV3NQMnJJV2p6U3ltUVRnNUZfcU1RcVV6eUZ2TlJDUGFiQTZ6Z29id0ZLYnNYVW5PSWNCSURCaDJ4NjVqblZwYWFMU3JWd0paR25NZUlaV0x1MFdGTmItY010ZldUZ3Rrd3MzRUYzSnZNeVBmVHEyR1Y3N3Bfa2tTYlRkOHpJeXV0enV3OFVtSXZkdFYycXFIM0V5QXN1c3BRUFR4VzkyMklDQm8tQVZidjBa?oc=5",
+          "publishedAt": "2026-12-20T15:27:35.000Z",
+          "severity": "info",
+          "titleZh": "情况非常令人担忧”：尽管安保措施加强，但圣诞节前夜顾客仍纷纷离开商店",
           "content": null
         },
         {
@@ -403,6 +424,15 @@
           "content": null
         },
         {
+          "title": "France cost of living protests lead to hundreds of arrests",
+          "source": "Minute Mirror",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KQmJiTXZTT0hyS3lDajlVWmwyMGpYYkFacndYSmJLMVNJcFRkWExFaFQ5bmlFWGo2ajU0UE5XY1FlWko5QnN3aHRyM21sR0FRY2IwRmNrZ0dBSVF2VFpobjZLTmoydjBNQ1Z6MkpNQ04tb1R2?oc=5",
+          "publishedAt": "2026-12-20T13:29:31.000Z",
+          "severity": "high",
+          "titleZh": "法国生活成本抗议导致数百人被捕",
+          "content": null
+        },
+        {
           "title": "\"De nombreux appels aux pillages\" : la CRS 8, spécialisée dans les violences urbaines, déployée à Paris",
           "source": "TF1 Info",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNU04Q1JneVAzVmZDNlc1NzVwdHktVTllOHJnSExNSGNVRzd3YW1wNlJxUlhXczZHb052TkJ4WEJFNnlDbDk1LW9GaXUzUUZXN1Z3Y0s2ckV1RW5hUnhidWI5YlM3YTdILXRMMEM2SFRycnRlYmdLMTZwWkhaYWdNZFR5UlMwbVFidTdWMlVyMmxyWDE4dnFHd3NmTnVvRHdaMmgwV3JBWUJrNWtJRWlvZXNBUGNDaHpFc1RMTDNiSlo0azVkWHhyOW5mcWtjc3ZaUDlpR3VHeHREY3MwWDd6MUhmcWVPZ1hSX0E?oc=5",
@@ -419,42 +449,6 @@
           "severity": "medium",
           "titleZh": "巴黎街头示威 出动7万警察",
           "content": null
-        },
-        {
-          "title": "Manifestations : la CRS 8, spécialisée dans les violences urbaines, déployée à Paris",
-          "source": "20 Minutes",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHNCZklCMEhzeVhKem1TdjBxeDBCcm5jZmdhUFRNOGQ2VmF5WktGSHpjbnEtTjRwWThTbVVJb0tSTExrOUF1S1dMMHVESmtsS2twemhUd2RVcVB6blFZS0g2eVNQNkhKUG12cVNOYjNna1J1VC1YVXUxMWFYZEN5TDl1ak9Wd25YZ0xWX1pDRGt0Y1d3LTZnd3J3TWt5bE5sUEZjcnByWkJVdUxwbnFVaGpNdm9ISlRSTmUzTGVR?oc=5",
-          "publishedAt": "2026-12-20T12:46:00.000Z",
-          "severity": "high",
-          "titleZh": "示威活动：在巴黎部署的专门应对城市暴力的 CRS 8",
-          "content": null
-        },
-        {
-          "title": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale",
-          "source": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcENHSTJiUktHcXhvSG0zeXZtZUZvYVVRUG9ZRDRpMzZoZXJlSTV5WThDS1JMRF9tZ1FHVjlIZVNHcE4wWTRGZWJ0cGp5M00zRHA5SlFrVVJYS0JvTEdNbHF0azdfeTVvM1B1YmtOLUJBRzZLNTVPcXRoODZoNFg0dFNXOTQxVnhBSEJlWHMwWnBpNWMtUmU2M2lxbXVZMENlczZKUERYQTF1bHVPSWYwUDBwZWY5MVhLbVFTa1ZqMGRmR1VOQ1B4OWFvaUpYYnJod2tvQlBlc1lJM2d0NmhEYkhwSHdUaUpCenBpSVRpYXBLcFUwMzlxWUJuMA?oc=5",
-          "publishedAt": "2026-12-20T12:13:40.000Z",
-          "severity": "high",
-          "titleZh": "CRS 8 专门负责城市暴力，在社会动员后部署在巴黎",
-          "content": null
-        },
-        {
-          "title": "Morbihan : Nouvelles violences après le placement d’un enfant des gens du voyage",
-          "source": "20 Minutes",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGF3R0o5TE1tRzJkSHlBQzVxUXpzRUlVSm5ranJrY0VkZk1tRzJiZlZDTTlmckJreElSSTRjVEJEb2pMdlVlS2lXTGJCaGtJSEpLTWNaWWI2eXJmUVNWSkZvbnhHa29uVHdicDdONjZVdGFpVmI1bjFXa1B1cDB3SkFVdnZfcDZHWHVmZktlcVlXYUpBbE1uRDlQTTNQSFp0WFZuWGl0Rk9uSmMxcDJHd0lRN2hEd1c2TkE?oc=5",
-          "publishedAt": "2026-12-20T11:54:00.000Z",
-          "severity": "high",
-          "titleZh": "莫尔比昂省：安置流浪儿童后出现新的暴力事件",
-          "content": null
-        },
-        {
-          "title": "French cities clean up after protest clashes as retailers count Christmas losses",
-          "source": "The Straits Times",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEUwLVg0QTdTUEluRThWQThiZlVyREtrOVRBaWU1LTVXTXRvSlFQRTd4ZFlRU1RyNUF5SGRqLXpSS0dQZFl6aC0wMXVQY1FqSTBzbEoyQjZ6TmVUQ2hHbmRJUWYwN05ENk9CSjdIN0tOcmRzb203YURlYldESFJicmJiVlUxOEdhbzNfbXpwYU1sM1hhM0NrajVGNjZuRmdZNndDbTBwTWQtTDRxTlNMQjF0My1UVGRmM2VNdXFKYw?oc=5",
-          "publishedAt": "2026-12-20T11:36:00.000Z",
-          "severity": "high",
-          "titleZh": "法国城市在抗议冲突后进行清理，零售商清点圣诞节损失",
-          "content": null
         }
       ],
       "places": [
@@ -464,37 +458,109 @@
         1,
         4
       ],
-      "articleCount": 26,
-      "clashCount": 9,
+      "articleCount": 28,
+      "clashCount": 8,
       "status": "unknown"
     }
   ],
   "latest": [
     {
+      "title": "Cisjordanie occupée: Paris dénonce les violences “terroristes” des colons israéliens",
+      "source": "TRT Français",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqNTJ3YWMtLV9SZjVfUTFUNkJPaW9vQkduaXJNQzI3RFhhSzlDUUFaV1B2NkpQeksxdkRRTVAyVXRaYWJoQ2ZMZ0hiTTdTazFSWXI2Qzh5NXNROTJ2?oc=5",
+      "publishedAt": "2026-12-21T06:58:16.000Z",
+      "severity": "high",
+      "titleZh": "被占领的约旦河西岸：巴黎谴责以色列定居者的“恐怖”暴力",
+      "content": null
+    },
+    {
+      "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 21 au 27 décembre 2026",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeTBKZ3Q2NmxJVzYwTmN3c3V2T2hGbDJ3bXNxZU4wQkpBTmhfSU5tN3R4MExlMGRUb0NGdjhoUnBKU0ZkdG91RW5iZ2FGMngwenNzSmcwYlJMVkZJQnJLT1FNV2VIaXUxQy1NeWxKQzBucDJ0MnBUN1VnV2lnWHN1OXpydVpaMDJwem16MTlBOUdwcTVEVlBvaUFhcGt6N0htc1B3alZiUXJjaTF4ZDFRYlFCRXVCTFJxUW9xMzItdlVvTHhjQ0dsRHdXWkVVczVHZi11aG04amh0cUM3V0Z2YlR0U2VPRW1oSHBjVg?oc=5",
+      "publishedAt": "2026-12-21T06:47:13.000Z",
+      "severity": "info",
+      "titleZh": "地铁、RER：2026 年 12 月 21 日至 27 日，巴黎和法兰西岛本周将出现中断",
+      "content": null
+    },
+    {
+      "title": "Grève ligne L ce lundi 21 décembre : 1 train sur 2, et 3 sur 4 sur le RER A à quatre jours de Noël",
+      "source": "Itransports",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mTkJTaFJmcWo0VmdEVTc4UGFpT2FlUHlQVmRRM1E4ZWNPT0tDOG1qYmlMeGdma0U1LU5RZ2M5MU05VnM0Q1VWSzJkN1ZHWVVJOHlrODJtQzl0OFZoME1uanRXMWZDR0dVV010TW1icDU2QQ?oc=5",
+      "publishedAt": "2026-12-21T06:20:00.000Z",
+      "severity": "medium",
+      "titleZh": "L 线将于 12 月 21 日星期一罢工：圣诞节前四天，RER A 上 2 趟列车中的 1 趟和 4 趟列车中的 3 趟",
+      "content": null
+    },
+    {
       "title": "Marché artisanal, expo photo et ciné-goûter dimanche 20 décembre",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWTZ6VGNaeXpMb28zbzJuRF9jV2NnSmFpUHF0TlJvY0VpNVFRSWNuRnFZT0hWaG01QlJWLXdSd3ByOWNrbjVHNG9jNFdrTm16ZzRhS1ZWTGFUTDM3RVJEdFlsLVNoRlZfdnEtQVlWbzlCMy1TanJBMFVTYkZ0NGJUR1pyVUwxdkxnMTJxTy1XaU9ZWnRCU0Q5amVMeUlNMU01UmFQcDhWcVZwSVdlcmpGRm9UUnhBOFdiclhBWkZWSlR5WWJTcmlv?oc=5",
-      "publishedAt": "2026-12-21T01:25:39.000Z",
+      "publishedAt": "2026-12-21T06:17:38.000Z",
       "severity": "info",
       "titleZh": "工艺品市场、图片展和电影小吃 12 月 20 日（星期日）",
       "content": null
     },
     {
-      "title": "Police in France arrested more than 650 people Saturday, according to the country’s interior minister, as more than 70,000 people took to the streets to protest rising costs in the days before Christmas. https://wapo.st/4aabwlQ",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04MHVjUGFBN3F3UTN1bGVpSTRlM3luVzFtNkhGYWlKVHU0Vk9HY0hiU0M0SHdaTVRtMVllLTY2OVROUUtraE1YTkcwSHZGSDFNYkJxbGp6TXU0STE1dS1tLVVRTHdfZ2xiak01UGpYa3JuZw?oc=5",
-      "publishedAt": "2026-12-20T22:30:10.000Z",
-      "severity": "high",
-      "titleZh": "据法国内政部长称，法国警方周六逮捕了 650 多人，圣诞节前几天有超过 70,000 人走上街头抗议成本上涨。 https://wapo.st/4aabwlQ",
+      "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+      "publishedAt": "2026-12-21T04:52:49.000Z",
+      "severity": "medium",
+      "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
       "content": null
     },
     {
-      "title": "Que faire à Paris aujourd’hui, dimanche 20 décembre 2026 ? Nos idées de sorties",
+      "title": "France's Protest Turnout Drops Sharply, but Clashes and 662 Arrests Follow Across the Country",
+      "source": "Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTEVqT3hNeGk3T2l2RkM4ZjMxN3JEODdqanlEZENyU09lN0hoTnIzaldCMWxLc0U5NExhakFZUmNwNVVzSmhXS3dDSkFCS1JHN3JwN1ZyODBmaktWMHZxZXJVUzh3Ny1Rd2l4M2g0TWNaNEZURFFtblhlV1Vjajg2U2ZpMUhiVTI1?oc=5",
+      "publishedAt": "2026-12-21T04:22:01.000Z",
+      "severity": "high",
+      "titleZh": "法国抗议投票率大幅下降，但全国各地仍发生冲突并有 662 人被捕",
+      "content": null
+    },
+    {
+      "title": "Playmobil aux Invalides, marché à La Villette et concert à Paris lundi 21 décembre",
       "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVUxczFfMm1NMlM5Vm5UNmNIY2hpSmFybkMwQTlSdlZia2xaVU9tLUtNdHVWQ05oREw1OE9zdFg0ZVVGZkVUSWU3emFwb3c3cm9yQnRib3QzVkhHT251OUFQamY0WTc2MElaQllXTEQ0emIteVFIVGJ0aVB2VXdiZGVQYWl5UnZHUl9NTkZVUFNBWk93eTA5Y3NfYWJZblA0Q3lCNFRjY1h6S0I0bGlkS1BHSUlRTU8zVzctZ3VON3VBc3QwaE5oR1VYcU11TUdPd1o0?oc=5",
-      "publishedAt": "2026-12-20T21:59:52.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzB5UmlLc3NzVk9YM1lhaGN6dDdfMnBsNXQ5b2JuMEozcUh3b01mdG4yUkVRRk41d3hRUTdPZWNUS0ljQ25BTjltVDdiWWVSUl9RdFkyMXFXLUl4YzhxMHVnaU9kRXpCTGJxZzUwWm1oOGFNenpmNWpQdGtkb2hNeWsyUzZoUnItcmxJejR4RnNOZjAwcWstNW1mTlZiRU5xNW5WdGFpUnVjcWRsRkNaU0ZzdHI1VkdrVV9YTTdfUXFjS00?oc=5",
+      "publishedAt": "2026-12-21T04:01:24.000Z",
       "severity": "info",
-      "titleZh": "2026 年 12 月 20 日星期日，今天在巴黎可以做什么？我们的郊游想法",
+      "titleZh": "Playmobil 于荣军院、拉维莱特市场以及巴黎音乐会于 12 月 21 日星期一",
+      "content": null
+    },
+    {
+      "title": "Grève SNCF : les trains circulent-ils le 5 novembre ?",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeU91VkxhWmhiMlZmbVVWaDdPMXQtbUZTTmtyU09aeEJVcHJmNXd3WHhteUg5MFc4WUpmblIwdWlWNml1TEh1R2RLYXRsUnAtS3dLY0pKZGNGZW80SXllQjkzdnlEbm5uQmVDM255QUFYdUFNMG10dGhPUXJFTEg5OVFudk1vZGJmd1RPQzhTcWhhZw?oc=5",
+      "publishedAt": "2026-12-21T03:57:03.000Z",
+      "severity": "medium",
+      "titleZh": "SNCF罢工：11月5日火车运行吗？",
+      "content": null
+    },
+    {
+      "title": "Social Risk Monitor | Protest movement splinters in Paris",
+      "source": "Crisis Monitor",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFdOa25BUVhPQ0l0VkZEN3NDY1F0MExIVkZFaHppb3VQUmpQaV91RFlLNTFiUmdndkNwRGYyb1lGMENaZHFEbW5SR2ZHVjlXaThVRklHaW8zMXltZF9Yc2RMWHBHOFZ0aTNEZ2VXNUVzVFdrc3FiTnRzQVkzZDNoclZDVTAwWWk2ZGxiS0s4cjFvZ1F1YmlYSzBlTQ?oc=5",
+      "publishedAt": "2026-12-20T22:09:53.000Z",
+      "severity": "medium",
+      "titleZh": "社会风险监测|巴黎抗议运动分裂",
+      "content": null
+    },
+    {
+      "title": "Social Risk Monitor | Paris protests fragment",
+      "source": "Crisis Monitor",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmRmUTJBeTdQSmlVQUgtLXZFbEk5WXBDaHB2enNBbmdlazRDRU1hMU81MDNIdVktci0tbVBDTzlOeHo4ZUFTd09lV2hDV2hFWnotMU5JYm9CNGVlOUxReWdtdjU1aE1XckFjSFVIZGpaYTE0UElHbC1lNUpVOXZ0MVd1X0tMcFNQYzc0Mk5pZzV2bGw1?oc=5",
+      "publishedAt": "2026-12-20T22:09:52.000Z",
+      "severity": "medium",
+      "titleZh": "社会风险监测|巴黎抗议片段",
+      "content": null
+    },
+    {
+      "title": "Maintien de l’ordre : la France confrontée à une nouvelle forme de violence urbaine",
+      "source": "L-Post",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVW41U19EWmp0dkUzUjNsaEVZSEk4c2ZNeHNNOGQyNF8wOVh4dFg1R21wT3c0ZDdacXBQdlRtTDV2RVU2UWlOTjhvMDl3MGtuWk5iYV9fWjJmSkV1VnBzZm0wSHV4LWdyRWE5U0JUWWFaWmhZQTgxTmlwTnZLUzgtaV9WX29oN3pLVTRzQXlTYmxscUVtZUktRnZnaFIySknSAaQBQVVfeXFMTjh6aGUyaXQ1bTM0S0owTF9RNnNCcWdYUGZJQnQ5dDgzWHV6YUVmWkVrZmhiUHBrRFFQTHQtQ1dYSXF0dkhaR3F2VkJINnVzVmF6eDZ3WUhYTXV3Um5TbjMxY2FIOFI5SlR5dTdURkhnVTd5Q0Z2bG9HZ2VocXdtX2RqcU1KSm8tdDMtZUV0X3E3b1k1UHlMbVlPX3VkN0pmcXBUX2w?oc=5",
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "severity": "high",
+      "titleZh": "维持秩序：法国面临新形式的城市暴力",
       "content": null
     },
     {
@@ -510,7 +576,7 @@
       "title": "News : Le dernier concert de The Cure à Paris décliné en album live",
       "source": "Sound Of Violence",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGJwZTdqZkVrbkZ4eVhSNHI4Tl9OM1B5dzVfUmdnMUliN3BfXy03eHhRN1lfS292RzBEZ0p2TzB4ZDNfbFRmRFdKb2F0eWJWeTF3c3lXaUk1UjlLMWowOWRabHRxNU1uVGVPSDZhMFBGdGFXcTVoM0Q0LUx1c2w4aWhjOGoxQk1NbEJ5M3BwcWJvdTNLS0hTdUV2QkhtZTR5ZWJZaGcxQTBSOUZBbDVHMVdLSQ?oc=5",
-      "publishedAt": "2026-12-20T20:35:03.000Z",
+      "publishedAt": "2026-12-20T20:37:59.000Z",
       "severity": "info",
       "titleZh": "新闻：The Cure 在巴黎的最后一场音乐会以现场专辑形式推出",
       "content": null
@@ -522,6 +588,15 @@
       "publishedAt": "2026-12-20T20:13:55.000Z",
       "severity": "high",
       "titleZh": "法国警方逮捕数百人并用催泪瓦斯驱散被禁止的游行",
+      "content": null
+    },
+    {
+      "title": "Preavis greve aeroport Paris : deux syndicats visent Roissy et Orly",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGlxcV94cmpfYUV1MmtIb3AxNzYta0N1Z2EzbkZQNVNDdTBjdmZrLVcxVDVLcjNsd2h6bHhkdl9FZGdpLVVXdnlzT2ZVdkR6MGJ4S3pCSTZvc1R1WDhHT2pJeThTeE9UdjEtWEdQRGx2eTMzLVU2bm9IRnB2SGRqQm1xQnNBcS1McXhGbXRLem5MVDZoUTFZ?oc=5",
+      "publishedAt": "2026-12-20T18:56:35.000Z",
+      "severity": "info",
+      "titleZh": "巴黎机场罢工通知：两个工会瞄准鲁瓦西和奥利",
       "content": null
     },
     {
@@ -570,15 +645,6 @@
       "content": null
     },
     {
-      "title": "Vidéo “J’en ai marre” : à Paris, des centaines de personnes dans la rue pour dénoncer le racisme anti-asiatique",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzJqTENjWno1eWxwdS0xbDdfaHhpUzFqalZBTzlBOE1iVS15ejNrTUFZY1NQWEdha0dyN2RteExjeTkxODNCQ3hjSnFkUENVQmxPbEtMS05NRDVQUms0aHVJTUdPazJ0N2N4Zjg1MDVkM0ZkTVllNVVVNk9BUjRpVU0tQ2V0c2tYUnFCMm8xRk1zeWZqRFVXTUoweG5tVmUyVXJLZHBnQnpGS1pLWHNCOEFQbVVnZmtYT2tNY2I1ZWZ4SFBsQk8xM3RsaHZySEtmaFhuVjl6RlZyYlFJdkRPaGNzeHE2VGViTkNuMg?oc=5",
-      "publishedAt": "2026-12-20T17:52:01.000Z",
-      "severity": "info",
-      "titleZh": "“我受够了”视频：巴黎数百人走上街头谴责反亚裔种族主义",
-      "content": null
-    },
-    {
       "title": "Crise du pouvoir d'achat, inflations, manifestations : quelles conséquences pour le commerce de proximité à Paris et en Ile-de-France à l'approche de Noël ?",
       "source": "France 3 Régions",
       "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQX2hMM1FSZm1MSmh1YmpxRGQzaDlWXzZQUDg5SV9IR3EtdWxuTVJWREM1bTVnSlQ1SEl4Vm00M05kdUdWdWdkekplTzZyQy1TS2xaMjcyWmtneDQ3VHFmWTVscWUtc0J0VzJOeU9uN0JEb0RESGVBVWdqczFyVzZaNUZwbmVWUC1lY1N5YkFYWkxORVo2dkVXQS1PYzk1Tmt2YXpFN01pODlDYXVGODFOT1hSdEtiY25lY2YzMkZVSjZod2lVUnhVZVdKeVpGLWFqUUhHa0Mzb29qV1JIbDBqblJZeXNaN3BnRFRqaHlvZGwwOUtNQk1UMFJQbW9hMDVRN0dUelhFYjdraEpOMk9Nby0yZ0prRGg5ZEtGT2VWbEhsVlZfZVhRcEF0VlZjRkJTN0d6aEpqSnJBQ1U4c291azhMNA?oc=5",
@@ -597,21 +663,21 @@
       "content": null
     },
     {
-      "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
-      "publishedAt": "2026-12-20T17:34:01.000Z",
-      "severity": "medium",
-      "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
-      "content": null
-    },
-    {
       "title": "Blessé lors d'une manifestation: Hamza La Douane hospitalisé à Paris",
       "source": "L'essentiel",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM01jYXl0XzBBaGl5a0RUR1lKOEJ3eVB0a1o4RkhoVDd3cDhLTEtfQmw3RDVBUEN5ZHkzcjBHLU1QbGN4Z0IxbEhUZDVaank3SGFBazRqSWlFemFTWGJaT2pNSWs4eHQ5RmxWdWl0OG5lVm1xZkxzVFlnSVo2QWdFcGxGajFBbVdRa3BGT1FMczM3Z3p2c2RWSVk0MnpvaWpGa1BuSjh3WQ?oc=5",
       "publishedAt": "2026-12-20T17:31:25.000Z",
       "severity": "medium",
       "titleZh": "在示威中受伤：哈姆扎·拉杜安在巴黎住院",
+      "content": null
+    },
+    {
+      "title": "Protest Against Talks With Taliban: Woman Burns Group’s Flag Outside French Foreign Ministry",
+      "source": "8AM Media",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcklHYXlGclBLb3pEQ0tVUmptbF9yS1hZeXhGUG5ma3lrZTNZbnplNEhNdHpKT1ZrTzVJaEF2UWdieXhKelhpMW9nVFJpbHV1SGZmajVlV19FVFh4Z3l0UWV2TFhuaVNmSm50MkVhSklvbFpYZUtjd2ZpdjBIb01NVF9IUXhhREJacDVOWDhIek9CX3NncWpKR0NBX0gtSE5NUTR5Vl9YaXpFLUhodWc3T0xlcw?oc=5",
+      "publishedAt": "2026-12-20T17:20:57.000Z",
+      "severity": "medium",
+      "titleZh": "抗议与塔利班谈判：妇女在法国外交部外焚烧组织旗帜",
       "content": null
     },
     {
@@ -651,15 +717,6 @@
       "content": null
     },
     {
-      "title": "Tout interdire : ce degré zéro de la politique du maintien de l’ordre est un danger pour nos libertés",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeUNJVHUzMk9IbjEyenotdFlkMTJIbzFDSnEzdlNBOVhhanV5YmRVbkZJT3lieEN1X3VlY0ZtZGxYcG9qcTRoRXEzN2EzYy1qRGZBWVRlT3F4N2FsNDY0NHVFN3E2eEUzZGdMT0I4RWlDSF9pemVfOG9OX3pBcU1VRlhSNDlGLXYzTjdtV0NKRTRGalRJWXhBeW1TcEpXckxpVkpLSWRsazJoS1NUSWZUNnotS0RHTWNTQXJLX0Y2RF9Wa0Y0U2NyYjlsMlU4bjRGU2xIWmRQQlJPTEp1bW1XYjNId1A0dWlfQUtaaWtLVGlSaHYyUHQ4azNpTlpaLVNm?oc=5",
-      "publishedAt": "2026-12-20T15:39:35.000Z",
-      "severity": "info",
-      "titleZh": "禁止一切：这种零程度的执法政策对我们的自由构成威胁",
-      "content": null
-    },
-    {
       "title": "Grève à la SNCF : la ligne L et le RER A toujours perturbés ce lundi 21 décembre, à quatre jours de Noël",
       "source": "Le Parisien",
       "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNaXI4bVR5YkhNUmg5WGpsanQ5QUVyTGxUdnFuamhHOWJ1czhKYnd4VTJ1UXZ5d0otMWU1Uk1DNmpNdkNweGU5emNoR3hOcXplNlhSR1hvQnJ1WnhtMlFVU0RXa2trWTFTbm51TzNZbjZ2a3ptcHJ0SGJBTmMyX0xMYkVULWxZRWpMRExld3NJTTNJbnhuZ2xtQzRHRUJKLTFiZEpNYTZHUnBJVTlweU1SdjFzZWJvbU1BUVNMdEdoWm1BS2lJNGtsbHlvdkZEZGo3OU5NQmxLWFBMTEZ5aHYtQ0lhWEpOWlJSazJ5MTREVmttblZRaDhxbjdZM0phcUx6WGRlM2xJeHQtYl9fWEozNGowcXBlcEYySDVtRnBtdnFvRTR2Ulp3QVR5c21NNTZwUHR5Rg?oc=5",
@@ -678,12 +735,30 @@
       "content": null
     },
     {
+      "title": "La situation est très préoccupante » : malgré la sécurité renforcée, les clients désertent les boutiques à la veille de Noël",
+      "source": "Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdTNvTm1faXh3ajR0TzJrVHlfelR4RGpEZ2lpUWFyUFBOeTdFN0FlbzVwT2k0ejE2cXFCQXI0d3Y1OHE2djB0SmcydWlxMkRkZy0xWE5vaGJpdkVkYXAzazBualFMOHhKOXhNYURXV3NQMnJJV2p6U3ltUVRnNUZfcU1RcVV6eUZ2TlJDUGFiQTZ6Z29id0ZLYnNYVW5PSWNCSURCaDJ4NjVqblZwYWFMU3JWd0paR25NZUlaV0x1MFdGTmItY010ZldUZ3Rrd3MzRUYzSnZNeVBmVHEyR1Y3N3Bfa2tTYlRkOHpJeXV0enV3OFVtSXZkdFYycXFIM0V5QXN1c3BRUFR4VzkyMklDQm8tQVZidjBa?oc=5",
+      "publishedAt": "2026-12-20T15:27:35.000Z",
+      "severity": "info",
+      "titleZh": "情况非常令人担忧”：尽管安保措施加强，但圣诞节前夜顾客仍纷纷离开商店",
+      "content": null
+    },
+    {
       "title": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise",
       "source": "Libération",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQUlNckQzZV9ZaTNXd1d0ZGpIMHdIb05iRGhPOF9oRHhsU1NLMUJHRWxTYVhZQV84WWp0THhyb0xMbUVqWExGNXBfWEcxbnRfN1lucDlORFhzMUhOY2hlN3g2Q3pFV0V4RHJqZWxhZl9Xb2ZtOGRKSGJlbEtLNnU4NFN5TnA4NGtWOFJXS2NYTDNaVFpGc01VY1ZNS0RHWjRlSmxEdFF5V2dzU0VjRHYwbkNwQy1mcW15VGZfbm96clNZaDRqLUdpYWlZNkd2VXpzY0VSWTJTMDhLTG5aREpXMEFtV0VvTlRISmVEU3ZaV1Z2ZVY2ZEJldE1yRDVTTzJySlNtZ0tnel9jRVVNMjRFZVh3?oc=5",
       "publishedAt": "2026-12-20T15:27:00.000Z",
       "severity": "info",
       "titleZh": "两名年轻人被指控策划袭击，主要针对 La France insoumise",
+      "content": null
+    },
+    {
+      "title": "Contes à Saint-Denis et Noël péruvien au quai Branly : les bons plans du 21 au 27 décembre",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHhDNDVnYkNPeDE5WjB6WmlYSlpFdkYwNHRzWmZNLU1yR1BZRkZwZ29kdkh2WklDS2syanFDcWw2TERINWhyZk9QZVJHS0h0blRRNzBjR3htVXZyUnRscXB2bjFpVmRxZzdjZXIxT2t6bm8zR0RkcEtzWTVjSE5RZS04YjNLdjN0V3ZiQjQ3MlAwa2RJQnotMG9CMno0aVNIRDhweHVaaTJaUTFzZzY1UFlhVEY4VWRuWk1JVw?oc=5",
+      "publishedAt": "2026-12-20T14:02:01.000Z",
+      "severity": "info",
+      "titleZh": "Quai Branly 的圣但尼故事和秘鲁圣诞节：12 月 21 日至 27 日优惠",
       "content": null
     },
     {
@@ -705,6 +780,15 @@
       "content": null
     },
     {
+      "title": "France cost of living protests lead to hundreds of arrests",
+      "source": "Minute Mirror",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KQmJiTXZTT0hyS3lDajlVWmwyMGpYYkFacndYSmJLMVNJcFRkWExFaFQ5bmlFWGo2ajU0UE5XY1FlWko5QnN3aHRyM21sR0FRY2IwRmNrZ0dBSVF2VFpobjZLTmoydjBNQ1Z6MkpNQ04tb1R2?oc=5",
+      "publishedAt": "2026-12-20T13:29:31.000Z",
+      "severity": "high",
+      "titleZh": "法国生活成本抗议导致数百人被捕",
+      "content": null
+    },
+    {
       "title": "\"De nombreux appels aux pillages\" : la CRS 8, spécialisée dans les violences urbaines, déployée à Paris",
       "source": "TF1 Info",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNU04Q1JneVAzVmZDNlc1NzVwdHktVTllOHJnSExNSGNVRzd3YW1wNlJxUlhXczZHb052TkJ4WEJFNnlDbDk1LW9GaXUzUUZXN1Z3Y0s2ckV1RW5hUnhidWI5YlM3YTdILXRMMEM2SFRycnRlYmdLMTZwWkhaYWdNZFR5UlMwbVFidTdWMlVyMmxyWDE4dnFHd3NmTnVvRHdaMmgwV3JBWUJrNWtJRWlvZXNBUGNDaHpFc1RMTDNiSlo0azVkWHhyOW5mcWtjc3ZaUDlpR3VHeHREY3MwWDd6MUhmcWVPZ1hSX0E?oc=5",
@@ -723,111 +807,21 @@
       "content": null
     },
     {
-      "title": "Que faire à Paris le mardi 29 juin 2027 ? Les sorties et événements du jour",
+      "title": "Que faire à Paris le mardi 22 juin 2027 ? Les sorties et événements du jour",
       "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbzAwWG1iYVpwblhSTjZOMzJHeFpUWEpOTkF0dWV2dGNITjVObk5ZVzNBcHFTcll0TVJveHRkYk9MbTNWcU0zWjVRdHUtR3d5Y09hcnE2cG1kTnIwdVdidENKbkk4a1Q4RDBhdjhZd24wcmVZS2F6SDZzdDlnemk0QnQtcU9HdEhaUE1FNUtEZzhBYnJ3c0MyWWlKMFlPWDVJb3RRYnVzWUFmSTQ3cURZYWNOZzVLajFCOWVNb1d2SUloclY0QnZoMzBQWWtueVpf?oc=5",
-      "publishedAt": "2026-12-20T12:52:00.000Z",
-      "severity": "info",
-      "titleZh": "2027 年 6 月 29 日星期二在巴黎可以做什么？今天的郊游和活动",
-      "content": null
-    },
-    {
-      "title": "Que faire à Paris le samedi 26 juin 2027 ? Les sorties et événements du jour",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUjlEc0VyRXh0dE85OUxnMzNkdjhwbGl4SVhLT3lhV2E0cG1PUG1JV2RwX0liTGJEc0g3cGItTmlqM0QzNFl2SHRaTmZFOUZCMDdSQm5idnU5Z1YxM0FkWHNuSEVNYTJZSTlvTDlFMjJDbmIzc0xjdDFWSnZCUW1PVjVNZEVCdmhmUi1hdGVTQ2FTRGZNMzVreldXUEVvalJndmdvVEl1X3BVT1lvVjlNSFZpV2V6dzQtZC1XT29SajBoel9pTFpkQkxBd3ZjaEgyM3c?oc=5",
-      "publishedAt": "2026-12-20T12:51:00.000Z",
-      "severity": "info",
-      "titleZh": "2027 年 6 月 26 日星期六在巴黎可以做什么？今天的郊游和活动",
-      "content": null
-    },
-    {
-      "title": "Que faire à Paris le dimanche 27 juin 2027 ? Les sorties et événements du jour",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN2R4bXZsM1VIV3VOdWh2blNsX01rQnJpNGtUNUtTX3NPdzlQOWFmZVRfSmJsMmJIUUVwbjNQUllVUEN4TS1GNGl2U1laUTdMXzhrd3pJcFh4REkwbDdxTjBHTVBUaFR0RlctQ0hOcWczdkxqNDQ0SzI3RXNCUERLLUpUS0NpaEtOUHRiX3lmRXdreFl1QUt4UmVLZWg1VHpnRE1MRDJZN0dDbjZUOXotd1l4UkhBSFFIV2RqYmc4d0tweWEyUUZfN0ZocWF2Vm5wVWc1RQ?oc=5",
-      "publishedAt": "2026-12-20T12:51:00.000Z",
-      "severity": "info",
-      "titleZh": "2027 年 6 月 27 日星期日在巴黎可以做什么？今天的郊游和活动",
-      "content": null
-    },
-    {
-      "title": "Que faire à Paris le lundi 21 juin 2027 ? Les sorties et événements du jour",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0hCZ0UxV3I2bWpaNjNvRHB6NlllTEJuS2hTOXcwd3ZHcm9XZ0JpVkdUcG55VXh5QVVoN3p6VDdDUjJ4eFktaERIdmdWclIzWnhPX0sxd1htQTVFUXlaZEx1T2dTTFpkQ2hSX2hRdGZoM2RPVVJWNFlnZ1dmMzA2dS1MY042YnZOR3g1Q0FIWlRSNlNIR0EwWWhVcVFYWm9CTmx2aVdnYXAxZW52ZF9IdHlOeWRHTk50UEYzcjZiRnhSaFlzUXhjUHJOVWFRVFBU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHE4WmJCN0lJazVaWFg1UDI0NURKczA0UTNpdzFibV95ak5TSXVya1NhWGk5VVpKakZlTzdLbmxzcnZwV3JQV2M3RlFJYm1oWHhzdDg0Q19uenlZS05TTWZ4OEl5elEyYkFoNllCNHRNMEp6NXoyYXhCNHFGLXByZlo5S0c4RURzSHlRa1JaSE9ZakJFUDY4dUJKQmpRQUdTN3pxQ3dxS3JlYk9fU2ZnNmNpYjN6eWNXbEpDNkxJWXhTcTlORDdfQlRWZXVJQ0Uz?oc=5",
       "publishedAt": "2026-12-20T12:50:00.000Z",
       "severity": "info",
-      "titleZh": "2027 年 6 月 21 日星期一在巴黎可以做什么？今天的郊游和活动",
+      "titleZh": "2027 年 6 月 22 日星期二在巴黎可以玩什么？今天的郊游和活动",
       "content": null
     },
     {
-      "title": "Manifestations : la CRS 8, spécialisée dans les violences urbaines, déployée à Paris",
-      "source": "20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHNCZklCMEhzeVhKem1TdjBxeDBCcm5jZmdhUFRNOGQ2VmF5WktGSHpjbnEtTjRwWThTbVVJb0tSTExrOUF1S1dMMHVESmtsS2twemhUd2RVcVB6blFZS0g2eVNQNkhKUG12cVNOYjNna1J1VC1YVXUxMWFYZEN5TDl1ak9Wd25YZ0xWX1pDRGt0Y1d3LTZnd3J3TWt5bE5sUEZjcnByWkJVdUxwbnFVaGpNdm9ISlRSTmUzTGVR?oc=5",
-      "publishedAt": "2026-12-20T12:46:00.000Z",
-      "severity": "high",
-      "titleZh": "示威活动：在巴黎部署的专门应对城市暴力的 CRS 8",
-      "content": null
-    },
-    {
-      "title": "Manifestations : la CRS-8, spécialisée dans les violences urbaines, déployée ce dimanche dans le quartier des Halles à Paris",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZDFmNUJfV0NVZFhoUHFSVnBZMS11c3E1LU1UX2VZQjRQRzd1SjVSLXMyN3FPSlFWNGVMYkItYXNKb0dNbmdhOFIxdWFaWF8za1pBd3FvOHJFTGhDQWlnNlFKdm45ZVdNT2d4T1J3VDJtYXUyQTJrcTVvakJWTXJLSmd2azlUWkIwX0RkWkpCTHh4czdLRGJ2R3A5XzZpWUJyakJHbzZPeVNwZkZuSmItR2F0Y1Z4Q1ZlVHJFZzlnWE55cnA4Z2NJbm84di13VUN2QWtvaUJ0X29sd3lVZ2YwRU9FU0hvT2hPbFZxZXZRUmd1alZMOGVxMFg4OGZGdDMwTVkwSGpadm9tRURlSWZRTm01Y181YWtCT3NFend2NFkxZFBvM1BVZlVKZVo5Z1E?oc=5",
-      "publishedAt": "2026-12-20T12:25:58.000Z",
-      "severity": "high",
-      "titleZh": "示威活动：专门针对城市暴力的 CRS-8 于本周日在巴黎哈勒区部署",
-      "content": null
-    },
-    {
-      "title": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale",
-      "source": "franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcENHSTJiUktHcXhvSG0zeXZtZUZvYVVRUG9ZRDRpMzZoZXJlSTV5WThDS1JMRF9tZ1FHVjlIZVNHcE4wWTRGZWJ0cGp5M00zRHA5SlFrVVJYS0JvTEdNbHF0azdfeTVvM1B1YmtOLUJBRzZLNTVPcXRoODZoNFg0dFNXOTQxVnhBSEJlWHMwWnBpNWMtUmU2M2lxbXVZMENlczZKUERYQTF1bHVPSWYwUDBwZWY5MVhLbVFTa1ZqMGRmR1VOQ1B4OWFvaUpYYnJod2tvQlBlc1lJM2d0NmhEYkhwSHdUaUpCenBpSVRpYXBLcFUwMzlxWUJuMA?oc=5",
-      "publishedAt": "2026-12-20T12:13:40.000Z",
-      "severity": "high",
-      "titleZh": "CRS 8 专门负责城市暴力，在社会动员后部署在巴黎",
-      "content": null
-    },
-    {
-      "title": "Manifestations : Les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier",
-      "source": "Yahoo Actualités",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmYxVl9xdE8zS3RxbnVuSHNuMHNBdGdQUWZreUdua1R6YnpuN05KNUhPSXRBY2Nua3JGdEdac1NQT21QSWJGMTNReHJwX2VnaXhrX18ySl9aQzBmM3c0cUZ3czhaZmV0SllpSGFJaEc4ZkZGd1VYM0g5VER3R2pQdkdneExHaWdHWW5aTm1IOUwyZmc?oc=5",
-      "publishedAt": "2026-12-20T12:10:38.000Z",
-      "severity": "medium",
-      "titleZh": "示威：与去年相比，周六交易员损失了 40%",
-      "content": null
-    },
-    {
-      "title": "Appels aux pillages et à la violence : la CRS 8 déployée à Paris ce dimanche",
-      "source": "Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEhhZFVCX3ZiZzFIeWYzWVVGbVotbVZGTnhRRkVDMmQzdWE1YkJ0SF8xQmpJRWNtUHF3QXhGOHNEbUliX0RIcXlzcmdtQV9TLTRuWENab0pTanlLYjdxRmlNWTBxSzlpZnp5dFF1cldjb2VCYmE4Z2k3MEtSVjQzaDRpRHAzZl9LYXdkVlR4UThVQzEzZ0ZGUW9XQUtMNklrd0Z2eG9wNHRTUDBuaHJOQ3RocV9iMEZtMURj?oc=5",
-      "publishedAt": "2026-12-20T12:05:58.000Z",
-      "severity": "high",
-      "titleZh": "呼吁抢劫和暴力：CRS 8 本周日在巴黎部署",
-      "content": null
-    },
-    {
-      "title": "À Paris, face au risque de pillages, la CRS 8 est attendue aux Halles ce dimanche après-midi",
-      "source": "Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTTlMX1lvQWtva0d4RURjYkE1M3k5dkl5WVlzZGc4c24wNTFLSGtfREV2RGVlM3FEbFBoNTRJYnhoY09SVE0wQndlMFB5YnhWNmdBTlJ3ck1ITUl2X21Xak5adTQxMldPc3BFb0lsQ2ZyMUxIY0JTSC1ZNks3RmdlVDFhYkkwdEV1Z3NBb2hoQWw0NFNHbWNWMnhXdmVMZ1JHR2RidXY5UDdNcVg0QjhvNVQxNU9aUlh6MVJKVXlhVE1fWlVXQVBCOEpmZk9vQUNrVlRhMWdJUW9Tc2k5aE96RGJWRGxNZ3UxMFNXSUZqdV9ZdkFaSlpiTUpGNERWSklwWk9sMjEwY20?oc=5",
-      "publishedAt": "2026-12-20T12:04:30.000Z",
+      "title": "Que faire à Paris le vendredi 18 juin 2027 ? Les sorties et événements du jour",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcm4xQ0hobjhYNDl2eWVua2RnMnZTdURaa1FPY0JUclh4MUZwTlFLQkt3c2o4QlNnTVZYY2VmWnBZWTdsVU1FeUZhTDhGUUtkQnFYb1F3OW16OXV2ZWRyckp1WWl1RnU4MHN6SjZTZEg3T2lOYlZuOHZaVDVCUEQ0ZUNyc3diSkVKZ1dpM1pIZlNjNjRBRXlUTXFybFVsUFRPOHRhLU9xVFR1NE5PYU52cV9IM2Z0S2g5WllTTjF4YzB6Vk9MNzdXeG55a28wM25DUGVkZQ?oc=5",
+      "publishedAt": "2026-12-20T12:49:00.000Z",
       "severity": "info",
-      "titleZh": "在巴黎，面临抢劫风险，CRS 8 预计将于本周日下午在巴黎大堂举行",
-      "content": null
-    },
-    {
-      "title": "Morbihan : Nouvelles violences après le placement d’un enfant des gens du voyage",
-      "source": "20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGF3R0o5TE1tRzJkSHlBQzVxUXpzRUlVSm5ranJrY0VkZk1tRzJiZlZDTTlmckJreElSSTRjVEJEb2pMdlVlS2lXTGJCaGtJSEpLTWNaWWI2eXJmUVNWSkZvbnhHa29uVHdicDdONjZVdGFpVmI1bjFXa1B1cDB3SkFVdnZfcDZHWHVmZktlcVlXYUpBbE1uRDlQTTNQSFp0WFZuWGl0Rk9uSmMxcDJHd0lRN2hEd1c2TkE?oc=5",
-      "publishedAt": "2026-12-20T11:54:00.000Z",
-      "severity": "high",
-      "titleZh": "莫尔比昂省：安置流浪儿童后出现新的暴力事件",
-      "content": null
-    },
-    {
-      "title": "French cities clean up after protest clashes as retailers count Christmas losses",
-      "source": "The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEUwLVg0QTdTUEluRThWQThiZlVyREtrOVRBaWU1LTVXTXRvSlFQRTd4ZFlRU1RyNUF5SGRqLXpSS0dQZFl6aC0wMXVQY1FqSTBzbEoyQjZ6TmVUQ2hHbmRJUWYwN05ENk9CSjdIN0tOcmRzb203YURlYldESFJicmJiVlUxOEdhbzNfbXpwYU1sM1hhM0NrajVGNjZuRmdZNndDbTBwTWQtTDRxTlNMQjF0My1UVGRmM2VNdXFKYw?oc=5",
-      "publishedAt": "2026-12-20T11:36:00.000Z",
-      "severity": "high",
-      "titleZh": "法国城市在抗议冲突后进行清理，零售商清点圣诞节损失",
+      "titleZh": "2027 年 6 月 18 日星期五在巴黎可以玩什么？今天的郊游和活动",
       "content": null
     }
   ]
