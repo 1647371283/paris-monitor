@@ -1,8 +1,46 @@
 {
   "success": true,
   "today": "2026-12-22",
-  "updatedAt": "2026-12-22T14:56:25.867Z",
+  "updatedAt": "2026-12-22T20:48:18.375Z",
   "events": [
+    {
+      "date": "2026-12-24",
+      "articles": [
+        {
+          "title": "Paris : les taxis se mobilisent jeudi contre le « chaos » des VTC à Orly et Roissy",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZNjdmLTB2S3M4WjlwWUFKRGlPTTlEUEFvZU5XbVFOSW1LR1M3MnRSM2lmYkZfczhRa1VZWHptZ1Vma3QyTVoxc3JRSTJKeG5IOVg3eDREclNMcUJuY3JhaVpQQmo5LWV6azY0?oc=5",
+          "publishedAt": "2026-12-22T18:12:18.000Z",
+          "severity": "info",
+          "titleZh": "巴黎：周四出租车动员起来，应对奥利和鲁瓦西 VTC 的“混乱”",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2026-12-27",
+      "articles": [
+        {
+          "title": "Grève Lignes d’Azur à Nice : jeudi 24, les trams passent en horaires du dimanche",
+          "source": "Stéphane Larue News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNREFBWi1JZ0t4UW1tZHdGQVJpVjItVGk3YldPd0JkZ2gwN194NHZaYTYyUkxzXzZIYzBjUFNJSXVZbXlRTjk2Yk12c1VVVm4zbW1uZTVLNFZWaTdWcXI2R3NmZ3lKUW0xYlBHcTJid0lqVmk0LWRicXoyUHFsVzdXTGFzZWdtSGRfSlJ2NDRxdEJHOWlraDJzVjVUOWExSW9pSFBPeU9R?oc=5",
+          "publishedAt": "2026-12-22T17:34:29.000Z",
+          "severity": "medium",
+          "titleZh": "尼斯蔚蓝海岸罢工：周四 24 日，有轨电车改为周日运行",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
     {
       "date": "2026-12-28",
       "articles": [
@@ -10,7 +48,7 @@
           "title": "Trésors chinois, ferme de Rambouillet et théâtre lundi 28 décembre",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQU1Ea25yMDhEaEFEVnRZdHRCdHZmODhKdzd1amZKMzVkRUk1Qi1kSUltbS1aTkJDWFZBSDRWN1lfX1RFc01SV2F4Y3RwVVhUOW5qRFg2dWhZYk4ybWRVZDN1OERnRmlkVGw5NkRwcUFLbzZ1VW04dHBXbG0zZjJ3WHUxaGJGQ1hqQlFhSjJnQzZTdFVHeVFhaEt6WXZrWUlfTVVheGM2NXlrT1ZUbm5Iczd1aXBnWWh2YUZiUVN2VENUdG1KaDJydmFn?oc=5",
-          "publishedAt": "2026-12-22T12:03:39.000Z",
+          "publishedAt": "2026-12-22T18:55:21.000Z",
           "severity": "info",
           "titleZh": "中国宝藏、朗布依埃农场和剧院 12 月 28 日星期一",
           "content": null
@@ -23,20 +61,25 @@
       "status": "recent"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "articles": [
         {
-          "title": "RER B : la ligne toujours perturbée ce mardi suite à l’incendie",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTBKd0lGOXZMY2gwemo2dU02cTFiZnduaG95SldYanFHTDBVR205SlRhbk0tZ2NJTTdWZFQwaVBubjhkOHdVeWIwb084VzBHU3kzVWtMSWdUTnZndnYwcVJrdnRHZ2s0dWFsUkVLM1Fyd1NTU0JtZURyVFdPSjJySTQ0a3otUDhYQkl3cGR6R0dRVDcycWs5ck13Y21fdXdMeHRGYVcweFVlODhCdVlYMU5YSHFRWnhfLUdhR256M28xUzQ?oc=5",
-          "publishedAt": "2026-12-22T07:33:00.000Z",
-          "severity": "info",
-          "titleZh": "RER B：火灾后周二线路仍然中断",
+          "title": "Grève à l’Opéra de Paris : 12 annulations et un préavis jusqu’au 31 décembre",
+          "source": "ResMusica",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFFFelJyMmJFeEV3SlpIV2RhWGNJZ1FEYzNsVHU2cGIwTld6QnFoTjdQTEZQZkxucXJzZEM2QnJ2TWN4RTRQRkVXQ2ZlOHFSZHpZVDZtb01GUjV6UGhVY1JXOGVBTkpTSllsQ05PT3JUdHpjbEpZZWNZM0pwMkExX2ZpWXZlWjJYaTlLUXd5VjVjeVo1LUJodU1QWXp0RlpvN0VqdWUyMnljdjdIcjVv?oc=5",
+          "publishedAt": "2026-12-22T18:40:33.000Z",
+          "severity": "medium",
+          "titleZh": "巴黎歌剧院罢工：12 次取消并提前通知直至 12 月 31 日",
           "content": null
         }
       ],
-      "places": [],
-      "districts": [],
+      "places": [
+        "歌剧院 Opéra"
+      ],
+      "districts": [
+        2,
+        9
+      ],
       "articleCount": 1,
       "clashCount": 0,
       "status": "recent"
@@ -50,7 +93,7 @@
           "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZGRIS0NXZy1za3VtWmYtR3lmUGpObUxhRXM3M2ZPTmtwNWQ3bTR1N2lWTHYxWWwtX2ktVmljTDZCM0pZdjhSUHpyY0E4ZElKakUtS29WX29wZURKMkFFRjVQSWZuY25ieXI1dWdvZmdQVlp3cV83d2VuUGhNX3hDVFFmZ0kxblViYndHWmt3b0ZSWHp0bndyaHBkcjdtZk9tVEY2MDVrMlVvVzhuNzlsX1lTbTRSdzRMenhka3htQ2YwbUh5eW9PWUgyd3l0azM5OEs4YUhWMkJOX3NTelB6Zk0zTnZPaldESHNWTUdQN1F2emJIcVhWc2xJZkMwVWhoT1V0b2xXQzF0VTh1NDlEYVdjUThacmdubmI0LW5xU3Z5V0hEUWNxVVlGY2M2bXp0X3hLcFlJQmlKRDA?oc=5",
           "publishedAt": "2026-12-22T14:00:38.000Z",
           "severity": "medium",
-          "titleZh": "1 月 4 日，L 线上呼吁“大规模罢工”后，Valérie Pécresse 警告称，“巴黎西部工人受到双重惩罚”",
+          "titleZh": "1 月 4 日，L 线上呼吁“大规模罢工”��，Valérie Pécresse 警告称，“巴黎西部工人受到双重惩罚”",
           "content": null
         }
       ],
@@ -102,12 +145,40 @@
       "date": "2027-12-19",
       "articles": [
         {
-          "title": "VRAI OU FAUX. La police a-t-elle utilisé des chiens pour repousser les manifestants du 19 décembre",
-          "source": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM1NLUDNDaVV2a1JTRFg2eVYtbE5wTjBiQ0dBVExWVG0wQWRtSTBnSE4td1BEWG9GcFM3X1BBY3J3RFVxMjRnUlA1bmxfdWVjYlFVQWc0SlM1WFh4S2kyRzF2UXpONVpmclZXNUxGcFF6NXRkV204NGhIamNFT2o5YXU5djRTZlpJbzQ0MDZGeS1nZTMtM1R5VTY5bnNoazd6MnFneDFnYU05ampXVURlWG9HMWI5dFhSd09xYWJWVkkwSE1oUlNMQUJwTGo3WG9Yd2dkRi1ubFA5V3pFLWRoN2pkbl81X01yOEdlWndRWHVBMWhLS0VQOQ?oc=5",
-          "publishedAt": "2026-12-22T08:32:40.000Z",
-          "severity": "info",
-          "titleZh": "是真是假。 12 月 19 日警察是否使用狗来驱赶抗议者？",
+          "title": "Hamza La Douane en béquilles après la manifestation du 19 décembre à Paris, il revient sur l'intervention des forces de l'ordre : \"Ils ont chargé !\"",
+          "source": "NextPlz",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVE9fUndnOTJlcjNlZzQ4c0JmNHRUbjdvaVdTVGdVZUo3WlNnUE9Hc2RrSU1JREw4TkFwb3dpSndBVWk4WmdjSS1UejBDa3dLT3dRUUJPSjVTNEU1STY0RWQ2RWoyLWFnU3hZQ1dDWXlVUlF6eUhFaXE2SGtOVFdhTDZrV3hfOVJGWl9jQjZXMk9qTC1fdFhnNG1hbFIybVo2TXNYaFBrcFZLMG9ja1JmYTBNRC1EZXhfZ2tDSVNwQllPaGp5Q2t3clByc2ZXdTd6c3NvY3RLc3djV3ItTEVSS3UzZGRQMVUyN25jSENzVGZITVFEMF9mU0dKamltZkVsN3BSN2RldXY?oc=5",
+          "publishedAt": "2026-12-22T17:02:17.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 19 日巴黎示威后，拄着拐杖的哈姆扎·拉·杜安 (Hamza La Douane) 再次谈到警察的干预：“他们冲锋了！”",
+          "content": null
+        },
+        {
+          "title": "À quoi s'attendre pour la manifestation du 19 décembre à Rennes",
+          "source": "Orange Actualités",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFdYMnZvUzJzN200Q00zcG53SDZHV3U2OTNZMXc5a0I5aW9UOUFJQXltVkQ3UDFGeFBIZlVzOWN3NVdwMFlybHFlcE1CUElmNTlMRzVqZVA1ZmFDZFJiYWVoQmRuWks2QmlnTmVnQnYzem9tMkZQVEdXck54VlA2cXNER2E3YjdyOXduTDFWeGtCZEhPVVdGd2dQU2dQb1pWMGhqbVNDOEdQOU90WFZfa19KUF9TS0lfYkFCQVVkcU90Vm8?oc=5",
+          "publishedAt": "2026-12-22T14:52:41.000Z",
+          "severity": "medium",
+          "titleZh": "对 12 月 19 日雷恩示威有何期待",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 2,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-12-22",
+      "articles": [
+        {
+          "title": "Le Havre. Grève des agents, accident du travail chez Renault : le point actu mardi 22 décembre",
+          "source": "Paris Normandie",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRTdpcEdVMmlRdFZDSUVLNFRPNXEzUFJzMnFING9ZVndfamV6TG8xNUVBRlkwX2lib1Y1bWFoaW16LTZJcWx5bGdLTTQ5ZHVpZkZONUN1TDJkdHM4bXVyZ1UxTE1wMWhDY3ZXOENyWm1BZ0thSFIwRE1sN3RMb0t5cnVwZVZ4RnZuUUZ3RGxoSWNfR3RGOHhja2w0cGktZjA2b2tCRmJveXJjTG5Ia1FuMHp1Z084VmgtY1hUaFZvZXFqWDNQLUhGeDh1MA?oc=5",
+          "publishedAt": "2026-12-22T18:54:00.000Z",
+          "severity": "medium",
+          "titleZh": "勒阿弗尔。雷诺特工罢工、工作场所事故：最新更新，12 月 22 日星期二",
           "content": null
         }
       ],
@@ -121,48 +192,138 @@
       "date": "unknown",
       "articles": [
         {
+          "title": "Le Havre. Un dépôt de plainte contre des policiers pour des violences envers un lycéen",
+          "source": "Paris Normandie",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV1JiQTVTR1QteEdDc3VLYXdwb0dIeEFHc2Y5MTlPQ21qNnQ2Zm9jd1M0S2s3TTUySUZnb0Z0eTBPV3U5TzNmM2tXXzIwRFdCSEVsWkNYT3duLS1ZdmtpTVZGZXhwaXVSWmdEcWdpZHh4NFkyYUFla0JPelhYMlJTNnZQNy1ZcXdxMlZwa21Odkk3cHhQajNaX2tZeWZpVW1ZVDNNTnhITnFOZXVhYi05Q0hGZmM3Skp3ZXFiYnZTNmRib3k0Z0tsMWZBN210Nk9CeFRZ?oc=5",
+          "publishedAt": "2026-12-22T19:05:45.000Z",
+          "severity": "high",
+          "titleZh": "勒阿弗尔。针对警察对高中生施暴的投诉",
+          "content": null
+        },
+        {
+          "title": "Violence conjugale : Rashod Bateman mis à l’écart par la NFL",
+          "source": "RDS",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanFjYUZnOGFLdlU1YVZvdFkwQzNDNDBnX2x2N09qWEs2T3RmV3NKb1FuR3lWc1dKWEtBdjFhdDQxTHdUTmphS29hYnNGeXlFM0twX3NvMG5WeXVBVDlsLUZMTW4xeDVaRHJxZmJiS191bEszdDJ3Z01TXzFUZS1WWVpIb0xWZ25iZjVtTmpETVloSXM0Q2N1cTVPRDRJNkk?oc=5",
+          "publishedAt": "2026-12-22T18:05:57.000Z",
+          "severity": "high",
+          "titleZh": "家庭暴力：拉肖德·贝特曼因 NFL 缺席",
+          "content": null
+        },
+        {
+          "title": "Grève à l’Opéra de Paris : Mozart sans décors et 3,6 millions d’euros de pertes",
+          "source": "Forum Opéra",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUlLT1ZabHh5aVhLbTdfTVhFT1dvSGxDc3daOWpfWFBmTkw4ejRrUkNJTmJaMlBnMTVBQnppVGQ4TzIyazhTa1QwOFprMTR2bjFJdlFYNkhVWURLWS0tczBIRXBVODEyaHFPZ04yRWNVQWUwQTl6SC13b1h3THNKMHpydlY5Y3lXdDQwajJxZENBTGEwS1M0emVCeGlwSXlNMWd2QXN4b01icTJi?oc=5",
+          "publishedAt": "2026-12-22T17:41:54.000Z",
+          "severity": "medium",
+          "titleZh": "巴黎歌剧院罢工：莫扎特无演出，损失360万欧元",
+          "content": null
+        },
+        {
+          "title": "\"Il n'y a pas de clientèle du tout\" : à l'approche des fêtes, l'incertitude de commerçants à Paris",
+          "source": "France 3 Régions",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZC1RTkVoVlBxaC04R3AwcmlYcFp1QjdjNGxHV1RUQy1qeHdVLVFjMmlyUHR3OTFKamY3Rk0zbWdWbzdBSWtkUXotbndYM1dCamVYMkl5RDJsc0lVMXlldTUxMjVob0tLOXJNcHRlVUN6dFJiN1dOWHlpNjJDd0FzXzJEdVY0RjhYeVBZZlhxMC1Eanp5NDB4NG42SWJZZFFORVd4M254NWtWNTg4TjZPa01keGdYZThFQUEzNWlHZVktb2JNTU5rbWF3VTZydGpZMHZENkhQSjIwWFBoNE4xNFRtcXRyak9QMzNPN250OWdkMlg0MndxMlo4Y1JBd1k?oc=5",
+          "publishedAt": "2026-12-22T17:36:12.000Z",
+          "severity": "info",
+          "titleZh": "“根本没有顾客”：假期临近，巴黎贸易商的不确定性",
+          "content": null
+        },
+        {
+          "title": "Don du sang en Essonne : Les dates des collectes de sang dans le 91 en janvier 2027",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZC1paVZVTmp3cDZxTzBSZktvM0xkTHEyTGlha2F2S2gxRnFyRy1Kd1lrZzQwZk9JVzZIM3RhWERUcWFsS2ZNUkRCM1BGTTdRQURSX1pyTFZmUS1KQmpVQnU4Rm1HN2VZWFpYSnYwT1dncTl3UFY1d3BPc2lCWDdCS2RvbEEzNHJhUG96RjdTNkFvNXM5UENSSEJGbllpWHJvQmVZN2xJZTF5YlMzTmRHQjZkYTUtZ0p0Z0NJbEx3QjZFaXdNRnFUZDhHV1hraEdOQm56bzFIMjJJeS1CN3c?oc=5",
+          "publishedAt": "2026-12-22T16:42:00.000Z",
+          "severity": "info",
+          "titleZh": "埃松省献血：2027 年 1 月 91 的采血日期",
+          "content": null
+        },
+        {
+          "title": "Un homme met le feu à sa cellule de garde à vue au commissariat de Pantin, le bâtiment évacué",
+          "source": "Police & Réalités",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV0JoZ3ZDbTh1cFRuWjBPa1I0RHdEQjVSejBiQ3pjRXNJYUVmWW9VUGhqdGIwLTFoZVZPN0dJeDJvb3c5Tzhqc044Ynk0WDdicUtNU1M4bnJHTVhnRHB4bWkwYU82d0VOTFhlRDZiOHNyRkgyRm53d1cwWlRYN1o0OGd1eTk5SmJQb002NWNxSmVCYmpTcEtvZklLaU1sNTBSYms5allvX1ZBZ0NnR3VDcXpTMVlHNVo2Y1JuM0N4cXRxNXAzQkRhdlVYZjhKUQ?oc=5",
+          "publishedAt": "2026-12-22T16:02:38.000Z",
+          "severity": "info",
+          "titleZh": "一名男子在庞坦警察局放火焚烧了他的拘留室，大楼内的人员被疏散",
+          "content": null
+        },
+        {
+          "title": "Running : les préinscriptions des 20 km de Paris sont ouvertes, voici comment faire",
+          "source": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1A0TkdtNzgtNkFGRWh1Y2t6TEU1OEdTU0cybjcxdi1KdE9SSl84Mm5zZ2NRZFpoSnRESzhoTnlTRUVLZGdEclpzamUtOS1Mc01yaVd4akxvWW1UUndsZ19LckVhdkJaVjNMeHVkbEQxczhrNTRnaDdHbHJncUl2N2g3eU5BMVFyQzNVTXlaazBSQkY2OE5zRjRRQVdqem94R2NjejljSGkyWXBvdzR3SkxNM0ZkUkI0cVBZT1JlTWZlWlVWWlZpVmdJWExwN25faXc?oc=5",
+          "publishedAt": "2026-12-22T15:52:01.000Z",
+          "severity": "info",
+          "titleZh": "跑步：巴黎 20 公里预登记现已开放，具体操作方法如下",
+          "content": null
+        },
+        {
+          "title": "JO de Los Angeles 2028 : salaire, logement, droits… les pistes de la CGT pour défendre les travailleurs dès maintenant",
+          "source": "NVO",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTWJ2WVVsUnRrS3dPeEpMVzVTbVVMUGVDWWt1UXdvOFJmbWZxbWVfaTFmeTVTVjNXbk4wVEtrZ2Q0MjlvSkUxU0VMcTZyeE1Pc0hxLW13cU1UZmZ0eDhTT3VrbmtXV2R3UlRmeXlfUEcyeUVjWVpfQ3BwNEVMVGdrTHF4QmJ5ZXpBODNDOGIteGozYVNtSG9GdG1DNVZDdGo2SlE3UXpEcm41ZUZYTWtuendYellLNTRMeUxQSm02NWVjSDBhanNzYQ?oc=5",
+          "publishedAt": "2026-12-22T15:36:45.000Z",
+          "severity": "info",
+          "titleZh": "2028 年洛杉矶奥运会：工资、住房、权利……CGT 现在保护工人的途径",
+          "content": null
+        },
+        {
+          "title": "CDG Express : date d'ouverture, tarifs, horaires... voici tout ce qu'il faut savoir",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3IwUE9zdE1nODJ0N0RheTFRWnBoZ2ZtX3BNYkRVZWQ2d2tRU1ppYW5BamI3bGhlYXJqNUZvdVJvXzZ6dUZZRFg4OElqRWhlaHpUaExFcHh1MmttQnFXTEFnZWp5Vk5yMGhzTmUwZXJWZ1NwcHhSeTVRTkdnSDRaUGJ0OWg4aWctSmREX2VTNDlEY2FKYV84TG12dEFUZXJyNFdrWEZITzVkWkpyYWNSckI4bXRwWFUxSllZMDBPVzdURk5VVjRTd3ZrNjV6NzRkX2VrQWtXYw?oc=5",
+          "publishedAt": "2026-12-22T15:14:00.000Z",
+          "severity": "info",
+          "titleZh": "CDG Express：开业日期、价格、营业时间......这里有您需要知道的一切",
+          "content": null
+        },
+        {
+          "title": "Des victimes de violences sexuelles demandent au pape Léon XIV de ne pas nommer cardinal Mgr Ulrich, l’actuel archevêque de Paris",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNT3U0UmZkR2hLbk1mOHhBNmVzbFV6dW5RamFqR3l3dnFqNmVBeHpMZklCS1hxSWhwbGg3WWtNYllnamZSOUZRV0FoUmhQbzVIaG14ak81a2FaY3AyWU5CaXFPTndSR0RzVkwzQlNaWFVyZjNtY3NvQnBKMl9CbjBfcHF6b0syZFBPcUVSODFnV0NXcGx6dFJMVnJiMDRPTUNUTC1pUmxTUURRNlQ0R3ZsQWVFTm5oX1d1dDVzR1dCUms1ZWFpQVpxeG4zajNmbVQzbDdLYmR5andyLXVKODJvd2ExVkFIYm1acE5SOGVibU1Jd1czY2o2MXVmSUEtWnBYUFk0RE0xaXpfUGlQT3RwUWhRaDdxeDFvYjduMW40RE01dFNsakstZFNQeXdMWEx5c1FiajFDVExwN2tf?oc=5",
+          "publishedAt": "2026-12-22T15:12:51.000Z",
+          "severity": "high",
+          "titleZh": "性暴力受害者要求教皇利奥十四世不要任命现任巴黎大主教乌尔里希枢机主教",
+          "content": null
+        },
+        {
+          "title": "Valérie Pécresse réclame un service maximum garanti en cas de grève",
+          "source": "EVASION",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzZKUGxHTlNrc0xBN0RGdHFxbDhMY19OU1NibXBjMnZ4V2hDdFlUaUtvNXpER09YMEktclVWZjN4bWcyaHBTeVFqajJzSlVMYkF3QnJIc25SNU5tYzRReU14LTJfdFBMWElDb1pjYVlySmplSVBSUXBDYjdRLWhfM1NlWlBjcmZTVHF5Y2k3d1oyYThxd1k1Tg?oc=5",
+          "publishedAt": "2026-12-22T15:07:15.000Z",
+          "severity": "medium",
+          "titleZh": "瓦莱丽·佩克莱斯 (Valérie Pécresse) 呼吁在罢工时保证最大程度的服务",
+          "content": null
+        },
+        {
+          "title": "Emmanuel Macron fête son 49e anniversaire loin de la France, “poubelles brûlées” à Paris et chants militaires au Liban avant un dîner d’exception",
+          "source": "Closer",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOaVlDOURLbzVsZG1JNXJZSFVQajdjbnNTS0diZmhMZUJHcXBBZVk2UGV2M1JEYlhhMk43cEttbWE5NUMzUnVob1R5WHo0X2tqRUZqMlROU2EwbUtSU3BKY05LTjlpMTRpUlhzdFRBeVJRbTFBWGJuUEFVd3hNQlAyVXlReDE4X2szY3NRdE1jVi1MMmNXNDlqSlU1ZmQ3a3FpQ3NLSkRKMEs0Tjk5UEdNNTd4WDNycUlqWHltSzlCRHdtZUFxLXB4ZEhfaGhxajZFZFpFa3FYXzZpWTFHa2M0SjFYc2NsVERjbTJaSnFuYVNXQmtLeWdqWDROb01SZlJTNXBHdGpmZ212TEhzeFlKRXp3?oc=5",
+          "publishedAt": "2026-12-22T15:06:05.000Z",
+          "severity": "info",
+          "titleZh": "埃马纽埃尔·马克龙在远离法国的地方庆祝自己的 49 岁生日，在一顿特别的晚宴之前，他在巴黎“焚烧垃圾”，在黎巴嫩唱军歌",
+          "content": null
+        },
+        {
+          "title": "New Year’s Eve 2027 in Paris: traffic and parking restrictions",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXZ2dENreWstZHF5WThabWFOd09jZVdsNm9ENm5JSzhJWDlJTHhaaDE1SjhXLW9mTFNlU0NCbEVvN2EwdWR3bVhRVklaaU13SmN2WDFPdXZSS0huZjNjRVdhT0drbUlqRmNqSm9zZUtJeDBBckVIbUhSUk5QRDlOMHJDblZlZ2ZfalVkaHpNSXV4Z1RZdFVqaUx0ODZUdGw5VFVIQ1c2ODFOVm1fN2dnN24wTWtnVWhWckM2TUFDUDc?oc=5",
+          "publishedAt": "2026-12-22T14:40:00.000Z",
+          "severity": "info",
+          "titleZh": "巴黎 2027 年除夕：交通和停车限制",
+          "content": null
+        },
+        {
           "title": "Réveillon du Nouvel An 2027 à Paris : les interdictions de circulation et de stationnement",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdHJQS3BrTDBZZDNQb1o2dldDNVZjRFliWXA3cFRvdWE5eW5kTWRVSy1DRmJXdTJzd2tNRzZtbkJRUmx5NTBEMlFrRnBWNEUwNUs5REdlT2F1d1h4VnUtQzVmMVVJQUV1cm5sVnFNSWlvNWZuZjF4UWJPbDJ5Z2pRVUlZZ0dzU2FuY2JVNDhERTNRSGZDbUM3NnNvLWNyWElVVVV1c3lOaUdtV2R2REF6S05MXzJ6R3dQQy1XcmVidjVScktGNVNZUG5Ga2llWDcyV1hRVGVPMXlYc2owZklxd1p2cER6ZkU?oc=5",
-          "publishedAt": "2026-12-22T14:40:35.000Z",
+          "publishedAt": "2026-12-22T14:40:00.000Z",
           "severity": "info",
           "titleZh": "巴黎 2027 年除夕：交通和停车禁令",
-          "content": null
-        },
-        {
-          "title": "Skip the Use enflamme le Zénith de Paris",
-          "source": "Pozzo Live",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmFIMmRoV0g5eXhaYU5hdGdXYkRYTE1KZWl3bWZmdzVrbVdFVTdWSnlZY1NxR0dTb3lRcE81WnFuQVZNTVdBTmUxWkJnZWUxNE5lUmZKT3pYaUhSV25fRVpncUFONW40QldWTFFfdjFZTWNiRGJoTXZOZTdqMXBIMVl1bzFfRHNZ?oc=5",
-          "publishedAt": "2026-12-22T12:46:32.000Z",
-          "severity": "info",
-          "titleZh": "跳过使用点燃巴黎天顶音乐厅",
-          "content": null
-        },
-        {
-          "title": "Espagne : l’ex-président de la Fédération de foot Luis Rubiales définitivement condamné pour agression sexuelle",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPQXZDay0zOHQ2a2RNX1owaU43UjB3WXBEakQzVjZwSlNfZjdFSVJVWUJ3V1NhNm45QTA1V2duOERsSEJVTGpUd1BzSzNNdVlPSl9ER3c1eldzdzdaMjlVVm1TOWs4ZVdoQjc5RTVXZEpwX25teXRsZldfOWFaclNaYW1ZRFlBQlhvSjJOMkdITDY0M1haR19VYXp2WkdyUEQ0bTItemVJSFk2UW1qMjR3OFRRSlF1Z2d2THpvbUFHRkpUSmNYUjhSMXNURUR6V0JXelFxQXAyZDh4UGJMTGozbGlUcmNibVRvUExQbjBQeE01M0M4QWtkR1pKY3hDdmhjUUFvRXQydFJfd3VLbEFqMjdKRURMVjd5bDdRc1o1ZnFOMWQxM01lQmZkTmVfTlJHMjU4THRkaw?oc=5",
-          "publishedAt": "2026-12-22T12:10:00.000Z",
-          "severity": "info",
-          "titleZh": "西班牙：足协前主席路易斯·鲁维亚莱斯被明确性侵犯罪定罪",
           "content": null
         },
         {
           "title": "Grève à l’Opéra de Paris, Turandot et Pulsations chamboulés",
           "source": "Pozzo Live",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EMy1EQ3Q3Nm13dGVraVk0c2VvN3pYbkhfS3IxbDRlcTNUSmhWdE1pM2RudGhTWmhzb2dzMTQyQ1M4SlFKYkswRHNwMUJuSWVEZDFhbXJiSjFMZy1TT3I5UnpaVzNsM2pmVjAwS2pTaTRZbmk2bFM0QQ?oc=5",
-          "publishedAt": "2026-12-22T12:00:51.000Z",
+          "publishedAt": "2026-12-22T12:55:32.000Z",
           "severity": "medium",
-          "titleZh": "巴黎歌剧院罢工，《图兰朵》和《脉动》颠倒过来",
-          "content": null
-        },
-        {
-          "title": "Bad Bunny, Drake, Daddy Yankee gagnent une manche clé",
-          "source": "Pozzo Live",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUkJYenVIS2tOZjIwZGFQU2VIbTBLN283bzNBbkVOSnh0ck4tUVVYM0VFMG5VOXpaaHhiSkhnVVR2cmZYa3p4NC1nUTRyYUN4OWVXaXRKWXVyVkVXZ2pqU3pBWF9UUm1FTnhXZXZOa2FadXVZU0FkWVNVSnE?oc=5",
-          "publishedAt": "2026-12-22T12:00:50.000Z",
-          "severity": "info",
-          "titleZh": "坏兔子、德雷克、洋基老爹赢得关键回合",
+          "titleZh": "巴黎���剧院罢工，《图兰朵》和《脉动》颠倒过来",
           "content": null
         },
         {
@@ -193,6 +354,15 @@
           "content": null
         },
         {
+          "title": "Paris : pour les 49 ans de Macron, une manifestation sauvage finit en poubelles brûlées et courses-poursuites",
+          "source": "Frontières",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWnNraTNnbFFMOV83bFFjUmlWRlJ3ejBvcFZYUzlTUHVaWmM2VDViV1ZRM3FPNkU2MGJaRGdXUmc3WTdLU3pMc3hxNE53Rk9oS1Rjbzdjd0dvVmFTWE9renRGVkI4SnhRMDRiRjRXbTB6aG5pOWxiY2ZuSkIwblFDVW5xZUNtYUZzNVAtTUZXWlZHcktKQzk3OGIxRXlUTGhiMENvRU5idGxERnJSakR1M1JqdXE4UVdxblItZEdWWFRkeGNneGdCUWwtb3hkMGRoU1YxdFFyZ0xPN2N4?oc=5",
+          "publishedAt": "2026-12-22T11:31:35.000Z",
+          "severity": "medium",
+          "titleZh": "巴黎：马克龙49岁生日，一场疯狂示威以焚烧垃圾桶和追逐结束",
+          "content": null
+        },
+        {
           "title": "9e journée de grève à l'Opéra de Paris : plusieurs spectacles perturbés, les salariés réclament des hausses de salaires",
           "source": "France 3 Régions",
           "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPR3VUUUlweHJXSWd0MmpBTmstbWZ3dHlYTEYzNkVFQ19aZFVvcmtXaVB5N1ZPQjdUN21oeW9ybDlKM3hESGttTURHdG4zUXBRbF9POHBFMUQ4NTd5MWR5Zlg3LV9mZEdQSkZMUjVxcWdqeERCY2E2SXU1and3WkYyYnJRd3UzcW5mRTdNNUh6NkRnaWI2U2g2RjQ0Q3lfcGFuWWFaWkFoWnZjSWFST3htVWtUV2F3cllvUTVCTEQ4ZGktSGQxbXgxekZ0VmxWSTh5VjJCalBTYWhtZGpsZElDZWVvZlpLaGFCZ00xcmZIUU9qN1h0MHNuXzNQWGVTUk9wcURDSF9fZDEtM2pxcEMwOFRzSGdOZVhuUEtZX3hB?oc=5",
@@ -208,15 +378,6 @@
           "publishedAt": "2026-12-22T11:30:37.000Z",
           "severity": "medium",
           "titleZh": "新的封锁：欧洲示威期间的骚乱——后果是什么？",
-          "content": null
-        },
-        {
-          "title": "Paris : pour les 49 ans de Macron, une manifestation sauvage finit en poubelles brûlées et courses-poursuites",
-          "source": "Frontières",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWnNraTNnbFFMOV83bFFjUmlWRlJ3ejBvcFZYUzlTUHVaWmM2VDViV1ZRM3FPNkU2MGJaRGdXUmc3WTdLU3pMc3hxNE53Rk9oS1Rjbzdjd0dvVmFTWE9renRGVkI4SnhRMDRiRjRXbTB6aG5pOWxiY2ZuSkIwblFDVW5xZUNtYUZzNVAtTUZXWlZHcktKQzk3OGIxRXlUTGhiMENvRU5idGxERnJSakR1M1JqdXE4UVdxblItZEdWWFRkeGNneGdCUWwtb3hkMGRoU1YxdFFyZ0xPN2N4?oc=5",
-          "publishedAt": "2026-12-22T11:27:44.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎：马克龙49岁生日，一场疯狂示威以焚烧垃圾桶和追逐结束",
           "content": null
         },
         {
@@ -292,146 +453,19 @@
           "content": null
         },
         {
-          "title": "Le Havre. Grève des agents territoriaux : des propositions financières",
-          "source": "Paris Normandie",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmVtUlA2eFJPZEprSWVMV3YxVlc0WTNoSmpaTkZDNHo0bEVnZ1Zta3hQNzZ0UmxwSW5YdVZ6T0hXSXctR3ZzcHhENS02UFpfaFY3ZHpwZ29ZMFdtX2hsanRFSEhjNVlvellMRFRIOVl5N2FZNjRGNDR2TXR0SEszaHlKNkI4WTJZMVMwa2lRWFFiSGhKS0ExeDh5VTYzMXZPamRfOXJZQVpoQmNYamxUTVRrVnU4MU5RajJLZGtIXzdzRkM4?oc=5",
-          "publishedAt": "2026-12-22T09:27:43.000Z",
+          "title": "Grève à l’Opéra de Paris : Plus de 27.000 spectateurs touchés par les annulations",
+          "source": "Radio Classique",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjBEeEdmdVFTc2JKQ28yZTFUVkNVMDBocUlPQkJjajRzbnhzWG9IcEo0eG1RNHdPMUJ1RlZubHVlWkw0Q3JmdjRfcTc2SWVxRGZPMXJRXzBXSGhwYW5Mc3ZxNWNZREZ1SmlZN29DQVY4OGZUSGZWMlhvZGRsYXB4Ty1DWGNNOXkyZ2JESnVQcXQxbEFWbXVFV1NZZE5IM1FvWldILW1ubGVNdmxnUDh6aXU0WXJXZE1nS3g4YmxFNGVxeURmUGdFX0JNeHdLRmtMQXh4cw?oc=5",
+          "publishedAt": "2026-12-22T09:46:00.000Z",
           "severity": "medium",
-          "titleZh": "勒阿弗尔。领土代理人的罢工：财务建议",
-          "content": null
-        },
-        {
-          "title": "Prison du Havre : Violence gratuite au quartier mineur",
-          "source": "Syndicat FO Justice",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObzR2dUdUTUszcVdydDBSa3BvYkU5dVJjSVU0cGQtRHZOdVNIbjA5ejlyMm5penlZVGJXUENPQkpPaTVzYlVoZ2EyYVN5TGJ5SmdmelNxb1VFb0pvLUhmaDk3MTRPdWI1Q1l0eVkwZTBLUHVlN2VVVV9YV3UxNEtYOUM4WHI?oc=5",
-          "publishedAt": "2026-12-22T09:23:00.000Z",
-          "severity": "high",
-          "titleZh": "勒阿弗尔监狱：未成年人区无端暴力",
-          "content": null
-        },
-        {
-          "title": "Grève à l'Opéra de Paris : une partie du personnel mobilisée, des représentations perturbées",
-          "source": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM1Nsa3NTeV9IR3FGYnNYcUItdTU5LVVCT3pscnl2MlBJMHN5N19KTWxhMEtQQm9GV1NsR2RHOVlnUnFpb2ViWWk5T2t1bDlQNGUtZTVrM1JfSlA3cWEzTllYRVUzU2YwRml2VzNMS29adENZaFVkZ2dNcEhZdjZTNXNZTUpvdzFNTHhrdDlYOFFDdFZqLUlwNFlVTDNwNVp6SFlTRHY0N0tHekpxRXdBV3NNRVZrNTFIaTBNdldmWnZxb3FRbzRmOGtLeFp0REVTLWlPR2RKNDc1bVliZTRud1JWTzU?oc=5",
-          "publishedAt": "2026-12-22T09:18:43.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎歌剧院罢工：部分工作人员出动，演出中断",
-          "content": null
-        },
-        {
-          "title": "Activists in France sound alarm over country's far-right media machine",
-          "source": "CBC",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzdOaF9XMElqZzBZX2RSRGJiM2NLbFQwVkdWQkVNSGVnbkdmWUZUWUlidEVnYlJ4SFFqcFBUdmFRMk0wdHpZeXZ0RmNQNmJEelBCZ0F5OFhvUTdWUHlmVnlWbGo0UHh5OTVKWkxUYW5YcUl2SkdoOFQxbk9fM2pVMWJia2JNVXc?oc=5",
-          "publishedAt": "2026-12-22T09:06:25.000Z",
-          "severity": "info",
-          "titleZh": "法国活动人士对该国极右媒体机器发出警报",
-          "content": null
-        },
-        {
-          "title": "Paris : une manifestation contre Emmanuel Macron dégénère le soir de ses 49 ans",
-          "source": "Le Média en 4-4-2",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGpReEt2ODA4blNvSEVtTl9xdUp6NVpNeHY4NnRpcXAtWFNlX1NXR1hhaTg2N0pGZzdNckoyR0d5VFBZVHgzaTZXMUw4VFpQdFRnMnFTU3ZNZDZTVV9kMnZfblRfR0VtbERac1lPdUhHVFNHc0xxSXlSVFQ1NGFib2FTeWtwdUU?oc=5",
-          "publishedAt": "2026-12-22T09:00:36.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎：马克龙 49 岁生日当晚举行的反对马克龙示威活动恶化",
-          "content": null
-        },
-        {
-          "title": "Paris : des débordements observés dans les rues à l'occasion de l'anniversaire d'Emmanuel Macron",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTW93dlA2LXNSQkUwWGhTcDR0UTVRUDFmU09tcXJ4NWtVVjBIVUJkY1lBbHhEUjZaWURaLTRvR0MwMUJKbU5FTE9hb25iR0UtU0xrWHpJUDhkc25YS0M5aTVic3JhM0l6ekllaEpYQjdjT1dpSWFBYTNHZF80WklhQll3UXpSbUlaV1VOUzBpTXdFTFFJMHdoT2l6V3MxOTg2TzlfUTZEWWxHaEo2ZWxPWQ?oc=5",
-          "publishedAt": "2026-12-22T09:00:03.000Z",
-          "severity": "info",
-          "titleZh": "巴黎：埃马纽埃尔·马克龙诞辰之际，街头出现过激行为",
-          "content": null
-        },
-        {
-          "title": "Le pape sommé par des victimes de violences sexuelles de ne pas nommer Mgr Ulrich cardinal",
-          "source": "Le HuffPost",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV1FqNXdKaXl1eFZOT3dEbHJqdFNjVXpGQm5hTnEyZzRob2VoREw0U21zWXNZWFgwQ1NxZTQ5LVNtYnB1QVFsTl9lVW5QLXFjOW9paXoxTzd5a1I0REk5bVhYSjZKRDF0cGp2cElOWTZaNjJac2tvNHh3T0JaVTE3REdOSXMxWTdpSmhmZEQzU2pheERXckh0ZFRYekZBcmV3MHhuaXR6aUdsNWxXZUZ3dHpUM3htUkNTV3F5M3hhakpzLVlMY2s4VG9aNzJWOXN5bVNUNnEzZXNsdnVISzRGenByQXBGNFN1WUVVWkZhczI1QQ?oc=5",
-          "publishedAt": "2026-12-22T08:43:36.000Z",
-          "severity": "high",
-          "titleZh": "性暴力受害者敦促教宗不要任命乌尔里希主教为枢机主教",
-          "content": null
-        },
-        {
-          "title": "Vidéos : Le Havre, une minute pour tout comprendre : Grève des agents, la fin de la crise des poubelles",
-          "source": "Paris Normandie",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQbGpaQ2NUSUFQZ0hOaUVERHMweXF2WnNPaWYzWW1IbUo3aXJXNzViamZ1TXh3Q0w1SGVVaDVXVnJRc0JMNzQ5Q2Zsc1ZsMHBDMzVNU2UxZE1LdjgwTm1ldXRtcjFZbkdvRkMyVHRjNkdHM3N5ajRsS0FPTkI1NVF0UFVxdkZsbTZNY1paVFpPcnJZdnMxcUwtV0VaLW9ONlFUeTZhc2FSSnR0X1pkTFhkSFJjRnFlYjdYTlhEZlRUcEhESXI5RTlsTU5TY25oRERsbnNPUUtKQ3N4VXdsSFNIRTBtbUx5WW9zSGNnWjdCY196STFFaFJfM3ZUZVpNenBQYmVHeThuT3B5V2x1Tnl2b29DZXNIS1NaM2RNMkE0MkIyVFE?oc=5",
-          "publishedAt": "2026-12-22T08:16:09.000Z",
-          "severity": "medium",
-          "titleZh": "视频：勒阿弗尔，一分钟了解一切：特工罢工，垃圾危机的结束",
-          "content": null
-        },
-        {
-          "title": "La nomination de l’archevêque de Paris comme cardinal suscite la colère d’un collectif de victimes de violences sexuelle",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQ3VnOUxYSWNMTHp5M181bFRPVzlCV0puUklLXzJpZ005ZzNORVBHVGwtR3NMRUR5emNnN2d0M3pPMlB0UXM3MGhuaDk2R2JGd1FUek1uNllnMEdlV1dGWURnZU5HQVZ6SGc0WmxKMFV4NHh0MjRRUHVzaGIzWkVlZmpuazdTb21yNW81VDM4Qk1ZVk5EZlQ1RG5acmZmN3FOWXg3djM5T0xuT1hSMHFHcXRhblZRUV9DS2NPck0zUmRBemFaZV9keFhZNGk5SnVZd2FXWF9aQ04tdC1yelZwNy1qeUt6S1MtRmR4SnlIRVFpX3haRTVBWDdGaVJJd3RpU01lZjBFUQ?oc=5",
-          "publishedAt": "2026-12-22T08:12:02.000Z",
-          "severity": "high",
-          "titleZh": "巴黎大主教被任命为枢机主教激起一群性暴力受害者的愤怒",
-          "content": null
-        },
-        {
-          "title": "Turmoil in France at Christmas as Protests Erupt Nationwide",
-          "source": "RTV English",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYm9vNXdIemhlUHg2N3A2ZXlELTdrbjJIWF8zX2xyTjJaY1owZ3hRa1pyaGNKOE1JVjl0UUVmOTdiYjdkdVhzei0zTkU3VnZXbFBjTkFieS1Ca2lwcmoxWDlyR3FZZWprQlFjUnBsZEdqZUR3RWNfLVdlWU5ta3BYMU52X0pIU1k5b1hNY1kzNmJudw?oc=5",
-          "publishedAt": "2026-12-22T08:02:54.000Z",
-          "severity": "medium",
-          "titleZh": "法国圣诞节期间全国范围内爆发抗议活动，引发骚乱",
-          "content": null
-        },
-        {
-          "title": "Grève à l'Opéra de Paris : 11 représentations annulées en un mois",
-          "source": "Radio France",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWoxMFB1WVhUUExxT1NScEdGZkFJa0RhOGd6S3NGNFVZc3cxX0J6cG1OR1FVRE40WFIzMV8xR2d0TnRqS1hHdEZGYTRHcS1NWkx6SzM3SEZMTFZvNFBYQ0h5NzVIYng1TjN0TGQ0RmZ1SW1XeGpqVm1uUDRBVUhqU0tkOThaTWFfSUZnbHNWVUllY1lITnRIcmx3RzR2U2o2dTZHeUhfdFp5VkFGeWxObmx3?oc=5",
-          "publishedAt": "2026-12-22T08:00:04.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎歌剧院罢工：一个月取消11场演出",
-          "content": null
-        },
-        {
-          "title": "Des victimes de violences sexuelles demandent au pape de ne pas élever l’archevêque de Paris au rang de cardinal",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTXlEcmhQbnZ1ZTR6dExjTkpyTzY5MDRsWHhTa0t6RUxEcFFjVWI2SS05Nkh1cmlyVmVMLWd0enNqT0RFVUVGd1ZoN0s1UnJ5eFY1TWlVV2x0M21ZeE42dGZhN3RaclBERDMzXzFUVHpMdnh0YmJKRHBQV3Vka2ktaTdudWVEdVlsdjkzcXNsZGxqUkhCbU1fRXRnckl1elI3bXNDT09kWXViSG1fVDE5SlVmbGhqelJZemFJblZaQjlEbjJ6Q3VtbTNYaVEyM2NZZkFTbnZGSUtQNDRuSHQ1M1BGWmNCS2hHN0ItVmdMNTEweEZFVG43LXdJaXJHM3pqMVhHdF9KOVRFSHBwY0ZGZ3dnejMwZzJEMmxuYg?oc=5",
-          "publishedAt": "2026-12-22T07:58:41.000Z",
-          "severity": "high",
-          "titleZh": "性暴力受害者请求教皇不要将巴黎大主教提升为红衣主教",
-          "content": null
-        },
-        {
-          "title": "Transports : cette ligne de RER parmi les plus fréquentées de Paris très fortement perturbée cette semaine après un incendie",
-          "source": "Le Bonbon",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHBIc1VZVy1sNk8yb0tLMDhBaGcwdnprb1Z5d1JEUm9hWTVWNWFsSFcyVGJDXzRUb1B1RTRYbzdmQ01abkUyMjFhWlJwdmlkWjRiSHlLenNjUmVGTndpcnE2QzFISzFwbG1qcVpMa3F3Wk00Yjc2Tld5VlJPYVQ3TUJ6R0xRVndGX3NJeS1XR0trcnBmUEtIRFR0M2lvdzg?oc=5",
-          "publishedAt": "2026-12-22T07:37:36.000Z",
-          "severity": "info",
-          "titleZh": "交通：这条 RER 线路是巴黎最繁忙的线路之一，本周在火灾后严重中断",
-          "content": null
-        },
-        {
-          "title": "Violences urbaines : «L'extrême gauche prend en otage tout le monde», accuse Andréa Kotarac",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRnQ1MGxKOEw3RWE1YWNzTHdlcW1tRlVPdFBVb2oyUzBGSlltNTh5blhfM05JakhXandlSkVyVU5mRGQwNzNwWU4xLWN3WnFxWHpsUUFQbUVlU0FPSlNPX0otV0V1bFdZOUlZdDNQSFd5V3pxNTRYT0c5ZktXamoxLTZ1N1ZJZ29YbVVINDgzZlJ6RDkwTktrZkFweEd4Sm5ER2k2Uklad2Fmc0VacjA1dWQybFBDVHM?oc=5",
-          "publishedAt": "2026-12-22T07:19:00.000Z",
-          "severity": "high",
-          "titleZh": "城市暴力：安德烈亚·科塔拉克指责“极左派把所有人当作人质”",
-          "content": null
-        },
-        {
-          "title": "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\"",
-          "source": "Midi Libre",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOejZEZGNUZFY4SjY0UHc5TnRtc0N5RXlEN0dxenNYOEJsOUFWYWNwRUlqT2VpeXBZQjgtLXNFNFgyUVk4YWx6OTdqQmRBVmFJNzQtNjBFZDNJUkVzdWk4QzZhQ2tsZmxyX2FZemZWdFhZcDhrdWhWZGZIUmRZNmVRejU0R3V2MU1LbUl1bXFiVWNjYU10Ym5ObmpOalZUZEk3S1BKN1VQSWtveGEyWGNqUWJ5d2NCT0MzTTNOZ0M1UGd4U3NPYW5NMVJya0tHWFJXUDVicC1EMUMyVE9rTWtWWUlqU2hWSS0yOE9WYzNUUnYzZjFCWm9YVHRhSFBKVEp6NXFBbW5oQnhBUQ?oc=5",
-          "publishedAt": "2026-12-22T06:54:00.000Z",
-          "severity": "medium",
-          "titleZh": "垃圾桶着火，与警察追捕：巴黎“马克龙生日”非法示威变质",
+          "titleZh": "巴黎歌剧院罢工：超过27,000名观众受到取消影响",
           "content": null
         }
       ],
       "places": [
         "歌剧院 Opéra",
         "夏特雷 Châtelet",
-        "巴士底 Bastille",
-        "民族广场 Nation"
+        "巴士底 Bastille"
       ],
       "districts": [
         1,
@@ -441,17 +475,197 @@
         11,
         12
       ],
-      "articleCount": 34,
-      "clashCount": 5,
+      "articleCount": 30,
+      "clashCount": 3,
       "status": "unknown"
     }
   ],
   "latest": [
     {
+      "title": "Le Havre. Un dépôt de plainte contre des policiers pour des violences envers un lycéen",
+      "source": "Paris Normandie",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV1JiQTVTR1QteEdDc3VLYXdwb0dIeEFHc2Y5MTlPQ21qNnQ2Zm9jd1M0S2s3TTUySUZnb0Z0eTBPV3U5TzNmM2tXXzIwRFdCSEVsWkNYT3duLS1ZdmtpTVZGZXhwaXVSWmdEcWdpZHh4NFkyYUFla0JPelhYMlJTNnZQNy1ZcXdxMlZwa21Odkk3cHhQajNaX2tZeWZpVW1ZVDNNTnhITnFOZXVhYi05Q0hGZmM3Skp3ZXFiYnZTNmRib3k0Z0tsMWZBN210Nk9CeFRZ?oc=5",
+      "publishedAt": "2026-12-22T19:05:45.000Z",
+      "severity": "high",
+      "titleZh": "勒阿弗尔。针对警察对高中生施暴的投诉",
+      "content": null
+    },
+    {
+      "title": "Trésors chinois, ferme de Rambouillet et théâtre lundi 28 décembre",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQU1Ea25yMDhEaEFEVnRZdHRCdHZmODhKdzd1amZKMzVkRUk1Qi1kSUltbS1aTkJDWFZBSDRWN1lfX1RFc01SV2F4Y3RwVVhUOW5qRFg2dWhZYk4ybWRVZDN1OERnRmlkVGw5NkRwcUFLbzZ1VW04dHBXbG0zZjJ3WHUxaGJGQ1hqQlFhSjJnQzZTdFVHeVFhaEt6WXZrWUlfTVVheGM2NXlrT1ZUbm5Iczd1aXBnWWh2YUZiUVN2VENUdG1KaDJydmFn?oc=5",
+      "publishedAt": "2026-12-22T18:55:21.000Z",
+      "severity": "info",
+      "titleZh": "中国宝藏、朗布依埃农场和剧院 12 月 28 日星期一",
+      "content": null
+    },
+    {
+      "title": "Le Havre. Grève des agents, accident du travail chez Renault : le point actu mardi 22 décembre",
+      "source": "Paris Normandie",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRTdpcEdVMmlRdFZDSUVLNFRPNXEzUFJzMnFING9ZVndfamV6TG8xNUVBRlkwX2lib1Y1bWFoaW16LTZJcWx5bGdLTTQ5ZHVpZkZONUN1TDJkdHM4bXVyZ1UxTE1wMWhDY3ZXOENyWm1BZ0thSFIwRE1sN3RMb0t5cnVwZVZ4RnZuUUZ3RGxoSWNfR3RGOHhja2w0cGktZjA2b2tCRmJveXJjTG5Ia1FuMHp1Z084VmgtY1hUaFZvZXFqWDNQLUhGeDh1MA?oc=5",
+      "publishedAt": "2026-12-22T18:54:00.000Z",
+      "severity": "medium",
+      "titleZh": "勒阿弗尔。雷诺特工罢工、工作场所事故：最新更新，12 月 22 日星期二",
+      "content": null
+    },
+    {
+      "title": "Grève à l’Opéra de Paris : 12 annulations et un préavis jusqu’au 31 décembre",
+      "source": "ResMusica",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFFFelJyMmJFeEV3SlpIV2RhWGNJZ1FEYzNsVHU2cGIwTld6QnFoTjdQTEZQZkxucXJzZEM2QnJ2TWN4RTRQRkVXQ2ZlOHFSZHpZVDZtb01GUjV6UGhVY1JXOGVBTkpTSllsQ05PT3JUdHpjbEpZZWNZM0pwMkExX2ZpWXZlWjJYaTlLUXd5VjVjeVo1LUJodU1QWXp0RlpvN0VqdWUyMnljdjdIcjVv?oc=5",
+      "publishedAt": "2026-12-22T18:40:33.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎歌剧院罢工：12 次取消并提前通知直至 12 月 31 日",
+      "content": null
+    },
+    {
+      "title": "Paris : les taxis se mobilisent jeudi contre le « chaos » des VTC à Orly et Roissy",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZNjdmLTB2S3M4WjlwWUFKRGlPTTlEUEFvZU5XbVFOSW1LR1M3MnRSM2lmYkZfczhRa1VZWHptZ1Vma3QyTVoxc3JRSTJKeG5IOVg3eDREclNMcUJuY3JhaVpQQmo5LWV6azY0?oc=5",
+      "publishedAt": "2026-12-22T18:12:18.000Z",
+      "severity": "info",
+      "titleZh": "巴黎：周四出租车动员起来，应对奥利和鲁瓦西 VTC 的“混乱”",
+      "content": null
+    },
+    {
+      "title": "Violence conjugale : Rashod Bateman mis à l’écart par la NFL",
+      "source": "RDS",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanFjYUZnOGFLdlU1YVZvdFkwQzNDNDBnX2x2N09qWEs2T3RmV3NKb1FuR3lWc1dKWEtBdjFhdDQxTHdUTmphS29hYnNGeXlFM0twX3NvMG5WeXVBVDlsLUZMTW4xeDVaRHJxZmJiS191bEszdDJ3Z01TXzFUZS1WWVpIb0xWZ25iZjVtTmpETVloSXM0Q2N1cTVPRDRJNkk?oc=5",
+      "publishedAt": "2026-12-22T18:05:57.000Z",
+      "severity": "high",
+      "titleZh": "家庭暴力：拉肖德·贝特曼因 NFL 缺席",
+      "content": null
+    },
+    {
+      "title": "Grève à l’Opéra de Paris : Mozart sans décors et 3,6 millions d’euros de pertes",
+      "source": "Forum Opéra",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUlLT1ZabHh5aVhLbTdfTVhFT1dvSGxDc3daOWpfWFBmTkw4ejRrUkNJTmJaMlBnMTVBQnppVGQ4TzIyazhTa1QwOFprMTR2bjFJdlFYNkhVWURLWS0tczBIRXBVODEyaHFPZ04yRWNVQWUwQTl6SC13b1h3THNKMHpydlY5Y3lXdDQwajJxZENBTGEwS1M0emVCeGlwSXlNMWd2QXN4b01icTJi?oc=5",
+      "publishedAt": "2026-12-22T17:41:54.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎歌剧院罢工：莫扎特无演出，损失360万欧元",
+      "content": null
+    },
+    {
+      "title": "\"Il n'y a pas de clientèle du tout\" : à l'approche des fêtes, l'incertitude de commerçants à Paris",
+      "source": "France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZC1RTkVoVlBxaC04R3AwcmlYcFp1QjdjNGxHV1RUQy1qeHdVLVFjMmlyUHR3OTFKamY3Rk0zbWdWbzdBSWtkUXotbndYM1dCamVYMkl5RDJsc0lVMXlldTUxMjVob0tLOXJNcHRlVUN6dFJiN1dOWHlpNjJDd0FzXzJEdVY0RjhYeVBZZlhxMC1Eanp5NDB4NG42SWJZZFFORVd4M254NWtWNTg4TjZPa01keGdYZThFQUEzNWlHZVktb2JNTU5rbWF3VTZydGpZMHZENkhQSjIwWFBoNE4xNFRtcXRyak9QMzNPN250OWdkMlg0MndxMlo4Y1JBd1k?oc=5",
+      "publishedAt": "2026-12-22T17:36:12.000Z",
+      "severity": "info",
+      "titleZh": "“根本没有顾客”：假期临近，巴黎贸易商的不确定性",
+      "content": null
+    },
+    {
+      "title": "Grève Lignes d’Azur à Nice : jeudi 24, les trams passent en horaires du dimanche",
+      "source": "Stéphane Larue News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNREFBWi1JZ0t4UW1tZHdGQVJpVjItVGk3YldPd0JkZ2gwN194NHZaYTYyUkxzXzZIYzBjUFNJSXVZbXlRTjk2Yk12c1VVVm4zbW1uZTVLNFZWaTdWcXI2R3NmZ3lKUW0xYlBHcTJid0lqVmk0LWRicXoyUHFsVzdXTGFzZWdtSGRfSlJ2NDRxdEJHOWlraDJzVjVUOWExSW9pSFBPeU9R?oc=5",
+      "publishedAt": "2026-12-22T17:34:29.000Z",
+      "severity": "medium",
+      "titleZh": "尼斯蔚蓝海岸罢工：周四 24 日，有轨电车改为周日运行",
+      "content": null
+    },
+    {
+      "title": "Hamza La Douane en béquilles après la manifestation du 19 décembre à Paris, il revient sur l'intervention des forces de l'ordre : \"Ils ont chargé !\"",
+      "source": "NextPlz",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVE9fUndnOTJlcjNlZzQ4c0JmNHRUbjdvaVdTVGdVZUo3WlNnUE9Hc2RrSU1JREw4TkFwb3dpSndBVWk4WmdjSS1UejBDa3dLT3dRUUJPSjVTNEU1STY0RWQ2RWoyLWFnU3hZQ1dDWXlVUlF6eUhFaXE2SGtOVFdhTDZrV3hfOVJGWl9jQjZXMk9qTC1fdFhnNG1hbFIybVo2TXNYaFBrcFZLMG9ja1JmYTBNRC1EZXhfZ2tDSVNwQllPaGp5Q2t3clByc2ZXdTd6c3NvY3RLc3djV3ItTEVSS3UzZGRQMVUyN25jSENzVGZITVFEMF9mU0dKamltZkVsN3BSN2RldXY?oc=5",
+      "publishedAt": "2026-12-22T17:02:17.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 19 日巴黎示威后，拄着拐杖的哈姆扎·拉·杜安 (Hamza La Douane) 再次谈到警察的干预：“他们冲锋了！”",
+      "content": null
+    },
+    {
+      "title": "Don du sang en Essonne : Les dates des collectes de sang dans le 91 en janvier 2027",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZC1paVZVTmp3cDZxTzBSZktvM0xkTHEyTGlha2F2S2gxRnFyRy1Kd1lrZzQwZk9JVzZIM3RhWERUcWFsS2ZNUkRCM1BGTTdRQURSX1pyTFZmUS1KQmpVQnU4Rm1HN2VZWFpYSnYwT1dncTl3UFY1d3BPc2lCWDdCS2RvbEEzNHJhUG96RjdTNkFvNXM5UENSSEJGbllpWHJvQmVZN2xJZTF5YlMzTmRHQjZkYTUtZ0p0Z0NJbEx3QjZFaXdNRnFUZDhHV1hraEdOQm56bzFIMjJJeS1CN3c?oc=5",
+      "publishedAt": "2026-12-22T16:42:00.000Z",
+      "severity": "info",
+      "titleZh": "埃松省献血：2027 年 1 月 91 的采血日期",
+      "content": null
+    },
+    {
+      "title": "Un homme met le feu à sa cellule de garde à vue au commissariat de Pantin, le bâtiment évacué",
+      "source": "Police & Réalités",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV0JoZ3ZDbTh1cFRuWjBPa1I0RHdEQjVSejBiQ3pjRXNJYUVmWW9VUGhqdGIwLTFoZVZPN0dJeDJvb3c5Tzhqc044Ynk0WDdicUtNU1M4bnJHTVhnRHB4bWkwYU82d0VOTFhlRDZiOHNyRkgyRm53d1cwWlRYN1o0OGd1eTk5SmJQb002NWNxSmVCYmpTcEtvZklLaU1sNTBSYms5allvX1ZBZ0NnR3VDcXpTMVlHNVo2Y1JuM0N4cXRxNXAzQkRhdlVYZjhKUQ?oc=5",
+      "publishedAt": "2026-12-22T16:02:38.000Z",
+      "severity": "info",
+      "titleZh": "一名男子在庞坦警察局放火焚烧了他的拘留室，大楼内的人员被疏散",
+      "content": null
+    },
+    {
+      "title": "Running : les préinscriptions des 20 km de Paris sont ouvertes, voici comment faire",
+      "source": "Actu.fr",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1A0TkdtNzgtNkFGRWh1Y2t6TEU1OEdTU0cybjcxdi1KdE9SSl84Mm5zZ2NRZFpoSnRESzhoTnlTRUVLZGdEclpzamUtOS1Mc01yaVd4akxvWW1UUndsZ19LckVhdkJaVjNMeHVkbEQxczhrNTRnaDdHbHJncUl2N2g3eU5BMVFyQzNVTXlaazBSQkY2OE5zRjRRQVdqem94R2NjejljSGkyWXBvdzR3SkxNM0ZkUkI0cVBZT1JlTWZlWlVWWlZpVmdJWExwN25faXc?oc=5",
+      "publishedAt": "2026-12-22T15:52:01.000Z",
+      "severity": "info",
+      "titleZh": "跑步：巴黎 20 公里预登记现已开放，具体操作方法如下",
+      "content": null
+    },
+    {
+      "title": "JO de Los Angeles 2028 : salaire, logement, droits… les pistes de la CGT pour défendre les travailleurs dès maintenant",
+      "source": "NVO",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTWJ2WVVsUnRrS3dPeEpMVzVTbVVMUGVDWWt1UXdvOFJmbWZxbWVfaTFmeTVTVjNXbk4wVEtrZ2Q0MjlvSkUxU0VMcTZyeE1Pc0hxLW13cU1UZmZ0eDhTT3VrbmtXV2R3UlRmeXlfUEcyeUVjWVpfQ3BwNEVMVGdrTHF4QmJ5ZXpBODNDOGIteGozYVNtSG9GdG1DNVZDdGo2SlE3UXpEcm41ZUZYTWtuendYellLNTRMeUxQSm02NWVjSDBhanNzYQ?oc=5",
+      "publishedAt": "2026-12-22T15:36:45.000Z",
+      "severity": "info",
+      "titleZh": "2028 年洛杉矶奥运会：工资、住房、权利……CGT 现在保护工人的途径",
+      "content": null
+    },
+    {
+      "title": "CDG Express : date d'ouverture, tarifs, horaires... voici tout ce qu'il faut savoir",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3IwUE9zdE1nODJ0N0RheTFRWnBoZ2ZtX3BNYkRVZWQ2d2tRU1ppYW5BamI3bGhlYXJqNUZvdVJvXzZ6dUZZRFg4OElqRWhlaHpUaExFcHh1MmttQnFXTEFnZWp5Vk5yMGhzTmUwZXJWZ1NwcHhSeTVRTkdnSDRaUGJ0OWg4aWctSmREX2VTNDlEY2FKYV84TG12dEFUZXJyNFdrWEZITzVkWkpyYWNSckI4bXRwWFUxSllZMDBPVzdURk5VVjRTd3ZrNjV6NzRkX2VrQWtXYw?oc=5",
+      "publishedAt": "2026-12-22T15:14:00.000Z",
+      "severity": "info",
+      "titleZh": "CDG Express：开业日期、价格、营业时间......这里有您需要知道的一切",
+      "content": null
+    },
+    {
+      "title": "Des victimes de violences sexuelles demandent au pape Léon XIV de ne pas nommer cardinal Mgr Ulrich, l’actuel archevêque de Paris",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNT3U0UmZkR2hLbk1mOHhBNmVzbFV6dW5RamFqR3l3dnFqNmVBeHpMZklCS1hxSWhwbGg3WWtNYllnamZSOUZRV0FoUmhQbzVIaG14ak81a2FaY3AyWU5CaXFPTndSR0RzVkwzQlNaWFVyZjNtY3NvQnBKMl9CbjBfcHF6b0syZFBPcUVSODFnV0NXcGx6dFJMVnJiMDRPTUNUTC1pUmxTUURRNlQ0R3ZsQWVFTm5oX1d1dDVzR1dCUms1ZWFpQVpxeG4zajNmbVQzbDdLYmR5andyLXVKODJvd2ExVkFIYm1acE5SOGVibU1Jd1czY2o2MXVmSUEtWnBYUFk0RE0xaXpfUGlQT3RwUWhRaDdxeDFvYjduMW40RE01dFNsakstZFNQeXdMWEx5c1FiajFDVExwN2tf?oc=5",
+      "publishedAt": "2026-12-22T15:12:51.000Z",
+      "severity": "high",
+      "titleZh": "性暴力受害者要求教皇利奥十四世不要任命现任巴黎大主教乌尔里希枢机主教",
+      "content": null
+    },
+    {
+      "title": "Valérie Pécresse réclame un service maximum garanti en cas de grève",
+      "source": "EVASION",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzZKUGxHTlNrc0xBN0RGdHFxbDhMY19OU1NibXBjMnZ4V2hDdFlUaUtvNXpER09YMEktclVWZjN4bWcyaHBTeVFqajJzSlVMYkF3QnJIc25SNU5tYzRReU14LTJfdFBMWElDb1pjYVlySmplSVBSUXBDYjdRLWhfM1NlWlBjcmZTVHF5Y2k3d1oyYThxd1k1Tg?oc=5",
+      "publishedAt": "2026-12-22T15:07:15.000Z",
+      "severity": "medium",
+      "titleZh": "瓦莱丽·佩克莱斯 (Valérie Pécresse) 呼吁在罢工时保证最大程度的服务",
+      "content": null
+    },
+    {
+      "title": "Emmanuel Macron fête son 49e anniversaire loin de la France, “poubelles brûlées” à Paris et chants militaires au Liban avant un dîner d’exception",
+      "source": "Closer",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOaVlDOURLbzVsZG1JNXJZSFVQajdjbnNTS0diZmhMZUJHcXBBZVk2UGV2M1JEYlhhMk43cEttbWE5NUMzUnVob1R5WHo0X2tqRUZqMlROU2EwbUtSU3BKY05LTjlpMTRpUlhzdFRBeVJRbTFBWGJuUEFVd3hNQlAyVXlReDE4X2szY3NRdE1jVi1MMmNXNDlqSlU1ZmQ3a3FpQ3NLSkRKMEs0Tjk5UEdNNTd4WDNycUlqWHltSzlCRHdtZUFxLXB4ZEhfaGhxajZFZFpFa3FYXzZpWTFHa2M0SjFYc2NsVERjbTJaSnFuYVNXQmtLeWdqWDROb01SZlJTNXBHdGpmZ212TEhzeFlKRXp3?oc=5",
+      "publishedAt": "2026-12-22T15:06:05.000Z",
+      "severity": "info",
+      "titleZh": "埃马纽埃尔·马克龙在远离法国的地方庆祝自己的 49 岁生日，在一顿特别的晚宴之前，他在巴黎“焚烧垃圾”，在黎巴嫩唱军歌",
+      "content": null
+    },
+    {
+      "title": "À quoi s'attendre pour la manifestation du 19 décembre à Rennes",
+      "source": "Orange Actualités",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFdYMnZvUzJzN200Q00zcG53SDZHV3U2OTNZMXc5a0I5aW9UOUFJQXltVkQ3UDFGeFBIZlVzOWN3NVdwMFlybHFlcE1CUElmNTlMRzVqZVA1ZmFDZFJiYWVoQmRuWks2QmlnTmVnQnYzem9tMkZQVEdXck54VlA2cXNER2E3YjdyOXduTDFWeGtCZEhPVVdGd2dQU2dQb1pWMGhqbVNDOEdQOU90WFZfa19KUF9TS0lfYkFCQVVkcU90Vm8?oc=5",
+      "publishedAt": "2026-12-22T14:52:41.000Z",
+      "severity": "medium",
+      "titleZh": "对 12 月 19 日雷恩示威有何期待",
+      "content": null
+    },
+    {
+      "title": "New Year’s Eve 2027 in Paris: traffic and parking restrictions",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXZ2dENreWstZHF5WThabWFOd09jZVdsNm9ENm5JSzhJWDlJTHhaaDE1SjhXLW9mTFNlU0NCbEVvN2EwdWR3bVhRVklaaU13SmN2WDFPdXZSS0huZjNjRVdhT0drbUlqRmNqSm9zZUtJeDBBckVIbUhSUk5QRDlOMHJDblZlZ2ZfalVkaHpNSXV4Z1RZdFVqaUx0ODZUdGw5VFVIQ1c2ODFOVm1fN2dnN24wTWtnVWhWckM2TUFDUDc?oc=5",
+      "publishedAt": "2026-12-22T14:40:00.000Z",
+      "severity": "info",
+      "titleZh": "巴黎 2027 年除夕：交通和停车限制",
+      "content": null
+    },
+    {
       "title": "Réveillon du Nouvel An 2027 à Paris : les interdictions de circulation et de stationnement",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdHJQS3BrTDBZZDNQb1o2dldDNVZjRFliWXA3cFRvdWE5eW5kTWRVSy1DRmJXdTJzd2tNRzZtbkJRUmx5NTBEMlFrRnBWNEUwNUs5REdlT2F1d1h4VnUtQzVmMVVJQUV1cm5sVnFNSWlvNWZuZjF4UWJPbDJ5Z2pRVUlZZ0dzU2FuY2JVNDhERTNRSGZDbUM3NnNvLWNyWElVVVV1c3lOaUdtV2R2REF6S05MXzJ6R3dQQy1XcmVidjVScktGNVNZUG5Ga2llWDcyV1hRVGVPMXlYc2owZklxd1p2cER6ZkU?oc=5",
-      "publishedAt": "2026-12-22T14:40:35.000Z",
+      "publishedAt": "2026-12-22T14:40:00.000Z",
       "severity": "info",
       "titleZh": "巴黎 2027 年除夕：交通和停车禁令",
       "content": null
@@ -462,7 +676,7 @@
       "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZGRIS0NXZy1za3VtWmYtR3lmUGpObUxhRXM3M2ZPTmtwNWQ3bTR1N2lWTHYxWWwtX2ktVmljTDZCM0pZdjhSUHpyY0E4ZElKakUtS29WX29wZURKMkFFRjVQSWZuY25ieXI1dWdvZmdQVlp3cV83d2VuUGhNX3hDVFFmZ0kxblViYndHWmt3b0ZSWHp0bndyaHBkcjdtZk9tVEY2MDVrMlVvVzhuNzlsX1lTbTRSdzRMenhka3htQ2YwbUh5eW9PWUgyd3l0azM5OEs4YUhWMkJOX3NTelB6Zk0zTnZPaldESHNWTUdQN1F2emJIcVhWc2xJZkMwVWhoT1V0b2xXQzF0VTh1NDlEYVdjUThacmdubmI0LW5xU3Z5V0hEUWNxVVlGY2M2bXp0X3hLcFlJQmlKRDA?oc=5",
       "publishedAt": "2026-12-22T14:00:38.000Z",
       "severity": "medium",
-      "titleZh": "1 月 4 日，L 线上呼吁“大规模罢工”后，Valérie Pécresse 警告称，“巴黎西部工人受到双重惩罚”",
+      "titleZh": "1 月 4 日，L 线上呼吁“大规模罢工”��，Valérie Pécresse 警告称，“巴黎西部工人受到双重惩罚”",
       "content": null
     },
     {
@@ -475,57 +689,21 @@
       "content": null
     },
     {
+      "title": "Grève à l’Opéra de Paris, Turandot et Pulsations chamboulés",
+      "source": "Pozzo Live",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EMy1EQ3Q3Nm13dGVraVk0c2VvN3pYbkhfS3IxbDRlcTNUSmhWdE1pM2RudGhTWmhzb2dzMTQyQ1M4SlFKYkswRHNwMUJuSWVEZDFhbXJiSjFMZy1TT3I5UnpaVzNsM2pmVjAwS2pTaTRZbmk2bFM0QQ?oc=5",
+      "publishedAt": "2026-12-22T12:55:32.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎���剧院罢工，《图兰朵》和《脉动》颠倒过来",
+      "content": null
+    },
+    {
       "title": "RATP : la CGT appelle à une grève illimitée dès le 28 septembre",
       "source": "horticulture-abadie-pyrenees.com",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHNwZzZ0SnpJR1E1Sm01eHlNY3ZWTGo3cThrZnpOV2tucktiN1g3MG1ZaS1Eblg2UlB0YWtUV0lxR1drVU1aRF9UQjBpZWlkS0J0OGplYUNfWmlwU3lMUzZ6TE1Id3VINXYtNmx4VFd0TThQbGR3TmZVendKSGkxak1qbG9iM19hN2NPNFZR?oc=5",
       "publishedAt": "2026-12-22T12:49:13.000Z",
       "severity": "medium",
       "titleZh": "RATP：CGT 呼吁从 9 月 28 日起无限期罢工",
-      "content": null
-    },
-    {
-      "title": "Skip the Use enflamme le Zénith de Paris",
-      "source": "Pozzo Live",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmFIMmRoV0g5eXhaYU5hdGdXYkRYTE1KZWl3bWZmdzVrbVdFVTdWSnlZY1NxR0dTb3lRcE81WnFuQVZNTVdBTmUxWkJnZWUxNE5lUmZKT3pYaUhSV25fRVpncUFONW40QldWTFFfdjFZTWNiRGJoTXZOZTdqMXBIMVl1bzFfRHNZ?oc=5",
-      "publishedAt": "2026-12-22T12:46:32.000Z",
-      "severity": "info",
-      "titleZh": "跳过使用点燃巴黎天顶音乐厅",
-      "content": null
-    },
-    {
-      "title": "Espagne : l’ex-président de la Fédération de foot Luis Rubiales définitivement condamné pour agression sexuelle",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPQXZDay0zOHQ2a2RNX1owaU43UjB3WXBEakQzVjZwSlNfZjdFSVJVWUJ3V1NhNm45QTA1V2duOERsSEJVTGpUd1BzSzNNdVlPSl9ER3c1eldzdzdaMjlVVm1TOWs4ZVdoQjc5RTVXZEpwX25teXRsZldfOWFaclNaYW1ZRFlBQlhvSjJOMkdITDY0M1haR19VYXp2WkdyUEQ0bTItemVJSFk2UW1qMjR3OFRRSlF1Z2d2THpvbUFHRkpUSmNYUjhSMXNURUR6V0JXelFxQXAyZDh4UGJMTGozbGlUcmNibVRvUExQbjBQeE01M0M4QWtkR1pKY3hDdmhjUUFvRXQydFJfd3VLbEFqMjdKRURMVjd5bDdRc1o1ZnFOMWQxM01lQmZkTmVfTlJHMjU4THRkaw?oc=5",
-      "publishedAt": "2026-12-22T12:10:00.000Z",
-      "severity": "info",
-      "titleZh": "西班牙：足协前主席路易斯·鲁维亚莱斯被明确性侵犯罪定罪",
-      "content": null
-    },
-    {
-      "title": "Trésors chinois, ferme de Rambouillet et théâtre lundi 28 décembre",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQU1Ea25yMDhEaEFEVnRZdHRCdHZmODhKdzd1amZKMzVkRUk1Qi1kSUltbS1aTkJDWFZBSDRWN1lfX1RFc01SV2F4Y3RwVVhUOW5qRFg2dWhZYk4ybWRVZDN1OERnRmlkVGw5NkRwcUFLbzZ1VW04dHBXbG0zZjJ3WHUxaGJGQ1hqQlFhSjJnQzZTdFVHeVFhaEt6WXZrWUlfTVVheGM2NXlrT1ZUbm5Iczd1aXBnWWh2YUZiUVN2VENUdG1KaDJydmFn?oc=5",
-      "publishedAt": "2026-12-22T12:03:39.000Z",
-      "severity": "info",
-      "titleZh": "中国宝藏、朗布依埃农场和剧院 12 月 28 日星期一",
-      "content": null
-    },
-    {
-      "title": "Grève à l’Opéra de Paris, Turandot et Pulsations chamboulés",
-      "source": "Pozzo Live",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EMy1EQ3Q3Nm13dGVraVk0c2VvN3pYbkhfS3IxbDRlcTNUSmhWdE1pM2RudGhTWmhzb2dzMTQyQ1M4SlFKYkswRHNwMUJuSWVEZDFhbXJiSjFMZy1TT3I5UnpaVzNsM2pmVjAwS2pTaTRZbmk2bFM0QQ?oc=5",
-      "publishedAt": "2026-12-22T12:00:51.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎歌剧院罢工，《图兰朵》和《脉动》颠倒过来",
-      "content": null
-    },
-    {
-      "title": "Bad Bunny, Drake, Daddy Yankee gagnent une manche clé",
-      "source": "Pozzo Live",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUkJYenVIS2tOZjIwZGFQU2VIbTBLN283bzNBbkVOSnh0ck4tUVVYM0VFMG5VOXpaaHhiSkhnVVR2cmZYa3p4NC1nUTRyYUN4OWVXaXRKWXVyVkVXZ2pqU3pBWF9UUm1FTnhXZXZOa2FadXVZU0FkWVNVSnE?oc=5",
-      "publishedAt": "2026-12-22T12:00:50.000Z",
-      "severity": "info",
-      "titleZh": "坏兔子、德雷克、洋基老爹赢得关键回合",
       "content": null
     },
     {
@@ -556,6 +734,15 @@
       "content": null
     },
     {
+      "title": "Paris : pour les 49 ans de Macron, une manifestation sauvage finit en poubelles brûlées et courses-poursuites",
+      "source": "Frontières",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWnNraTNnbFFMOV83bFFjUmlWRlJ3ejBvcFZYUzlTUHVaWmM2VDViV1ZRM3FPNkU2MGJaRGdXUmc3WTdLU3pMc3hxNE53Rk9oS1Rjbzdjd0dvVmFTWE9renRGVkI4SnhRMDRiRjRXbTB6aG5pOWxiY2ZuSkIwblFDVW5xZUNtYUZzNVAtTUZXWlZHcktKQzk3OGIxRXlUTGhiMENvRU5idGxERnJSakR1M1JqdXE4UVdxblItZEdWWFRkeGNneGdCUWwtb3hkMGRoU1YxdFFyZ0xPN2N4?oc=5",
+      "publishedAt": "2026-12-22T11:31:35.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎：马克龙49岁生日，一场疯狂示威以焚烧垃圾桶和追逐结束",
+      "content": null
+    },
+    {
       "title": "9e journée de grève à l'Opéra de Paris : plusieurs spectacles perturbés, les salariés réclament des hausses de salaires",
       "source": "France 3 Régions",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPR3VUUUlweHJXSWd0MmpBTmstbWZ3dHlYTEYzNkVFQ19aZFVvcmtXaVB5N1ZPQjdUN21oeW9ybDlKM3hESGttTURHdG4zUXBRbF9POHBFMUQ4NTd5MWR5Zlg3LV9mZEdQSkZMUjVxcWdqeERCY2E2SXU1and3WkYyYnJRd3UzcW5mRTdNNUh6NkRnaWI2U2g2RjQ0Q3lfcGFuWWFaWkFoWnZjSWFST3htVWtUV2F3cllvUTVCTEQ4ZGktSGQxbXgxekZ0VmxWSTh5VjJCalBTYWhtZGpsZElDZWVvZlpLaGFCZ00xcmZIUU9qN1h0MHNuXzNQWGVTUk9wcURDSF9fZDEtM2pxcEMwOFRzSGdOZVhuUEtZX3hB?oc=5",
@@ -571,15 +758,6 @@
       "publishedAt": "2026-12-22T11:30:37.000Z",
       "severity": "medium",
       "titleZh": "新的封锁：欧洲示威期间的骚乱——后果是什么？",
-      "content": null
-    },
-    {
-      "title": "Paris : pour les 49 ans de Macron, une manifestation sauvage finit en poubelles brûlées et courses-poursuites",
-      "source": "Frontières",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWnNraTNnbFFMOV83bFFjUmlWRlJ3ejBvcFZYUzlTUHVaWmM2VDViV1ZRM3FPNkU2MGJaRGdXUmc3WTdLU3pMc3hxNE53Rk9oS1Rjbzdjd0dvVmFTWE9renRGVkI4SnhRMDRiRjRXbTB6aG5pOWxiY2ZuSkIwblFDVW5xZUNtYUZzNVAtTUZXWlZHcktKQzk3OGIxRXlUTGhiMENvRU5idGxERnJSakR1M1JqdXE4UVdxblItZEdWWFRkeGNneGdCUWwtb3hkMGRoU1YxdFFyZ0xPN2N4?oc=5",
-      "publishedAt": "2026-12-22T11:27:44.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎：马克龙49岁生日，一场疯狂示威以焚烧垃圾桶和追逐结束",
       "content": null
     },
     {
@@ -655,156 +833,12 @@
       "content": null
     },
     {
-      "title": "Le Havre. Grève des agents territoriaux : des propositions financières",
-      "source": "Paris Normandie",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmVtUlA2eFJPZEprSWVMV3YxVlc0WTNoSmpaTkZDNHo0bEVnZ1Zta3hQNzZ0UmxwSW5YdVZ6T0hXSXctR3ZzcHhENS02UFpfaFY3ZHpwZ29ZMFdtX2hsanRFSEhjNVlvellMRFRIOVl5N2FZNjRGNDR2TXR0SEszaHlKNkI4WTJZMVMwa2lRWFFiSGhKS0ExeDh5VTYzMXZPamRfOXJZQVpoQmNYamxUTVRrVnU4MU5RajJLZGtIXzdzRkM4?oc=5",
-      "publishedAt": "2026-12-22T09:27:43.000Z",
+      "title": "Grève à l’Opéra de Paris : Plus de 27.000 spectateurs touchés par les annulations",
+      "source": "Radio Classique",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjBEeEdmdVFTc2JKQ28yZTFUVkNVMDBocUlPQkJjajRzbnhzWG9IcEo0eG1RNHdPMUJ1RlZubHVlWkw0Q3JmdjRfcTc2SWVxRGZPMXJRXzBXSGhwYW5Mc3ZxNWNZREZ1SmlZN29DQVY4OGZUSGZWMlhvZGRsYXB4Ty1DWGNNOXkyZ2JESnVQcXQxbEFWbXVFV1NZZE5IM1FvWldILW1ubGVNdmxnUDh6aXU0WXJXZE1nS3g4YmxFNGVxeURmUGdFX0JNeHdLRmtMQXh4cw?oc=5",
+      "publishedAt": "2026-12-22T09:46:00.000Z",
       "severity": "medium",
-      "titleZh": "勒阿弗尔。领土代理人的罢工：财务建议",
-      "content": null
-    },
-    {
-      "title": "Prison du Havre : Violence gratuite au quartier mineur",
-      "source": "Syndicat FO Justice",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObzR2dUdUTUszcVdydDBSa3BvYkU5dVJjSVU0cGQtRHZOdVNIbjA5ejlyMm5penlZVGJXUENPQkpPaTVzYlVoZ2EyYVN5TGJ5SmdmelNxb1VFb0pvLUhmaDk3MTRPdWI1Q1l0eVkwZTBLUHVlN2VVVV9YV3UxNEtYOUM4WHI?oc=5",
-      "publishedAt": "2026-12-22T09:23:00.000Z",
-      "severity": "high",
-      "titleZh": "勒阿弗尔监狱：未成年人区无端暴力",
-      "content": null
-    },
-    {
-      "title": "Grève à l'Opéra de Paris : une partie du personnel mobilisée, des représentations perturbées",
-      "source": "franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM1Nsa3NTeV9IR3FGYnNYcUItdTU5LVVCT3pscnl2MlBJMHN5N19KTWxhMEtQQm9GV1NsR2RHOVlnUnFpb2ViWWk5T2t1bDlQNGUtZTVrM1JfSlA3cWEzTllYRVUzU2YwRml2VzNMS29adENZaFVkZ2dNcEhZdjZTNXNZTUpvdzFNTHhrdDlYOFFDdFZqLUlwNFlVTDNwNVp6SFlTRHY0N0tHekpxRXdBV3NNRVZrNTFIaTBNdldmWnZxb3FRbzRmOGtLeFp0REVTLWlPR2RKNDc1bVliZTRud1JWTzU?oc=5",
-      "publishedAt": "2026-12-22T09:18:43.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎歌剧院罢工：部分工作人员出动，演出中断",
-      "content": null
-    },
-    {
-      "title": "Activists in France sound alarm over country's far-right media machine",
-      "source": "CBC",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzdOaF9XMElqZzBZX2RSRGJiM2NLbFQwVkdWQkVNSGVnbkdmWUZUWUlidEVnYlJ4SFFqcFBUdmFRMk0wdHpZeXZ0RmNQNmJEelBCZ0F5OFhvUTdWUHlmVnlWbGo0UHh5OTVKWkxUYW5YcUl2SkdoOFQxbk9fM2pVMWJia2JNVXc?oc=5",
-      "publishedAt": "2026-12-22T09:06:25.000Z",
-      "severity": "info",
-      "titleZh": "法国活动人士对该国极右媒体机器发出警报",
-      "content": null
-    },
-    {
-      "title": "Paris : une manifestation contre Emmanuel Macron dégénère le soir de ses 49 ans",
-      "source": "Le Média en 4-4-2",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGpReEt2ODA4blNvSEVtTl9xdUp6NVpNeHY4NnRpcXAtWFNlX1NXR1hhaTg2N0pGZzdNckoyR0d5VFBZVHgzaTZXMUw4VFpQdFRnMnFTU3ZNZDZTVV9kMnZfblRfR0VtbERac1lPdUhHVFNHc0xxSXlSVFQ1NGFib2FTeWtwdUU?oc=5",
-      "publishedAt": "2026-12-22T09:00:36.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎：马克龙 49 岁生日当晚举行的反对马克龙示威活动恶化",
-      "content": null
-    },
-    {
-      "title": "Paris : des débordements observés dans les rues à l'occasion de l'anniversaire d'Emmanuel Macron",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTW93dlA2LXNSQkUwWGhTcDR0UTVRUDFmU09tcXJ4NWtVVjBIVUJkY1lBbHhEUjZaWURaLTRvR0MwMUJKbU5FTE9hb25iR0UtU0xrWHpJUDhkc25YS0M5aTVic3JhM0l6ekllaEpYQjdjT1dpSWFBYTNHZF80WklhQll3UXpSbUlaV1VOUzBpTXdFTFFJMHdoT2l6V3MxOTg2TzlfUTZEWWxHaEo2ZWxPWQ?oc=5",
-      "publishedAt": "2026-12-22T09:00:03.000Z",
-      "severity": "info",
-      "titleZh": "巴黎：埃马纽埃尔·马克龙诞辰之际，街头出现过激行为",
-      "content": null
-    },
-    {
-      "title": "Le pape sommé par des victimes de violences sexuelles de ne pas nommer Mgr Ulrich cardinal",
-      "source": "Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV1FqNXdKaXl1eFZOT3dEbHJqdFNjVXpGQm5hTnEyZzRob2VoREw0U21zWXNZWFgwQ1NxZTQ5LVNtYnB1QVFsTl9lVW5QLXFjOW9paXoxTzd5a1I0REk5bVhYSjZKRDF0cGp2cElOWTZaNjJac2tvNHh3T0JaVTE3REdOSXMxWTdpSmhmZEQzU2pheERXckh0ZFRYekZBcmV3MHhuaXR6aUdsNWxXZUZ3dHpUM3htUkNTV3F5M3hhakpzLVlMY2s4VG9aNzJWOXN5bVNUNnEzZXNsdnVISzRGenByQXBGNFN1WUVVWkZhczI1QQ?oc=5",
-      "publishedAt": "2026-12-22T08:43:36.000Z",
-      "severity": "high",
-      "titleZh": "性暴力受害者敦促教宗不要任命乌尔里希主教为枢机主教",
-      "content": null
-    },
-    {
-      "title": "VRAI OU FAUX. La police a-t-elle utilisé des chiens pour repousser les manifestants du 19 décembre",
-      "source": "franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM1NLUDNDaVV2a1JTRFg2eVYtbE5wTjBiQ0dBVExWVG0wQWRtSTBnSE4td1BEWG9GcFM3X1BBY3J3RFVxMjRnUlA1bmxfdWVjYlFVQWc0SlM1WFh4S2kyRzF2UXpONVpmclZXNUxGcFF6NXRkV204NGhIamNFT2o5YXU5djRTZlpJbzQ0MDZGeS1nZTMtM1R5VTY5bnNoazd6MnFneDFnYU05ampXVURlWG9HMWI5dFhSd09xYWJWVkkwSE1oUlNMQUJwTGo3WG9Yd2dkRi1ubFA5V3pFLWRoN2pkbl81X01yOEdlWndRWHVBMWhLS0VQOQ?oc=5",
-      "publishedAt": "2026-12-22T08:32:40.000Z",
-      "severity": "info",
-      "titleZh": "是真是假。 12 月 19 日警察是否使用狗来驱赶抗议者？",
-      "content": null
-    },
-    {
-      "title": "Vidéos : Le Havre, une minute pour tout comprendre : Grève des agents, la fin de la crise des poubelles",
-      "source": "Paris Normandie",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQbGpaQ2NUSUFQZ0hOaUVERHMweXF2WnNPaWYzWW1IbUo3aXJXNzViamZ1TXh3Q0w1SGVVaDVXVnJRc0JMNzQ5Q2Zsc1ZsMHBDMzVNU2UxZE1LdjgwTm1ldXRtcjFZbkdvRkMyVHRjNkdHM3N5ajRsS0FPTkI1NVF0UFVxdkZsbTZNY1paVFpPcnJZdnMxcUwtV0VaLW9ONlFUeTZhc2FSSnR0X1pkTFhkSFJjRnFlYjdYTlhEZlRUcEhESXI5RTlsTU5TY25oRERsbnNPUUtKQ3N4VXdsSFNIRTBtbUx5WW9zSGNnWjdCY196STFFaFJfM3ZUZVpNenBQYmVHeThuT3B5V2x1Tnl2b29DZXNIS1NaM2RNMkE0MkIyVFE?oc=5",
-      "publishedAt": "2026-12-22T08:16:09.000Z",
-      "severity": "medium",
-      "titleZh": "视频：勒阿弗尔，一分钟了解一切：特工罢工，垃圾危机的结束",
-      "content": null
-    },
-    {
-      "title": "La nomination de l’archevêque de Paris comme cardinal suscite la colère d’un collectif de victimes de violences sexuelle",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQ3VnOUxYSWNMTHp5M181bFRPVzlCV0puUklLXzJpZ005ZzNORVBHVGwtR3NMRUR5emNnN2d0M3pPMlB0UXM3MGhuaDk2R2JGd1FUek1uNllnMEdlV1dGWURnZU5HQVZ6SGc0WmxKMFV4NHh0MjRRUHVzaGIzWkVlZmpuazdTb21yNW81VDM4Qk1ZVk5EZlQ1RG5acmZmN3FOWXg3djM5T0xuT1hSMHFHcXRhblZRUV9DS2NPck0zUmRBemFaZV9keFhZNGk5SnVZd2FXWF9aQ04tdC1yelZwNy1qeUt6S1MtRmR4SnlIRVFpX3haRTVBWDdGaVJJd3RpU01lZjBFUQ?oc=5",
-      "publishedAt": "2026-12-22T08:12:02.000Z",
-      "severity": "high",
-      "titleZh": "巴黎大主教被任命为枢机主教激起一群性暴力受害者的愤怒",
-      "content": null
-    },
-    {
-      "title": "Turmoil in France at Christmas as Protests Erupt Nationwide",
-      "source": "RTV English",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYm9vNXdIemhlUHg2N3A2ZXlELTdrbjJIWF8zX2xyTjJaY1owZ3hRa1pyaGNKOE1JVjl0UUVmOTdiYjdkdVhzei0zTkU3VnZXbFBjTkFieS1Ca2lwcmoxWDlyR3FZZWprQlFjUnBsZEdqZUR3RWNfLVdlWU5ta3BYMU52X0pIU1k5b1hNY1kzNmJudw?oc=5",
-      "publishedAt": "2026-12-22T08:02:54.000Z",
-      "severity": "medium",
-      "titleZh": "法国圣诞节期间全国范围内爆发抗议活动，引发骚乱",
-      "content": null
-    },
-    {
-      "title": "Grève à l'Opéra de Paris : 11 représentations annulées en un mois",
-      "source": "Radio France",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWoxMFB1WVhUUExxT1NScEdGZkFJa0RhOGd6S3NGNFVZc3cxX0J6cG1OR1FVRE40WFIzMV8xR2d0TnRqS1hHdEZGYTRHcS1NWkx6SzM3SEZMTFZvNFBYQ0h5NzVIYng1TjN0TGQ0RmZ1SW1XeGpqVm1uUDRBVUhqU0tkOThaTWFfSUZnbHNWVUllY1lITnRIcmx3RzR2U2o2dTZHeUhfdFp5VkFGeWxObmx3?oc=5",
-      "publishedAt": "2026-12-22T08:00:04.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎歌剧院罢工：一个月取消11场演出",
-      "content": null
-    },
-    {
-      "title": "Des victimes de violences sexuelles demandent au pape de ne pas élever l’archevêque de Paris au rang de cardinal",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTXlEcmhQbnZ1ZTR6dExjTkpyTzY5MDRsWHhTa0t6RUxEcFFjVWI2SS05Nkh1cmlyVmVMLWd0enNqT0RFVUVGd1ZoN0s1UnJ5eFY1TWlVV2x0M21ZeE42dGZhN3RaclBERDMzXzFUVHpMdnh0YmJKRHBQV3Vka2ktaTdudWVEdVlsdjkzcXNsZGxqUkhCbU1fRXRnckl1elI3bXNDT09kWXViSG1fVDE5SlVmbGhqelJZemFJblZaQjlEbjJ6Q3VtbTNYaVEyM2NZZkFTbnZGSUtQNDRuSHQ1M1BGWmNCS2hHN0ItVmdMNTEweEZFVG43LXdJaXJHM3pqMVhHdF9KOVRFSHBwY0ZGZ3dnejMwZzJEMmxuYg?oc=5",
-      "publishedAt": "2026-12-22T07:58:41.000Z",
-      "severity": "high",
-      "titleZh": "性暴力受害者请求教皇不要将巴黎大主教提升为红衣主教",
-      "content": null
-    },
-    {
-      "title": "Transports : cette ligne de RER parmi les plus fréquentées de Paris très fortement perturbée cette semaine après un incendie",
-      "source": "Le Bonbon",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHBIc1VZVy1sNk8yb0tLMDhBaGcwdnprb1Z5d1JEUm9hWTVWNWFsSFcyVGJDXzRUb1B1RTRYbzdmQ01abkUyMjFhWlJwdmlkWjRiSHlLenNjUmVGTndpcnE2QzFISzFwbG1qcVpMa3F3Wk00Yjc2Tld5VlJPYVQ3TUJ6R0xRVndGX3NJeS1XR0trcnBmUEtIRFR0M2lvdzg?oc=5",
-      "publishedAt": "2026-12-22T07:37:36.000Z",
-      "severity": "info",
-      "titleZh": "交通：这条 RER 线路是巴黎最繁忙的线路之一，本周在火灾后严重中断",
-      "content": null
-    },
-    {
-      "title": "RER B : la ligne toujours perturbée ce mardi suite à l’incendie",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTBKd0lGOXZMY2gwemo2dU02cTFiZnduaG95SldYanFHTDBVR205SlRhbk0tZ2NJTTdWZFQwaVBubjhkOHdVeWIwb084VzBHU3kzVWtMSWdUTnZndnYwcVJrdnRHZ2s0dWFsUkVLM1Fyd1NTU0JtZURyVFdPSjJySTQ0a3otUDhYQkl3cGR6R0dRVDcycWs5ck13Y21fdXdMeHRGYVcweFVlODhCdVlYMU5YSHFRWnhfLUdhR256M28xUzQ?oc=5",
-      "publishedAt": "2026-12-22T07:33:00.000Z",
-      "severity": "info",
-      "titleZh": "RER B：火灾后周二线路仍然中断",
-      "content": null
-    },
-    {
-      "title": "Violences urbaines : «L'extrême gauche prend en otage tout le monde», accuse Andréa Kotarac",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRnQ1MGxKOEw3RWE1YWNzTHdlcW1tRlVPdFBVb2oyUzBGSlltNTh5blhfM05JakhXandlSkVyVU5mRGQwNzNwWU4xLWN3WnFxWHpsUUFQbUVlU0FPSlNPX0otV0V1bFdZOUlZdDNQSFd5V3pxNTRYT0c5ZktXamoxLTZ1N1ZJZ29YbVVINDgzZlJ6RDkwTktrZkFweEd4Sm5ER2k2Uklad2Fmc0VacjA1dWQybFBDVHM?oc=5",
-      "publishedAt": "2026-12-22T07:19:00.000Z",
-      "severity": "high",
-      "titleZh": "城市暴力：安德烈亚·科塔拉克指责“极左派把所有人当作人质”",
-      "content": null
-    },
-    {
-      "title": "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\"",
-      "source": "Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOejZEZGNUZFY4SjY0UHc5TnRtc0N5RXlEN0dxenNYOEJsOUFWYWNwRUlqT2VpeXBZQjgtLXNFNFgyUVk4YWx6OTdqQmRBVmFJNzQtNjBFZDNJUkVzdWk4QzZhQ2tsZmxyX2FZemZWdFhZcDhrdWhWZGZIUmRZNmVRejU0R3V2MU1LbUl1bXFiVWNjYU10Ym5ObmpOalZUZEk3S1BKN1VQSWtveGEyWGNqUWJ5d2NCT0MzTTNOZ0M1UGd4U3NPYW5NMVJya0tHWFJXUDVicC1EMUMyVE9rTWtWWUlqU2hWSS0yOE9WYzNUUnYzZjFCWm9YVHRhSFBKVEp6NXFBbW5oQnhBUQ?oc=5",
-      "publishedAt": "2026-12-22T06:54:00.000Z",
-      "severity": "medium",
-      "titleZh": "垃圾桶着火，与警察追捕：巴黎“马克龙生日”非法示威变质",
+      "titleZh": "巴黎歌剧院罢工：超过27,000名观众受到取消影响",
       "content": null
     }
   ]
