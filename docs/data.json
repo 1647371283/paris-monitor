@@ -1,11 +1,20 @@
 {
   "success": true,
   "today": "2026-12-25",
-  "updatedAt": "2026-12-25T01:44:02.880Z",
+  "updatedAt": "2026-12-25T08:54:30.575Z",
   "events": [
     {
       "date": "2026-12-26",
       "articles": [
+        {
+          "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+          "publishedAt": "2026-12-24T19:33:12.000Z",
+          "severity": "medium",
+          "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
+          "content": null
+        },
         {
           "title": "A cause d'un mouvement de grève, l’Opéra de Paris annule les représentations prévues aujourd'hui et demain à Bastille et au Palais Garnier",
           "source": "Jean-Marc Morandini",
@@ -27,13 +36,22 @@
         11,
         12
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "clashCount": 0,
       "status": "recent"
     },
     {
       "date": "2026-12-27",
       "articles": [
+        {
+          "title": "Yvelines : brocantes du week-end et puces de Buchelay des 26 et 27 décembre 2026",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU01va0g3TjlHM1lSZlRHRkZxSE1aSHVFWE45bHlZbXhISjZnbEo0S0FETWlzRVBvT3ZObFB6Z0N1UGVFQ04wWjQySl9nSWV0WnFiYnJoMzNLQ0hNMEk3RGJrYVY5aTZFQ2FHX3UyRnpxbmhtalJuQm5ILS05eXRUY3R3NjdpZWFRT0ZfR0pQVXFiTDF1bmd1NUM5cmoteS1zYlZYLXNIREFlQ2hjd29yaXpvNHpLR0Zjc1A4ZnI2c1hYcE5lN0c0OWEzZmo2WC1GLVk1QS1NYmYyUE5PVlE?oc=5",
+          "publishedAt": "2026-12-25T07:32:47.000Z",
+          "severity": "info",
+          "titleZh": "伊夫林：2026 年 12 月 26 日至 27 日周末跳蚤市场和布切莱跳蚤市场",
+          "content": null
+        },
         {
           "title": "BHV Marais : le grand magasin ferme définitivement ce dimanche 27 décembre 2026",
           "source": "Sortir à Paris",
@@ -44,43 +62,42 @@
           "content": null
         },
         {
+          "title": "Que faire en Seine-et-Marne ce week-end des 26 et 27 décembre 2026 ? Nos 10 idées",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWENNU2VHZkJIOEp0QlJvVWpaWEF0NE45SjdfbTN5M1JoeDhuc0VXUF9TLS1VZF9DRVdwZVNGMC1KWWpheFk0YmxoaWR4am5xSHg5TVpoZVB4Z0F1ejByNFpQNHdpWWZ6QTNrRkhLbVpBUlFsTHExclVmQ2VYOWdWNEp3eERBTVNPTzVNdXd0S3JPd0RIWTZINmF5NWd1MGc4MzhjbXktTzBJNFZ3VGY2ZFlSZjdJOXVOOEd3eF85ZlFQdkVoRk5PcEw4Y196YmFHS1pYbDd0TE0?oc=5",
+          "publishedAt": "2026-12-24T17:02:28.000Z",
+          "severity": "info",
+          "titleZh": "2026 年 12 月 26 日至 27 日这个周末在塞纳-马恩省可以做什么？我们的 10 个想法",
+          "content": null
+        },
+        {
           "title": "Carrosses gratuits à Versailles et Simon Superlapin : les bons plans du 25 au 27 décembre",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXlUcGlvQ2UxdWlwY2swYzJIRmhyV2hGc2FpcmlXR3NxLXNRX0hEZEN0TXNzbU0xRl9HTVpfdXBLWkVTNUtfWm15aWhpRzRlckd0YjB1amFoa1VyWkhSa3ZvMUVwRlRrdHgzRDRvM0hYbFdEalFuWGxEZjJLOVN1NFZMdzNMNE02ZXR0UjNxUS1TZTVIWGVrOENGeUlKUVJGbnY0eXVUUE55ZHZlWURSY0NLY3dJcUlkMjM5TVplaw?oc=5",
           "publishedAt": "2026-12-24T17:02:26.000Z",
           "severity": "info",
-          "titleZh": "凡尔赛宫和 Simon Superlapin 的免费马车：12 月 25 日至 27 日超值优惠",
+          "titleZh": "凡尔赛宫和 Simon Superlapin 的免��马车：12 月 25 日至 27 日超值优惠",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 2,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2026-12-28",
-      "articles": [
-        {
-          "title": "Que faire cette semaine à Paris, du 28 décembre 2026 au 3 janvier 2027 : les sorties incontournables",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXVaeEdQOW5ZakxQeUZOamlBcnlfcmJIaWI5QTg0VVh3MXpoVjVET24wbnpXLUVneko4b0FPV2ZqeTdDSHVFX3dFMldnTThNdVU5OUM4ZHR1OFJXTzd5cXFDTEJwbDdNbUhHUzRKT0hRNU5nWG1pZ2hDRW1BLU9NM3M5d1VHUEVONW02a1p0Z1RCUkZKcUpjRGQ0alk1RmxxZXdVR0RBSWVhUVhiS2FCY2FSSnFka0dicnI3T3BlUnFfSldaM2NMTFJuNjBHQjJMQzBwRXEzZHFpR1RNbTV6T3ppbDFhYl9XQThiTkM2Zw?oc=5",
-          "publishedAt": "2026-12-24T15:40:00.000Z",
-          "severity": "info",
-          "titleZh": "2026年12月28日至2027年1月3日这周在巴黎可以做什么：必要的郊游",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
+      "articleCount": 4,
       "clashCount": 0,
       "status": "recent"
     },
     {
       "date": "2027-12-19",
       "articles": [
+        {
+          "title": "Manifestations à Toulouse le 19 décembre : tensions et déploiement de sécurité renforcé",
+          "source": "actu-locale.fr",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQklmN3Q4VXBDNGJidUlYVUtNc0lwSzVNS2U2bDZWQzFCNG5Md1JueVV4c0JhcW5VdG4wd2EweWtjZG5raTF0NEYtaFlTQk1PX1Z2eUQ5emc2V0M4dkhGRC14VGs2WHJQWHR0c2F1MG9jdXR1eFdMRTN2TkhrWFM2OE4zRFFEMEpibXFqZ3ZLYzV6LUZEaXV1dG9uY0l1QjJsMnBkNW1aSGJ4M1ZEZEFxTm1fVWJJWFZO?oc=5",
+          "publishedAt": "2026-12-25T05:05:51.000Z",
+          "severity": "medium",
+          "titleZh": "12 月 19 日图卢兹示威：紧张局势和加强安全部署",
+          "content": null
+        },
         {
           "title": "Mais où cherchent-ils à nous emmener ? Retour sur la répression du 19 décembre",
           "source": "L'insoumission",
@@ -93,7 +110,7 @@
       ],
       "places": [],
       "districts": [],
-      "articleCount": 1,
+      "articleCount": 2,
       "clashCount": 0,
       "status": "recent"
     },
@@ -104,15 +121,24 @@
           "title": "Conte d’Andersen, village de Noël et fête foraine ce jeudi 24 décembre",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0Z0UkRNUF9fT1B6T3d6LW9EWDNIaS03Vm9QQ3pjNzZFMU40QXh2T1JXeVFVQklpSWp1YnI4VGdCeGhBMHhLVG1DblR0ZVh3WDIyTlB3M1ZMSjdOSk1XRFQ1UE0wVjN3UHF3aEtPNE1jTW5qYkl1WS1Ic0w5Q1VmbDZ6blBIYTNZN0kxYXJERmo4WlRGUVBDZFF5VVpOajY0MGwxOThMVS1vcVhPclBsckRKZ3gzcXBWanBlanItamw0MG1oeVE?oc=5",
-          "publishedAt": "2026-12-24T23:39:37.000Z",
+          "publishedAt": "2026-12-25T01:44:30.000Z",
           "severity": "info",
           "titleZh": "安徒生童话、圣诞村和游乐场 12 月 24 日星期四",
+          "content": null
+        },
+        {
+          "title": "Les infos à retenir ce 24 décembre",
+          "source": "Le Figaro",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40RDFPQk9SXzdNSGg1ak14bXZodjN1SVBpX21Xd2NaRjNPMHp2YXlkOTlOajdNX1QtLTltc3k0TFptbHNDV2Y3WTE0dGpUUmxwMmE3aGE1SnJpSHZfMHl3WGJqY2ZvVEJMbUpmejNudGxtQXByNmFhRHN3?oc=5",
+          "publishedAt": "2026-12-24T17:00:45.000Z",
+          "severity": "info",
+          "titleZh": "12 月 24 日需要记住的信息",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 1,
+      "articleCount": 2,
       "clashCount": 0,
       "status": "recent"
     },
@@ -123,9 +149,18 @@
           "title": "Que faire à Paris aujourd’hui ? Les meilleures sorties du Vendredi 25 décembre 2026",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEtUT2txUUhqejJwOFB2SVN6R21FVVVTR2I4SzdtZDdOOG5uazg3elF5RUEyckdna1NVODNvMHRiQzh5UFBOODBuelZsSTlWQ256MGtOVmlWOFJzR0MyMG9hV2tVLWg4aUJ1YmR6cDZfNmt4MEVWbFdDVTRVYldrTVZmemNUWGZBaXpWTEpwM2NybkQ3SV9JVUVxUldyRTBTY29qekFGUnV3ZlV1Rl9qdFZVeUNWS3NY?oc=5",
-          "publishedAt": "2026-12-25T00:34:18.000Z",
+          "publishedAt": "2026-12-25T06:27:12.000Z",
           "severity": "info",
           "titleZh": "今天在巴黎可以做什么？ 2026 年 12 月 25 日星期五最佳发布",
+          "content": null
+        },
+        {
+          "title": "Patinoire, déjeuner de Noël et lanternes indiennes à Paris vendredi 25 décembre",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVl9MZkRwQVkyUFhtdkxmRllDZDhxU2ZYTkRQN3h4WFRZbXIydWxsZ05xQnNZMUFJRnpNRWpaeElfU2VHMTVHOF8wTmE5bmcwWkd6a0dTY21FbFlLXzdNeHVhTk9STzZqS3R4cnk4OHFOYzNEVXlJczlaM2dTQldIWl9PcndxV0xxVFQwRTlMUGc5WjRpbHNKaFV5LS1sdVhLWVJWeUw0MGViSi1FbGFUYVJWcGZRQlJwc0dVeXZELXl2MlZyY0lj?oc=5",
+          "publishedAt": "2026-12-25T04:00:00.000Z",
+          "severity": "info",
+          "titleZh": "12 月 25 日星期五，巴黎溜冰场、圣诞午餐和印度灯笼",
           "content": null
         },
         {
@@ -145,15 +180,6 @@
           "severity": "info",
           "titleZh": "展览将于 2026 年 12 月 25 日在巴黎开幕：6 个地点",
           "content": null
-        },
-        {
-          "title": "À l’Opéra de Paris, le mouvement de grève sacrifie les spectacles des 24 et 25 décembre",
-          "source": "Le Figaro",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXQtcS1md01OZkJHak9YMDdSZG5oZEo4R2phRDNrRmJjOTFHbUR6U2djQk9LX2E0MHVfNUUtdm9qdlVQYXRSbWxNcjNWUC0yeXRwY2xNVXpib25TbmdKUnMtMzF3eW5NTXdRcl9DUlRXaF9kQlRrZl9rT3B5RF9TNnVyY1RfcE51MlQ1ZFh0MDZBa1JsTFFyX1M2OFlrTzc2ZS00ZG0tSFJGRThtZ2V0Y3BOaWUzc0FZY0ZaQjhXakVVaUt0UXc?oc=5",
-          "publishedAt": "2026-12-24T15:07:46.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎歌剧院的罢工运动牺牲了 12 月 24 日至 25 日的演出",
-          "content": null
         }
       ],
       "places": [
@@ -171,12 +197,57 @@
       "date": "unknown",
       "articles": [
         {
+          "title": "« L'Église doit réconcilier notre pays » : l'appel de Monseigneur Patrick Chauvet face aux violences",
+          "source": "Europe 1",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUFBnMl9HR0xIWERHLWp6OWpCWDQyZVlEYzRoSU9Id3NnTHEwLWFMQUhUUjdUektlUFFRLXdfbjhTMTlnQlM4VlhpdTlHZnlYUmNQNWRLdzhxVUlETWhnTUZKdnZCNldOcVFPbl9ZdlRIY3NDaHhaU1A2M3RfUFhzbE1DQXROZDV6OWRVMHFRTGZQTVRKZS1MdXpwSDBiUkRza2ZzY3BfUnd1SU1BdGR5X2h6b2czaUhheWl6eUxyNVdibDAxSzZUYlRXbw?oc=5",
+          "publishedAt": "2026-12-25T08:15:54.000Z",
+          "severity": "high",
+          "titleZh": "“教会必须与我们的国家和解”：帕特里克·肖维主教面对暴力的呼吁",
+          "content": null
+        },
+        {
           "title": "RER B : le trafic après l'incendie de Massy-Palaiseau pour le réveillon et Noël",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmZMZ1VRSGFkRHQ4cEQwWW9PSThLT1UyTGNEYk5SdTNEUjQ5amlkZTdRd0d0TmdQWUlwdXBLZnZYTHB0YllSbk1udUxaZXZEZHE0SWpCdFJ6Qmg3djFYbzdvYVBmdXk3WGFUbHdvQ0VXZHNuaXdjaF9ERkZXZ09HcWJiaHRERGQtMXB1aUhNLWdPUng4eXAteW9aWUFxRHNTc3pEVnp3cUVzTm5FUlRmNDRpaXNYUmN5UzI0aTJFTG9lZ0trelYzSEhnaU1tQklfdDhXXzBncWE?oc=5",
-          "publishedAt": "2026-12-25T01:38:30.000Z",
+          "publishedAt": "2026-12-25T07:53:36.000Z",
           "severity": "info",
           "titleZh": "RER B：马西-帕莱索火灾后新年前夜和圣诞节期间的交通状况",
+          "content": null
+        },
+        {
+          "title": "À Grenoble, les pâtissiers entre satisfaction et inquiétude pour Noël",
+          "source": "ici.fr",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbG1Xd1RQQ2RXYnppc1ZFZldtZ0tUU0N1d3Y3Z2NkZVp3UGJHUnAyODZzNlFERkFidWlkSjd5akMwS25FMFhDdWN0SXNqMGNkeHZ4eUExM2ZCRXk4N3BWdFZsZDY2VzRULUk1OWFNclRjM3FfZzFPYWduMUluTnhtd0p5M09Gd2pvVjAzMGtldUdDMFdrSXFMWlRMdFNZaXhXUGctNzRDRXpuODRZOUc5eVkwNFVjalY0SG4zSHk1NE1fLWtmenBfOFNJbGxMM3BmekE?oc=5",
+          "publishedAt": "2026-12-25T06:45:00.000Z",
+          "severity": "info",
+          "titleZh": "在格勒诺布尔，糕点师对圣诞节感到满意与担忧",
+          "content": null
+        },
+        {
+          "title": "L'année 2026 en cinquante Unes du \"Nouvel Obs\"",
+          "source": "Le Nouvel Obs",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGxxNUdXdlRLQ2tQdVpPaG9nZWd6b091XzZYM0s1cENWYlZYQVFaLU9pM0NBTldkOEVkdnVJTDZQWTBpT0VCYkhrNE1KWkpzTHJGelZUVU9EbzNSZ3piWU5jYVpRRmI5TzZyZVQ1UHJmUUV4eHpxems2ZEZWZFFDOUZiUGZiVVFOd05XWUVranhxdXphOTlwcFJfd0F3dw?oc=5",
+          "publishedAt": "2026-12-25T06:29:05.000Z",
+          "severity": "info",
+          "titleZh": "《New Obs》五十个头版中的 2026 年",
+          "content": null
+        },
+        {
+          "title": "Violences sexuelles dans le périscolaire à Paris : un animateur, poursuivi pour viol sur mineur, remis en liberté sous bracelet électronique",
+          "source": "CNews",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWdUYjdUNDh1bldzVE53RXZTeTFmeWlEY0l4R3o3dHpqQVFDV1dYdTVUTEtFRmNDOVhtUXBVdjZiY2pKM3hNa0hWMjRIb3ZwT2pBMG90Q1RmcGtwekZycjhhN2RSdXg0S1E0R1RuT3loTm1pdTlVazk1WnZWaVBDLUJaUGdKXzBHWEEwSkg2bmRyUFEzZ1J1OURtY2gyMFE4WmFkOFIyMkZ2TVVwWEhSZ3ZIQU1KZjVhcVE?oc=5",
+          "publishedAt": "2026-12-25T05:52:57.000Z",
+          "severity": "high",
+          "titleZh": "巴黎课外性暴力：一名辅导员因强奸未成年人被起诉，在电子手环下获释",
+          "content": null
+        },
+        {
+          "title": "School protests sweeping France cause ‘heaviest toll in decades’",
+          "source": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ3pHcWRqWkhlNHUzUUtsYklmSjJra1J6Z3FMbzVBX0FIQ3Vadzl2QnRzbzNfbWVvV1pDcTl3X0NhOFR1WUJIM3BtRlc0ZlQ5WlpYMEtSR0RKYWFGZlhJel9iamhkX1ZVbDNBV0phc0FCT3dOMEo0RkR1dHpWTHFZUjItSVZ2MGN3NWVNOU1nZlJCdw?oc=5",
+          "publishedAt": "2026-12-25T04:58:21.000Z",
+          "severity": "medium",
+          "titleZh": "席卷法国的学校抗议造成“数十年来最严重的伤亡”",
           "content": null
         },
         {
@@ -198,21 +269,21 @@
           "content": null
         },
         {
+          "title": "Thousands of Police Deployed as Anti-Government Protests Spread Across Israel",
+          "source": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnZndzJkSmpMbldfdGpXQXIyczNFZ3F0RlhRTVdocWtMbkJienh5bHVnTHV6elRaeGMzZk1MMmpLMnBfVVNqV1RKU2FldVk5VHd1cTFENEkyR29wRmFBRUVhX3pWZVdKTGFoR1FjRkhxZlZNYVFrZzFmZFkyNWJtZF9zUElIUDJFQnQ5MTFXVkM4U1lQZWh4VkQ1LV9VV3hRb0x2UzdKcw?oc=5",
+          "publishedAt": "2026-12-25T00:05:18.000Z",
+          "severity": "medium",
+          "titleZh": "以色列各地反政府抗议活动蔓延，部署数千名警察",
+          "content": null
+        },
+        {
           "title": "Accusé de viol ou d'agression sexuelle après une soirée alcoolisée ou chemsex : se défendre dès la garde à vue",
           "source": "Hassan KOHEN",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjlMZDJ3bERoOEVCd2Z6YVNqdzY3dWJIaU9lWTNPWElFZlZvUFZGSGVRSndJSDRHWjhRdUw5Q3dsUDBVM0JxV0FqaVFsR0hGYXoxcUxsd0h4a3lNczdVLTRIWHZzLXp1UHVnc0J2UmxKd1FOOUJoYXJ0c1FSNy0ybkhjTWNEZFN6Ujl1Q2pBWnNab3JEeExCelBCZFk2RmkwcERsQ1VuNWNXVUs0YlE?oc=5",
           "publishedAt": "2026-12-25T00:05:00.000Z",
           "severity": "info",
           "titleZh": "一晚酗酒或性交后被指控强奸或性侵犯：保护自己免受警察拘留",
-          "content": null
-        },
-        {
-          "title": "L'année 2026 en cinquante Unes du \"Nouvel Obs\"",
-          "source": "Le Nouvel Obs",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGxxNUdXdlRLQ2tQdVpPaG9nZWd6b091XzZYM0s1cENWYlZYQVFaLU9pM0NBTldkOEVkdnVJTDZQWTBpT0VCYkhrNE1KWkpzTHJGelZUVU9EbzNSZ3piWU5jYVpRRmI5TzZyZVQ1UHJmUUV4eHpxems2ZEZWZFFDOUZiUGZiVVFOd05XWUVranhxdXphOTlwcFJfd0F3dw?oc=5",
-          "publishedAt": "2026-12-24T23:46:04.000Z",
-          "severity": "info",
-          "titleZh": "《New Obs》五十个头版中的 2026 年",
           "content": null
         },
         {
@@ -243,12 +314,12 @@
           "content": null
         },
         {
-          "title": "Ghardaïa accueille plus de 100 artisans au Salon national de l’artisanat ( images)",
-          "source": "Just-InfoDZ",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FZVBxc1ZWM2lyU01Dd1JTaDhuRFczZkZYS2E2RTNmTHJScG50b01ZSm05NE5TZWs3WW85Y2hzaFl4UThkX1RDT1hlMXYwOEVlbmFLWFBsUGNUa09oY2NTRVlSR05feU5RNFRJY2xZOUtUamt1NDFjcm5PbVFiRmM?oc=5",
-          "publishedAt": "2026-12-24T21:56:22.000Z",
+          "title": "Bébés défenestrés : à Pantin près de Paris, un quartier sous le choc",
+          "source": "franceguyane.fr",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObzltY2NvTWp3NnFFREhFU0s2aVhZaVVNWnNsUk9udjJYX3h2LU9jVEU0MVRUdDc0MnZ3R1NkVFpzXzhLUlpfQkVXajhYTXZqSHBZS0xZY09PVFl5SEtYcDhIaTdEaTRINkhDdUhSdHJDX2tXQ2YtX3YydVRRcGVDV0lhYmt0czNfaEZFUGZROVpjVUNGbTJuR1d2Nnk3Sy1lc05CZF81MDRHanAxbU04aDVSWWYxSXN5a21OOElzTWtRaGVwVXFpc2pGT1ZwR2tM?oc=5",
+          "publishedAt": "2026-12-24T21:57:12.000Z",
           "severity": "info",
-          "titleZh": "加尔达亚欢迎 100 多名工匠参加全国工艺品博览会（图片）",
+          "titleZh": "婴儿被扔出窗外：巴黎附近庞坦地区陷入震惊",
           "content": null
         },
         {
@@ -261,12 +332,30 @@
           "content": null
         },
         {
+          "title": "Israel Police brace for nationwide protests against Gadi Eisenkot gov't amid violence",
+          "source": "The Jerusalem Post",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qTkF3N0ZISU9GSG44ZUdyQk1vYmZneUxNMkZmTXhSa1ZvRXIwaU9JRW1yVnRjQ3JCUnkzM00tdS1WQmdqeUtFX3lRZTRXMEcwYXdZN2hWRXZJNDhZ?oc=5",
+          "publishedAt": "2026-12-24T20:48:05.000Z",
+          "severity": "high",
+          "titleZh": "以色列警方准备应对全国范围内针对加迪·艾森科特政府的暴力抗议活动",
+          "content": null
+        },
+        {
+          "title": "Bébés défenestrés à Pantin : des dizaines de personnes réunies pour rendre hommage aux jumelles de 3 mois",
+          "source": "TF1 Info",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUUR3Nlctam9lQzJKNTgwZXluM2pReGlDbHI3eGh5dXJPcFlkYmFvb2daWVhTUG1YWVR2ekpGUzJ6X2ZzZU02OWxuUWhYNFVYdVJOa2c4WXRQVWlHM0hfWmo0YjJVM3o4b2xzRzQtTlN6Qm9CcGhYcU8tbU52NGlMQXFVaXQtMnc5M3p0VFpTWnVvQm1iQm1lUmk2TFJlZDRIeTRia0RQSHJEX2dEd2lCR1dkREU2OEFuSnVFWUR6ckhUbzlRX1VrdWx0RXVuaXJXcms5bEpNdHlyeHJ4Wk95MUlWU21lUFZyTUFxT0E2a2xQQQ?oc=5",
+          "publishedAt": "2026-12-24T20:15:50.000Z",
+          "severity": "info",
+          "titleZh": "庞坦婴儿被扔出粪窗：数十人聚集在一起悼念这对三个月大的双胞胎",
+          "content": null
+        },
+        {
           "title": "Bébés de trois mois jetés du 3e étage : sous le choc après la mort d'un des nourrissons, des témoins racontent le drame",
           "source": "franceinfo",
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRFpzV0I3R3M4NFVYS2Y3czVla0gxcGxTYlJJNEpKcXFVNmdRS0FrVkdLblBCakZuU0lkcFZWODVPbm5IZEZ6TmNQTHU2cmY0Z01KaGVHOGxxVUtEbkhQUGlGX3h1bGJoS29TcW5qNTFMMF9nbjNHYm5lTUtDb1hJWjhuWmtxT3RxdVcxYXFoMF8wbnI0cnczZGRtY3lva3F1YjZpY3hiczJZSHhxWUhVM2d0NDh4a2IzZVgwMEV5T1BjU1pMdVpFZFFUNnVHazFlZElKNUpYbUduMmVNS2p4TC0tSDExbWY5OGdCZURPcmZWYzNhR3lHX2w1OG8?oc=5",
           "publishedAt": "2026-12-24T20:04:47.000Z",
           "severity": "info",
-          "titleZh": "三个月大婴儿从三楼被扔下：一名婴儿死亡后目击者震惊地讲述了这场悲剧",
+          "titleZh": "三个月大婴儿从三楼被扔下：一名婴儿死亡后目击者震惊地��述了这场悲剧",
           "content": null
         },
         {
@@ -297,12 +386,12 @@
           "content": null
         },
         {
-          "title": "Violences sexuelles dans le périscolaire à Paris : un animateur, poursuivi pour viol sur mineur, remis en liberté sous bracelet électronique",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWdUYjdUNDh1bldzVE53RXZTeTFmeWlEY0l4R3o3dHpqQVFDV1dYdTVUTEtFRmNDOVhtUXBVdjZiY2pKM3hNa0hWMjRIb3ZwT2pBMG90Q1RmcGtwekZycjhhN2RSdXg0S1E0R1RuT3loTm1pdTlVazk1WnZWaVBDLUJaUGdKXzBHWEEwSkg2bmRyUFEzZ1J1OURtY2gyMFE4WmFkOFIyMkZ2TVVwWEhSZ3ZIQU1KZjVhcVE?oc=5",
-          "publishedAt": "2026-12-24T18:24:09.000Z",
-          "severity": "high",
-          "titleZh": "巴黎课外性暴力：一名辅导员因强奸未成年人被起诉，在电子手环下获释",
+          "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
+          "source": "https://horticulture-abadie-pyrenees.com/",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
+          "publishedAt": "2026-12-24T18:41:55.000Z",
+          "severity": "info",
+          "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
           "content": null
         },
         {
@@ -340,110 +429,11 @@
           "severity": "medium",
           "titleZh": "真主党宣布圣诞节暂停黎巴嫩抗议活动",
           "content": null
-        },
-        {
-          "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique",
-          "source": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOM2ZFQ1ZTRHFoUmdrRGFYOUZDQnVYaUdOR29FTlNZdWVBUjBUNWlWdjUtaXU0c2pNb2FCYllmWk5ZeEZDM3JVSUtCUGJmaHdHbzBMQkYwbDNnOFhUVURRWElHSjhwcDlDTnVrX3h0dlFCZkRMQXpXbXhnLTV3ZnllWWdfeHhVdFMtZWpHeG12WDEwWTdjOXpfMzRkNHM0UHVvSElpSFQ1d0N3T1ZZcE9uc1VwWFNaMDk4VExJS0h0SVlwRlNadUlYRlpCbE94Q05SdU5WT2dCSHNoMkR4ZmxQNlhJZGVnUlk4b2plS2VqNmlTd2paeE9ZaWhZQTNzMnNIdUt4RE9ndzRnZmlKLVBkMmtxSlotcGcyQXo5dUlpOWFVa1oxT1M0ZTQ3VldYZWROQnhKdXh3dUJFakpPMEE?oc=5",
-          "publishedAt": "2026-12-24T16:40:33.000Z",
-          "severity": "high",
-          "titleZh": "巴黎课外性暴力：一名领导人因强奸未成年人被电子手环释放而被起诉",
-          "content": null
-        },
-        {
-          "title": "« C’est scandaleux » : pourquoi des spectacles sont annulés au dernier moment à l’Opéra de Paris pour Noël",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQTm5ucHpQd2oyc0loZlk3V25WVjh0Nk1jeFhRZjV2WlozeW83R000RmxQQTExUk9QU1ZHZkpCclV2Y1kwS2hsMC0xM05nb0JZX0lvMmI5dnZrMUhsaEtmZzMwU2JHSVdYVS1qYVdJZkk5TnQtQmZYalBjZ3JKaS1FdWo0Y0NQOTZqQ05WWnY2VlRXV2VOMHE4NVZoVWJjSjRnb2hjclVjVFNGZWFfMDlfUnotSUp2RUZ5UzZJTlVmQmdkc0o5QjdtbVpiZm5nY3ZBTU95OXpvS2NjUFl0WmpBVWw0WEZPTDJwSmttMmdiS1dYSWNkc24yVmZZd2FSNTVXcnBUTkJITlZNU1JYbUlNYzg2eE1nR1V4RVE?oc=5",
-          "publishedAt": "2026-12-24T16:21:43.000Z",
-          "severity": "info",
-          "titleZh": "“这是可耻的”：为什么巴黎歌剧院圣诞节的演出在最后一刻被取消",
-          "content": null
-        },
-        {
-          "title": "Stationnement à Paris : 100 € pour rester, 2 € pour travailler",
-          "source": "Le nouvel Économiste",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWhGZklXYVZPQlVMeDZSd0hQVXJNYjhoSXlrS2dZQW1hcFVQbDRhbmVZTU1KZ04xQklpVE1EaGY4Qk9LbF8xMkI5eEhybDVHSjBmcHFaTDF1V05hSjUzc3Y2bWNGampNdzNaWTFpX2o3dW1WeGdWZXRsZUZBSE9XcjJFZTVpWnBiWHVINE50dFNCbkRqdEM2SEZsSlJURHZQ?oc=5",
-          "publishedAt": "2026-12-24T16:13:46.000Z",
-          "severity": "info",
-          "titleZh": "巴黎停车：住宿 100 欧元，上班 2 欧元",
-          "content": null
-        },
-        {
-          "title": "Des familles en colère après la libération d’un animateur soupçonné de viol",
-          "source": "20 Minutes",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS1ZidlVzYzNtMjJYNkd6VlkwMFBfNjBIZ0RsQjdGZUlfYndXODJDRWR4N2tvaFJlQkI5RGJuLUVpRmNESDJCUlpLMDgyNl9vaDY2WURFMk4zLTFfZGV5QllIMnZ4WWdPTHJLcWg2WFFzRHJSMlUtNG5EZHdNa2xVU0F1cTJ6dUlEV3JBMldLNDNidjdnaVpTVzJWNXRVV2JLbk9EYWRKZU1VQ05EOGZLM1BzR2FIVFYwR3FyRzV2OEQ4NW9xWVQ1ZkdxUkkyMjQ?oc=5",
-          "publishedAt": "2026-12-24T16:09:00.000Z",
-          "severity": "info",
-          "titleZh": "一名涉嫌强奸的主人被释放后，家人感到愤怒",
-          "content": null
-        },
-        {
-          "title": "Grève Tour Eiffel : le BAPS au cœur de la polémique à Paris",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemRTMXVuY1FLYWdkZG44dnJMV3Bvdzl0bkd0MC1MWllTeEF0YkxtLWNRX044Z2JKTG16RnhsRFY3MkZTUG5xb2ZDb3NQR2lUZzQ3bVZIakkySndqR2Zabl83TEVraVRiMlVNaDN1QWlMbXAyZ1JUVWpJNmZVcWNhLWRB?oc=5",
-          "publishedAt": "2026-12-24T15:44:31.000Z",
-          "severity": "medium",
-          "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
-          "content": null
-        },
-        {
-          "title": "Liban : le Hezbollah annonce la suspension des manifestations pour Noël",
-          "source": "Quid.ma",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmpnR1hoRU82TTEyTnlWTVBLSkFVT2I4a19WZ1llclFCdHNmQUVhX2EySGZWQkZlR0ZQNk56bF90TVVpblJvTXlxZW5sdWhiMnRkYVFuNFp1VHpQVXQ5Ykx0dTJGSDJPR21Kd2k4WkdnQ2pPaHRoSFYxNzJRWWhDTjlNQjVoSnNldktMenk0cU1pUTlubmY2TTJXNXE0X0lH?oc=5",
-          "publishedAt": "2026-12-24T15:38:00.000Z",
-          "severity": "medium",
-          "titleZh": "黎巴嫩：真主党宣布暂停圣诞节示威活动",
-          "content": null
-        },
-        {
-          "title": "\"Banalisation de la violence\" et \"aveu d'impuissance totale\" : la \"garantie émeutes\" pointée du doigt par Nicolas Doze",
-          "source": "TF1 Info",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNDFXcVlranYwajJIYlV5NjNVWFhtRTBJYjVvTVRxOGZQMGpWU1dtNWQxY0N4N29ZdHBSQTg3cVBWSlp3ODcxTVR2TC12RVNwSkZjbkpJZEMwOXRlOFlQT0hRUkdJOVVjS1pKVGJpWVhDV0twazFSOV9lQzZwb1c3c09tczBpeW1KTlVGUVJFMnMtal81NnZVdzRQNWtDd1NjYjZaTWtyMGtyLUNuUTZKODlrT1VrVlExaU9CSXB6bjZaNGNvVnNPUHp1Ty1zcFYyLW5NNTdtTjcxbnNodGtIWHhHRzFucXE4ZjZ3eTFDTndlQmdmUHhuNmN3MENrWmtwN2lnNXB2OXF6eFRaVHB6ZVV3?oc=5",
-          "publishedAt": "2026-12-24T15:36:09.000Z",
-          "severity": "high",
-          "titleZh": "“暴力淡化”和“承认完全无助”：尼古拉斯·多兹挑出的“防暴保证”",
-          "content": null
-        },
-        {
-          "title": "\"Il n'a refusé aucun selfie\": Florent Pagny et son épouse Azucena créent la surprise en participant à une soirée entre voisins dans leur village",
-          "source": "parismatch.be",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOV2dGT3dvTk1mS25NM0pvcS1TWkpwQ0lDakQ4eXVYT2FhUVhCdEVhbmpWNzMxN0Fvem82Umc5ZVJZeDBaUXNuTE1WbFluV0JpaldycFRIaUNCeG53ZFpUR1NCcU5vaXRnRHdteTJodHpBODlGcGkxX0NPSVB6X2E4SmY3YkF6WGdCQ2t2a3Q0YkZmVTdmWUNPTi1iWWt0S25idVp6TTZnNVBrWUF2VEtxbzNkMGN4UEVuLXBfV2tzM0MwYlJVTzdMZHNmVEY4Sm5RSjZLUGY1bE9WNzJsVzNSMmY2cFExYkgwcVBfM2kwWGZmMXZpRy1xMmR1Vldibm03WDJFQmY4ckdMYlhsUmlzWlZGYjJnNmgydGhjM0xLTjdSb19uQ050YVBxUS16d1BkS0NINGxudzd2TXEwWm94VWtHU1otUQ?oc=5",
-          "publishedAt": "2026-12-24T15:00:00.000Z",
-          "severity": "info",
-          "titleZh": "“他没有拒绝任何自拍”：Florent Pagny 和他的妻子 Azucena 与村里的邻居一起参加了一个晚上，创造了一个惊喜",
-          "content": null
-        },
-        {
-          "title": "Grève à l’Opéra de Paris : toutes les représentations de Noël annulées",
-          "source": "ResMusica",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTlaRHJFODM4ZXY4bzRnTl9EUURYc2NDWjV0RGkxNVFyVm8xcDV4T212LV9rWlcwWE9lT04xMGx2QVMwZHBzRUx1QjNFR0dPUWVoX2Q4bXJheFAycWdyTUh4QXJUMTQ4MTgwc3FSRHMxN1FqWll2X1JQUEFTbnBpNG5obmtmMVFjWkNRSTJSNnhUMkozbjN3RDFFTW1VTUtVbUE0WUEySUI?oc=5",
-          "publishedAt": "2026-12-24T14:38:01.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎歌剧院罢工：所有圣诞演出取消",
-          "content": null
-        },
-        {
-          "title": "Expositions Akihiko Okamura et Akari Takenobu à la Maison européenne de la photographie",
-          "source": "Arts in the City",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDFLWHNHWkZNbUh4UUhzVVJFa3pJM2NNSkN6WlhtUVo2UUU2QWNRSjhCS1dySzFicklJcFpfazd6WTFhWXE4VC1WeTdZUzJZa0NldzJzNDdQMmI1Zi12eTRTbnJncnVsTzFTTHhESE4xaXotM1ljMXJoR3FvbnQ0a1BsWFhSUzlTNVhlaFRWdW9PX0x6S3NkUW1MMFZqZWhxSW5UVjNIeGd4MjdWdnB1Zkt4Zlg4cUxiUThOeTJfdk51dGFIUkE?oc=5",
-          "publishedAt": "2026-12-24T13:35:00.000Z",
-          "severity": "info",
-          "titleZh": "冈村明彦和武信明里在欧洲摄影之家举办的展览",
-          "content": null
-        },
-        {
-          "title": "Exposition Les Yeux ouverts, Marlene Dumas à la Bourse de Commerce",
-          "source": "Arts in the City",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWXltTTd5eGxiWHd1RGdrdVlyLTRDeXVGRFF2bm45cVFUdDRldXBaY2ItT09GXzU0TWZ0ZDgzS01taHZBZU9feWYzOUwxTjB3TWlxR3NORl9FTS1zRVpEY1otZnVkZ2E3bFd5NUlFbkJHMzBSVzduM0RhU2dCZXQzcXlCbDd6T3Y3d0djQmpDM1IxdkprTURvcmdUV3BBTjhlZnE5VG5FNmhDOWtf?oc=5",
-          "publishedAt": "2026-12-24T13:33:00.000Z",
-          "severity": "info",
-          "titleZh": "巴黎商业交易所 Marlene Dumas 的 Open Eyes 展览",
-          "content": null
         }
       ],
       "places": [
-        "民族广场 Nation",
-        "歌剧院 Opéra"
+        "歌剧院 Opéra",
+        "民族广场 Nation"
       ],
       "districts": [
         2,
@@ -452,19 +442,109 @@
         11,
         12
       ],
-      "articleCount": 30,
+      "articleCount": 26,
       "clashCount": 5,
       "status": "unknown"
     }
   ],
   "latest": [
     {
+      "title": "« L'Église doit réconcilier notre pays » : l'appel de Monseigneur Patrick Chauvet face aux violences",
+      "source": "Europe 1",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUFBnMl9HR0xIWERHLWp6OWpCWDQyZVlEYzRoSU9Id3NnTHEwLWFMQUhUUjdUektlUFFRLXdfbjhTMTlnQlM4VlhpdTlHZnlYUmNQNWRLdzhxVUlETWhnTUZKdnZCNldOcVFPbl9ZdlRIY3NDaHhaU1A2M3RfUFhzbE1DQXROZDV6OWRVMHFRTGZQTVRKZS1MdXpwSDBiUkRza2ZzY3BfUnd1SU1BdGR5X2h6b2czaUhheWl6eUxyNVdibDAxSzZUYlRXbw?oc=5",
+      "publishedAt": "2026-12-25T08:15:54.000Z",
+      "severity": "high",
+      "titleZh": "“教会必须与我们的国家和解”：帕特里克·肖维主教面对暴力的呼吁",
+      "content": null
+    },
+    {
       "title": "RER B : le trafic après l'incendie de Massy-Palaiseau pour le réveillon et Noël",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmZMZ1VRSGFkRHQ4cEQwWW9PSThLT1UyTGNEYk5SdTNEUjQ5amlkZTdRd0d0TmdQWUlwdXBLZnZYTHB0YllSbk1udUxaZXZEZHE0SWpCdFJ6Qmg3djFYbzdvYVBmdXk3WGFUbHdvQ0VXZHNuaXdjaF9ERkZXZ09HcWJiaHRERGQtMXB1aUhNLWdPUng4eXAteW9aWUFxRHNTc3pEVnp3cUVzTm5FUlRmNDRpaXNYUmN5UzI0aTJFTG9lZ0trelYzSEhnaU1tQklfdDhXXzBncWE?oc=5",
-      "publishedAt": "2026-12-25T01:38:30.000Z",
+      "publishedAt": "2026-12-25T07:53:36.000Z",
       "severity": "info",
       "titleZh": "RER B：马西-帕莱索火灾后新年前夜和圣诞节期间的交通状况",
+      "content": null
+    },
+    {
+      "title": "Yvelines : brocantes du week-end et puces de Buchelay des 26 et 27 décembre 2026",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU01va0g3TjlHM1lSZlRHRkZxSE1aSHVFWE45bHlZbXhISjZnbEo0S0FETWlzRVBvT3ZObFB6Z0N1UGVFQ04wWjQySl9nSWV0WnFiYnJoMzNLQ0hNMEk3RGJrYVY5aTZFQ2FHX3UyRnpxbmhtalJuQm5ILS05eXRUY3R3NjdpZWFRT0ZfR0pQVXFiTDF1bmd1NUM5cmoteS1zYlZYLXNIREFlQ2hjd29yaXpvNHpLR0Zjc1A4ZnI2c1hYcE5lN0c0OWEzZmo2WC1GLVk1QS1NYmYyUE5PVlE?oc=5",
+      "publishedAt": "2026-12-25T07:32:47.000Z",
+      "severity": "info",
+      "titleZh": "伊夫林：2026 年 12 月 26 日至 27 日周末跳蚤市场和布切莱跳蚤市场",
+      "content": null
+    },
+    {
+      "title": "À Grenoble, les pâtissiers entre satisfaction et inquiétude pour Noël",
+      "source": "ici.fr",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbG1Xd1RQQ2RXYnppc1ZFZldtZ0tUU0N1d3Y3Z2NkZVp3UGJHUnAyODZzNlFERkFidWlkSjd5akMwS25FMFhDdWN0SXNqMGNkeHZ4eUExM2ZCRXk4N3BWdFZsZDY2VzRULUk1OWFNclRjM3FfZzFPYWduMUluTnhtd0p5M09Gd2pvVjAzMGtldUdDMFdrSXFMWlRMdFNZaXhXUGctNzRDRXpuODRZOUc5eVkwNFVjalY0SG4zSHk1NE1fLWtmenBfOFNJbGxMM3BmekE?oc=5",
+      "publishedAt": "2026-12-25T06:45:00.000Z",
+      "severity": "info",
+      "titleZh": "在格勒诺布尔，糕点师对圣诞节感到满意与担忧",
+      "content": null
+    },
+    {
+      "title": "L'année 2026 en cinquante Unes du \"Nouvel Obs\"",
+      "source": "Le Nouvel Obs",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGxxNUdXdlRLQ2tQdVpPaG9nZWd6b091XzZYM0s1cENWYlZYQVFaLU9pM0NBTldkOEVkdnVJTDZQWTBpT0VCYkhrNE1KWkpzTHJGelZUVU9EbzNSZ3piWU5jYVpRRmI5TzZyZVQ1UHJmUUV4eHpxems2ZEZWZFFDOUZiUGZiVVFOd05XWUVranhxdXphOTlwcFJfd0F3dw?oc=5",
+      "publishedAt": "2026-12-25T06:29:05.000Z",
+      "severity": "info",
+      "titleZh": "《New Obs》五十个头版中的 2026 年",
+      "content": null
+    },
+    {
+      "title": "Que faire à Paris aujourd’hui ? Les meilleures sorties du Vendredi 25 décembre 2026",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEtUT2txUUhqejJwOFB2SVN6R21FVVVTR2I4SzdtZDdOOG5uazg3elF5RUEyckdna1NVODNvMHRiQzh5UFBOODBuelZsSTlWQ256MGtOVmlWOFJzR0MyMG9hV2tVLWg4aUJ1YmR6cDZfNmt4MEVWbFdDVTRVYldrTVZmemNUWGZBaXpWTEpwM2NybkQ3SV9JVUVxUldyRTBTY29qekFGUnV3ZlV1Rl9qdFZVeUNWS3NY?oc=5",
+      "publishedAt": "2026-12-25T06:27:12.000Z",
+      "severity": "info",
+      "titleZh": "今天在巴黎可以做什么？ 2026 年 12 月 25 日星期五最佳发布",
+      "content": null
+    },
+    {
+      "title": "Violences sexuelles dans le périscolaire à Paris : un animateur, poursuivi pour viol sur mineur, remis en liberté sous bracelet électronique",
+      "source": "CNews",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWdUYjdUNDh1bldzVE53RXZTeTFmeWlEY0l4R3o3dHpqQVFDV1dYdTVUTEtFRmNDOVhtUXBVdjZiY2pKM3hNa0hWMjRIb3ZwT2pBMG90Q1RmcGtwekZycjhhN2RSdXg0S1E0R1RuT3loTm1pdTlVazk1WnZWaVBDLUJaUGdKXzBHWEEwSkg2bmRyUFEzZ1J1OURtY2gyMFE4WmFkOFIyMkZ2TVVwWEhSZ3ZIQU1KZjVhcVE?oc=5",
+      "publishedAt": "2026-12-25T05:52:57.000Z",
+      "severity": "high",
+      "titleZh": "巴黎课外性暴力：一名辅导员因强奸未成年人被起诉，在电子手环下获释",
+      "content": null
+    },
+    {
+      "title": "Manifestations à Toulouse le 19 décembre : tensions et déploiement de sécurité renforcé",
+      "source": "actu-locale.fr",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQklmN3Q4VXBDNGJidUlYVUtNc0lwSzVNS2U2bDZWQzFCNG5Md1JueVV4c0JhcW5VdG4wd2EweWtjZG5raTF0NEYtaFlTQk1PX1Z2eUQ5emc2V0M4dkhGRC14VGs2WHJQWHR0c2F1MG9jdXR1eFdMRTN2TkhrWFM2OE4zRFFEMEpibXFqZ3ZLYzV6LUZEaXV1dG9uY0l1QjJsMnBkNW1aSGJ4M1ZEZEFxTm1fVWJJWFZO?oc=5",
+      "publishedAt": "2026-12-25T05:05:51.000Z",
+      "severity": "medium",
+      "titleZh": "12 月 19 日图卢兹示威：紧张局势和加强安全部署",
+      "content": null
+    },
+    {
+      "title": "School protests sweeping France cause ‘heaviest toll in decades’",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ3pHcWRqWkhlNHUzUUtsYklmSjJra1J6Z3FMbzVBX0FIQ3Vadzl2QnRzbzNfbWVvV1pDcTl3X0NhOFR1WUJIM3BtRlc0ZlQ5WlpYMEtSR0RKYWFGZlhJel9iamhkX1ZVbDNBV0phc0FCT3dOMEo0RkR1dHpWTHFZUjItSVZ2MGN3NWVNOU1nZlJCdw?oc=5",
+      "publishedAt": "2026-12-25T04:58:21.000Z",
+      "severity": "medium",
+      "titleZh": "席卷法国的学校抗议造成“数十年来最严重的伤亡”",
+      "content": null
+    },
+    {
+      "title": "Patinoire, déjeuner de Noël et lanternes indiennes à Paris vendredi 25 décembre",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVl9MZkRwQVkyUFhtdkxmRllDZDhxU2ZYTkRQN3h4WFRZbXIydWxsZ05xQnNZMUFJRnpNRWpaeElfU2VHMTVHOF8wTmE5bmcwWkd6a0dTY21FbFlLXzdNeHVhTk9STzZqS3R4cnk4OHFOYzNEVXlJczlaM2dTQldIWl9PcndxV0xxVFQwRTlMUGc5WjRpbHNKaFV5LS1sdVhLWVJWeUw0MGViSi1FbGFUYVJWcGZRQlJwc0dVeXZELXl2MlZyY0lj?oc=5",
+      "publishedAt": "2026-12-25T04:00:00.000Z",
+      "severity": "info",
+      "titleZh": "12 月 25 日星期五，巴黎溜冰场、圣诞午餐和印度灯笼",
+      "content": null
+    },
+    {
+      "title": "Conte d’Andersen, village de Noël et fête foraine ce jeudi 24 décembre",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0Z0UkRNUF9fT1B6T3d6LW9EWDNIaS03Vm9QQ3pjNzZFMU40QXh2T1JXeVFVQklpSWp1YnI4VGdCeGhBMHhLVG1DblR0ZVh3WDIyTlB3M1ZMSjdOSk1XRFQ1UE0wVjN3UHF3aEtPNE1jTW5qYkl1WS1Ic0w5Q1VmbDZ6blBIYTNZN0kxYXJERmo4WlRGUVBDZFF5VVpOajY0MGwxOThMVS1vcVhPclBsckRKZ3gzcXBWanBlanItamw0MG1oeVE?oc=5",
+      "publishedAt": "2026-12-25T01:44:30.000Z",
+      "severity": "info",
+      "titleZh": "安徒生童话、圣诞村和游乐场 12 月 24 日星期四",
       "content": null
     },
     {
@@ -486,12 +566,12 @@
       "content": null
     },
     {
-      "title": "Que faire à Paris aujourd’hui ? Les meilleures sorties du Vendredi 25 décembre 2026",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEtUT2txUUhqejJwOFB2SVN6R21FVVVTR2I4SzdtZDdOOG5uazg3elF5RUEyckdna1NVODNvMHRiQzh5UFBOODBuelZsSTlWQ256MGtOVmlWOFJzR0MyMG9hV2tVLWg4aUJ1YmR6cDZfNmt4MEVWbFdDVTRVYldrTVZmemNUWGZBaXpWTEpwM2NybkQ3SV9JVUVxUldyRTBTY29qekFGUnV3ZlV1Rl9qdFZVeUNWS3NY?oc=5",
-      "publishedAt": "2026-12-25T00:34:18.000Z",
-      "severity": "info",
-      "titleZh": "今天在巴黎可以做什么？ 2026 年 12 月 25 日星期五最佳发布",
+      "title": "Thousands of Police Deployed as Anti-Government Protests Spread Across Israel",
+      "source": "SSBCrack",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnZndzJkSmpMbldfdGpXQXIyczNFZ3F0RlhRTVdocWtMbkJienh5bHVnTHV6elRaeGMzZk1MMmpLMnBfVVNqV1RKU2FldVk5VHd1cTFENEkyR29wRmFBRUVhX3pWZVdKTGFoR1FjRkhxZlZNYVFrZzFmZFkyNWJtZF9zUElIUDJFQnQ5MTFXVkM4U1lQZWh4VkQ1LV9VV3hRb0x2UzdKcw?oc=5",
+      "publishedAt": "2026-12-25T00:05:18.000Z",
+      "severity": "medium",
+      "titleZh": "以色列各地反政府抗议活动蔓延，部署数千名警察",
       "content": null
     },
     {
@@ -501,24 +581,6 @@
       "publishedAt": "2026-12-25T00:05:00.000Z",
       "severity": "info",
       "titleZh": "一晚酗酒或性交后被指控强奸或性侵犯：保护自己免受警察拘留",
-      "content": null
-    },
-    {
-      "title": "L'année 2026 en cinquante Unes du \"Nouvel Obs\"",
-      "source": "Le Nouvel Obs",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGxxNUdXdlRLQ2tQdVpPaG9nZWd6b091XzZYM0s1cENWYlZYQVFaLU9pM0NBTldkOEVkdnVJTDZQWTBpT0VCYkhrNE1KWkpzTHJGelZUVU9EbzNSZ3piWU5jYVpRRmI5TzZyZVQ1UHJmUUV4eHpxems2ZEZWZFFDOUZiUGZiVVFOd05XWUVranhxdXphOTlwcFJfd0F3dw?oc=5",
-      "publishedAt": "2026-12-24T23:46:04.000Z",
-      "severity": "info",
-      "titleZh": "《New Obs》五十个头版中的 2026 年",
-      "content": null
-    },
-    {
-      "title": "Conte d’Andersen, village de Noël et fête foraine ce jeudi 24 décembre",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0Z0UkRNUF9fT1B6T3d6LW9EWDNIaS03Vm9QQ3pjNzZFMU40QXh2T1JXeVFVQklpSWp1YnI4VGdCeGhBMHhLVG1DblR0ZVh3WDIyTlB3M1ZMSjdOSk1XRFQ1UE0wVjN3UHF3aEtPNE1jTW5qYkl1WS1Ic0w5Q1VmbDZ6blBIYTNZN0kxYXJERmo4WlRGUVBDZFF5VVpOajY0MGwxOThMVS1vcVhPclBsckRKZ3gzcXBWanBlanItamw0MG1oeVE?oc=5",
-      "publishedAt": "2026-12-24T23:39:37.000Z",
-      "severity": "info",
-      "titleZh": "安徒生童话、圣诞村和游乐场 12 月 24 日星期四",
       "content": null
     },
     {
@@ -549,12 +611,12 @@
       "content": null
     },
     {
-      "title": "Ghardaïa accueille plus de 100 artisans au Salon national de l’artisanat ( images)",
-      "source": "Just-InfoDZ",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FZVBxc1ZWM2lyU01Dd1JTaDhuRFczZkZYS2E2RTNmTHJScG50b01ZSm05NE5TZWs3WW85Y2hzaFl4UThkX1RDT1hlMXYwOEVlbmFLWFBsUGNUa09oY2NTRVlSR05feU5RNFRJY2xZOUtUamt1NDFjcm5PbVFiRmM?oc=5",
-      "publishedAt": "2026-12-24T21:56:22.000Z",
+      "title": "Bébés défenestrés : à Pantin près de Paris, un quartier sous le choc",
+      "source": "franceguyane.fr",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObzltY2NvTWp3NnFFREhFU0s2aVhZaVVNWnNsUk9udjJYX3h2LU9jVEU0MVRUdDc0MnZ3R1NkVFpzXzhLUlpfQkVXajhYTXZqSHBZS0xZY09PVFl5SEtYcDhIaTdEaTRINkhDdUhSdHJDX2tXQ2YtX3YydVRRcGVDV0lhYmt0czNfaEZFUGZROVpjVUNGbTJuR1d2Nnk3Sy1lc05CZF81MDRHanAxbU04aDVSWWYxSXN5a21OOElzTWtRaGVwVXFpc2pGT1ZwR2tM?oc=5",
+      "publishedAt": "2026-12-24T21:57:12.000Z",
       "severity": "info",
-      "titleZh": "加尔达亚欢迎 100 多名工匠参加全国工艺品博览会（图片）",
+      "titleZh": "婴儿被扔出窗外：巴黎附近庞坦地区陷入震惊",
       "content": null
     },
     {
@@ -576,12 +638,30 @@
       "content": null
     },
     {
+      "title": "Israel Police brace for nationwide protests against Gadi Eisenkot gov't amid violence",
+      "source": "The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qTkF3N0ZISU9GSG44ZUdyQk1vYmZneUxNMkZmTXhSa1ZvRXIwaU9JRW1yVnRjQ3JCUnkzM00tdS1WQmdqeUtFX3lRZTRXMEcwYXdZN2hWRXZJNDhZ?oc=5",
+      "publishedAt": "2026-12-24T20:48:05.000Z",
+      "severity": "high",
+      "titleZh": "以色列警方准备应对全国范围内针对加迪·艾森科特政府的暴力抗议活动",
+      "content": null
+    },
+    {
+      "title": "Bébés défenestrés à Pantin : des dizaines de personnes réunies pour rendre hommage aux jumelles de 3 mois",
+      "source": "TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUUR3Nlctam9lQzJKNTgwZXluM2pReGlDbHI3eGh5dXJPcFlkYmFvb2daWVhTUG1YWVR2ekpGUzJ6X2ZzZU02OWxuUWhYNFVYdVJOa2c4WXRQVWlHM0hfWmo0YjJVM3o4b2xzRzQtTlN6Qm9CcGhYcU8tbU52NGlMQXFVaXQtMnc5M3p0VFpTWnVvQm1iQm1lUmk2TFJlZDRIeTRia0RQSHJEX2dEd2lCR1dkREU2OEFuSnVFWUR6ckhUbzlRX1VrdWx0RXVuaXJXcms5bEpNdHlyeHJ4Wk95MUlWU21lUFZyTUFxT0E2a2xQQQ?oc=5",
+      "publishedAt": "2026-12-24T20:15:50.000Z",
+      "severity": "info",
+      "titleZh": "庞坦婴儿被扔出粪窗：数十人聚集在一起悼念这对三个月大的双胞胎",
+      "content": null
+    },
+    {
       "title": "Bébés de trois mois jetés du 3e étage : sous le choc après la mort d'un des nourrissons, des témoins racontent le drame",
       "source": "franceinfo",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRFpzV0I3R3M4NFVYS2Y3czVla0gxcGxTYlJJNEpKcXFVNmdRS0FrVkdLblBCakZuU0lkcFZWODVPbm5IZEZ6TmNQTHU2cmY0Z01KaGVHOGxxVUtEbkhQUGlGX3h1bGJoS29TcW5qNTFMMF9nbjNHYm5lTUtDb1hJWjhuWmtxT3RxdVcxYXFoMF8wbnI0cnczZGRtY3lva3F1YjZpY3hiczJZSHhxWUhVM2d0NDh4a2IzZVgwMEV5T1BjU1pMdVpFZFFUNnVHazFlZElKNUpYbUduMmVNS2p4TC0tSDExbWY5OGdCZURPcmZWYzNhR3lHX2w1OG8?oc=5",
       "publishedAt": "2026-12-24T20:04:47.000Z",
       "severity": "info",
-      "titleZh": "三个月大婴儿从三楼被扔下：一名婴儿死亡后目击者震惊地讲述了这场悲剧",
+      "titleZh": "三个月大婴儿从三楼被扔下：一名婴儿死亡后目击者震惊地��述了这场悲剧",
       "content": null
     },
     {
@@ -591,6 +671,15 @@
       "publishedAt": "2026-12-24T19:35:00.000Z",
       "severity": "info",
       "titleZh": "BHV Marais：百货公司将于本周日（2026 年 12 月 27 日）永久关闭",
+      "content": null
+    },
+    {
+      "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+      "publishedAt": "2026-12-24T19:33:12.000Z",
+      "severity": "medium",
+      "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
       "content": null
     },
     {
@@ -630,12 +719,12 @@
       "content": null
     },
     {
-      "title": "Violences sexuelles dans le périscolaire à Paris : un animateur, poursuivi pour viol sur mineur, remis en liberté sous bracelet électronique",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWdUYjdUNDh1bldzVE53RXZTeTFmeWlEY0l4R3o3dHpqQVFDV1dYdTVUTEtFRmNDOVhtUXBVdjZiY2pKM3hNa0hWMjRIb3ZwT2pBMG90Q1RmcGtwekZycjhhN2RSdXg0S1E0R1RuT3loTm1pdTlVazk1WnZWaVBDLUJaUGdKXzBHWEEwSkg2bmRyUFEzZ1J1OURtY2gyMFE4WmFkOFIyMkZ2TVVwWEhSZ3ZIQU1KZjVhcVE?oc=5",
-      "publishedAt": "2026-12-24T18:24:09.000Z",
-      "severity": "high",
-      "titleZh": "巴黎课外性暴力：一名辅导员因强奸未成年人被起诉，在电子手环下获释",
+      "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
+      "source": "https://horticulture-abadie-pyrenees.com/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
+      "publishedAt": "2026-12-24T18:41:55.000Z",
+      "severity": "info",
+      "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
       "content": null
     },
     {
@@ -684,12 +773,30 @@
       "content": null
     },
     {
+      "title": "Que faire en Seine-et-Marne ce week-end des 26 et 27 décembre 2026 ? Nos 10 idées",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWENNU2VHZkJIOEp0QlJvVWpaWEF0NE45SjdfbTN5M1JoeDhuc0VXUF9TLS1VZF9DRVdwZVNGMC1KWWpheFk0YmxoaWR4am5xSHg5TVpoZVB4Z0F1ejByNFpQNHdpWWZ6QTNrRkhLbVpBUlFsTHExclVmQ2VYOWdWNEp3eERBTVNPTzVNdXd0S3JPd0RIWTZINmF5NWd1MGc4MzhjbXktTzBJNFZ3VGY2ZFlSZjdJOXVOOEd3eF85ZlFQdkVoRk5PcEw4Y196YmFHS1pYbDd0TE0?oc=5",
+      "publishedAt": "2026-12-24T17:02:28.000Z",
+      "severity": "info",
+      "titleZh": "2026 年 12 月 26 日至 27 日这个周末在塞纳-马恩省可以做什么？我们的 10 个想法",
+      "content": null
+    },
+    {
       "title": "Carrosses gratuits à Versailles et Simon Superlapin : les bons plans du 25 au 27 décembre",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXlUcGlvQ2UxdWlwY2swYzJIRmhyV2hGc2FpcmlXR3NxLXNRX0hEZEN0TXNzbU0xRl9HTVpfdXBLWkVTNUtfWm15aWhpRzRlckd0YjB1amFoa1VyWkhSa3ZvMUVwRlRrdHgzRDRvM0hYbFdEalFuWGxEZjJLOVN1NFZMdzNMNE02ZXR0UjNxUS1TZTVIWGVrOENGeUlKUVJGbnY0eXVUUE55ZHZlWURSY0NLY3dJcUlkMjM5TVplaw?oc=5",
       "publishedAt": "2026-12-24T17:02:26.000Z",
       "severity": "info",
-      "titleZh": "凡尔赛宫和 Simon Superlapin 的免费马车：12 月 25 日至 27 日超值优惠",
+      "titleZh": "凡尔赛宫和 Simon Superlapin 的免��马车：12 月 25 日至 27 日超值优惠",
+      "content": null
+    },
+    {
+      "title": "Les infos à retenir ce 24 décembre",
+      "source": "Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40RDFPQk9SXzdNSGg1ak14bXZodjN1SVBpX21Xd2NaRjNPMHp2YXlkOTlOajdNX1QtLTltc3k0TFptbHNDV2Y3WTE0dGpUUmxwMmE3aGE1SnJpSHZfMHl3WGJqY2ZvVEJMbUpmejNudGxtQXByNmFhRHN3?oc=5",
+      "publishedAt": "2026-12-24T17:00:45.000Z",
+      "severity": "info",
+      "titleZh": "12 月 24 日需要记住的信息",
       "content": null
     },
     {
@@ -699,123 +806,6 @@
       "publishedAt": "2026-12-24T16:43:53.000Z",
       "severity": "info",
       "titleZh": "但他们想带我们去哪里？回顾12月19日的镇压",
-      "content": null
-    },
-    {
-      "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique",
-      "source": "Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOM2ZFQ1ZTRHFoUmdrRGFYOUZDQnVYaUdOR29FTlNZdWVBUjBUNWlWdjUtaXU0c2pNb2FCYllmWk5ZeEZDM3JVSUtCUGJmaHdHbzBMQkYwbDNnOFhUVURRWElHSjhwcDlDTnVrX3h0dlFCZkRMQXpXbXhnLTV3ZnllWWdfeHhVdFMtZWpHeG12WDEwWTdjOXpfMzRkNHM0UHVvSElpSFQ1d0N3T1ZZcE9uc1VwWFNaMDk4VExJS0h0SVlwRlNadUlYRlpCbE94Q05SdU5WT2dCSHNoMkR4ZmxQNlhJZGVnUlk4b2plS2VqNmlTd2paeE9ZaWhZQTNzMnNIdUt4RE9ndzRnZmlKLVBkMmtxSlotcGcyQXo5dUlpOWFVa1oxT1M0ZTQ3VldYZWROQnhKdXh3dUJFakpPMEE?oc=5",
-      "publishedAt": "2026-12-24T16:40:33.000Z",
-      "severity": "high",
-      "titleZh": "巴黎课外性暴力：一名领导人因强奸未成年人被电子手环释放而被起诉",
-      "content": null
-    },
-    {
-      "title": "« C’est scandaleux » : pourquoi des spectacles sont annulés au dernier moment à l’Opéra de Paris pour Noël",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQTm5ucHpQd2oyc0loZlk3V25WVjh0Nk1jeFhRZjV2WlozeW83R000RmxQQTExUk9QU1ZHZkpCclV2Y1kwS2hsMC0xM05nb0JZX0lvMmI5dnZrMUhsaEtmZzMwU2JHSVdYVS1qYVdJZkk5TnQtQmZYalBjZ3JKaS1FdWo0Y0NQOTZqQ05WWnY2VlRXV2VOMHE4NVZoVWJjSjRnb2hjclVjVFNGZWFfMDlfUnotSUp2RUZ5UzZJTlVmQmdkc0o5QjdtbVpiZm5nY3ZBTU95OXpvS2NjUFl0WmpBVWw0WEZPTDJwSmttMmdiS1dYSWNkc24yVmZZd2FSNTVXcnBUTkJITlZNU1JYbUlNYzg2eE1nR1V4RVE?oc=5",
-      "publishedAt": "2026-12-24T16:21:43.000Z",
-      "severity": "info",
-      "titleZh": "“这是可耻的”：为什么巴黎歌剧院圣诞节的演出在最后一刻被取消",
-      "content": null
-    },
-    {
-      "title": "Stationnement à Paris : 100 € pour rester, 2 € pour travailler",
-      "source": "Le nouvel Économiste",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWhGZklXYVZPQlVMeDZSd0hQVXJNYjhoSXlrS2dZQW1hcFVQbDRhbmVZTU1KZ04xQklpVE1EaGY4Qk9LbF8xMkI5eEhybDVHSjBmcHFaTDF1V05hSjUzc3Y2bWNGampNdzNaWTFpX2o3dW1WeGdWZXRsZUZBSE9XcjJFZTVpWnBiWHVINE50dFNCbkRqdEM2SEZsSlJURHZQ?oc=5",
-      "publishedAt": "2026-12-24T16:13:46.000Z",
-      "severity": "info",
-      "titleZh": "巴黎停车：住宿 100 欧元，上班 2 欧元",
-      "content": null
-    },
-    {
-      "title": "Des familles en colère après la libération d’un animateur soupçonné de viol",
-      "source": "20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS1ZidlVzYzNtMjJYNkd6VlkwMFBfNjBIZ0RsQjdGZUlfYndXODJDRWR4N2tvaFJlQkI5RGJuLUVpRmNESDJCUlpLMDgyNl9vaDY2WURFMk4zLTFfZGV5QllIMnZ4WWdPTHJLcWg2WFFzRHJSMlUtNG5EZHdNa2xVU0F1cTJ6dUlEV3JBMldLNDNidjdnaVpTVzJWNXRVV2JLbk9EYWRKZU1VQ05EOGZLM1BzR2FIVFYwR3FyRzV2OEQ4NW9xWVQ1ZkdxUkkyMjQ?oc=5",
-      "publishedAt": "2026-12-24T16:09:00.000Z",
-      "severity": "info",
-      "titleZh": "一名涉嫌强奸的主人被释放后，家人感到愤怒",
-      "content": null
-    },
-    {
-      "title": "Grève Tour Eiffel : le BAPS au cœur de la polémique à Paris",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemRTMXVuY1FLYWdkZG44dnJMV3Bvdzl0bkd0MC1MWllTeEF0YkxtLWNRX044Z2JKTG16RnhsRFY3MkZTUG5xb2ZDb3NQR2lUZzQ3bVZIakkySndqR2Zabl83TEVraVRiMlVNaDN1QWlMbXAyZ1JUVWpJNmZVcWNhLWRB?oc=5",
-      "publishedAt": "2026-12-24T15:44:31.000Z",
-      "severity": "medium",
-      "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
-      "content": null
-    },
-    {
-      "title": "Que faire cette semaine à Paris, du 28 décembre 2026 au 3 janvier 2027 : les sorties incontournables",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXVaeEdQOW5ZakxQeUZOamlBcnlfcmJIaWI5QTg0VVh3MXpoVjVET24wbnpXLUVneko4b0FPV2ZqeTdDSHVFX3dFMldnTThNdVU5OUM4ZHR1OFJXTzd5cXFDTEJwbDdNbUhHUzRKT0hRNU5nWG1pZ2hDRW1BLU9NM3M5d1VHUEVONW02a1p0Z1RCUkZKcUpjRGQ0alk1RmxxZXdVR0RBSWVhUVhiS2FCY2FSSnFka0dicnI3T3BlUnFfSldaM2NMTFJuNjBHQjJMQzBwRXEzZHFpR1RNbTV6T3ppbDFhYl9XQThiTkM2Zw?oc=5",
-      "publishedAt": "2026-12-24T15:40:00.000Z",
-      "severity": "info",
-      "titleZh": "2026年12月28日至2027年1月3日这周在巴黎可以做什么：必要的郊游",
-      "content": null
-    },
-    {
-      "title": "Liban : le Hezbollah annonce la suspension des manifestations pour Noël",
-      "source": "Quid.ma",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmpnR1hoRU82TTEyTnlWTVBLSkFVT2I4a19WZ1llclFCdHNmQUVhX2EySGZWQkZlR0ZQNk56bF90TVVpblJvTXlxZW5sdWhiMnRkYVFuNFp1VHpQVXQ5Ykx0dTJGSDJPR21Kd2k4WkdnQ2pPaHRoSFYxNzJRWWhDTjlNQjVoSnNldktMenk0cU1pUTlubmY2TTJXNXE0X0lH?oc=5",
-      "publishedAt": "2026-12-24T15:38:00.000Z",
-      "severity": "medium",
-      "titleZh": "黎巴嫩：真主党宣布暂停圣诞节示威活动",
-      "content": null
-    },
-    {
-      "title": "\"Banalisation de la violence\" et \"aveu d'impuissance totale\" : la \"garantie émeutes\" pointée du doigt par Nicolas Doze",
-      "source": "TF1 Info",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNDFXcVlranYwajJIYlV5NjNVWFhtRTBJYjVvTVRxOGZQMGpWU1dtNWQxY0N4N29ZdHBSQTg3cVBWSlp3ODcxTVR2TC12RVNwSkZjbkpJZEMwOXRlOFlQT0hRUkdJOVVjS1pKVGJpWVhDV0twazFSOV9lQzZwb1c3c09tczBpeW1KTlVGUVJFMnMtal81NnZVdzRQNWtDd1NjYjZaTWtyMGtyLUNuUTZKODlrT1VrVlExaU9CSXB6bjZaNGNvVnNPUHp1Ty1zcFYyLW5NNTdtTjcxbnNodGtIWHhHRzFucXE4ZjZ3eTFDTndlQmdmUHhuNmN3MENrWmtwN2lnNXB2OXF6eFRaVHB6ZVV3?oc=5",
-      "publishedAt": "2026-12-24T15:36:09.000Z",
-      "severity": "high",
-      "titleZh": "“暴力淡化”和“承认完全无助”：尼古拉斯·多兹挑出的“防暴保证”",
-      "content": null
-    },
-    {
-      "title": "À l’Opéra de Paris, le mouvement de grève sacrifie les spectacles des 24 et 25 décembre",
-      "source": "Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXQtcS1md01OZkJHak9YMDdSZG5oZEo4R2phRDNrRmJjOTFHbUR6U2djQk9LX2E0MHVfNUUtdm9qdlVQYXRSbWxNcjNWUC0yeXRwY2xNVXpib25TbmdKUnMtMzF3eW5NTXdRcl9DUlRXaF9kQlRrZl9rT3B5RF9TNnVyY1RfcE51MlQ1ZFh0MDZBa1JsTFFyX1M2OFlrTzc2ZS00ZG0tSFJGRThtZ2V0Y3BOaWUzc0FZY0ZaQjhXakVVaUt0UXc?oc=5",
-      "publishedAt": "2026-12-24T15:07:46.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎歌剧院的罢工运动牺牲了 12 月 24 日至 25 日的演出",
-      "content": null
-    },
-    {
-      "title": "\"Il n'a refusé aucun selfie\": Florent Pagny et son épouse Azucena créent la surprise en participant à une soirée entre voisins dans leur village",
-      "source": "parismatch.be",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOV2dGT3dvTk1mS25NM0pvcS1TWkpwQ0lDakQ4eXVYT2FhUVhCdEVhbmpWNzMxN0Fvem82Umc5ZVJZeDBaUXNuTE1WbFluV0JpaldycFRIaUNCeG53ZFpUR1NCcU5vaXRnRHdteTJodHpBODlGcGkxX0NPSVB6X2E4SmY3YkF6WGdCQ2t2a3Q0YkZmVTdmWUNPTi1iWWt0S25idVp6TTZnNVBrWUF2VEtxbzNkMGN4UEVuLXBfV2tzM0MwYlJVTzdMZHNmVEY4Sm5RSjZLUGY1bE9WNzJsVzNSMmY2cFExYkgwcVBfM2kwWGZmMXZpRy1xMmR1Vldibm03WDJFQmY4ckdMYlhsUmlzWlZGYjJnNmgydGhjM0xLTjdSb19uQ050YVBxUS16d1BkS0NINGxudzd2TXEwWm94VWtHU1otUQ?oc=5",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "severity": "info",
-      "titleZh": "“他没有拒绝任何自拍”：Florent Pagny 和他的妻子 Azucena 与村里的邻居一起参加了一个晚上，创造了一个惊喜",
-      "content": null
-    },
-    {
-      "title": "Grève à l’Opéra de Paris : toutes les représentations de Noël annulées",
-      "source": "ResMusica",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTlaRHJFODM4ZXY4bzRnTl9EUURYc2NDWjV0RGkxNVFyVm8xcDV4T212LV9rWlcwWE9lT04xMGx2QVMwZHBzRUx1QjNFR0dPUWVoX2Q4bXJheFAycWdyTUh4QXJUMTQ4MTgwc3FSRHMxN1FqWll2X1JQUEFTbnBpNG5obmtmMVFjWkNRSTJSNnhUMkozbjN3RDFFTW1VTUtVbUE0WUEySUI?oc=5",
-      "publishedAt": "2026-12-24T14:38:01.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎歌剧院罢工：所有圣诞演出取消",
-      "content": null
-    },
-    {
-      "title": "Expositions Akihiko Okamura et Akari Takenobu à la Maison européenne de la photographie",
-      "source": "Arts in the City",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDFLWHNHWkZNbUh4UUhzVVJFa3pJM2NNSkN6WlhtUVo2UUU2QWNRSjhCS1dySzFicklJcFpfazd6WTFhWXE4VC1WeTdZUzJZa0NldzJzNDdQMmI1Zi12eTRTbnJncnVsTzFTTHhESE4xaXotM1ljMXJoR3FvbnQ0a1BsWFhSUzlTNVhlaFRWdW9PX0x6S3NkUW1MMFZqZWhxSW5UVjNIeGd4MjdWdnB1Zkt4Zlg4cUxiUThOeTJfdk51dGFIUkE?oc=5",
-      "publishedAt": "2026-12-24T13:35:00.000Z",
-      "severity": "info",
-      "titleZh": "冈村明彦和武信明里在欧洲摄影之家举办的展览",
-      "content": null
-    },
-    {
-      "title": "Exposition Les Yeux ouverts, Marlene Dumas à la Bourse de Commerce",
-      "source": "Arts in the City",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWXltTTd5eGxiWHd1RGdrdVlyLTRDeXVGRFF2bm45cVFUdDRldXBaY2ItT09GXzU0TWZ0ZDgzS01taHZBZU9feWYzOUwxTjB3TWlxR3NORl9FTS1zRVpEY1otZnVkZ2E3bFd5NUlFbkJHMzBSVzduM0RhU2dCZXQzcXlCbDd6T3Y3d0djQmpDM1IxdkprTURvcmdUV3BBTjhlZnE5VG5FNmhDOWtf?oc=5",
-      "publishedAt": "2026-12-24T13:33:00.000Z",
-      "severity": "info",
-      "titleZh": "巴黎商业交易所 Marlene Dumas 的 Open Eyes 展览",
       "content": null
     }
   ]
