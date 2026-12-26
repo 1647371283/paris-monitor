@@ -1,7 +1,7 @@
 {
   "success": true,
   "today": "2026-12-26",
-  "updatedAt": "2026-12-26T01:41:14.615Z",
+  "updatedAt": "2026-12-26T08:32:03.016Z",
   "events": [
     {
       "date": "2026-12-31",
@@ -19,6 +19,34 @@
       "places": [],
       "districts": [],
       "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-01-02",
+      "articles": [
+        {
+          "title": "Bus à Tours : ce samedi, la grève Fil Bleu change les horaires de 17 lignes",
+          "source": "Stéphane Larue News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzVwRnJWaVhrcVRzbEkteHlpOXo1Uko0RllGSmlRdUhsZ0ZWVXBZWlBFSmVjOUtIeTFVNFg1WkZRVXVWUXR6SE0yYjF1Vkx4a0J4THY5cUpnSjRHU3RBUjFYVXlOc0g0RUdRbTV0bmxoaDVTaU9oQlc2ang5alZEcEREaENYWnpheko5VnVBMmhKZUZLZUpPMmZ3cVI0bU1y?oc=5",
+          "publishedAt": "2026-12-26T04:50:44.000Z",
+          "severity": "medium",
+          "titleZh": "图尔巴士：本周六，Fil Bleu 罢工改变了 17 条线路的时刻表",
+          "content": null
+        },
+        {
+          "title": "À Toulouse, les rassemblements non déclarés sont interdits ce samedi",
+          "source": "Mediaterranee",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzllZTNBcm9sY3pnUXpaclhNVUhlLXg0aWd1RE9PU29CUnBVSk84dDlGSWxBREgzZTVaSXlBOHU2TklqX3pCODhpdGdWcjBjdk0yTUQ1S25aQnpxNVVjcThVVkctY21YRmRmQ3Z4S3VLeXNoOFpXeC1RUXVnc3pkRUZHT2FSd25RZlZOY0hSWnJqRFdqRHBkdks4Snh0RjVXWm1iODVvN3BOazhN?oc=5",
+          "publishedAt": "2026-12-25T21:50:08.000Z",
+          "severity": "info",
+          "titleZh": "图卢兹本周六禁止未经申报的集会",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 2,
       "clashCount": 0,
       "status": "recent"
     },
@@ -60,25 +88,6 @@
       "status": "recent"
     },
     {
-      "date": "2027-01-07",
-      "articles": [
-        {
-          "title": "Agression raciste de trois enfants à Lisieux : un rassemblement de soutien à la famille prévu le 7 janvier",
-          "source": "France 3 Régions",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQjg3UUpzR3RTN1U5X2RQUER6UHM1WGo3SVpUSkJUVjc1d1Fod0dkYUVFTmdpQVJ3TWJPeHN0bmxCSWNuckdiN2pNYUpCa2xWQjl0UTdaUVllbDNyX0JsVS1yRkVUOWVJdTBYUDNnZFpnR09RcHFBcjJrV1M5Sml2dDNNSlBmUmZ0SWhkTVZZNDFLRXQ0Z0JxaGF3UmVmamlxcDZCWllRMmVFMlVaMUFkQy0tVUFRSWlXV2hTV2xTbFM4azQtT2J6ZEt2UWpocFUzZmVVQkNJSVFOUzJXYmNjdTdKU0FJUFU5RkdGODdJLWJOTktSOUdwVDA0M1NLNnl0SVJURUhuSmdYbFJrV0RR?oc=5",
-          "publishedAt": "2026-12-25T10:45:11.000Z",
-          "severity": "info",
-          "titleZh": "利雪三名儿童遭受种族主义袭击：计划于 1 月 7 日举行家庭支持集会",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
       "date": "2027-09-28",
       "articles": [
         {
@@ -101,18 +110,27 @@
       "date": "2027-12-26",
       "articles": [
         {
-          "title": "Que faire à Paris aujourd’hui, samedi 26 décembre 2026 ? Nos idées de sorties",
+          "title": "Arts forains, Monte-Cristo et rooftop d’hiver samedi 26 décembre",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUHQyeWtadmNKZlpoQ19HVWdBbFdnUUdYMTlYX3Q1d3FqTWRFY1BmNWtFYzdiQ0wtdVBVUmxGb2prVFZ5dXk3OHBGX25IQmFQMDk3dTV2eXd0cVYwMnJ4azVTWXNBc196TnVLMmZvbmt4Y3FNdzR0bzAyUnlRRGliWENKckhrSGNmM1MycV9uU0N4aEJ3R1FqX05UcnNmWUxZQVdycUg5b1RxSV9GNWxNQlV1TnlGN1Vmd1hNbzZ0STJkd003?oc=5",
+          "publishedAt": "2026-12-26T04:00:00.000Z",
+          "severity": "info",
+          "titleZh": "游乐场艺术、基督山和冬季屋顶 12 月 26 日星期六",
+          "content": null
+        },
+        {
+          "title": "Que faire à Paris aujourd’hui, samedi 26 décembre 2026 ? Les sorties du jour",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMlJQTkNESUd5M0N1OXJTN3M0REx1YktpOTBnTXF6N0l5dTNCXzFKOXpmU1AzMTFsOFhOVFZfSV8zV3Vvb3N5RFdyNU5Ra2RtSEN2U0NqdEFhNkw1Q1NQSGsyZ0V4TkNWejFmOXQ1aGtsTFpObERFelNvTzhvX1FEdExWM0syLW10NTc2Y3pVSjVPQjZLVXFOX2dVOWo1RzA5RnlFejU1SkdPalRUSnBBWGlmMGtYcW42SWhaemlwSGxBVGQyZE1USHhjUGl3VWFK?oc=5",
-          "publishedAt": "2026-12-25T23:00:04.000Z",
+          "publishedAt": "2026-12-25T23:00:00.000Z",
           "severity": "info",
-          "titleZh": "2026 年 12 月 26 日星期六今天在巴黎可以做什么？我们的郊游想法",
+          "titleZh": "2026 年 12 月 26 日星期六今天在巴黎可以做什么？今天的郊游",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 1,
+      "articleCount": 2,
       "clashCount": 0,
       "status": "recent"
     },
@@ -120,12 +138,84 @@
       "date": "unknown",
       "articles": [
         {
-          "title": "« Je veux que mon agresseur soit retrouvé, jugé et puni » : Ivan déterminé après une violente agression homophobe à Paris",
-          "source": "Association STOP homophobie",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMWpJbjZpYklIWkdXdG10NHdPLUFiREs5a3Q0RmN0NE9ydmFsZE5YbEZjNjE4U0xCQkVEcnhVWDZYOHNvN2FrMUJQWGVydEFWQ05rOVlCendDb3dGeEgtOGdvVjYyS0RWSTdmU0VVUW1KNEM1WUozNHJ5SExiazk2NHpDeklkVHBTTVdKaXB4OTNCUDdlZktiQnRheW1JVjRmb0xYVFczYXFib0NLUWo1VkJZTG1qVGMzRjBIQ1ZlajExMmN1djlLTzV2TEJ5c2FsMGx0b1NFTzZXYnlvOXpj?oc=5",
-          "publishedAt": "2026-12-26T01:38:32.000Z",
+          "title": "Le philosophe Emmanuel Kant avait prédit que nous serions déçus par l'intelligence artificielle",
+          "source": "Le Nouvel Obs",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWVZSdlBKWng0cmV2aTJUUXpQZEhkYVVja1A2ZVhwZGEwZy1vQlcyME16NWJKOHlTNG56UklZSmQwQnNjY29QLWlMUC1NMVRSakhjeDVRT3ZwZTBXR2FYS1NnZUpZN3VWbVc1R2ZMd0JHSjRnZU96WmExa0I0N1pBMWtCaW85dF8wNkp2RnZGZ3AzUXdTNml5aHRtUXJCYUxNNmxpWWV5bjJOd1dKWGR2WUMteWw3cFBuZ0ZicHh3RFltZnZ3RXg2eEFCZjV2ODRMWXZic1dLZjFrMllrYmE2alNvdzF6WUxnX0E?oc=5",
+          "publishedAt": "2026-12-26T08:07:00.000Z",
           "severity": "info",
-          "titleZh": "“我希望攻击我的人被发现、受到审判和惩罚”：伊万在巴黎遭遇恐同暴力袭击后下定决心",
+          "titleZh": "哲学家伊曼纽尔·康德预言我们会对人工智能感到失望",
+          "content": null
+        },
+        {
+          "title": "Comment le musée de l’Homme à Paris a revu et corrigé le néolithique",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQm5UR3ZVX1ZKUnhxMHBDUVMzbG1ERGMyRnl5cnFic2h3Q2ZBSWNlUHI1OVpjSHFRQUJMSkdrWXBpbTAwR3I2NlNoaXVqT3Z2ZEU3ejJFbDlfY0NjQ05aN3lKTWRTNHdXalBKaW5qNVZPSHdUckxPeUlzTW5yN3ZpajNTUUNyQXFLR3V2aEo5bF8tYW1LT3kyMjJ6UHJnMGZoWl9XdnJKT2o0YzhqZGl2ZFlveTExQVB2QTdUdE42UkM2WTNDdE9hdmhmMFhCNHp6OXpLdkg5VDlHZThxZHptag?oc=5",
+          "publishedAt": "2026-12-26T07:15:03.000Z",
+          "severity": "info",
+          "titleZh": "巴黎人类博物馆如何回顾和纠正新石器时代",
+          "content": null
+        },
+        {
+          "title": "Sapin de Noël à Paris : où le déposer, les 196 points de collecte 2026-2027",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT2xZQUY4UVNsU2lwc3Nra1pKM2JsT1ZZVFJZaDkxQzhvMGhEWGExczF3SDRNTFE0emM4N0xlNzAxZTFPNkhtTDFYYmxRN21Mb3RuZXJZbFBVbUdIVFV3YjFiSEhiVlpfd3NxRnFwaERXYkdOVWZBYTY4NlZnaG1VdFNYdm1hcWdiakZRTVR6RU90YnpiZ0t2QUw4MWFmd0VIbW93LWVpemNwbUtaeGVVcDY2dGlVN0ZNSGhuZzhRN2lqRXItb1pyQ1ZSZ0Q5S3k3VkZELUQwQkhrdw?oc=5",
+          "publishedAt": "2026-12-26T07:08:57.000Z",
+          "severity": "info",
+          "titleZh": "巴黎的圣诞树：2026-2027 年 196 个收集点，投放地点",
+          "content": null
+        },
+        {
+          "title": "Nouvel An 2027 à Paris : ce qu’il faut savoir sur les transports et les stations fermées",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3p2NlEweE85QkhsVWdvMmFpTm5iT0ppMHdMT2dEZkhCcUx5WndqOXdmbzJpd2NYMFVFMUJHZl8yeFBtUVF3OTY5aXEwWmg4UndsNXg1QWtzeUJLMzc4NWpuR3d4SEJINGs3OWF6d0ZMenZVYTNhVTRsb256c0xDeFlIUUFlRDlyb1BRZWsxZjFET2lwSkdQcW1oZXJhajl5TkcwVGY1Y2ZlMC1MMDUxWndtcTdtdndCZUswU3lkM0hBVHpPQTFURElVSEpPcEpwbmR5NkZVbWxJZS1zd2lfdTNYNHU?oc=5",
+          "publishedAt": "2026-12-26T07:08:02.000Z",
+          "severity": "info",
+          "titleZh": "巴黎 2027 年新年：您需要了解的有关交通和车站关闭的信息",
+          "content": null
+        },
+        {
+          "title": "Métro 13 et RER D coupés deux dimanches de janvier : à Saint-Denis, la ligne H circule",
+          "source": "stephanelarue.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2tTVFBsMENUNGxjN1ZETDBBTXFLZkdIbUx3c1ZSdXpEMW4xSXRxMnU5QTA1bVFCUE40X2VxV3F6RU81bnFUYXNXNEVxT2hqdEJnbU12ajRFa0dDWkhodlFiZTVIV01mMlNKRzI2OTM5bERISTNubzNpRkdZX0ZiVFhMeHQ0WXJqd01LMDlicU5hZXNFNEhCZ2FXcEduVXpKajVvem9iNHNKVjFhWGtr?oc=5",
+          "publishedAt": "2026-12-26T06:21:27.000Z",
+          "severity": "info",
+          "titleZh": "Metro 13 和 RER D 1 月减少了两个周日：在圣但尼，H 线运行",
+          "content": null
+        },
+        {
+          "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
+          "source": "https://horticulture-abadie-pyrenees.com/",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
+          "publishedAt": "2026-12-26T05:54:06.000Z",
+          "severity": "info",
+          "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
+          "content": null
+        },
+        {
+          "title": "Manifestation contre la vie chère à Toulouse : tensions et dispositifs de sécurité renforcés",
+          "source": "actu-locale.fr",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWXc2RVNMVkxfQ1RqaGpDVzlQS2tPUHNjeGRrUV9JSnk3MF9SdFdTY3BkUlUwUDhRdWF0U25QUkZpUUttM2VJSmwtU1BBLXgzdDNvR3VFdllTVVAybzVYLWZGakdPQV9uWnZpOG1FYW91MDNyM3preFpnN3BHQUwycTZoYklEN0picllwWFVraHJ3MWw1R204V2VnQk1uNlJtRV9NT1FyLUJDOGNOT3pCVWN1UlhmeXR0bndWZjhLZw?oc=5",
+          "publishedAt": "2026-12-26T05:00:26.000Z",
+          "severity": "medium",
+          "titleZh": "反对图卢兹高生活成本的示威：紧张局势和加强的安全措施",
+          "content": null
+        },
+        {
+          "title": "Reading Revolutions Won’t Save Us",
+          "source": "Roar News",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQzBSVjNoRUl5UktZbll6ZmUtZ29fVXZ5ZHpaYkQ2eUNYUFhXWDRGX1FocHZlckQ5VEJSb2FINnFnOE05MEtaYjBLRUdRMk5WU1NORXJpSTRXQ2xrbFF3TGhZcnZ2MjJzM1JEbkVR?oc=5",
+          "publishedAt": "2026-12-26T04:01:55.000Z",
+          "severity": "info",
+          "titleZh": "阅读革命并不能拯救我们",
+          "content": null
+        },
+        {
+          "title": "Depalpur Slap Row: Thousands Of Farmers Protest In Indore, Demand BJP MLA Manoj Patel’s Arrest; Delegation",
+          "source": "Free Press Journal",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOakNVQW9KbWN3VUcxMTNXOWpmOXZ2bWFWZEJlT2IyMHJaeFZPU21xckR5dTFLUEJPMWI1a1dqa3VZUU9jS1B5NXJjcGhaN2NBbmZPYlFHTmxuM1lZRGVSSTdFV1B1OUNUM2RtUmkxRUZiNjJZUE9tNWpFdE1vTVg0MkZ6N1FwWkFwTzVMbFVPam9kOXFqLVFuZkNEZ0l1d0tlOGtsSjhsUGQ2V2NxbUNXMFBGYkEyRVUtUDViTkZENXZubzZGMnZNMEoyVlp6MEVxMENoR3RhTVBPNWRMMjFLaWE2UURUYzcwYVdjZ0Nn0gHzAUFVX3lxTE1WcEZUZUtmRWxMV0djdzdxZ1BNS3luZXVMYUZ4eWFHMkRqSXh0LVU2UXJhcUtyUmZueUxBY3Z4RGtYSkNoaGdzcGQ0NC1hcUpGS0ltSHFrcmZ0aEdoaU9DdEtGcExHbkVaR2xfOUdSU3pUTzFhZlVsWGN1TmJNTVhKN25mZTRIU3FPenUxbk8yWnVvem44M1pNLTV5aDYxY3E3SEJZZTdCWVpmOVZ6VENnczAzUGlqUGtWVW9VZWZGZkZraUpkcFN4bWVpaTg5R2FfWFEwRlZTVDdETC13VEFqdXJMVk9venh0eHVySklvcXBRZw?oc=5",
+          "publishedAt": "2026-12-26T03:30:00.000Z",
+          "severity": "high",
+          "titleZh": "德帕尔普尔耳濡目染：印多尔数千名农民抗议，要求逮捕印度人民党议员马诺杰·帕特尔（Manoj Patel）；代表团",
           "content": null
         },
         {
@@ -138,21 +228,12 @@
           "content": null
         },
         {
-          "title": "Le philosophe Emmanuel Kant avait prédit que nous serions déçus par l'intelligence artificielle",
-          "source": "Le Nouvel Obs",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWVZSdlBKWng0cmV2aTJUUXpQZEhkYVVja1A2ZVhwZGEwZy1vQlcyME16NWJKOHlTNG56UklZSmQwQnNjY29QLWlMUC1NMVRSakhjeDVRT3ZwZTBXR2FYS1NnZUpZN3VWbVc1R2ZMd0JHSjRnZU96WmExa0I0N1pBMWtCaW85dF8wNkp2RnZGZ3AzUXdTNml5aHRtUXJCYUxNNmxpWWV5bjJOd1dKWGR2WUMteWw3cFBuZ0ZicHh3RFltZnZ3RXg2eEFCZjV2ODRMWXZic1dLZjFrMllrYmE2alNvdzF6WUxnX0E?oc=5",
-          "publishedAt": "2026-12-25T23:15:50.000Z",
-          "severity": "info",
-          "titleZh": "哲学家伊曼纽尔·康德预言我们会对人工智能感到失望",
-          "content": null
-        },
-        {
-          "title": "Reading Revolutions Won’t Save Us",
-          "source": "Roar News",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQzBSVjNoRUl5UktZbll6ZmUtZ29fVXZ5ZHpaYkQ2eUNYUFhXWDRGX1FocHZlckQ5VEJSb2FINnFnOE05MEtaYjBLRUdRMk5WU1NORXJpSTRXQ2xrbFF3TGhZcnZ2MjJzM1JEbkVR?oc=5",
-          "publishedAt": "2026-12-25T22:01:55.000Z",
-          "severity": "info",
-          "titleZh": "阅读革命并不能拯救我们",
+          "title": "Grève Tour Eiffel : le BAPS au cœur de la polémique à Paris",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemRTMXVuY1FLYWdkZG44dnJMV3Bvdzl0bkd0MC1MWllTeEF0YkxtLWNRX044Z2JKTG16RnhsRFY3MkZTUG5xb2ZDb3NQR2lUZzQ3bVZIakkySndqR2Zabl83TEVraVRiMlVNaDN1QWlMbXAyZ1JUVWpJNmZVcWNhLWRB?oc=5",
+          "publishedAt": "2026-12-26T00:21:31.000Z",
+          "severity": "medium",
+          "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
           "content": null
         },
         {
@@ -162,15 +243,6 @@
           "publishedAt": "2026-12-25T21:35:47.000Z",
           "severity": "medium",
           "titleZh": "马赛-普罗旺斯罢工：航班取消后您可以索赔什么",
-          "content": null
-        },
-        {
-          "title": "Défis sécuritaires posés par la vague d'extrémisme.",
-          "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWd1ZCeTdfWDBEUWRZc2Izak5IZHBnYU1pNS1sVXB2RHFrY0M4UmItUi04MXN5ZnhaTmVGMUwydVBZOTZaS0g1MUhzcTlNRm5NbFFzVzVlcG9INnphUDFFajUwX3piZlo3UDQwbWh5N0JWSlk?oc=5",
-          "publishedAt": "2026-12-25T20:26:55.000Z",
-          "severity": "info",
-          "titleZh": "极端主义浪潮带来的安全挑战。",
           "content": null
         },
         {
@@ -189,6 +261,15 @@
           "publishedAt": "2026-12-25T18:41:40.000Z",
           "severity": "medium",
           "titleZh": "芬兰在抗议被击落导弹后报告新的疑似俄罗斯飞机违规行为",
+          "content": null
+        },
+        {
+          "title": "Trains de nuit : pourquoi l’État n’a pas réuni de comité de suivi pour Paris–Vienne et Paris–Berlin",
+          "source": "Politique Matin",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3hPVUxNZ2wwanFGTEN1aVFWYWw1R2ZDOHBQSDBjdUtVSHAwY3RGVU5Pblc3VGhZV09RWXFheENyOWJ2a2F0czQyNmNTS0hTRmFuenhuaVp4VElKUmlOdE5WVGJrSE9zMEg4LVVyOWxFdmxjUldtbUtERG9ELXNlVjE4Y0FWTUE?oc=5",
+          "publishedAt": "2026-12-25T17:54:21.000Z",
+          "severity": "info",
+          "titleZh": "Trains de nuit : pourquoi l’État n’a pas réuni de comité de suivi pour Paris–Vienne et Paris–Berlin",
           "content": null
         },
         {
@@ -219,15 +300,6 @@
           "content": null
         },
         {
-          "title": "Barbe Bleue est parmi nous, par Jennifer Tamas",
-          "source": "Mediapart",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGhGRi1KcXJGM0RKVVduVE5JbnBMc2ZCdGx6dkVPcEF5YnBqYWYtRkYzT1Z1UVBZdWExV282NnhOdUxBNWVXb21yWkFZN1VKX3BaS0JZcURVMjlqOGN2TVQzcjRXX0VwcTJCQm1sRkw2TFNaV2d6aTItUVlZYk96RVBvVWhfbHE0S0NWNERsZ3NIN3ZVcnh5SUwzdFRFbk5BZGJ0VA?oc=5",
-          "publishedAt": "2026-12-25T17:03:23.000Z",
-          "severity": "info",
-          "titleZh": "蓝胡子就在我们中间，詹妮弗·塔马斯拍摄",
-          "content": null
-        },
-        {
           "title": "Stéphane Fournier : \"Les baby-boomers ne constituent pas un bloc idéologiquement homogène\"",
           "source": "Marianne",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLXlYRlRiZEZHZVh5U0c0ZGJCR2JlZ2ZMdjBzZmhscENobHRkSnVXY0sxcHZGNFk1LXZJMFNnMXQ2dkVJTTNkZE1BYk1pcXNHN3NUN0hMUDVWcTJkQ0hoY3NvVTF5eDNwYkx0WTlCdHJxZGVOT3k3MGVhckJYUmxIQjR2Yk9kMklfNkQ5SW1vVF9hNENqNHFfRm5XTVIzWkxrWlJfMUkxWVR4QUxCTll0LUtYX2hyVGFCbkI0Qk51R05Pc3ZHbDZ5NWRlbDlBbDY2eml2OQ?oc=5",
@@ -246,24 +318,6 @@
           "content": null
         },
         {
-          "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
-          "source": "https://horticulture-abadie-pyrenees.com/",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
-          "publishedAt": "2026-12-25T16:25:22.000Z",
-          "severity": "info",
-          "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
-          "content": null
-        },
-        {
-          "title": "Lille : condamné pour viols, un homme retrouvé après deux ans de cavale",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGtXVzhtYW5Ec2JNM29XakV6RFB2Tm5SaUhCelJiNng0SFAxZFJGZ0lVQ3VMQ2RGV0VBd3EwdkJkaHBpaGlpY0NYMmRINEdpM1cySzNWZm9vZWJWWmJ0U202ay1leWxSRmdrdnVzeUNCR0xpeGg5R2lfTjA4R2FmMjZlT0ZrMzdQWEd0TzZyOEx0ZjkyaHA2SU41SkVNSUZhV0NPS2pkNTNkTWlfcHd2NnI2cEsxdw?oc=5",
-          "publishedAt": "2026-12-25T16:19:23.000Z",
-          "severity": "info",
-          "titleZh": "里尔：一名男子被判强奸罪，逃亡两年后被找到",
-          "content": null
-        },
-        {
           "title": "European food producers outraged at US law targeting protected food names",
           "source": "Taipei Times",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56cWdrWjVSV215Z3g2TXNiVWs5UVRqU0twSl8yNGc3OTV5TEh1VmlseGdvZGNrMmc5X3ZWQ3NOUEFyYk5ZaHFtQ3Axc0NWVWpxVFUzZm5QRndNTUM2VUVyb3pVbWVJRnhxRGJMTnZBTTFfYS1KU0VReA?oc=5",
@@ -278,16 +332,7 @@
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalZUczQyQVF3SV9oOUhmWTJLOHZEVmZSMWlQem5sZHJfU0JQbXAzMHVzMkxGOUZQZWJoWU56NW9nUEhaQjB4Ny1TQUVkaEtxWGIyVkVIcU53SWVHMWZ5R1pMRFNVRm9fUlpaUnpCLVlHQUg2dC1tOE9NTmx6YkkzSmxNcDdWUmlDWmFzbUNJNU1pU2FzMU9JZDB2c1dJYVVQZF9tM3RDT3d3eGozQWlHS24xQjBMWDZ5U2dqTFpNTXk?oc=5",
           "publishedAt": "2026-12-25T15:58:50.000Z",
           "severity": "info",
-          "titleZh": "就业和退休积累：2027年改革已在推动老年人退出",
-          "content": null
-        },
-        {
-          "title": "La violence en France : 2026, un point de bascule",
-          "source": "Quid.ma",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fZzZJcFExZ0FLUW1kcTg4NlAxdURaV1dpMmRMdEFUMmk1bFAwZV9tTXZEMGFuVHVrdno0bUNvRHdBeU1CcFFlb2hDa1FrU0w5bi1YZzZveUJ2MDhGV3JrSEV4TnY5LW84WFNWWkNtMklvRS1wd29memJ2cw?oc=5",
-          "publishedAt": "2026-12-25T15:49:00.000Z",
-          "severity": "high",
-          "titleZh": "法国暴力：2026 年，一个转折点",
+          "titleZh": "���业和退休积累：2027年改革已在推动老年人退出",
           "content": null
         },
         {
@@ -300,21 +345,12 @@
           "content": null
         },
         {
-          "title": "Urbi et Orbi: Léon XIV appelle à un «réveil» face à la violence diffuse",
-          "source": "cath.ch",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHhPbS01RHBBRDhSZTVOVXJnZ2tzdFVXdE91am01amVVVV81RXVKbFo4ZjNjWUJHR1BxSWJtWFJRTXRMaDZkM0xxUDlZWEx6RWN1Q19fTVFjSGZJQm05OEV2NkVqNjEybkVoaU8zR0ZMaTJMTnZNYTl3dHA5M29sdDl5R0JUUkFpYk05S2ctUmdHX1FrdGRuOEZrSl9CRGtKOTdr?oc=5",
-          "publishedAt": "2026-12-25T15:26:00.000Z",
-          "severity": "high",
-          "titleZh": "Urbi et Orbi：利奥十四世呼吁面对广泛的暴力“觉醒”",
-          "content": null
-        },
-        {
-          "title": "L’horreur absolue à Pantin renvoie à la réalité des violences faites aux femmes et aux enfants",
-          "source": "Le Soir",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkVtckVxOGdOaHphVkU1dXltMW5Ec2lpVXRVa3FJOFBaNTVjOEFRcmc3Nm1mM0g2SUE1VFdITS1zYS1EVkV4XzJLczQ4c1h1Nm1JUFpMQ1MzSTVZOWY1eGZKQm1lNU8tLWNoOWpSYktNN2N0OXBZYmk4eTZER1NVYWo2Wm85OTd5NlBPQl9SUEUxdEN6VllINkpwZUVGc0trY2h0c2NpOWtuLXFxQlVmaC02R2tYYkNRcGZCQV9yNWh2YTA?oc=5",
-          "publishedAt": "2026-12-25T15:20:06.000Z",
-          "severity": "high",
-          "titleZh": "庞坦的绝对恐怖反映了针对妇女和儿童的暴力的现实",
+          "title": "\"Même pendant les vacances on est là\" : nouvel appel à mobilisation à Toulouse, la préfecture prend des mesures",
+          "source": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZmg1c0dudnFWdl9ob3N1MzYzN21xcmJYWUZxcEY4TFQ1RHB4Um1CMTM5TkVGMnd0cDI0c0lRaXBGWlRXcGkxV2tQcWpEVTloc0tzTXZJTXpJV1BueW9wckFpdXpwcTZaRmJRekUycDlwTHZod0ZQaHhOTnRwQVp1MW5vd3Vxa3c4RDctVGNKNnVqcWhramNWbFRCTHBnQWlROGRQMTJqS0tRZ21seEFpZlY4MXUwbzhwMnhYc2dqVDFRY0NXbUZtNmhMZGo2MVRmNUppSkFSQXpueWxwOWtXaTVUVGxvZk0tUlF5WndVQU5VZlU?oc=5",
+          "publishedAt": "2026-12-25T15:30:02.000Z",
+          "severity": "info",
+          "titleZh": "“即使在假期我们也在这里”：图卢兹新的动员呼吁，该州采取了措施",
           "content": null
         },
         {
@@ -338,28 +374,10 @@
         {
           "title": "Trump warns Iran over protesters",
           "source": "New Age BD",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MSU05X0RNeld0cHJIeE5JUkM3Z0FlUHVXR1BJUzRiX2dsVDEwMHY5MkFqLUtoZXRYZkU4Rk4zYzJzZjk2ZGJIUEd6enVNT2R3SkpPYzlnaXpjeWNpY3FzakU2MmZNZ1lxRTNVRk51SlBjdzBYREExMXZzdmlXQQ?oc=5",
-          "publishedAt": "2026-12-25T14:47:20.000Z",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTVdtUnM0THlqWUd6QjZPYVZxa0dXRDE2TGdfcktPZHR2ZHRMSXQ3VW8taHBYdDR5T2VlR1Qza19SSnY4VHNNNVhTdjFlUlRoN0JwRlNjdmJVQWszU25mSkM1dFFhbFNHN2cyTWhMeEtDVFBOcmJ6aUZ1SXF2NVBpLTNiOUR1aTZRX1o4WHJHWTJyajQ?oc=5",
+          "publishedAt": "2026-12-25T14:31:26.000Z",
           "severity": "medium",
           "titleZh": "特朗普就抗议活动向伊朗发出警告",
-          "content": null
-        },
-        {
-          "title": "Fusillade violente à Villejuif : une personne tuée, une autre blessée, plusieurs personnes en fuite",
-          "source": "France 3 Régions",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYkpXLW9NQ3BLdUYzTFJmc2JhQjhkZER3SzdpY3RySV9tWVR5UWpwRjFrbE9LYnJsdjlmYUR4Z0YxYTF0UzFxdzF1TFNxM2pUSjBPTS1WV2VSV2NSUnAtdHR4ZlJLYk0wdG05RmhWVUdsX3VBN0N5M0czc1I4VWdvc2VzNXpFdlFKWWZ6T2RvVV8yNlVYOGwzS20xOWgtemtXWmE2SjFiWTNBLWFTdUNOSUJBN1VqR3VUVDhMb1pEODRHSG1sRVZDT1VoRTZqd1JpTUw4ZzNvNU9pSWlNX01hbklEZHFhNXViZjBoendkbkVESmtpdUIxTUxyU0x3Qnh3Z1BWX29nUWpEc1k?oc=5",
-          "publishedAt": "2026-12-25T13:45:01.000Z",
-          "severity": "info",
-          "titleZh": "维勒瑞夫发生暴力枪击事件：一人死亡，一人受伤，多人在逃",
-          "content": null
-        },
-        {
-          "title": "Maratha Quota Stir: Manoj Jaranges Supporters Block Nagpur-Solapur Highway In Latur For 2 Hours As Hunger",
-          "source": "Free Press Journal",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeDBEQTY4TFM3YzlnaTB4ZFIwdVFZemVEREVJM245ejZseC11c1hrWmJRZHd2T0hQSEZLRzNaTl90TXR6TE9mR1dBN0xVMzVrd2NBb1MyWkdCOG03dUFmR0dEWmNnZ0szOVFUalNYTVVNUDl3bktsYzlWbHAteWUyaUZqbmY4M2FMcDVOZkJCelZoTHo2cHd5SWdtaWhGbFlpWWdONks3RWIwM2xyNWpZSDVMcS1BSkREdFZMNnRwUUdFbV8wT21aeDJuS3A2SFlyOTc0NkFrcDlxY0p1Q3JHUWgtcE5KMzdmQ1VRdXRhQW5yLTZiRmfSAfsBQVVfeXFMT1E5YTA1QnBvVzJ5bzJEMXhnTV9LZTREYXc0MzVxaHlCZHZvQXdYMmtzMXFpTFhnZS1zLVZyNU14VUVyYUpsbEFTM3NTMUEtMGNucmFNbkNkUXMxZWpmZUlYU3JRM2txYi1HUXFvVE00S3NYclhhdjFMM3pxOHdER2l4Wm5WelRxLW02NEE0Rm5RSk1jRG1HXy10Nzc1OWpxVXdBS1FXSzBCLUtkM3B5eUx5UXBNdW1QRWNtX2NSTGJ0U3psWU41NXZrOV9KcUtTTFRVUmpwQzVDdGtheW1Rc3FPb1JvRmdYbWhGOGctOHNpQVBfQ0t2UkkySnc?oc=5",
-          "publishedAt": "2026-12-25T13:10:49.000Z",
-          "severity": "info",
-          "titleZh": "马拉地配额混乱：Manoj Jaranges 支持者因饥饿而封锁拉图尔那格浦尔至索拉普尔高速公路 2 小时",
           "content": null
         },
         {
@@ -390,30 +408,12 @@
           "content": null
         },
         {
-          "title": "Iowa Capitol hosts religious freedom protest from the Church of Batman",
-          "source": "Waterloo-Cedar Falls Courier",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXR2THgxdldSdmlkSk00OXhVWGt2RzVDQWR4QjBfVXA2VFdaYUlGeUNtVXQ2Xzh5OXNlS0lJZExSNmVhdUpUbGJId3AwV1p4czZlVHVDQ3dLdWh0ZzNBa1JETElUVXo1SzF3ZDVCSkJXNzh4VWJCejB1VjZ1ZE55ZUo4M1VNc0xBOEo4YW9mcEJuX1FDSEJ5NVRDY1BJUQ?oc=5",
-          "publishedAt": "2026-12-25T11:00:00.000Z",
+          "title": "Des manifestations qui s’essoufflent en France",
+          "source": "Radio-Canada",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWpsaVM1UmFjM19mVl90SVFCejhtV3dQMS1vMVIzcjMwNXFqX1kzdjYzSl9pZ0FSSlFGb0g2M0tITnR0M0p3RUFNUWRBNkVLU1NDbUhiSks1QjBVbHNMNE5QT25hU1RRcWxWLTd0SUktTmJTd0VDWmYzSkl3YVlwVi1mel9EYVUwMVEtWEZGeTVLMW1YWnJXRGRLTEJQUnBISTJxcUFmbUc5cUFxQzJVUEFFT0V0WXBa?oc=5",
+          "publishedAt": "2026-12-25T11:11:56.000Z",
           "severity": "medium",
-          "titleZh": "爱荷华州国会大厦举办蝙蝠侠教会的宗教自由抗议活动",
-          "content": null
-        },
-        {
-          "title": "Violence vicariante, votre ex menace vos enfants pour vous atteindre : porter plainte et obtenir leur protection",
-          "source": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFBNMGRZVzN4LVBoNEZUd2J0b0JEOVpLMjZYd3FFdXJFaFA4N0F1N0s3YWN3d3BXZ2NsS2VXRDhwQ2RldGl1bnlnbmJid1pneUNGTkFoT2tUZVZtSkZjbWVfQjVmQkRkQjNGallXeTZDTG9aNjF4MVVoZ3BnVjFnNUxDb0o1M0M4NzRNUlFjWEdScVk?oc=5",
-          "publishedAt": "2026-12-25T10:02:00.000Z",
-          "severity": "high",
-          "titleZh": "替代暴力，你的前任威胁你的孩子来找你：提出投诉并获得他们的保护",
-          "content": null
-        },
-        {
-          "title": "[Rétro Occitanie 2026] Mobilisation longue durée à l’Imperator",
-          "source": "www.lamarseillaise.fr",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVhJTmlvS3BYdEZ2UnBsVHVJTXNQRWQ3ZlZZbFJNR1NfYVJsTVZVRzdzdjNldC1MRl9wbXR0TTdWcWF3dUMxUG1HMU0yaC0tOFFXX0Y0U2JKWEkwaUpOVG9UYWp6aTNsaGVpc0Jrb2tjTW8zVGZkeEdWSlYxaXZielgtX0lycUdhQ01yR1E3R1ItdTNzNndmLVE3NkR6X0xGSEZJRlZ2WkgzS1dW?oc=5",
-          "publishedAt": "2026-12-25T09:57:00.000Z",
-          "severity": "info",
-          "titleZh": "[复古奥克西塔尼 2026] 皇帝号的长期动员",
+          "titleZh": "法国示威活动失去动力",
           "content": null
         }
       ],
@@ -425,19 +425,109 @@
         2,
         9
       ],
-      "articleCount": 33,
-      "clashCount": 4,
+      "articleCount": 31,
+      "clashCount": 1,
       "status": "unknown"
     }
   ],
   "latest": [
     {
-      "title": "« Je veux que mon agresseur soit retrouvé, jugé et puni » : Ivan déterminé après une violente agression homophobe à Paris",
-      "source": "Association STOP homophobie",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMWpJbjZpYklIWkdXdG10NHdPLUFiREs5a3Q0RmN0NE9ydmFsZE5YbEZjNjE4U0xCQkVEcnhVWDZYOHNvN2FrMUJQWGVydEFWQ05rOVlCendDb3dGeEgtOGdvVjYyS0RWSTdmU0VVUW1KNEM1WUozNHJ5SExiazk2NHpDeklkVHBTTVdKaXB4OTNCUDdlZktiQnRheW1JVjRmb0xYVFczYXFib0NLUWo1VkJZTG1qVGMzRjBIQ1ZlajExMmN1djlLTzV2TEJ5c2FsMGx0b1NFTzZXYnlvOXpj?oc=5",
-      "publishedAt": "2026-12-26T01:38:32.000Z",
+      "title": "Le philosophe Emmanuel Kant avait prédit que nous serions déçus par l'intelligence artificielle",
+      "source": "Le Nouvel Obs",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWVZSdlBKWng0cmV2aTJUUXpQZEhkYVVja1A2ZVhwZGEwZy1vQlcyME16NWJKOHlTNG56UklZSmQwQnNjY29QLWlMUC1NMVRSakhjeDVRT3ZwZTBXR2FYS1NnZUpZN3VWbVc1R2ZMd0JHSjRnZU96WmExa0I0N1pBMWtCaW85dF8wNkp2RnZGZ3AzUXdTNml5aHRtUXJCYUxNNmxpWWV5bjJOd1dKWGR2WUMteWw3cFBuZ0ZicHh3RFltZnZ3RXg2eEFCZjV2ODRMWXZic1dLZjFrMllrYmE2alNvdzF6WUxnX0E?oc=5",
+      "publishedAt": "2026-12-26T08:07:00.000Z",
       "severity": "info",
-      "titleZh": "“我希望攻击我的人被发现、受到审判和惩罚”：伊万在巴黎遭遇恐同暴力袭击后下定决心",
+      "titleZh": "哲学家伊曼纽尔·康德预言我们会对人工智能感到失望",
+      "content": null
+    },
+    {
+      "title": "Comment le musée de l’Homme à Paris a revu et corrigé le néolithique",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQm5UR3ZVX1ZKUnhxMHBDUVMzbG1ERGMyRnl5cnFic2h3Q2ZBSWNlUHI1OVpjSHFRQUJMSkdrWXBpbTAwR3I2NlNoaXVqT3Z2ZEU3ejJFbDlfY0NjQ05aN3lKTWRTNHdXalBKaW5qNVZPSHdUckxPeUlzTW5yN3ZpajNTUUNyQXFLR3V2aEo5bF8tYW1LT3kyMjJ6UHJnMGZoWl9XdnJKT2o0YzhqZGl2ZFlveTExQVB2QTdUdE42UkM2WTNDdE9hdmhmMFhCNHp6OXpLdkg5VDlHZThxZHptag?oc=5",
+      "publishedAt": "2026-12-26T07:15:03.000Z",
+      "severity": "info",
+      "titleZh": "巴黎人类博物馆如何回顾和纠正新石器时代",
+      "content": null
+    },
+    {
+      "title": "Sapin de Noël à Paris : où le déposer, les 196 points de collecte 2026-2027",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT2xZQUY4UVNsU2lwc3Nra1pKM2JsT1ZZVFJZaDkxQzhvMGhEWGExczF3SDRNTFE0emM4N0xlNzAxZTFPNkhtTDFYYmxRN21Mb3RuZXJZbFBVbUdIVFV3YjFiSEhiVlpfd3NxRnFwaERXYkdOVWZBYTY4NlZnaG1VdFNYdm1hcWdiakZRTVR6RU90YnpiZ0t2QUw4MWFmd0VIbW93LWVpemNwbUtaeGVVcDY2dGlVN0ZNSGhuZzhRN2lqRXItb1pyQ1ZSZ0Q5S3k3VkZELUQwQkhrdw?oc=5",
+      "publishedAt": "2026-12-26T07:08:57.000Z",
+      "severity": "info",
+      "titleZh": "巴黎的圣诞树：2026-2027 年 196 个收集点，投放地点",
+      "content": null
+    },
+    {
+      "title": "Nouvel An 2027 à Paris : ce qu’il faut savoir sur les transports et les stations fermées",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3p2NlEweE85QkhsVWdvMmFpTm5iT0ppMHdMT2dEZkhCcUx5WndqOXdmbzJpd2NYMFVFMUJHZl8yeFBtUVF3OTY5aXEwWmg4UndsNXg1QWtzeUJLMzc4NWpuR3d4SEJINGs3OWF6d0ZMenZVYTNhVTRsb256c0xDeFlIUUFlRDlyb1BRZWsxZjFET2lwSkdQcW1oZXJhajl5TkcwVGY1Y2ZlMC1MMDUxWndtcTdtdndCZUswU3lkM0hBVHpPQTFURElVSEpPcEpwbmR5NkZVbWxJZS1zd2lfdTNYNHU?oc=5",
+      "publishedAt": "2026-12-26T07:08:02.000Z",
+      "severity": "info",
+      "titleZh": "巴黎 2027 年新年：您需要了解的有关交通和车站关闭的信息",
+      "content": null
+    },
+    {
+      "title": "Métro 13 et RER D coupés deux dimanches de janvier : à Saint-Denis, la ligne H circule",
+      "source": "stephanelarue.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2tTVFBsMENUNGxjN1ZETDBBTXFLZkdIbUx3c1ZSdXpEMW4xSXRxMnU5QTA1bVFCUE40X2VxV3F6RU81bnFUYXNXNEVxT2hqdEJnbU12ajRFa0dDWkhodlFiZTVIV01mMlNKRzI2OTM5bERISTNubzNpRkdZX0ZiVFhMeHQ0WXJqd01LMDlicU5hZXNFNEhCZ2FXcEduVXpKajVvem9iNHNKVjFhWGtr?oc=5",
+      "publishedAt": "2026-12-26T06:21:27.000Z",
+      "severity": "info",
+      "titleZh": "Metro 13 和 RER D 1 月减少了两个周日：在圣但尼，H 线运行",
+      "content": null
+    },
+    {
+      "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
+      "source": "https://horticulture-abadie-pyrenees.com/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
+      "publishedAt": "2026-12-26T05:54:06.000Z",
+      "severity": "info",
+      "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
+      "content": null
+    },
+    {
+      "title": "Manifestation contre la vie chère à Toulouse : tensions et dispositifs de sécurité renforcés",
+      "source": "actu-locale.fr",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWXc2RVNMVkxfQ1RqaGpDVzlQS2tPUHNjeGRrUV9JSnk3MF9SdFdTY3BkUlUwUDhRdWF0U25QUkZpUUttM2VJSmwtU1BBLXgzdDNvR3VFdllTVVAybzVYLWZGakdPQV9uWnZpOG1FYW91MDNyM3preFpnN3BHQUwycTZoYklEN0picllwWFVraHJ3MWw1R204V2VnQk1uNlJtRV9NT1FyLUJDOGNOT3pCVWN1UlhmeXR0bndWZjhLZw?oc=5",
+      "publishedAt": "2026-12-26T05:00:26.000Z",
+      "severity": "medium",
+      "titleZh": "反对图卢兹高生活成本的示威：紧张局势和加强的安全措施",
+      "content": null
+    },
+    {
+      "title": "Bus à Tours : ce samedi, la grève Fil Bleu change les horaires de 17 lignes",
+      "source": "Stéphane Larue News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzVwRnJWaVhrcVRzbEkteHlpOXo1Uko0RllGSmlRdUhsZ0ZWVXBZWlBFSmVjOUtIeTFVNFg1WkZRVXVWUXR6SE0yYjF1Vkx4a0J4THY5cUpnSjRHU3RBUjFYVXlOc0g0RUdRbTV0bmxoaDVTaU9oQlc2ang5alZEcEREaENYWnpheko5VnVBMmhKZUZLZUpPMmZ3cVI0bU1y?oc=5",
+      "publishedAt": "2026-12-26T04:50:44.000Z",
+      "severity": "medium",
+      "titleZh": "图尔巴士：本周六，Fil Bleu 罢工改变了 17 条线路的时刻表",
+      "content": null
+    },
+    {
+      "title": "Reading Revolutions Won’t Save Us",
+      "source": "Roar News",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQzBSVjNoRUl5UktZbll6ZmUtZ29fVXZ5ZHpaYkQ2eUNYUFhXWDRGX1FocHZlckQ5VEJSb2FINnFnOE05MEtaYjBLRUdRMk5WU1NORXJpSTRXQ2xrbFF3TGhZcnZ2MjJzM1JEbkVR?oc=5",
+      "publishedAt": "2026-12-26T04:01:55.000Z",
+      "severity": "info",
+      "titleZh": "阅读革命并不能拯救我们",
+      "content": null
+    },
+    {
+      "title": "Arts forains, Monte-Cristo et rooftop d’hiver samedi 26 décembre",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUHQyeWtadmNKZlpoQ19HVWdBbFdnUUdYMTlYX3Q1d3FqTWRFY1BmNWtFYzdiQ0wtdVBVUmxGb2prVFZ5dXk3OHBGX25IQmFQMDk3dTV2eXd0cVYwMnJ4azVTWXNBc196TnVLMmZvbmt4Y3FNdzR0bzAyUnlRRGliWENKckhrSGNmM1MycV9uU0N4aEJ3R1FqX05UcnNmWUxZQVdycUg5b1RxSV9GNWxNQlV1TnlGN1Vmd1hNbzZ0STJkd003?oc=5",
+      "publishedAt": "2026-12-26T04:00:00.000Z",
+      "severity": "info",
+      "titleZh": "游乐场艺术、基督山和冬季屋顶 12 月 26 日星期六",
+      "content": null
+    },
+    {
+      "title": "Depalpur Slap Row: Thousands Of Farmers Protest In Indore, Demand BJP MLA Manoj Patel’s Arrest; Delegation",
+      "source": "Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOakNVQW9KbWN3VUcxMTNXOWpmOXZ2bWFWZEJlT2IyMHJaeFZPU21xckR5dTFLUEJPMWI1a1dqa3VZUU9jS1B5NXJjcGhaN2NBbmZPYlFHTmxuM1lZRGVSSTdFV1B1OUNUM2RtUmkxRUZiNjJZUE9tNWpFdE1vTVg0MkZ6N1FwWkFwTzVMbFVPam9kOXFqLVFuZkNEZ0l1d0tlOGtsSjhsUGQ2V2NxbUNXMFBGYkEyRVUtUDViTkZENXZubzZGMnZNMEoyVlp6MEVxMENoR3RhTVBPNWRMMjFLaWE2UURUYzcwYVdjZ0Nn0gHzAUFVX3lxTE1WcEZUZUtmRWxMV0djdzdxZ1BNS3luZXVMYUZ4eWFHMkRqSXh0LVU2UXJhcUtyUmZueUxBY3Z4RGtYSkNoaGdzcGQ0NC1hcUpGS0ltSHFrcmZ0aEdoaU9DdEtGcExHbkVaR2xfOUdSU3pUTzFhZlVsWGN1TmJNTVhKN25mZTRIU3FPenUxbk8yWnVvem44M1pNLTV5aDYxY3E3SEJZZTdCWVpmOVZ6VENnczAzUGlqUGtWVW9VZWZGZkZraUpkcFN4bWVpaTg5R2FfWFEwRlZTVDdETC13VEFqdXJMVk9venh0eHVySklvcXBRZw?oc=5",
+      "publishedAt": "2026-12-26T03:30:00.000Z",
+      "severity": "high",
+      "titleZh": "德帕尔普尔耳濡目染：印多尔数千名农民抗议，要求逮捕印度人民党议员马诺杰·帕特尔（Manoj Patel）；代表团",
       "content": null
     },
     {
@@ -450,30 +540,30 @@
       "content": null
     },
     {
-      "title": "Le philosophe Emmanuel Kant avait prédit que nous serions déçus par l'intelligence artificielle",
-      "source": "Le Nouvel Obs",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWVZSdlBKWng0cmV2aTJUUXpQZEhkYVVja1A2ZVhwZGEwZy1vQlcyME16NWJKOHlTNG56UklZSmQwQnNjY29QLWlMUC1NMVRSakhjeDVRT3ZwZTBXR2FYS1NnZUpZN3VWbVc1R2ZMd0JHSjRnZU96WmExa0I0N1pBMWtCaW85dF8wNkp2RnZGZ3AzUXdTNml5aHRtUXJCYUxNNmxpWWV5bjJOd1dKWGR2WUMteWw3cFBuZ0ZicHh3RFltZnZ3RXg2eEFCZjV2ODRMWXZic1dLZjFrMllrYmE2alNvdzF6WUxnX0E?oc=5",
-      "publishedAt": "2026-12-25T23:15:50.000Z",
-      "severity": "info",
-      "titleZh": "哲学家伊曼纽尔·康德预言我们会对人工智能感到失望",
+      "title": "Grève Tour Eiffel : le BAPS au cœur de la polémique à Paris",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemRTMXVuY1FLYWdkZG44dnJMV3Bvdzl0bkd0MC1MWllTeEF0YkxtLWNRX044Z2JKTG16RnhsRFY3MkZTUG5xb2ZDb3NQR2lUZzQ3bVZIakkySndqR2Zabl83TEVraVRiMlVNaDN1QWlMbXAyZ1JUVWpJNmZVcWNhLWRB?oc=5",
+      "publishedAt": "2026-12-26T00:21:31.000Z",
+      "severity": "medium",
+      "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
       "content": null
     },
     {
-      "title": "Que faire à Paris aujourd’hui, samedi 26 décembre 2026 ? Nos idées de sorties",
+      "title": "Que faire à Paris aujourd’hui, samedi 26 décembre 2026 ? Les sorties du jour",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMlJQTkNESUd5M0N1OXJTN3M0REx1YktpOTBnTXF6N0l5dTNCXzFKOXpmU1AzMTFsOFhOVFZfSV8zV3Vvb3N5RFdyNU5Ra2RtSEN2U0NqdEFhNkw1Q1NQSGsyZ0V4TkNWejFmOXQ1aGtsTFpObERFelNvTzhvX1FEdExWM0syLW10NTc2Y3pVSjVPQjZLVXFOX2dVOWo1RzA5RnlFejU1SkdPalRUSnBBWGlmMGtYcW42SWhaemlwSGxBVGQyZE1USHhjUGl3VWFK?oc=5",
-      "publishedAt": "2026-12-25T23:00:04.000Z",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
       "severity": "info",
-      "titleZh": "2026 年 12 月 26 日星期六今天在巴黎可以做什么？我们的郊游想法",
+      "titleZh": "2026 年 12 月 26 日星期六今天在巴黎可以做什么？今天的郊游",
       "content": null
     },
     {
-      "title": "Reading Revolutions Won’t Save Us",
-      "source": "Roar News",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQzBSVjNoRUl5UktZbll6ZmUtZ29fVXZ5ZHpaYkQ2eUNYUFhXWDRGX1FocHZlckQ5VEJSb2FINnFnOE05MEtaYjBLRUdRMk5WU1NORXJpSTRXQ2xrbFF3TGhZcnZ2MjJzM1JEbkVR?oc=5",
-      "publishedAt": "2026-12-25T22:01:55.000Z",
+      "title": "À Toulouse, les rassemblements non déclarés sont interdits ce samedi",
+      "source": "Mediaterranee",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzllZTNBcm9sY3pnUXpaclhNVUhlLXg0aWd1RE9PU29CUnBVSk84dDlGSWxBREgzZTVaSXlBOHU2TklqX3pCODhpdGdWcjBjdk0yTUQ1S25aQnpxNVVjcThVVkctY21YRmRmQ3Z4S3VLeXNoOFpXeC1RUXVnc3pkRUZHT2FSd25RZlZOY0hSWnJqRFdqRHBkdks4Snh0RjVXWm1iODVvN3BOazhN?oc=5",
+      "publishedAt": "2026-12-25T21:50:08.000Z",
       "severity": "info",
-      "titleZh": "阅读革命并不能拯救我们",
+      "titleZh": "图卢兹本周六禁止未经申报的集会",
       "content": null
     },
     {
@@ -492,15 +582,6 @@
       "publishedAt": "2026-12-25T21:21:40.000Z",
       "severity": "medium",
       "titleZh": "RATP：CGT 呼吁从 9 月 28 日起无限期罢工",
-      "content": null
-    },
-    {
-      "title": "Défis sécuritaires posés par la vague d'extrémisme.",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWd1ZCeTdfWDBEUWRZc2Izak5IZHBnYU1pNS1sVXB2RHFrY0M4UmItUi04MXN5ZnhaTmVGMUwydVBZOTZaS0g1MUhzcTlNRm5NbFFzVzVlcG9INnphUDFFajUwX3piZlo3UDQwbWh5N0JWSlk?oc=5",
-      "publishedAt": "2026-12-25T20:26:55.000Z",
-      "severity": "info",
-      "titleZh": "极端主义浪潮带来的安全挑战。",
       "content": null
     },
     {
@@ -531,6 +612,15 @@
       "content": null
     },
     {
+      "title": "Trains de nuit : pourquoi l’État n’a pas réuni de comité de suivi pour Paris–Vienne et Paris–Berlin",
+      "source": "Politique Matin",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3hPVUxNZ2wwanFGTEN1aVFWYWw1R2ZDOHBQSDBjdUtVSHAwY3RGVU5Pblc3VGhZV09RWXFheENyOWJ2a2F0czQyNmNTS0hTRmFuenhuaVp4VElKUmlOdE5WVGJrSE9zMEg4LVVyOWxFdmxjUldtbUtERG9ELXNlVjE4Y0FWTUE?oc=5",
+      "publishedAt": "2026-12-25T17:54:21.000Z",
+      "severity": "info",
+      "titleZh": "Trains de nuit : pourquoi l’État n’a pas réuni de comité de suivi pour Paris–Vienne et Paris–Berlin",
+      "content": null
+    },
+    {
       "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
       "source": "The Guardian",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUnpFUFEybEpoZDQzVDltbDJJa2VBX3Q0VWtOWDAzVzM4UjdyaEs3U0hQYnZqV0RaVkM1YVRFMk9JeERvelI3VTRCcm4xVWJYbDVOVlVOMVVFTHV3Y2dNNm1XWFJzbkdTSFB0N082NUh4OFpNWTM0ejZTeWIwRl9BYm1iODd5NEMyRDVVVmRSLVloa3A1VGtRMDBSTDBJVzNqdmtidFc2SDNYbjU2UGxNbGRmejd0dlRjOHV2U0J1VTlmSndqRU9ZQXZleDBFYlJKR2R2SXV3?oc=5",
@@ -558,15 +648,6 @@
       "content": null
     },
     {
-      "title": "Barbe Bleue est parmi nous, par Jennifer Tamas",
-      "source": "Mediapart",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGhGRi1KcXJGM0RKVVduVE5JbnBMc2ZCdGx6dkVPcEF5YnBqYWYtRkYzT1Z1UVBZdWExV282NnhOdUxBNWVXb21yWkFZN1VKX3BaS0JZcURVMjlqOGN2TVQzcjRXX0VwcTJCQm1sRkw2TFNaV2d6aTItUVlZYk96RVBvVWhfbHE0S0NWNERsZ3NIN3ZVcnh5SUwzdFRFbk5BZGJ0VA?oc=5",
-      "publishedAt": "2026-12-25T17:03:23.000Z",
-      "severity": "info",
-      "titleZh": "蓝胡子就在我们中间，詹妮弗·塔马斯拍摄",
-      "content": null
-    },
-    {
       "title": "Stéphane Fournier : \"Les baby-boomers ne constituent pas un bloc idéologiquement homogène\"",
       "source": "Marianne",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLXlYRlRiZEZHZVh5U0c0ZGJCR2JlZ2ZMdjBzZmhscENobHRkSnVXY0sxcHZGNFk1LXZJMFNnMXQ2dkVJTTNkZE1BYk1pcXNHN3NUN0hMUDVWcTJkQ0hoY3NvVTF5eDNwYkx0WTlCdHJxZGVOT3k3MGVhckJYUmxIQjR2Yk9kMklfNkQ5SW1vVF9hNENqNHFfRm5XTVIzWkxrWlJfMUkxWVR4QUxCTll0LUtYX2hyVGFCbkI0Qk51R05Pc3ZHbDZ5NWRlbDlBbDY2eml2OQ?oc=5",
@@ -585,24 +666,6 @@
       "content": null
     },
     {
-      "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
-      "source": "https://horticulture-abadie-pyrenees.com/",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
-      "publishedAt": "2026-12-25T16:25:22.000Z",
-      "severity": "info",
-      "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
-      "content": null
-    },
-    {
-      "title": "Lille : condamné pour viols, un homme retrouvé après deux ans de cavale",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGtXVzhtYW5Ec2JNM29XakV6RFB2Tm5SaUhCelJiNng0SFAxZFJGZ0lVQ3VMQ2RGV0VBd3EwdkJkaHBpaGlpY0NYMmRINEdpM1cySzNWZm9vZWJWWmJ0U202ay1leWxSRmdrdnVzeUNCR0xpeGg5R2lfTjA4R2FmMjZlT0ZrMzdQWEd0TzZyOEx0ZjkyaHA2SU41SkVNSUZhV0NPS2pkNTNkTWlfcHd2NnI2cEsxdw?oc=5",
-      "publishedAt": "2026-12-25T16:19:23.000Z",
-      "severity": "info",
-      "titleZh": "里尔：一名男子被判强奸罪，逃亡两年后被找到",
-      "content": null
-    },
-    {
       "title": "European food producers outraged at US law targeting protected food names",
       "source": "Taipei Times",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56cWdrWjVSV215Z3g2TXNiVWs5UVRqU0twSl8yNGc3OTV5TEh1VmlseGdvZGNrMmc5X3ZWQ3NOUEFyYk5ZaHFtQ3Axc0NWVWpxVFUzZm5QRndNTUM2VUVyb3pVbWVJRnhxRGJMTnZBTTFfYS1KU0VReA?oc=5",
@@ -617,16 +680,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalZUczQyQVF3SV9oOUhmWTJLOHZEVmZSMWlQem5sZHJfU0JQbXAzMHVzMkxGOUZQZWJoWU56NW9nUEhaQjB4Ny1TQUVkaEtxWGIyVkVIcU53SWVHMWZ5R1pMRFNVRm9fUlpaUnpCLVlHQUg2dC1tOE9NTmx6YkkzSmxNcDdWUmlDWmFzbUNJNU1pU2FzMU9JZDB2c1dJYVVQZF9tM3RDT3d3eGozQWlHS24xQjBMWDZ5U2dqTFpNTXk?oc=5",
       "publishedAt": "2026-12-25T15:58:50.000Z",
       "severity": "info",
-      "titleZh": "就业和退休积累：2027年改革已在推动老年人退出",
-      "content": null
-    },
-    {
-      "title": "La violence en France : 2026, un point de bascule",
-      "source": "Quid.ma",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fZzZJcFExZ0FLUW1kcTg4NlAxdURaV1dpMmRMdEFUMmk1bFAwZV9tTXZEMGFuVHVrdno0bUNvRHdBeU1CcFFlb2hDa1FrU0w5bi1YZzZveUJ2MDhGV3JrSEV4TnY5LW84WFNWWkNtMklvRS1wd29memJ2cw?oc=5",
-      "publishedAt": "2026-12-25T15:49:00.000Z",
-      "severity": "high",
-      "titleZh": "法国暴力：2026 年，一个转折点",
+      "titleZh": "���业和退休积累：2027年改革已在推动老年人退出",
       "content": null
     },
     {
@@ -639,21 +693,12 @@
       "content": null
     },
     {
-      "title": "Urbi et Orbi: Léon XIV appelle à un «réveil» face à la violence diffuse",
-      "source": "cath.ch",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHhPbS01RHBBRDhSZTVOVXJnZ2tzdFVXdE91am01amVVVV81RXVKbFo4ZjNjWUJHR1BxSWJtWFJRTXRMaDZkM0xxUDlZWEx6RWN1Q19fTVFjSGZJQm05OEV2NkVqNjEybkVoaU8zR0ZMaTJMTnZNYTl3dHA5M29sdDl5R0JUUkFpYk05S2ctUmdHX1FrdGRuOEZrSl9CRGtKOTdr?oc=5",
-      "publishedAt": "2026-12-25T15:26:00.000Z",
-      "severity": "high",
-      "titleZh": "Urbi et Orbi：利奥十四世呼吁面对广泛的暴力“觉醒”",
-      "content": null
-    },
-    {
-      "title": "L’horreur absolue à Pantin renvoie à la réalité des violences faites aux femmes et aux enfants",
-      "source": "Le Soir",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkVtckVxOGdOaHphVkU1dXltMW5Ec2lpVXRVa3FJOFBaNTVjOEFRcmc3Nm1mM0g2SUE1VFdITS1zYS1EVkV4XzJLczQ4c1h1Nm1JUFpMQ1MzSTVZOWY1eGZKQm1lNU8tLWNoOWpSYktNN2N0OXBZYmk4eTZER1NVYWo2Wm85OTd5NlBPQl9SUEUxdEN6VllINkpwZUVGc0trY2h0c2NpOWtuLXFxQlVmaC02R2tYYkNRcGZCQV9yNWh2YTA?oc=5",
-      "publishedAt": "2026-12-25T15:20:06.000Z",
-      "severity": "high",
-      "titleZh": "庞坦的绝对恐怖反映了针对妇女和儿童的暴力的现实",
+      "title": "\"Même pendant les vacances on est là\" : nouvel appel à mobilisation à Toulouse, la préfecture prend des mesures",
+      "source": "Actu.fr",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZmg1c0dudnFWdl9ob3N1MzYzN21xcmJYWUZxcEY4TFQ1RHB4Um1CMTM5TkVGMnd0cDI0c0lRaXBGWlRXcGkxV2tQcWpEVTloc0tzTXZJTXpJV1BueW9wckFpdXpwcTZaRmJRekUycDlwTHZod0ZQaHhOTnRwQVp1MW5vd3Vxa3c4RDctVGNKNnVqcWhramNWbFRCTHBnQWlROGRQMTJqS0tRZ21seEFpZlY4MXUwbzhwMnhYc2dqVDFRY0NXbUZtNmhMZGo2MVRmNUppSkFSQXpueWxwOWtXaTVUVGxvZk0tUlF5WndVQU5VZlU?oc=5",
+      "publishedAt": "2026-12-25T15:30:02.000Z",
+      "severity": "info",
+      "titleZh": "“即使在假期我们也在这里”：图卢兹新的动员呼吁，该州采取了措施",
       "content": null
     },
     {
@@ -677,28 +722,10 @@
     {
       "title": "Trump warns Iran over protesters",
       "source": "New Age BD",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MSU05X0RNeld0cHJIeE5JUkM3Z0FlUHVXR1BJUzRiX2dsVDEwMHY5MkFqLUtoZXRYZkU4Rk4zYzJzZjk2ZGJIUEd6enVNT2R3SkpPYzlnaXpjeWNpY3FzakU2MmZNZ1lxRTNVRk51SlBjdzBYREExMXZzdmlXQQ?oc=5",
-      "publishedAt": "2026-12-25T14:47:20.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTVdtUnM0THlqWUd6QjZPYVZxa0dXRDE2TGdfcktPZHR2ZHRMSXQ3VW8taHBYdDR5T2VlR1Qza19SSnY4VHNNNVhTdjFlUlRoN0JwRlNjdmJVQWszU25mSkM1dFFhbFNHN2cyTWhMeEtDVFBOcmJ6aUZ1SXF2NVBpLTNiOUR1aTZRX1o4WHJHWTJyajQ?oc=5",
+      "publishedAt": "2026-12-25T14:31:26.000Z",
       "severity": "medium",
       "titleZh": "特朗普就抗议活动向伊朗发出警告",
-      "content": null
-    },
-    {
-      "title": "Fusillade violente à Villejuif : une personne tuée, une autre blessée, plusieurs personnes en fuite",
-      "source": "France 3 Régions",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYkpXLW9NQ3BLdUYzTFJmc2JhQjhkZER3SzdpY3RySV9tWVR5UWpwRjFrbE9LYnJsdjlmYUR4Z0YxYTF0UzFxdzF1TFNxM2pUSjBPTS1WV2VSV2NSUnAtdHR4ZlJLYk0wdG05RmhWVUdsX3VBN0N5M0czc1I4VWdvc2VzNXpFdlFKWWZ6T2RvVV8yNlVYOGwzS20xOWgtemtXWmE2SjFiWTNBLWFTdUNOSUJBN1VqR3VUVDhMb1pEODRHSG1sRVZDT1VoRTZqd1JpTUw4ZzNvNU9pSWlNX01hbklEZHFhNXViZjBoendkbkVESmtpdUIxTUxyU0x3Qnh3Z1BWX29nUWpEc1k?oc=5",
-      "publishedAt": "2026-12-25T13:45:01.000Z",
-      "severity": "info",
-      "titleZh": "维勒瑞夫发生暴力枪击事件：一人死亡，一人受伤，多人在逃",
-      "content": null
-    },
-    {
-      "title": "Maratha Quota Stir: Manoj Jaranges Supporters Block Nagpur-Solapur Highway In Latur For 2 Hours As Hunger",
-      "source": "Free Press Journal",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeDBEQTY4TFM3YzlnaTB4ZFIwdVFZemVEREVJM245ejZseC11c1hrWmJRZHd2T0hQSEZLRzNaTl90TXR6TE9mR1dBN0xVMzVrd2NBb1MyWkdCOG03dUFmR0dEWmNnZ0szOVFUalNYTVVNUDl3bktsYzlWbHAteWUyaUZqbmY4M2FMcDVOZkJCelZoTHo2cHd5SWdtaWhGbFlpWWdONks3RWIwM2xyNWpZSDVMcS1BSkREdFZMNnRwUUdFbV8wT21aeDJuS3A2SFlyOTc0NkFrcDlxY0p1Q3JHUWgtcE5KMzdmQ1VRdXRhQW5yLTZiRmfSAfsBQVVfeXFMT1E5YTA1QnBvVzJ5bzJEMXhnTV9LZTREYXc0MzVxaHlCZHZvQXdYMmtzMXFpTFhnZS1zLVZyNU14VUVyYUpsbEFTM3NTMUEtMGNucmFNbkNkUXMxZWpmZUlYU3JRM2txYi1HUXFvVE00S3NYclhhdjFMM3pxOHdER2l4Wm5WelRxLW02NEE0Rm5RSk1jRG1HXy10Nzc1OWpxVXdBS1FXSzBCLUtkM3B5eUx5UXBNdW1QRWNtX2NSTGJ0U3psWU41NXZrOV9KcUtTTFRVUmpwQzVDdGtheW1Rc3FPb1JvRmdYbWhGOGctOHNpQVBfQ0t2UkkySnc?oc=5",
-      "publishedAt": "2026-12-25T13:10:49.000Z",
-      "severity": "info",
-      "titleZh": "马拉地配额混乱：Manoj Jaranges 支持者因饥饿而封锁拉图尔那格浦尔至索拉普尔高速公路 2 小时",
       "content": null
     },
     {
@@ -756,39 +783,12 @@
       "content": null
     },
     {
-      "title": "Iowa Capitol hosts religious freedom protest from the Church of Batman",
-      "source": "Waterloo-Cedar Falls Courier",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXR2THgxdldSdmlkSk00OXhVWGt2RzVDQWR4QjBfVXA2VFdaYUlGeUNtVXQ2Xzh5OXNlS0lJZExSNmVhdUpUbGJId3AwV1p4czZlVHVDQ3dLdWh0ZzNBa1JETElUVXo1SzF3ZDVCSkJXNzh4VWJCejB1VjZ1ZE55ZUo4M1VNc0xBOEo4YW9mcEJuX1FDSEJ5NVRDY1BJUQ?oc=5",
-      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "title": "Des manifestations qui s’essoufflent en France",
+      "source": "Radio-Canada",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWpsaVM1UmFjM19mVl90SVFCejhtV3dQMS1vMVIzcjMwNXFqX1kzdjYzSl9pZ0FSSlFGb0g2M0tITnR0M0p3RUFNUWRBNkVLU1NDbUhiSks1QjBVbHNMNE5QT25hU1RRcWxWLTd0SUktTmJTd0VDWmYzSkl3YVlwVi1mel9EYVUwMVEtWEZGeTVLMW1YWnJXRGRLTEJQUnBISTJxcUFmbUc5cUFxQzJVUEFFT0V0WXBa?oc=5",
+      "publishedAt": "2026-12-25T11:11:56.000Z",
       "severity": "medium",
-      "titleZh": "爱荷华州国会大厦举办蝙蝠侠教会的宗教自由抗议活动",
-      "content": null
-    },
-    {
-      "title": "Agression raciste de trois enfants à Lisieux : un rassemblement de soutien à la famille prévu le 7 janvier",
-      "source": "France 3 Régions",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQjg3UUpzR3RTN1U5X2RQUER6UHM1WGo3SVpUSkJUVjc1d1Fod0dkYUVFTmdpQVJ3TWJPeHN0bmxCSWNuckdiN2pNYUpCa2xWQjl0UTdaUVllbDNyX0JsVS1yRkVUOWVJdTBYUDNnZFpnR09RcHFBcjJrV1M5Sml2dDNNSlBmUmZ0SWhkTVZZNDFLRXQ0Z0JxaGF3UmVmamlxcDZCWllRMmVFMlVaMUFkQy0tVUFRSWlXV2hTV2xTbFM4azQtT2J6ZEt2UWpocFUzZmVVQkNJSVFOUzJXYmNjdTdKU0FJUFU5RkdGODdJLWJOTktSOUdwVDA0M1NLNnl0SVJURUhuSmdYbFJrV0RR?oc=5",
-      "publishedAt": "2026-12-25T10:45:11.000Z",
-      "severity": "info",
-      "titleZh": "利雪三名儿童遭受种族主义袭击：计划于 1 月 7 日举行家庭支持集会",
-      "content": null
-    },
-    {
-      "title": "Violence vicariante, votre ex menace vos enfants pour vous atteindre : porter plainte et obtenir leur protection",
-      "source": "Hassan KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFBNMGRZVzN4LVBoNEZUd2J0b0JEOVpLMjZYd3FFdXJFaFA4N0F1N0s3YWN3d3BXZ2NsS2VXRDhwQ2RldGl1bnlnbmJid1pneUNGTkFoT2tUZVZtSkZjbWVfQjVmQkRkQjNGallXeTZDTG9aNjF4MVVoZ3BnVjFnNUxDb0o1M0M4NzRNUlFjWEdScVk?oc=5",
-      "publishedAt": "2026-12-25T10:02:00.000Z",
-      "severity": "high",
-      "titleZh": "替代暴力，你的前任威胁你的孩子来找你：提出投诉并获得他们的保护",
-      "content": null
-    },
-    {
-      "title": "[Rétro Occitanie 2026] Mobilisation longue durée à l’Imperator",
-      "source": "www.lamarseillaise.fr",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVhJTmlvS3BYdEZ2UnBsVHVJTXNQRWQ3ZlZZbFJNR1NfYVJsTVZVRzdzdjNldC1MRl9wbXR0TTdWcWF3dUMxUG1HMU0yaC0tOFFXX0Y0U2JKWEkwaUpOVG9UYWp6aTNsaGVpc0Jrb2tjTW8zVGZkeEdWSlYxaXZielgtX0lycUdhQ01yR1E3R1ItdTNzNndmLVE3NkR6X0xGSEZJRlZ2WkgzS1dW?oc=5",
-      "publishedAt": "2026-12-25T09:57:00.000Z",
-      "severity": "info",
-      "titleZh": "[复古奥克西塔尼 2026] 皇帝号的长期动员",
+      "titleZh": "法国示威活动失去动力",
       "content": null
     }
   ]
