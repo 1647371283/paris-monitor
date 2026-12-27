@@ -1,27 +1,8 @@
 {
   "success": true,
-  "today": "2026-12-26",
-  "updatedAt": "2026-12-26T23:35:58.898Z",
+  "today": "2026-12-27",
+  "updatedAt": "2026-12-27T02:50:37.040Z",
   "events": [
-    {
-      "date": "2026-12-27",
-      "articles": [
-        {
-          "title": "Grèves au Portugal : 175 vols easyJet déjà supprimés pour le Nouvel An, Ryanair touchée dès le 27 décembre",
-          "source": "Air Journal",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGRSdGdvMlA2M2VzbGpWSnNhX3EyYVhWQ25BT29vaWdSQ1I5a0NoQ0Y5UlBabVB2YmZ2bEU1Q3pNZjlCMDFtNjVtMGxrai1wcDNtZ3hnWGFyc051YklOd21sQjRZZkdzemlKRU1vRDZzYlFFYUtDdnFTS3NBQWNrNWt2RjdPMWZ1dmhtemVIcUppV3Q1M19BRHZaNFJlNVhHS3ZDTUQ1YnBwT2lsU01PQU9xb2N2ck1NNnZnQTZqNnNGME5pQTc3VWoyeE9vUGVNQXo2dXZDN1J1TW1laWdscDNDN3ViUVJ1NHc?oc=5",
-          "publishedAt": "2026-12-26T09:00:48.000Z",
-          "severity": "medium",
-          "titleZh": "葡萄牙罢工：易捷航空175架新年航班已取消，瑞安航空自12月27日起受影响",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
     {
       "date": "2026-12-28",
       "articles": [
@@ -42,26 +23,26 @@
           "severity": "info",
           "titleZh": "2026年12月28日至2027年1月3日 巴黎 和 法兰西岛 一周超值优惠",
           "content": null
-        },
-        {
-          "title": "Bons plans du 28 décembre au 3 janvier : Mimi Cracra à la BnF et chalets à Montmartre",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZUdDNXpvem5CSzVTY1ZqLWtONldQTXNFWDJXLUhXeEp1MnBNVl9IcTFsTWVWVU9ScUdiMjlSdUpOLVBqZmpYaWJoWmRONjZFRWR4LUlOYUtNMldWd1NHcGszai05cTdza1hxdGFqNHdfbENVNXQ1UmhXTnA0dDBXNW5sZlRCR1dPU0ViVXEwZzBONnhCTmtENDFKM291dDVDc2hqMng4M0FDajdZd2tKTFhWckI4cEN1Z2VUQ1dNZ2J4VHpVdi1ZYm1VVmJPTnUzalhPdXBaTzBBZDMzXzN1akpTRVNQOXM?oc=5",
-          "publishedAt": "2026-12-26T12:15:08.000Z",
-          "severity": "info",
-          "titleZh": "12 月 28 日至 1 月 3 日超值优惠：BnF 的 Mimi Cracra 和蒙马特的小木屋",
-          "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 3,
+      "articleCount": 2,
       "clashCount": 0,
       "status": "recent"
     },
     {
       "date": "2027-01-02",
       "articles": [
+        {
+          "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+          "publishedAt": "2026-12-27T01:04:27.000Z",
+          "severity": "medium",
+          "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
+          "content": null
+        },
         {
           "title": "EN DIRECT - Paris : Plusieurs manifestations sauvages samedi soir dans les rues de Paris - Des appels à manifester à Châtelet circulailent sur les réseaux sociaux - VIDEO",
           "source": "Jean-Marc Morandini",
@@ -95,7 +76,7 @@
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDYtdndnNEVVN1drbVVHZ1NERDBwTmxQS0hGR19UYjA0OGYtd2ZpWGRCeHhZMDZJZlRnbFd0WFY2RUhtWk5PaGJKVGR3TmhrVjRPcHB5RlVNYV9BMkRGQk5IQ0ZOTEZJQjJmWXlUc0tELWRFQ0FOY2o3R2xnVVcxcS1kVFNWTlFuSEtpOWZoRDVrd3VCMXhLMjhaQS01cGFZWGJoSzd3?oc=5",
           "publishedAt": "2026-12-26T14:31:01.000Z",
           "severity": "medium",
-          "titleZh": "尼姆皇帝：本周六女佣罢工已达100天",
+          "titleZh": "尼��皇帝：本周六女佣罢工已达100天",
           "content": null
         }
       ],
@@ -106,7 +87,7 @@
         1,
         4
       ],
-      "articleCount": 4,
+      "articleCount": 5,
       "clashCount": 2,
       "status": "recent"
     },
@@ -120,6 +101,25 @@
           "publishedAt": "2026-12-26T20:30:00.000Z",
           "severity": "medium",
           "titleZh": "2027 年 1 月 4 日星期一罢工：L 线、RER A、批准延误、扣发工资或解雇，争夺并获得您的权利",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-08-15",
+      "articles": [
+        {
+          "title": "SNCF : une nouvelle grève va perturber le trafic vers la Normandie ce week-end du 15 août",
+          "source": "Frontières",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRFk1c09veEdlSFYzRnIwMi05SXFob3JJcWlwUVItRzZSbnp2YWlvNDlqWGZiZGw0SUNROVJDVEE0RHkyZGNsRmdjY2FGYWxSNUkySFBGb0NHLWxOLWxCQ0Zfc1J2eDJIUkF5Wkl0aDVCdnp1VEMwMm5qUnFmQWlzLXV6U2IyVnU1YTl1X2ZWdl92MS11Y0d6NFJTVl9DX29QWHdrcTliU2dPUXd5aThrMHZlaHY2cm9fZ2VEaE83dmIxMW1BdkJMMEpteG9qVGs?oc=5",
+          "publishedAt": "2026-12-26T16:31:01.000Z",
+          "severity": "medium",
+          "titleZh": "SNCF：新的罢工将扰乱 8 月 15 日本周末前往诺曼底的交通",
           "content": null
         }
       ],
@@ -149,15 +149,15 @@
       "status": "recent"
     },
     {
-      "date": "2027-11-05",
+      "date": "2027-10-24",
       "articles": [
         {
-          "title": "Grève SNCF : les trains circulent-ils le 5 novembre ?",
+          "title": "Stations métro fermées Paris : fermetures dès 9 h le 24 octobre",
           "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeU91VkxhWmhiMlZmbVVWaDdPMXQtbUZTTmtyU09aeEJVcHJmNXd3WHhteUg5MFc4WUpmblIwdWlWNml1TEh1R2RLYXRsUnAtS3dLY0pKZGNGZW80SXllQjkzdnlEbm5uQmVDM255QUFYdUFNMG10dGhPUXJFTEg5OVFudk1vZGJmd1RPQzhTcWhhZw?oc=5",
-          "publishedAt": "2026-12-26T11:12:52.000Z",
-          "severity": "medium",
-          "titleZh": "SNCF罢工：11月5日火车运行吗？",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTEJrZVdYX1ppdkl4Umk0M041LWhNX1dBbm1iWmhhUEo2YVN6bTNPT1FTajRHWmdRcWlRaUgwckVuS1VVajhSSXY5Y2U3Vk0wcjNPc2NzcHd0UHdQeTVpM0lDM1NudDhTZGhYQzlHLXRFVnJDT29TYXN5ZUJJNzQtMnp4ZDFScUxfb01CcHBySVU2TEk?oc=5",
+          "publishedAt": "2026-12-26T21:42:49.000Z",
+          "severity": "info",
+          "titleZh": "巴黎地铁站关闭：10 月 24 日上午 9 点起关闭",
           "content": null
         }
       ],
@@ -193,8 +193,63 @@
       "status": "recent"
     },
     {
+      "date": "2027-12-27",
+      "articles": [
+        {
+          "title": "Que faire à Paris aujourd’hui, dimanche 27 décembre 2026 ? Nos idées de sorties",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHFhall4VnZKZFpMWGdmRGFTWmpDN3VJeV9MZkJRdEsxVHRkTHBfVUtHdGpmRTFUVlNJRjhQTWlza093RVFmenhCTHlxbWMwTUQ0ZUZkV0w3MUxxUzZYMGo4Z3Yxanh0T3BUTlhFR1RtTmJUVFFHclFiX2ZuWlp6d25rOXJ0UjROVlJEb3UxSXdmdENHOWdiZ1dMbFBVbURzYVFmVkpWRWt6VzQ1eHVROEFxUUFTRzRZSXp6bkM2ZS1MMFVtQ09lS3lXTmZnQjB1MURR?oc=5",
+          "publishedAt": "2026-12-26T23:00:00.000Z",
+          "severity": "info",
+          "titleZh": "2026 年 12 月 27 日星期日，今天在巴黎可以做什么？我们的郊游想法",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
       "date": "unknown",
       "articles": [
+        {
+          "title": "Tina Fey Names Paris Hilton Among Worst SNL Hosts",
+          "source": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyV1ZwUm1LR05WVFRpajhXam11SVEzRmhmMWdOdk9DZ3NaZDRZVkNqamJxNmhuazlRVUtiY1BncEMtQ2poS1pDMDlCXy1nek9qX0Y1TkNic2pEdlgwbkdSc2xINl94aEpXUFZ6S2RFNA?oc=5",
+          "publishedAt": "2026-12-27T01:24:35.000Z",
+          "severity": "info",
+          "titleZh": "蒂娜·菲 (Tina Fey) 将帕丽斯·希尔顿 (Paris Hilton) 列为《周六夜现场》最差主持人之一",
+          "content": null
+        },
+        {
+          "title": "Tina Fey Criticizes Paris Hilton's SNL Hosting Performance",
+          "source": "Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VblJIMzBCNFlLdDNhbktOUTBnSzc5cUR3Ml91NXpOSE9xSzVuUlQ5VmVad1V1R2w1Ukt6WkZYZGFiYUgtNk1Ic2hrU29ZcUtJX1JVMFVvcXFRUmZIY0dQVWVKcUV0c0Vf?oc=5",
+          "publishedAt": "2026-12-27T01:19:01.000Z",
+          "severity": "info",
+          "titleZh": "蒂娜·菲批评帕丽斯·希尔顿主持 SNL 的表现",
+          "content": null
+        },
+        {
+          "title": "Nouvel An 2027 à Paris : ce qu’il faut savoir sur les transports et les stations fermées",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3p2NlEweE85QkhsVWdvMmFpTm5iT0ppMHdMT2dEZkhCcUx5WndqOXdmbzJpd2NYMFVFMUJHZl8yeFBtUVF3OTY5aXEwWmg4UndsNXg1QWtzeUJLMzc4NWpuR3d4SEJINGs3OWF6d0ZMenZVYTNhVTRsb256c0xDeFlIUUFlRDlyb1BRZWsxZjFET2lwSkdQcW1oZXJhajl5TkcwVGY1Y2ZlMC1MMDUxWndtcTdtdndCZUswU3lkM0hBVHpPQTFURElVSEpPcEpwbmR5NkZVbWxJZS1zd2lfdTNYNHU?oc=5",
+          "publishedAt": "2026-12-27T00:07:58.000Z",
+          "severity": "info",
+          "titleZh": "巴黎 2027 年新年：您需要了解的有关交通和车站关闭的信息",
+          "content": null
+        },
+        {
+          "title": "Netanyahu-backed protests against new Israeli government turn violent again",
+          "source": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbmxITDZfSllubXF2X3hIX0dLeEhKNC1Md1lReGlQV3dQcVJucUdqcE15bTQtV2h3VWhtSEZNVWl4OXVEcEFlVUhwYU5zbWg5Snh5ZUJOM29USU1WUTNsdlBtaXpYdVV3alNCanRFbjVycjZfbVpWTFNBUll1V0RDYy0wdlFlWWkydDNtNlZtWlZFSzBJQWZnbjRYY09VcXdfR1VrYk0zenFkSGRvcThVdHA0T052Tk1JT0xkUzhHV1FUOXg0YkY2cmx3Vjl2YkQ4LWFDaEdtWTdmN2N3Xy1mcjg3cw?oc=5",
+          "publishedAt": "2026-12-26T23:38:47.000Z",
+          "severity": "medium",
+          "titleZh": "内塔尼亚胡支持的针对以色列新政府的抗议活动再次变得暴力",
+          "content": null
+        },
         {
           "title": "Grève Tour Eiffel : le BAPS au cœur de la polémique à Paris",
           "source": "horticulture-abadie-pyrenees.com",
@@ -223,15 +278,6 @@
           "content": null
         },
         {
-          "title": "Nouvel An 2027 à Paris : ce qu’il faut savoir sur les transports et les stations fermées",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3p2NlEweE85QkhsVWdvMmFpTm5iT0ppMHdMT2dEZkhCcUx5WndqOXdmbzJpd2NYMFVFMUJHZl8yeFBtUVF3OTY5aXEwWmg4UndsNXg1QWtzeUJLMzc4NWpuR3d4SEJINGs3OWF6d0ZMenZVYTNhVTRsb256c0xDeFlIUUFlRDlyb1BRZWsxZjFET2lwSkdQcW1oZXJhajl5TkcwVGY1Y2ZlMC1MMDUxWndtcTdtdndCZUswU3lkM0hBVHpPQTFURElVSEpPcEpwbmR5NkZVbWxJZS1zd2lfdTNYNHU?oc=5",
-          "publishedAt": "2026-12-26T21:11:32.000Z",
-          "severity": "info",
-          "titleZh": "巴黎 2027 年新年：您需要了解的有关交通和车站关闭的信息",
-          "content": null
-        },
-        {
           "title": "Israel Protest",
           "source": "The Batesville Daily Guard",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGVJbzFZYWJtVmUyV3BIdGRiNWxUbHQtTU5pZnRjWThWbGF2cm9xSTJVemNiNDBZZVR5eGNtLVNwRkNnbk1SdHE1WFE3eHRyZ2ZpSXVBMW5RWFZQMXhhZGI4RVl6WlRYcVdaUmdCTTRKeHZqUUhZMnRxNEdvVGQ2cVZ0MXJqZVZtM3o0UWJPR2FCZVg2OVdhS2NYSVBQRXZEY19J?oc=5",
@@ -250,6 +296,15 @@
           "content": null
         },
         {
+          "title": "RER B : la circulation toujours interrompue au sud de Paris, la reprise encore incertaine",
+          "source": "CNews",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVy1HU2pBbHhpb1RBMjJLOE8xUmk2NnoyZFRkeURHLWtYTl9mR25GdzBaMEcwRGR2WmpPZWJTTDJMa2h0c2pSOGk1aWFDc0tqZUIwdjdkMFJqaW96MG9qb3dWaXRHYWoxbmpkcld0OXVlOTFnSy1xdmo5T3dzNG1RR1dlem1DdU9iS0hCMG56dmtvQ1hwT3VEMlVsVHZjUzN2WjFkMkctbFYxdC0zNVotaFI3bTM?oc=5",
+          "publishedAt": "2026-12-26T19:52:51.000Z",
+          "severity": "info",
+          "titleZh": "RER B：巴黎以南交通仍然中断，复苏仍不确定",
+          "content": null
+        },
+        {
           "title": "Paris sanctionne le site Où va ma France pour incitation à la discrimination raciale",
           "source": "Head Topics",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0lTYWlnQVY3Mkpwa284bnNpMm1FSDhOMkhZNlRRZmhRRVFEQ0NJSVdTWmdzX1NPaUZGS3hwOFI4akpPUjgxNmtkYndmMUZqeXRtaEl2eDFsQ1NSLUFWRmYtaTJqcFMyNFFhc1Nxc1lhdXViYmlLcnRZc3NRcmR2Rkp6MTM2SzRTajNWQjM0Q1kweXN1VEJPM1hJT1JjTmM?oc=5",
@@ -265,15 +320,6 @@
           "publishedAt": "2026-12-26T19:10:30.000Z",
           "severity": "info",
           "titleZh": "正义要求关闭“我的法国去哪儿”网站，因为它煽动仇恨和种族歧视",
-          "content": null
-        },
-        {
-          "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-          "source": "New Castle News",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOX3dwbWlIaV9LVnpFU3VaQ2ZVdnNYeml0dG5WT1BRbnY4a2swOVExdFRWUjU2cWFWYUJIRW9IenRTOUd6UVEyT0hnMEtLQUtralhDTWEtTUdUcW1MM000OEo0ZnVLNDAySWhxbHBUVFlZZnI5bk94RzBxYWJ6UVRJeU9LVzdpSlBCclItNlV5RmdzYmEtWGFyc1NOTGlyQkd1cXE0ZkhVclM5R3JHVHEyTTdIUnQteWFkOFh2UzZ4dVdGQjI3VTB4QzdlVHZWeGY0MkhrZndFQy1zUndPU1ZfSFpyLVVmZG1LZWVSQmQwZ1V6OTN4a0ZYWWFQdGM1QQ?oc=5",
-          "publishedAt": "2026-12-26T18:53:15.000Z",
-          "severity": "medium",
-          "titleZh": "法国部署7万名警察，小群人无视生活费抗议禁令",
           "content": null
         },
         {
@@ -300,7 +346,7 @@
           "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMTVUa3ROa0doSGd6SWdGaTB5cmpaaVV4Vm5EampmRXhxbGR0UHFET3lLRDI2OWUwYnBzX3k2UXYwN0ItZktwTGNKNGVlaE15QVVlbVpKWkVtWmhfQ2ZXX3E1aHgtRzViNGkzVXk2VkQ4T3cyMUxtalVLeXctWWVaR1FWa0h3VnpGelcxcDRfcTZBYVJhWWZhOGtWdGc2Nnp3M1R2eVRnQ0Fhb3dQSVdITEY3SVE5eDhGZ0p2cXR5ZUM4Mm9fZ29pQjJzRkotYVBzb3pmTG5ONkpnMUFLUmZjOVNEOEJPclMxZUQxbW9RSnRHd3ZXdWZoM1VkZld3c2daYWJlRlVSQkFVMmtCTzlqNUdGMUJmTzNpMm52RnItR0VxSHpwNVlKVQ?oc=5",
           "publishedAt": "2026-12-26T16:23:03.000Z",
           "severity": "high",
-          "titleZh": "“毁灭的欲望”：庞坦三个月大双胞胎被扔出窗外的悲剧背后，是“替代暴力”的地狱",
+          "titleZh": "“毁灭的欲望”：庞坦三个月大双胞胎被扔出窗外的悲剧背后，是“替代暴��”的地狱",
           "content": null
         },
         {
@@ -358,6 +404,15 @@
           "content": null
         },
         {
+          "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre",
+          "source": "franceinfo",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUTlOdFdfQk83dG9Ra1ptTV9KQ3dhLTNXUW5tQ1lFajhhb3lwNGl3SXZPMElnbjdwT2xmT2VUdFpXNFc4Ym1xMEFmYnJmTUIwZjJvaUdsMzllSlhDM1hzbXFzZnYxbzNfRWxrRkkteUE4Rzl5cmxHTnVvVHFwaW9CbGFpdTlTOVEybkJZd3VOWXNNdWdKS1g3Um15VnlGSU16Uk5xRzhtR1ljWkNwcllEaVRoYjYwWHpUM3lodEE5aTM1c1RnVTNIZHFNd09GVUhqREZEN0pEN3BLUE9LMXRDNGJwZU56cU9LTlFOQmZybDc?oc=5",
+          "publishedAt": "2026-12-26T13:57:38.000Z",
+          "severity": "info",
+          "titleZh": "涉嫌在庞坦将两名婴儿从粪坑中取出的男子因谋杀和谋杀未遂被起诉并入狱",
+          "content": null
+        },
+        {
           "title": "Thousands protest in Bangladesh as ousted PM Hasina to return from exile",
           "source": "Le Monde.fr",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM0x2WWpHWHE3dGJ1Y1F2Qm9XUjdxdHp0ZXFpLWpIbS1nNUt1MWtLX0ZVTTBsZy1jTTQ0S2RKR1dRUXdaX0lWNXBBU1FYbE9ldEVnX1NBUGxGTEh1c2lHWGhxT25LaUNwZ3U2d2JjYnZNd0Q2TXBMUkJDQjJxem1QbDg0VnczcU5ndURfZWljaGdQOXE3Ym1SdjVGbU56SXo3R1NGM09YU2ltM1ppbU02eFNKdzgyQ3NEX3JmcGtQOVhhaXROQXgwcEM4QkdiU1FiWlZDSEdEa3JNa1Y1UDVv?oc=5",
@@ -401,51 +456,6 @@
           "severity": "info",
           "titleZh": "去年圣诞节拉德芳斯的小屋和香榭丽舍大街的烟花",
           "content": null
-        },
-        {
-          "title": "À Pantin, le drame des jumelles rappelle que les enfants sont aussi des cibles des violences conjugales",
-          "source": "Bondy Blog",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWRtU1BxMEVqTE52SWJWbTdmY0R6cWM3d1NRR0p5dE1JazJaTzc0WjBGZ2NVaTBkZ3Fja0ZMVW9ObEU4bjVQV0NOamIyeVRiUkhoQzRhTmhNZDk3MnF4VlE3ZTdmS2psdkhiLWdwSDkyalQ0TXF2V0FpbS0zckRJLWd1aTNXUVZhRjdabVBITHgyZ3ZqbjV2SG1iNTM4NmtVU201VDNWazlBeG5XRHhuNWtnQW9ITmZBMjcwR0d2YzhOajBDVlRoSnJENkM4NVlVSFE?oc=5",
-          "publishedAt": "2026-12-26T11:14:35.000Z",
-          "severity": "high",
-          "titleZh": "庞坦双胞胎的悲剧提醒我们，儿童也是家庭暴力的目标",
-          "content": null
-        },
-        {
-          "title": "The Globe’s best photos of 2026, from Temagami to Tallinn",
-          "source": "The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01ZTBXXzFRZVhQNWNFTzBTdlA3RjZCTkt3Znh6Zldtd3FYQjVUeXh3OU9vQmdaLXVLVU1sWFp1S3lWcDI5MVhSYnYxUXcxNVJLMHBCc2FQd1FBSjlFMXVzazVFUlBmYmxjWTRlcHZkVm1qN0VucVhsWnp4dl8?oc=5",
-          "publishedAt": "2026-12-26T11:00:00.000Z",
-          "severity": "info",
-          "titleZh": "《环球报》2026 年最佳照片，从特马加米到塔林",
-          "content": null
-        },
-        {
-          "title": "Enfant témoin de violences conjugales, indemnisation refusée : le faire reconnaître comme victime et obtenir réparation",
-          "source": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlctTUtlbERsQThYTXRVc2h5WHJEOWNUUlNZbGd1TWVYbjUzb1Qxdm1RLWdfbUxOZVZPX19WUTNJSUlBREt5elNxOEI5Zll0MkFxQlZOeEMzRkJXYzh0c29EV0NrME82UmZsMXRNRUhYZFRNVXd2TlJQSktPbzdhTHBpaERjZDNSWkRaSjVNd0hfWXhyeUhIODRSM3o1RkdkZmNMa1VFR0hUOWFNZ3c0ZXl5QQ?oc=5",
-          "publishedAt": "2026-12-26T09:46:00.000Z",
-          "severity": "high",
-          "titleZh": "家庭暴力儿童目击者，赔偿遭拒：承认其为受害者并获得赔偿",
-          "content": null
-        },
-        {
-          "title": "« On veut que la lumière soit faite » : au Havre, les parents d'un ado déposent plainte pour « violences policières »",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV2s3bXRfNXJHUExPV2tOSy1mV1VfaEFwdjlPTzVwT2dNQ243QktqclV3dFd6YVZKM1dGRURuM2ljeFVZaDVJYU56cE9SdmNXY1djYS1TZHh6bWRvY2RtUEI1azFtZ3FfdmhSQjNOYnRiR3JQakYxeUJ5Y2ZaT3B3YlI2YWhPeGpLUlZxNG91WG1kSzFVb1hDR3p2MGh5a09MYUo3TWZ3LWYxTUxoa1lRMy1uVHBpblEtU1RFNXZBNHRKeVlaYUM5OEVsZUtQMXBMMGwwWTZWUmp6eG01N3AyajhvX3FtVEk2WFdfaktKWW5yQkU?oc=5",
-          "publishedAt": "2026-12-26T09:32:02.000Z",
-          "severity": "high",
-          "titleZh": "“我们希望光明被照亮”：在勒阿弗尔，一名青少年的父母对“警察暴力”提出投诉",
-          "content": null
-        },
-        {
-          "title": "Des manifestations qui s’essoufflent en France",
-          "source": "Radio-Canada",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXlqMXZ1RUxKUVVXTGVzeDBFem5ScVFiVFhxUU9zWU96VkQzR3dCVWlVdkR1a1VCbkZsRWtpd0ZyOGhVODQtMnotYzRoMkJGc0diQUh4UGg2SkhkbTZmTHFPWTNHZlIyU3FVbFNKOXBsaFRRcnlkWXVicWNfNjllWi1aR1A0Z0R3eGRqZ1VfTXVpSUUwVW1RbDV6djF3REF4Wmc?oc=5",
-          "publishedAt": "2026-12-26T08:24:58.000Z",
-          "severity": "medium",
-          "titleZh": "法国示威活动失去动力",
-          "content": null
         }
       ],
       "places": [
@@ -457,12 +467,66 @@
         11,
         12
       ],
-      "articleCount": 28,
-      "clashCount": 7,
+      "articleCount": 27,
+      "clashCount": 4,
       "status": "unknown"
     }
   ],
   "latest": [
+    {
+      "title": "Tina Fey Names Paris Hilton Among Worst SNL Hosts",
+      "source": "BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyV1ZwUm1LR05WVFRpajhXam11SVEzRmhmMWdOdk9DZ3NaZDRZVkNqamJxNmhuazlRVUtiY1BncEMtQ2poS1pDMDlCXy1nek9qX0Y1TkNic2pEdlgwbkdSc2xINl94aEpXUFZ6S2RFNA?oc=5",
+      "publishedAt": "2026-12-27T01:24:35.000Z",
+      "severity": "info",
+      "titleZh": "蒂娜·菲 (Tina Fey) 将帕丽斯·希尔顿 (Paris Hilton) 列为《周六夜现场》最差主持人之一",
+      "content": null
+    },
+    {
+      "title": "Tina Fey Criticizes Paris Hilton's SNL Hosting Performance",
+      "source": "Peradaban.id",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VblJIMzBCNFlLdDNhbktOUTBnSzc5cUR3Ml91NXpOSE9xSzVuUlQ5VmVad1V1R2w1Ukt6WkZYZGFiYUgtNk1Ic2hrU29ZcUtJX1JVMFVvcXFRUmZIY0dQVWVKcUV0c0Vf?oc=5",
+      "publishedAt": "2026-12-27T01:19:01.000Z",
+      "severity": "info",
+      "titleZh": "蒂娜·菲批评帕丽斯·希尔顿主持 SNL 的表现",
+      "content": null
+    },
+    {
+      "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+      "publishedAt": "2026-12-27T01:04:27.000Z",
+      "severity": "medium",
+      "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
+      "content": null
+    },
+    {
+      "title": "Nouvel An 2027 à Paris : ce qu’il faut savoir sur les transports et les stations fermées",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3p2NlEweE85QkhsVWdvMmFpTm5iT0ppMHdMT2dEZkhCcUx5WndqOXdmbzJpd2NYMFVFMUJHZl8yeFBtUVF3OTY5aXEwWmg4UndsNXg1QWtzeUJLMzc4NWpuR3d4SEJINGs3OWF6d0ZMenZVYTNhVTRsb256c0xDeFlIUUFlRDlyb1BRZWsxZjFET2lwSkdQcW1oZXJhajl5TkcwVGY1Y2ZlMC1MMDUxWndtcTdtdndCZUswU3lkM0hBVHpPQTFURElVSEpPcEpwbmR5NkZVbWxJZS1zd2lfdTNYNHU?oc=5",
+      "publishedAt": "2026-12-27T00:07:58.000Z",
+      "severity": "info",
+      "titleZh": "巴黎 2027 年新年：您需要了解的有关交通和车站关闭的信息",
+      "content": null
+    },
+    {
+      "title": "Netanyahu-backed protests against new Israeli government turn violent again",
+      "source": "Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbmxITDZfSllubXF2X3hIX0dLeEhKNC1Md1lReGlQV3dQcVJucUdqcE15bTQtV2h3VWhtSEZNVWl4OXVEcEFlVUhwYU5zbWg5Snh5ZUJOM29USU1WUTNsdlBtaXpYdVV3alNCanRFbjVycjZfbVpWTFNBUll1V0RDYy0wdlFlWWkydDNtNlZtWlZFSzBJQWZnbjRYY09VcXdfR1VrYk0zenFkSGRvcThVdHA0T052Tk1JT0xkUzhHV1FUOXg0YkY2cmx3Vjl2YkQ4LWFDaEdtWTdmN2N3Xy1mcjg3cw?oc=5",
+      "publishedAt": "2026-12-26T23:38:47.000Z",
+      "severity": "medium",
+      "titleZh": "内塔尼亚胡支持的针对以色列新政府的抗议活动再次变得暴力",
+      "content": null
+    },
+    {
+      "title": "Que faire à Paris aujourd’hui, dimanche 27 décembre 2026 ? Nos idées de sorties",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHFhall4VnZKZFpMWGdmRGFTWmpDN3VJeV9MZkJRdEsxVHRkTHBfVUtHdGpmRTFUVlNJRjhQTWlza093RVFmenhCTHlxbWMwTUQ0ZUZkV0w3MUxxUzZYMGo4Z3Yxanh0T3BUTlhFR1RtTmJUVFFHclFiX2ZuWlp6d25rOXJ0UjROVlJEb3UxSXdmdENHOWdiZ1dMbFBVbURzYVFmVkpWRWt6VzQ1eHVROEFxUUFTRzRZSXp6bkM2ZS1MMFVtQ09lS3lXTmZnQjB1MURR?oc=5",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "severity": "info",
+      "titleZh": "2026 年 12 月 27 日星期日，今天在巴黎可以做什么？我们的郊游想法",
+      "content": null
+    },
     {
       "title": "Grève Tour Eiffel : le BAPS au cœur de la polémique à Paris",
       "source": "horticulture-abadie-pyrenees.com",
@@ -470,6 +534,15 @@
       "publishedAt": "2026-12-26T21:55:11.000Z",
       "severity": "medium",
       "titleZh": "埃菲尔铁塔罢工：BAPS 是巴黎争议的核心",
+      "content": null
+    },
+    {
+      "title": "Stations métro fermées Paris : fermetures dès 9 h le 24 octobre",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTEJrZVdYX1ppdkl4Umk0M041LWhNX1dBbm1iWmhhUEo2YVN6bTNPT1FTajRHWmdRcWlRaUgwckVuS1VVajhSSXY5Y2U3Vk0wcjNPc2NzcHd0UHdQeTVpM0lDM1NudDhTZGhYQzlHLXRFVnJDT29TYXN5ZUJJNzQtMnp4ZDFScUxfb01CcHBySVU2TEk?oc=5",
+      "publishedAt": "2026-12-26T21:42:49.000Z",
+      "severity": "info",
+      "titleZh": "巴黎地铁站关闭：10 月 24 日上午 9 点起关闭",
       "content": null
     },
     {
@@ -488,15 +561,6 @@
       "publishedAt": "2026-12-26T21:18:00.000Z",
       "severity": "medium",
       "titleZh": "以色列：亲内塔尼亚胡示威后召开危机会议",
-      "content": null
-    },
-    {
-      "title": "Nouvel An 2027 à Paris : ce qu’il faut savoir sur les transports et les stations fermées",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3p2NlEweE85QkhsVWdvMmFpTm5iT0ppMHdMT2dEZkhCcUx5WndqOXdmbzJpd2NYMFVFMUJHZl8yeFBtUVF3OTY5aXEwWmg4UndsNXg1QWtzeUJLMzc4NWpuR3d4SEJINGs3OWF6d0ZMenZVYTNhVTRsb256c0xDeFlIUUFlRDlyb1BRZWsxZjFET2lwSkdQcW1oZXJhajl5TkcwVGY1Y2ZlMC1MMDUxWndtcTdtdndCZUswU3lkM0hBVHpPQTFURElVSEpPcEpwbmR5NkZVbWxJZS1zd2lfdTNYNHU?oc=5",
-      "publishedAt": "2026-12-26T21:11:32.000Z",
-      "severity": "info",
-      "titleZh": "巴黎 2027 年新年：您需要了解的有关交通和车站关闭的信息",
       "content": null
     },
     {
@@ -536,6 +600,15 @@
       "content": null
     },
     {
+      "title": "RER B : la circulation toujours interrompue au sud de Paris, la reprise encore incertaine",
+      "source": "CNews",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVy1HU2pBbHhpb1RBMjJLOE8xUmk2NnoyZFRkeURHLWtYTl9mR25GdzBaMEcwRGR2WmpPZWJTTDJMa2h0c2pSOGk1aWFDc0tqZUIwdjdkMFJqaW96MG9qb3dWaXRHYWoxbmpkcld0OXVlOTFnSy1xdmo5T3dzNG1RR1dlem1DdU9iS0hCMG56dmtvQ1hwT3VEMlVsVHZjUzN2WjFkMkctbFYxdC0zNVotaFI3bTM?oc=5",
+      "publishedAt": "2026-12-26T19:52:51.000Z",
+      "severity": "info",
+      "titleZh": "RER B：巴黎以南交通仍然中断，复苏仍不确定",
+      "content": null
+    },
+    {
       "title": "Paris sanctionne le site Où va ma France pour incitation à la discrimination raciale",
       "source": "Head Topics",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0lTYWlnQVY3Mkpwa284bnNpMm1FSDhOMkhZNlRRZmhRRVFEQ0NJSVdTWmdzX1NPaUZGS3hwOFI4akpPUjgxNmtkYndmMUZqeXRtaEl2eDFsQ1NSLUFWRmYtaTJqcFMyNFFhc1Nxc1lhdXViYmlLcnRZc3NRcmR2Rkp6MTM2SzRTajNWQjM0Q1kweXN1VEJPM1hJT1JjTmM?oc=5",
@@ -551,15 +624,6 @@
       "publishedAt": "2026-12-26T19:10:30.000Z",
       "severity": "info",
       "titleZh": "正义要求关闭“我的法国去哪儿”网站，因为它煽动仇恨和种族歧视",
-      "content": null
-    },
-    {
-      "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-      "source": "New Castle News",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOX3dwbWlIaV9LVnpFU3VaQ2ZVdnNYeml0dG5WT1BRbnY4a2swOVExdFRWUjU2cWFWYUJIRW9IenRTOUd6UVEyT0hnMEtLQUtralhDTWEtTUdUcW1MM000OEo0ZnVLNDAySWhxbHBUVFlZZnI5bk94RzBxYWJ6UVRJeU9LVzdpSlBCclItNlV5RmdzYmEtWGFyc1NOTGlyQkd1cXE0ZkhVclM5R3JHVHEyTTdIUnQteWFkOFh2UzZ4dVdGQjI3VTB4QzdlVHZWeGY0MkhrZndFQy1zUndPU1ZfSFpyLVVmZG1LZWVSQmQwZ1V6OTN4a0ZYWWFQdGM1QQ?oc=5",
-      "publishedAt": "2026-12-26T18:53:15.000Z",
-      "severity": "medium",
-      "titleZh": "法国部署7万名警察，小群人无视生活费抗议禁令",
       "content": null
     },
     {
@@ -626,12 +690,21 @@
       "content": null
     },
     {
+      "title": "SNCF : une nouvelle grève va perturber le trafic vers la Normandie ce week-end du 15 août",
+      "source": "Frontières",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRFk1c09veEdlSFYzRnIwMi05SXFob3JJcWlwUVItRzZSbnp2YWlvNDlqWGZiZGw0SUNROVJDVEE0RHkyZGNsRmdjY2FGYWxSNUkySFBGb0NHLWxOLWxCQ0Zfc1J2eDJIUkF5Wkl0aDVCdnp1VEMwMm5qUnFmQWlzLXV6U2IyVnU1YTl1X2ZWdl92MS11Y0d6NFJTVl9DX29QWHdrcTliU2dPUXd5aThrMHZlaHY2cm9fZ2VEaE83dmIxMW1BdkJMMEpteG9qVGs?oc=5",
+      "publishedAt": "2026-12-26T16:31:01.000Z",
+      "severity": "medium",
+      "titleZh": "SNCF：新的罢工将扰乱 8 月 15 日本周末前往诺曼底的交通",
+      "content": null
+    },
+    {
       "title": "« Une volonté d’anéantir » : derrière le drame des jumelles de 3 mois défenestrées à Pantin, l’enfer des « violences vicariantes »",
       "source": "Le Parisien",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMTVUa3ROa0doSGd6SWdGaTB5cmpaaVV4Vm5EampmRXhxbGR0UHFET3lLRDI2OWUwYnBzX3k2UXYwN0ItZktwTGNKNGVlaE15QVVlbVpKWkVtWmhfQ2ZXX3E1aHgtRzViNGkzVXk2VkQ4T3cyMUxtalVLeXctWWVaR1FWa0h3VnpGelcxcDRfcTZBYVJhWWZhOGtWdGc2Nnp3M1R2eVRnQ0Fhb3dQSVdITEY3SVE5eDhGZ0p2cXR5ZUM4Mm9fZ29pQjJzRkotYVBzb3pmTG5ONkpnMUFLUmZjOVNEOEJPclMxZUQxbW9RSnRHd3ZXdWZoM1VkZld3c2daYWJlRlVSQkFVMmtCTzlqNUdGMUJmTzNpMm52RnItR0VxSHpwNVlKVQ?oc=5",
       "publishedAt": "2026-12-26T16:23:03.000Z",
       "severity": "high",
-      "titleZh": "“毁灭的欲望”：庞坦三个月大双胞胎被扔出窗外的悲剧背后，是“替代暴力”的地狱",
+      "titleZh": "“毁灭的欲望”：庞坦三个月大双胞胎被扔出窗外的悲剧背后，是“替代暴��”的地狱",
       "content": null
     },
     {
@@ -694,7 +767,16 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDYtdndnNEVVN1drbVVHZ1NERDBwTmxQS0hGR19UYjA0OGYtd2ZpWGRCeHhZMDZJZlRnbFd0WFY2RUhtWk5PaGJKVGR3TmhrVjRPcHB5RlVNYV9BMkRGQk5IQ0ZOTEZJQjJmWXlUc0tELWRFQ0FOY2o3R2xnVVcxcS1kVFNWTlFuSEtpOWZoRDVrd3VCMXhLMjhaQS01cGFZWGJoSzd3?oc=5",
       "publishedAt": "2026-12-26T14:31:01.000Z",
       "severity": "medium",
-      "titleZh": "尼姆皇帝：本周六女佣罢工已达100天",
+      "titleZh": "尼��皇帝：本周六女佣罢工已达100天",
+      "content": null
+    },
+    {
+      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre",
+      "source": "franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUTlOdFdfQk83dG9Ra1ptTV9KQ3dhLTNXUW5tQ1lFajhhb3lwNGl3SXZPMElnbjdwT2xmT2VUdFpXNFc4Ym1xMEFmYnJmTUIwZjJvaUdsMzllSlhDM1hzbXFzZnYxbzNfRWxrRkkteUE4Rzl5cmxHTnVvVHFwaW9CbGFpdTlTOVEybkJZd3VOWXNNdWdKS1g3Um15VnlGSU16Uk5xRzhtR1ljWkNwcllEaVRoYjYwWHpUM3lodEE5aTM1c1RnVTNIZHFNd09GVUhqREZEN0pEN3BLUE9LMXRDNGJwZU56cU9LTlFOQmZybDc?oc=5",
+      "publishedAt": "2026-12-26T13:57:38.000Z",
+      "severity": "info",
+      "titleZh": "涉嫌在庞坦将两名婴儿从粪坑中取出的男子因谋杀和谋杀未遂被起诉并入狱",
       "content": null
     },
     {
@@ -749,78 +831,6 @@
       "publishedAt": "2026-12-26T12:15:08.000Z",
       "severity": "info",
       "titleZh": "2026年12月28日至2027年1月3日 巴黎 和 法兰西岛 一周超值优惠",
-      "content": null
-    },
-    {
-      "title": "Bons plans du 28 décembre au 3 janvier : Mimi Cracra à la BnF et chalets à Montmartre",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZUdDNXpvem5CSzVTY1ZqLWtONldQTXNFWDJXLUhXeEp1MnBNVl9IcTFsTWVWVU9ScUdiMjlSdUpOLVBqZmpYaWJoWmRONjZFRWR4LUlOYUtNMldWd1NHcGszai05cTdza1hxdGFqNHdfbENVNXQ1UmhXTnA0dDBXNW5sZlRCR1dPU0ViVXEwZzBONnhCTmtENDFKM291dDVDc2hqMng4M0FDajdZd2tKTFhWckI4cEN1Z2VUQ1dNZ2J4VHpVdi1ZYm1VVmJPTnUzalhPdXBaTzBBZDMzXzN1akpTRVNQOXM?oc=5",
-      "publishedAt": "2026-12-26T12:15:08.000Z",
-      "severity": "info",
-      "titleZh": "12 月 28 日至 1 月 3 日超值优惠：BnF 的 Mimi Cracra 和蒙马特的小木屋",
-      "content": null
-    },
-    {
-      "title": "À Pantin, le drame des jumelles rappelle que les enfants sont aussi des cibles des violences conjugales",
-      "source": "Bondy Blog",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWRtU1BxMEVqTE52SWJWbTdmY0R6cWM3d1NRR0p5dE1JazJaTzc0WjBGZ2NVaTBkZ3Fja0ZMVW9ObEU4bjVQV0NOamIyeVRiUkhoQzRhTmhNZDk3MnF4VlE3ZTdmS2psdkhiLWdwSDkyalQ0TXF2V0FpbS0zckRJLWd1aTNXUVZhRjdabVBITHgyZ3ZqbjV2SG1iNTM4NmtVU201VDNWazlBeG5XRHhuNWtnQW9ITmZBMjcwR0d2YzhOajBDVlRoSnJENkM4NVlVSFE?oc=5",
-      "publishedAt": "2026-12-26T11:14:35.000Z",
-      "severity": "high",
-      "titleZh": "庞坦双胞胎的悲剧提醒我们，儿童也是家庭暴力的目标",
-      "content": null
-    },
-    {
-      "title": "Grève SNCF : les trains circulent-ils le 5 novembre ?",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeU91VkxhWmhiMlZmbVVWaDdPMXQtbUZTTmtyU09aeEJVcHJmNXd3WHhteUg5MFc4WUpmblIwdWlWNml1TEh1R2RLYXRsUnAtS3dLY0pKZGNGZW80SXllQjkzdnlEbm5uQmVDM255QUFYdUFNMG10dGhPUXJFTEg5OVFudk1vZGJmd1RPQzhTcWhhZw?oc=5",
-      "publishedAt": "2026-12-26T11:12:52.000Z",
-      "severity": "medium",
-      "titleZh": "SNCF罢工：11月5日火车运行吗？",
-      "content": null
-    },
-    {
-      "title": "The Globe’s best photos of 2026, from Temagami to Tallinn",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01ZTBXXzFRZVhQNWNFTzBTdlA3RjZCTkt3Znh6Zldtd3FYQjVUeXh3OU9vQmdaLXVLVU1sWFp1S3lWcDI5MVhSYnYxUXcxNVJLMHBCc2FQd1FBSjlFMXVzazVFUlBmYmxjWTRlcHZkVm1qN0VucVhsWnp4dl8?oc=5",
-      "publishedAt": "2026-12-26T11:00:00.000Z",
-      "severity": "info",
-      "titleZh": "《环球报》2026 年最佳照片，从特马加米到塔林",
-      "content": null
-    },
-    {
-      "title": "Enfant témoin de violences conjugales, indemnisation refusée : le faire reconnaître comme victime et obtenir réparation",
-      "source": "Hassan KOHEN",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlctTUtlbERsQThYTXRVc2h5WHJEOWNUUlNZbGd1TWVYbjUzb1Qxdm1RLWdfbUxOZVZPX19WUTNJSUlBREt5elNxOEI5Zll0MkFxQlZOeEMzRkJXYzh0c29EV0NrME82UmZsMXRNRUhYZFRNVXd2TlJQSktPbzdhTHBpaERjZDNSWkRaSjVNd0hfWXhyeUhIODRSM3o1RkdkZmNMa1VFR0hUOWFNZ3c0ZXl5QQ?oc=5",
-      "publishedAt": "2026-12-26T09:46:00.000Z",
-      "severity": "high",
-      "titleZh": "家庭暴力儿童目击者，赔偿遭拒：承认其为受害者并获得赔偿",
-      "content": null
-    },
-    {
-      "title": "« On veut que la lumière soit faite » : au Havre, les parents d'un ado déposent plainte pour « violences policières »",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV2s3bXRfNXJHUExPV2tOSy1mV1VfaEFwdjlPTzVwT2dNQ243QktqclV3dFd6YVZKM1dGRURuM2ljeFVZaDVJYU56cE9SdmNXY1djYS1TZHh6bWRvY2RtUEI1azFtZ3FfdmhSQjNOYnRiR3JQakYxeUJ5Y2ZaT3B3YlI2YWhPeGpLUlZxNG91WG1kSzFVb1hDR3p2MGh5a09MYUo3TWZ3LWYxTUxoa1lRMy1uVHBpblEtU1RFNXZBNHRKeVlaYUM5OEVsZUtQMXBMMGwwWTZWUmp6eG01N3AyajhvX3FtVEk2WFdfaktKWW5yQkU?oc=5",
-      "publishedAt": "2026-12-26T09:32:02.000Z",
-      "severity": "high",
-      "titleZh": "“我们希望光明被照亮”：在勒阿弗尔，一名青少年的父母对“警察暴力”提出投诉",
-      "content": null
-    },
-    {
-      "title": "Grèves au Portugal : 175 vols easyJet déjà supprimés pour le Nouvel An, Ryanair touchée dès le 27 décembre",
-      "source": "Air Journal",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGRSdGdvMlA2M2VzbGpWSnNhX3EyYVhWQ25BT29vaWdSQ1I5a0NoQ0Y5UlBabVB2YmZ2bEU1Q3pNZjlCMDFtNjVtMGxrai1wcDNtZ3hnWGFyc051YklOd21sQjRZZkdzemlKRU1vRDZzYlFFYUtDdnFTS3NBQWNrNWt2RjdPMWZ1dmhtemVIcUppV3Q1M19BRHZaNFJlNVhHS3ZDTUQ1YnBwT2lsU01PQU9xb2N2ck1NNnZnQTZqNnNGME5pQTc3VWoyeE9vUGVNQXo2dXZDN1J1TW1laWdscDNDN3ViUVJ1NHc?oc=5",
-      "publishedAt": "2026-12-26T09:00:48.000Z",
-      "severity": "medium",
-      "titleZh": "葡萄牙罢工：易捷航空175架新年航班已取消，瑞安航空自12月27日起受影响",
-      "content": null
-    },
-    {
-      "title": "Des manifestations qui s’essoufflent en France",
-      "source": "Radio-Canada",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXlqMXZ1RUxKUVVXTGVzeDBFem5ScVFiVFhxUU9zWU96VkQzR3dCVWlVdkR1a1VCbkZsRWtpd0ZyOGhVODQtMnotYzRoMkJGc0diQUh4UGg2SkhkbTZmTHFPWTNHZlIyU3FVbFNKOXBsaFRRcnlkWXVicWNfNjllWi1aR1A0Z0R3eGRqZ1VfTXVpSUUwVW1RbDV6djF3REF4Wmc?oc=5",
-      "publishedAt": "2026-12-26T08:24:58.000Z",
-      "severity": "medium",
-      "titleZh": "法国示威活动失去动力",
       "content": null
     }
   ]
