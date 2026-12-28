@@ -1,99 +1,24 @@
 {
   "success": true,
   "today": "2026-12-28",
-  "updatedAt": "2026-12-28T01:38:02.925Z",
+  "updatedAt": "2026-12-28T09:41:35.065Z",
   "events": [
-    {
-      "date": "2026-12-31",
-      "articles": [
-        {
-          "title": "Paris : les taxis se mobilisent jeudi contre le « chaos » des VTC à Orly et Roissy",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZNjdmLTB2S3M4WjlwWUFKRGlPTTlEUEFvZU5XbVFOSW1LR1M3MnRSM2lmYkZfczhRa1VZWHptZ1Vma3QyTVoxc3JRSTJKeG5IOVg3eDREclNMcUJuY3JhaVpQQmo5LWV6azY0?oc=5",
-          "publishedAt": "2026-12-27T14:48:50.000Z",
-          "severity": "info",
-          "titleZh": "巴黎：周四出租车动员起来，应对奥利和鲁瓦西 VTC 的“混乱”",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-01-02",
-      "articles": [
-        {
-          "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
-          "publishedAt": "2026-12-27T16:49:30.000Z",
-          "severity": "medium",
-          "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
-          "content": null
-        },
-        {
-          "title": "Paris : des cortèges sauvages sèment le chaos samedi, 28 personnes interpellées",
-          "source": "lejdd.fr",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1JVMk5qVFVweW55QmJhVG5XMzN1b2NIWC1ONmd3VWlMdjFuWXAwMVREcUlRdk5OVlFjMDBsNExpbXdDOEg3cGFJOExyb0x3N1FJOXpYeHVNY1hpeE5naGs0XzhvSmxIRFBGTml1MmZxRk9nUmtLbEVqaXEyb0M5ZE40cnRUVnJFSlNqS1hfU28zbW81djdTR0RabldkZmdZZnF2VHZ2SmFmX19MOE1mdHRB?oc=5",
-          "publishedAt": "2026-12-27T15:59:20.000Z",
-          "severity": "info",
-          "titleZh": "巴黎：周六疯狂游行制造混乱，28人被捕",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 2,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-01-03",
-      "articles": [
-        {
-          "title": "Autoroutes au Sénégal : un préavis de grève vise la Segea à partir du 3 janvier",
-          "source": "Stéphane Larue News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObllaVEMzRnFhWmx6dHFQRGtxM0FhNUl4a2NyQWo4dkM5S0pUeFA5Z2tXQ1kyZzFhelJwdDFUS0w5aFRfSWVHTXZqVXNFZ0IxVlRSXy1fLVoyNE1hRERXakx0ZG42OFItUkpXWWpQZTFKMEZySGlGZmtmZ3dLSVQ2YjBUNDRsZ2Y3czhOZWxVZmpnVkVuR2U2YXpscGEwdS1jaURaVnVmMA?oc=5",
-          "publishedAt": "2026-12-27T15:08:09.000Z",
-          "severity": "medium",
-          "titleZh": "塞内加尔高速公路：1月3日起罢工通知以Segea为目标",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
     {
       "date": "2027-01-04",
       "articles": [
         {
-          "title": "Grève dans les prisons belges : actions annoncées lundi et mardi",
-          "source": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2RtZkZTclJ6WDhyb3N5dkcwNFlQZjZxVHhweFdZZ2Y4aFBMMHVOVXpVeGhjVGpIRjd4ZjBjSjBibFR4SW1QOFhoLVZueGVsVHVjY19ZSUotY3Q3Vkk2OW1Icmt0YnFrbFdQV0lFSy1MN01qMXdlTzZ3OENvaUFaU3JhbzhxU2YtYWg0aDh6Y2x6R25SY0hpNzhIczRBN2hLUHBvTkQ1T1c?oc=5",
-          "publishedAt": "2026-12-27T16:20:00.000Z",
-          "severity": "medium",
-          "titleZh": "比利时监狱罢工：周一和周二宣布行动",
-          "content": null
-        },
-        {
-          "title": "Grève dans les prisons: le personnel pénitentiaire mènera des actions dans lundi et mardi",
+          "title": "Grève dans les prisons : une trentaine de réquisitions lundi parmi le personnel pour assurer le service minimum",
           "source": "parismatch.be",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOei1POHo5R1hwN2k1UzFCOTVjLTA4TVR2N084R2MtZWNobjhtZzJPSVZWOU50SVJ1RkNmcmxNVXQweHVBUk9KSVVnTjRKTWZWWXVPSXVlX1hlYzBlRENCTVNmaC1BWlNfZEgtOWo1VnlSUWEtN3ZMWVhHMkFLMzFfV2ZER2JyZTZDTVUzZkRfR2t5aUtSNDBnTmFmZ2E0aU1qdHdhNFFTVDU2UE96dEFnT3F2Sjc2Y0dmcG44SFhmU1NNRzJFLUItSVNwcE53Y1NXNkh4OE9EVDNScWozaHVUb1pDMkNXeHgtWm1XaEg1WEZhOVpfYUhaOW54YXczUmstTWc?oc=5",
-          "publishedAt": "2026-12-27T16:18:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWWFWT1ZhMFRod3RaakFyRmxsV0haZV9CUUMxbzZVTzhEWGtNSHAwcEhOVTg1MGxWTW1pMklRazVRLXNBU0h4X0s5dTJGSG9kcFVzM0w3NlZXTzRKeThLYTFtNWFjNkFTMEY5T09fYTI3eHRJX3l6NXBGSnE3aEwzZHV2NzNRWi1jT3hKNzNfQzl4NElGRjFXN25IdDNyUXFrTzRTdlh5Qld4U1pIMVJBdlhJeUlwNEtLRmVwbUtjSGF3ekJDWDI1dXhid3ZoTnNidWRJcENGUWwwWUNkeTBLaFY5SWxVdDZVY3RRNjNBUEcwRGh5X1RlSEZfUXN6UmlOcno3c05vSTBfMVp5aV9tRFdPdw?oc=5",
+          "publishedAt": "2026-12-28T07:14:00.000Z",
           "severity": "medium",
-          "titleZh": "监狱罢工：监狱工作人员将于周一和周二采取行动",
+          "titleZh": "监狱罢工：周一工作人员发出约三十份请求，以确保最低限度的服务",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 2,
+      "articleCount": 1,
       "clashCount": 0,
       "status": "recent"
     },
@@ -117,15 +42,15 @@
       "status": "recent"
     },
     {
-      "date": "2027-10-17",
+      "date": "2027-11-05",
       "articles": [
         {
-          "title": "17 octobre, affaire Lyhanna, éclipse, municipales… Ce qui a marqué l’année 2026 en France",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWNRMW0yYUozcl9uRFpMS1BLN0t2ZWFUWnFIQXNXWHpDWkoxbDRRWnF0SkxBWllVVWpUdm9UTHRHTVJsS1h6WXFLcFdiWGxFNExBZHZRajFBNXAtQzdaMjJUV1N5cS1EZDNzaGR1bkFiSGhWRlBEWVZRcXBVYVpiRXhGLV9WeklUdDNzLU13R0Y0aDlZZUxMTzhneG9hOF9oVWdMSlQwOFZ0dHgzMnZESmljNXNzMVQ1UEZrSkZJRDlNZHNveDVyMzIwZ1hsT2FBUmtJNVdMMDZKXzRiVWdLOFVXNl95eDlTLS1aVGdiVVBfaGM5X3hrWTczWTZlZw?oc=5",
-          "publishedAt": "2026-12-27T12:12:03.000Z",
-          "severity": "info",
-          "titleZh": "10 月 17 日，莱哈纳事件、日食、市政选举……法国 2026 年的标志是什么",
+          "title": "Grève SNCF : les trains circulent-ils le 5 novembre ?",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeU91VkxhWmhiMlZmbVVWaDdPMXQtbUZTTmtyU09aeEJVcHJmNXd3WHhteUg5MFc4WUpmblIwdWlWNml1TEh1R2RLYXRsUnAtS3dLY0pKZGNGZW80SXllQjkzdnlEbm5uQmVDM255QUFYdUFNMG10dGhPUXJFTEg5OVFudk1vZGJmd1RPQzhTcWhhZw?oc=5",
+          "publishedAt": "2026-12-28T05:37:05.000Z",
+          "severity": "medium",
+          "titleZh": "SNCF罢工：11月5日火车运行吗？",
           "content": null
         }
       ],
@@ -136,20 +61,25 @@
       "status": "recent"
     },
     {
-      "date": "2027-12-26",
+      "date": "2027-12-27",
       "articles": [
         {
-          "title": "Bijoutiers en Tunisie : la grève du 26 décembre peut bloquer vos achats d’or",
-          "source": "Stéphane Larue News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLU16TVdMbTItWEREcFd3WUV4WmV4YXJ2QzBFRkFIaEphcTZaTThubnduRXhZdzBIUmpycWlsZlpSYWM0Z1d2UWgyYjNZWEpnTE5DdFlfN2VERnE0Sk94NnNKeXVfN05YY1R3c1V1czJfTlBuMFpGUmw0cVVIalQ0WXVNZzRRZjR0NWtaZTJ3aXFLOGNPYzR6d1hVcXJNb1U1a05r?oc=5",
-          "publishedAt": "2026-12-27T14:29:39.000Z",
+          "title": "Grève à l’Opéra de Paris : Turandot en version de concert ce 27 décembre",
+          "source": "ResMusica",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0JZM0EzSVJ5NGw2QWNMV3pFSDRBUm4ta2VMT3dLUmlRS1FzRUxrZWlrbUYyaFZsaWUtbEFtOW1sd2NlWllyWV9VZWFrXzlBbTFuYzhkemhXMVY1NmdaVWRVWVZGeTBQR3ZGUXlKU19YNDlRSWROSWhCRk50S0JFaXB1T3UxTUxlRXNFRGVXcXJ3ZS1GQ0M2TnJDNTIzUWZWUVQ5Y01uTWRKV2c?oc=5",
+          "publishedAt": "2026-12-28T08:58:05.000Z",
           "severity": "medium",
-          "titleZh": "突尼斯珠宝商：12 月 26 日的罢工可能会阻止您购买黄金",
+          "titleZh": "巴黎歌剧院罢工：音乐会版《图兰朵》将于 12 月 27 日举行",
           "content": null
         }
       ],
-      "places": [],
-      "districts": [],
+      "places": [
+        "歌剧院 Opéra"
+      ],
+      "districts": [
+        2,
+        9
+      ],
       "articleCount": 1,
       "clashCount": 0,
       "status": "recent"
@@ -158,27 +88,45 @@
       "date": "2027-12-28",
       "articles": [
         {
-          "title": "Que faire à Paris aujourd’hui, lundi 28 décembre 2026 ? Nos idées de sorties",
+          "title": "Que faire cette semaine du 28 décembre 2026 au 3 janvier 2027 : vos sorties pour une semaine mémorable à Paris",
           "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb1dZQ0luWEVlTWNfUXcwNjRxYjBnNXVzZVZWLWRaa2pYckdhSWNfVmJhR1hENy1DSzBiSmlPZWl0VjE2Tk5uVU5VVnViSTBIVHFSOHh3MUpkcjV4YU1GTy1RU0dRU0l0WF9vajNUV1lmQVRCT2dtaXZWSHRTOThVZHlQcnBmSUpRTnZEbzl3YWV2a0NpMnJlOHV2YkMxUFFBSnhnS09jYnVHaHdVNkNGNU1kU3V1dmlKSXBOTHk5MWZfbF90dTc5Q0k5ek9CNnM?oc=5",
-          "publishedAt": "2026-12-27T23:00:03.000Z",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeWxCQW1PcWFyS2xrVUpsX1ZVMVFpTks1YzZBdTVTbllsYjl0ZnVMNmEtU1ZmdFVKenR4ak1CeXJYam1PblJIdEpTaHlUcW44U201cU9hcnpDbEI5N3NGSWt6UldJUl9wUjMyWjZlVk1SX0FvWTk5aUVITWF1VTVQYk1WeXU4dzBvMUJtb3ptSDZYbTMyZHhSWG5mQS0xaW43QkdjRl9zdXNWUkhkUENKcnEwbFJkVTVkb0dEWGtMak8zZ1pNNVZycUc1TVp2X2h6bkE3eWIydnl5RFk0a2ZaSU9VaVZNQkQ4bUxlbVlwd25HdGNNSDRlN3NuZ211dw?oc=5",
+          "publishedAt": "2026-12-28T07:08:03.000Z",
           "severity": "info",
-          "titleZh": "2026 年 12 月 28 日星期一，今天在巴黎可以做什么？我们的郊游想法",
+          "titleZh": "2026年12月28日至2027年1月3日这周做什么：在巴黎度过难忘的一周",
           "content": null
         },
         {
-          "title": "Mimi Cracra à la BnF et Noël à Montmartre : les bons plans du 28 décembre au 3 janvier",
+          "title": "Métro, RER : les perturbations cette semaine du 28 décembre 2026 au 3 janvier 2027",
           "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjRTWjJ4Z0pNbl83TjFCeWRlcFpsak1zVDNtUURXeFRfSHRUdDYzNURPUGxhY2Z3LWZTa0FfMm5HUlNRQUxFVl9OZmdVeThWUGRPTTZISWJJR3Jvem5QbEpXTTJINHZCMHB3X3BRcUtoQnhUTHBBbFN0aVlmWVFCclZOQU0wR0t3VWNqSVB1cEhpSjVPMG1IQ0FyamdHcnRSU0NuYXBoNlBpXy10UWFKOVV1MkJqUy1tRVE3bGVzLVB1dUVUb2dRNTUzQmI?oc=5",
-          "publishedAt": "2026-12-27T14:02:54.000Z",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYWszLVBBaHBMSjA5Ty1hWHBnQkpqM0pQUFJEVDdWWFBUZ01uWDNrWEFwRGVjX2RLTWdtSUlGTTVuWEJyT3FSU0JPQTllWllUWjVnOVBGZTNJOWFVbTNHYTRFY3ZjVU5pRzhCdDVmY3VRYkpaNzZfWXJKT2Y3dnd3a1I4b202aUZBTVZmOUpnWktKbDBDY01xcGZjVVdmUFA5d193Snc0UkNzVU0wN2JvRUktYkVTUVlpUFdBcWVqLW9iRmMzVlBmXzRUOElzNm44dURLR2pCRXJNM28?oc=5",
+          "publishedAt": "2026-12-28T06:49:20.000Z",
           "severity": "info",
-          "titleZh": "Mimi Cracra 在 BnF 和蒙马特圣诞节：12 月 28 日至 1 月 3 日期间超值优惠",
+          "titleZh": "地铁、RER：2026年12月28日至2027年1月3日本周中断",
+          "content": null
+        },
+        {
+          "title": "Trésors chinois, ferme de Rambouillet et théâtre lundi 28 décembre",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0ZBQ0x4SmRrMzhXRnN0ZS16ZXQyOG9ZQmhtZlYwMlBVYU0yT1g5cVVkNnc3VHR2SmgtU2RpZWt4cS1uVUFFUE1EYVd4dTEyNW04VEMyaWVLQ1hzTWNaZGM0YzZXM2lFakgzVkwyRWdxOGdoMmZvUEtrVVYxX3hIdk1RdnBmc3A5NkRVeXdKSXlyNFplbVBiM2lBcFdsTEJKd2pSTEdhUGR5UmoxS1dOWGU2TVlTMDhNQlVCdnhlRDFnWXM?oc=5",
+          "publishedAt": "2026-12-28T04:01:26.000Z",
+          "severity": "info",
+          "titleZh": "中国宝藏、朗布依埃农场和剧院 12 月 28 日星期一",
+          "content": null
+        },
+        {
+          "title": "Que faire à Paris aujourd’hui, lundi 28 décembre 2026 ? Nos idées de sorties",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb1dZQ0luWEVlTWNfUXcwNjRxYjBnNXVzZVZWLWRaa2pYckdhSWNfVmJhR1hENy1DSzBiSmlPZWl0VjE2Tk5uVU5VVnViSTBIVHFSOHh3MUpkcjV4YU1GTy1RU0dRU0l0WF9vajNUV1lmQVRCT2dtaXZWSHRTOThVZHlQcnBmSUpRTnZEbzl3YWV2a0NpMnJlOHV2YkMxUFFBSnhnS09jYnVHaHdVNkNGNU1kU3V1dmlKSXBOTHk5MWZfbF90dTc5Q0k5ek9CNnM?oc=5",
+          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "severity": "info",
+          "titleZh": "2026 年 12 月 28 日星期一，今天在巴黎可以做什么？我们的郊游想法",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
-      "articleCount": 2,
+      "articleCount": 4,
       "clashCount": 0,
       "status": "recent"
     },
@@ -186,10 +134,235 @@
       "date": "unknown",
       "articles": [
         {
+          "title": "Des vols Ryanair annulés entre l'aéroport de Tours et Porto après Noël : pourquoi les avions n'ont pas décollé ?",
+          "source": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdXZ5ZzFjUnV2MTRjMzFMQ0NkWkN1MGlNbXVIdGRxbl9KeVlqM2tocVVYYXk2TXY4d1BSdjdLVVJMSDJoZUh6OGcyRGJlazVKNmEyWVE0MjcyU1Q5SWJXMWJTZlBGUFpvQWRsd0NnOE5EX2hVMWd4SDJ5QUhKNmx0QWxVWEN5N1huUnY2bHBVVmw3LVc4al9FODBOTVdRSFpUckJJSVpUc3VpeDN6TmpFcWRQUjBQX2tkczljRHk0akJLaGJFSEFrZ0V1d0d2bDBpRTdaUGhFVjdBSDkyWVRjNkJxOGV2Rm1KZWFYZ0cxTUh4d29pUzRfd09SY2w?oc=5",
+          "publishedAt": "2026-12-28T09:08:29.000Z",
+          "severity": "info",
+          "titleZh": "圣诞节后瑞安航空取消了图尔机场和波尔图之间的航班：为什么飞机没有起飞？",
+          "content": null
+        },
+        {
+          "title": "The photographs that defined 2026 – and the stories behind them",
+          "source": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRVNfUm4zbXVLQ0d1eWM1UnJjeUNHUm1Ud255dkhOT2kxMnhoZlJId0VoWU5OTXZKZWtTUm9mWktzdnpqNEYwa3VUQkhHUVQwUXlJWXpaNXFhc1dFVDNfTnRISXllMjJQWmV4azRsX2xhSWpwWWJicS1UZFRTOU5QTWpvaUlCN2dKNlNRWnhTc1lwa1lfUHhLeGVRUy1mZw?oc=5",
+          "publishedAt": "2026-12-28T09:08:00.000Z",
+          "severity": "info",
+          "titleZh": "定义 2026 年的照片及其背后的故事",
+          "content": null
+        },
+        {
+          "title": "Vols, intervention policière… Le BHV Marais ferme ses portes dans le chaos",
+          "source": "lejdd.fr",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNkFvbFRqWkpDc2owTkZuQm8tbDZfeHExOGd0ZE14UjBZbTJ4VVZoeXk0MHdpbGs4V3VaS3pPcl9UNzFJeVJPcngyS0ZmVl90b2NibFV4alFiRHdFRzQ3NWJrNjdmTzZyTDVOSVNvTnZKdmRWSGlIOG15M0xvelMySFd1LWdkRXNpczlVRm5SaHFGdXNxUUxnaVUxX1pKQXZLa0F6WjVwMW43blo5?oc=5",
+          "publishedAt": "2026-12-28T08:24:32.000Z",
+          "severity": "info",
+          "titleZh": "盗窃、警察干预……BHV Marais 在混乱中关门",
+          "content": null
+        },
+        {
+          "title": "Janvier 2027 : aperçu des sorties gratuites à Paris et en Île-de-France",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEllaGNCY2U2cjhBZjl1ZkRPRFlrU0tLM3JsdUFUSWQ0Ry12ajdTd1NLWEdELTJjVGpUdk1DaEJibnFPUFFHSE5qYWE4QlVxQlpRSkZ2NTYyYjQxMi1KQUJ3Mm43TldiU3M2SDVDNFJWZmlZNnN0MHlvaVUzVGxsUUNsdU4tY1pPSUk3cjB1NkhVZTVhLXloTnZDVzFGV1lNZlBaWE1UTC1HUzdPbHVlczRkQll3Y3BLeFk2Vg?oc=5",
+          "publishedAt": "2026-12-28T08:00:01.000Z",
+          "severity": "info",
+          "titleZh": "2027 年 1 月：巴黎和法兰西岛免费郊游概览",
+          "content": null
+        },
+        {
+          "title": "Aperçu des sorties qui s’achèvent en janvier 2027 à Paris et en Île-de-France",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU09uV1FZdVpCem5rcWhGd21jWjBFYlV1OGFSUklibkRQdG8wUXJaa3pwNlFfRmFtTU5yZ2VzZnF4TEE0TjMzVVFHUTZVbC1NVU9sdVdEa1NMdzdGY3NpTU5XNFZJNDhHaVN2ZGg5d1JaOFJSbFBta3p6Z1liSVpGdmNGLV9HSzMyU0J0ZF9TLXVQMjZYTzU5cTlfd0MtZzc4TVhnNVpkS3FacUFkbFlPTEJxZk1vYTM3SUFvWFpQV0NzMzh6anA1YlBPS3RBcjcxeTVwWkQ3QmM1TnBUbHVwRw?oc=5",
+          "publishedAt": "2026-12-28T08:00:01.000Z",
+          "severity": "info",
+          "titleZh": "2027 年 1 月巴黎和法兰西岛郊游活动概览",
+          "content": null
+        },
+        {
+          "title": "France gripped by strikes, protests by over 1 million vs. pension reform",
+          "source": "Manila Standard",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2pNNkNlZWtvY2FrMjNSNDh0azVBNUFnV2hSS2NXY0lNRjYtdmFMb2loWnlyOVNNNGNsZTV2dm5NSmwwZFV6TW9zNjdfYnd2dTlLeWU0ZDYyajhZRDZ6RzlhX1FtN2I2TXVNeFZuVVF2MGZwQW1TYnJuWEJnTmFVUVBjeUJneEw0NUU4Sjc2MWpmWGUxU1NmMDNqREYxbTFxaEY1bQ?oc=5",
+          "publishedAt": "2026-12-28T07:58:44.000Z",
+          "severity": "medium",
+          "titleZh": "法国罢工抗议逾百万人反对养老金改革",
+          "content": null
+        },
+        {
+          "title": "SEPCAB 2027 : L’HÉRITAGE DE CHEIKH AHMADOU BAMBA AU CŒUR D’UNE SEMAINE CULTURELLE À PARIS",
+          "source": "RADIO TELEVISION SENEGALAISE",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV1c5M2NndUMyelNQbGdSeGpkbXU2dnd2U1lkNXhQMnkzUmx0ME05Q182c3Y0VEFORE1ZbVlxUXM5Nk5fWURqNktqWnJSTEU0eU1hb0tPMzlUYmNxWUc0VVlOYUxsalg1RG9OM2RVYjkxNHAtNTdsVmRrY3ZRdzZNYVZyV0JMNEMzUU84Q0J5a0hDWEEyQXQ0dnVKUjkyT0JxT0VJSmF6Sjc0VEhyNFBkZzBBMjFKdmY5OXpYaEtGR3JmRVA3QUFiUTQ1cw?oc=5",
+          "publishedAt": "2026-12-28T07:49:06.000Z",
+          "severity": "info",
+          "titleZh": "SEPCAB 2027：巴黎文化周核心的谢赫·艾哈迈杜·班巴的遗产",
+          "content": null
+        },
+        {
+          "title": "Accusé de violences en réunion sans avoir frappé (présent, ou vous avez filmé) : contester la plainte et limiter la peine",
+          "source": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2N2NEdGQVh0d0t2bTUwWEItX2RpWGVTakp4T09MWFJ5ZExuUUNCUlNtaU4xZXVVVW54MFJjbnRVdExUaTVfSjBWRWFVUWtkdUV5YVEtbXhVVnFMMjR6WFAtcWFnQWx5eTJEaXB0MThmVXRYdldHNXJocXF2eEVHYldySi04M0pTb2EtLVJOS1phVXRCVWN4SVNNajhmN1hpUXdXOFZaYjdrX2VkSjRsaw?oc=5",
+          "publishedAt": "2026-12-28T07:49:00.000Z",
+          "severity": "high",
+          "titleZh": "被指控在没有罢工的情况下在会议上使用暴力（在场，或您拍摄）：对投诉提出异议并限制刑期",
+          "content": null
+        },
+        {
+          "title": "Grève à l'aéroport de Charleroi : les syndicats policiers forment un barrage filtrant",
+          "source": "parismatch.be",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQLW85RDdIcUxlOHVoeXN3QlNseVQ3b0VyRHZzUDlPTHRhakxGcFhLZEp3eUprbUtGc2ltUDBLbGk3RnhPTGZLVW4zTHNMVzljMGpXQ094b3FnRW5RRUtHZ0xzdE1QZ2d4dG9fczlIM0oxWXc4aV9Sams1Y2FJSEl0N2hJVHRVeWY0YUkwek81empuS2poT2dzT1FrZm9EVjhwNVZ1RzdHT1lqQVhjNHlnbFJsSkVYRVlzalVHWElicF9zV3BGTjJIMXlZMkhIdWZ3SlJOeWNDc2gyemgyODA4cjh4cFNqTFlCLXlfTWI1bw?oc=5",
+          "publishedAt": "2026-12-28T07:33:00.000Z",
+          "severity": "medium",
+          "titleZh": "沙勒罗瓦机场罢工：警察工会形成过滤屏障",
+          "content": null
+        },
+        {
+          "title": "2026 was the year of protest; 2027 can be the year of solutions",
+          "source": "Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnNweDNOVzFtSkQ3S3NDUWZLY0xzNlhJdG1hRWVHUnI5ZHpWeDlpNWtva0dCN2QzbTZXNTVGZ25nN2RNMklsNDJMZGZHUDRvcmlkUW42ZzFUZmt5dldQRGNTU3FPODZnZTd0ZWZpUG9Dd2taYncxbWVRNlhKMU8zeWVUbzl5Wk56TlB2LWtRaEtGa0VxeEJ1ZzR1TzRiYndEOHZDMTFlaUxHVWln0gGyAUFVX3lxTFBicGFZT2NINEI1MGFzUGVxbWV2dTFObzJxak5pMnFKb1Y0WWJobUtoOEpYLTFZY2JCTWE1dzJOYjZfQ2JPQjl2TkdJU2ItTm1zS3E2R2tUbm0xZDI3SVZEcDdRcTFkdThGMWpIRm9ldS1vRDJtSC1GLVpHMjdqRUdSN05SWE5MczlJdFNPakQxMXNWWTNFUDBEWm9sNjhnaktxSk1aOVNlS1pTZ3FaUEpKbnc?oc=5",
+          "publishedAt": "2026-12-28T07:31:48.000Z",
+          "severity": "medium",
+          "titleZh": "2026年是抗议之年； 2027 年可能是解决方案之年",
+          "content": null
+        },
+        {
+          "title": "Violences urbaines : «Je voudrais adresser tout mon soutien aux forces de l'ordre», déclare Romain Eskenazi",
+          "source": "CNews",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWRTQTJnTjIyWWpTTlpnMW9Gbmc4NnFUQU9lVmJTMjhfeUJpX0ZndTBIYmJmQWlLd3NiVmRRdDhnaW51dDYyanlMZEI0VDFPQm5ZWlZVVXhQbkhTbEJwN0RpS1BmTGk2Tm4zb1JETDNYU3NyVXZmTWNpVy1KZ1Z5NzNHcTFBS3FGRHJHMGpKR25SREJGLTE2RElZNnBFbFFUSk5KLWNrVk9KcXZZTktDZ2VuY3dPMWs?oc=5",
+          "publishedAt": "2026-12-28T07:19:51.000Z",
+          "severity": "high",
+          "titleZh": "城市暴力：“我想向警方提供所有支持”，罗曼·埃斯肯纳齐 (Romain Eskenazi) 说道",
+          "content": null
+        },
+        {
+          "title": "Pillages : «Les assurances doivent s'adapter pour rembourser le mieux possible nos commerçants qui n'ont rien demandé», pointe Romain Eskenazi",
+          "source": "CNews",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODV3Rnp4UUJSUTRKeGZ0M3FFRzlsVnc3ODlXdXl6T2UwVVdvazBCUkEtVmlvVnZ1a1AyS2NGQWl1Q2ZXYjJ0YlVhQktMXzJUU3ltZVpaOEcwMjZfUHlJZmticW5rYmxpdm93VmZ2Q3ptdTlVZURjT0lnSUxOckZsbDQ3YU5XVWJURkR6WE9KQUd2bFd2Y3dodVByN29NMmxoQXViYml6bGFXQnNGSzFMWW9SZ2piT2Nl?oc=5",
+          "publishedAt": "2026-12-28T07:13:46.000Z",
+          "severity": "info",
+          "titleZh": "抢劫：罗曼·埃斯肯纳齐 (Romain Eskenazi) 指出，“保险公司必须适应，尽可能最好地补偿我们没有提出任何要求的交易员”",
+          "content": null
+        },
+        {
+          "title": "Iran News in Brief – December 28, 2026",
+          "source": "National Council of Resistance of Iran - NCRI",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwTzJuczVZcTRDd3hfWjJlR2dqbVlKbVdUajRjcE15OURKLVFQRnF2U0lQcFplTmpYYkZPTW53cGVRRE1mb3YxR1NxbW82YXpBdl9ONVVETlB4c2JTOVc2VmJEc05Yay1lN0tYcHNjN1ZOQ2JOd25LNQ?oc=5",
+          "publishedAt": "2026-12-28T06:39:35.000Z",
+          "severity": "info",
+          "titleZh": "伊朗新闻简讯 – 2026 年 12 月 28 日",
+          "content": null
+        },
+        {
+          "title": "Assurance au tiers simple : votre voiture reste sans garantie émeutes en 2027",
+          "source": "Stéphane Larue News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3l5cEE2Wm83VXRiM3VDRzA0X0NJVDRINEUtWHlGc3Nob19IcTZtSzdzekFWeDBrSGkyRW5TaWkxQkJBc19xclNTUGt4cnFDaktfQTkxd2Zpa0tUS2M5czBoS0FZaUNXY3NZcTJWUHh5UGJGMjVfRloxdUVyQUctNG5qZHRRUTdzNDgyeXpCZW40R0hXdXhXQWZOTTNya0VaZ2NNZQ?oc=5",
+          "publishedAt": "2026-12-28T06:35:39.000Z",
+          "severity": "info",
+          "titleZh": "简单的第三方保险：2027年你的车仍然没有防暴保障",
+          "content": null
+        },
+        {
+          "title": "Expulsion demandée pour insultes ou menaces envers le gardien ou le bailleur : contester et garder son logement",
+          "source": "Reda KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmVCLU5jZlN1Q2FEQ2JtX24yb21QYXRPV04xRmo5VVkxTmdqVWtFakZoTHMySXlVUTJCalRGR3dMVDIwcHlJV2J4dk5jSVFHVEoxc3FVRlY3WU41UEhrSzIwb21WbHpRLW85bFBERkdyS3FFd3JJZWF6ejZfWWJlQjJ4TXFaOE9BdFpGTkZ1VGhwZktJMktVZU5rd2hxNDVaOVJQeUthNVE?oc=5",
+          "publishedAt": "2026-12-28T06:06:00.000Z",
+          "severity": "info",
+          "titleZh": "因侮辱或威胁监护人或房东而要求驱逐：提出异议并保留您的住宿",
+          "content": null
+        },
+        {
+          "title": "Du Pays de Gex à l’Opéra de Paris, Maïna vit un véritable conte de fées",
+          "source": "La Voix de l'Ain",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFVHZ3bGhPVGstenExTDhJRzYyelctU3Ztc1Q4ODJMenJrMmlFWk53RWV6RzJvTTM4NWxrNTA1eUhZaXE4UHdEaDRmbzRka3oxWjROOEFaWTIxTkZoOUJLMmkycXMwLW9UajRzRXBVanR2dw?oc=5",
+          "publishedAt": "2026-12-28T05:45:00.000Z",
+          "severity": "info",
+          "titleZh": "从热克斯地区到巴黎歌剧院，Maïna 生活在一个真实的童话故事中",
+          "content": null
+        },
+        {
+          "title": "Émeutes : les assureurs pourront saisir la commission, les maires devront passer par un intermédiaire",
+          "source": "Politique Matin",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZi10TXBvcWsxbVcyRW5SWHN5cTZ3T1JHQ1JRWnlqTERxamgxMGRfUG9QV2dHN3hsUE9JMEVYUWt4QkwxU2VSNXdVS0t6eVBQVzEwZXZxS0pHbWZlNjNpTk5CMG91LVpvWjk4Y0s2MlhWZEhDU3NQemVvMUljT3lNcTRjQnRULXUwcV9OV2RYNE1MQQ?oc=5",
+          "publishedAt": "2026-12-28T05:00:00.000Z",
+          "severity": "info",
+          "titleZh": "骚乱：保险公司将能够将此事提交给委员会，市长将必须通过中间人",
+          "content": null
+        },
+        {
+          "title": "Mon mari ou mon compagnon a porté plainte contre moi pour violences conjugales : contester l'accusation et limiter la peine",
+          "source": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEZiMWhmTjNPZnViSm0yenNfSkhSdlBycnNVOVdGMUlJT3I4ZEttVFRmN240NG1lSDRXUVFuZmxYV1ZUS3ltc1ptT0Vfdzd4NlF2UWlYNGpQLTFxWGIxdUI3Z0owSVFVd3Q0LWs0OGJxbUcwSVZDVzlYSnZKN1N4M051d25ob1poU1U0RElvcmRRdVZDQmdOVy0wRlpRbjIwbkhZNGpubEFNMnNLa0VvUVBmSEwwOXU5UmxFeA?oc=5",
+          "publishedAt": "2026-12-28T04:37:00.000Z",
+          "severity": "high",
+          "titleZh": "我的丈夫或伴侣对我提出家庭暴力投诉：对指控提出异议并限制刑期",
+          "content": null
+        },
+        {
+          "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
+          "source": "https://horticulture-abadie-pyrenees.com/",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
+          "publishedAt": "2026-12-28T04:31:07.000Z",
+          "severity": "info",
+          "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
+          "content": null
+        },
+        {
+          "title": "À Bastille, les malheurs de Turandot",
+          "source": "Forum Opéra",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhdmxhWTB6cEZjcmVDbHJ0WjAwTTV6QVMtdTMwRU0tOGcxVnk3X2s2Z2lnNlZ2SF83OFIwVnpBUS13eUlsUU83bFBCam05el9rZUlXSDZ5azY1aDZ5TF9hVXpkMVpDYl9DbURrSnRLeFAwazl3M01XdQ?oc=5",
+          "publishedAt": "2026-12-28T03:58:57.000Z",
+          "severity": "info",
+          "titleZh": "在巴士底狱，图兰朵的不幸",
+          "content": null
+        },
+        {
+          "title": "Les douaniers calédoniens en grève pour obtenir des mutations auprès de leurs familles",
+          "source": "Outre-mer La 1ère",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzEydHRTY2FHT2x0Uy1JQWpRSWk5Y0hSUjdOaEhlZEE0ZUJXYlZ6bXhZU1B2T3hLLUhwWjNlcHZONm5vQWVwaGI5WjZkZi1QS0JyY1lYZkgtLXN3ci1vTUtyM2lxN1gtc0ljbkVXZzVwUThBVWlwaFJPREZxOW1qc1FrZ3NuTEQ5QnZ5b2ExYTYwbkY0SENKbkFnN19GMUpvbUVhUjFISmo1Zk9qekppcXZULUZBakVyNWp2MklrUGthaXhZaGh3LTdwMTRneFBHS3RKMmpEdWJzRkV4NXpJ?oc=5",
+          "publishedAt": "2026-12-28T02:15:55.000Z",
+          "severity": "medium",
+          "titleZh": "喀里多尼亚海关官员罢工，要求家人转账",
+          "content": null
+        },
+        {
+          "title": "Accusé de violences psychologiques ou d'emprise dans votre divorce : contester les torts exclusifs et protéger vos droits",
+          "source": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmcyM0t2dTJlSDdSYkRWWWhOSUM1ZTM5dWxMTWtQdl83X1lmV2ZiZnZKNlU5T0NCOThsZE1KQlRwX1VTVFhGYVB4UmdvOERLZmdocmdSM3lyX0NYUzB6T2FRa05vbURRRjhRNFpaSEpkWlV2WENOYjZDRzhjUlFLdEtYdW1sTVJIV2JhTkpLNW9hcE54bFlzZ004TFhMQzdtSTZDdHd0MlE4RGlnWnBXLXYxWDZHQQ?oc=5",
+          "publishedAt": "2026-12-28T01:58:00.000Z",
+          "severity": "high",
+          "titleZh": "离婚时被指控心理暴力或控制：对排他性错误提出异议并保护您的权利",
+          "content": null
+        },
+        {
+          "title": "Tina Fey Criticizes Paris Hilton Over SNL Hosting Experience",
+          "source": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ySDUtNTVHamFhOUNjd2pIUFhvMEtReEs5M3lhY3IxT0prSFBYN0ZiQld4STN0N3lPZUpWR1VnLWc0Vi1aZFF1bEt1VnBBUnRMOXFrNk0xaVEzdDE0WWkyOHBPUmpUaFRvcHNN?oc=5",
+          "publishedAt": "2026-12-28T01:54:03.000Z",
+          "severity": "info",
+          "titleZh": "蒂娜·菲批评帕丽斯·希尔顿主持《周六夜现场》的经历",
+          "content": null
+        },
+        {
+          "title": "Tina Fey Recalls Paris Hilton SNL Hosting Conflicts",
+          "source": "Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtcmtZLVlwTVBESHhaczZIZi1CZnc3U2k3eW1GVWo2TWdLYzVyQi16MjZzbHpLaXpuWHpubmZxYmVva04zbHZvUDRHdjdwSHptOTlhWk1FUndaX1doOThOM2RZendSNllMZlhF?oc=5",
+          "publishedAt": "2026-12-28T01:50:46.000Z",
+          "severity": "info",
+          "titleZh": "蒂娜·菲回忆帕丽斯·希尔顿 SNL 主持冲突",
+          "content": null
+        },
+        {
+          "title": "Ma fille ou mon fils a porté plainte contre moi (violences, agression sexuelle, argent) : contester les accusations et éviter une condamnation",
+          "source": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFlOT3pna3Z6UkZNb29RQ3VVM19WYnNIcVhlaEJOaVY3QmFac3lRWGU0VThsVW9xNHd6ZHVFSTAzVUpfR1BPb3FScHo0MDV3V2ZORTVZOWY4aEN6anpNMVpmbTZCS21HZ0pVemgyNEgxQmg1UndkTkdoLUF2WkZRVjBKUG5EXzAzU29tS3BOSVZnSmEzM3BOZmdLYUNKODc5UUxvdQ?oc=5",
+          "publishedAt": "2026-12-28T01:36:00.000Z",
+          "severity": "high",
+          "titleZh": "我的女儿或儿子对我提出投诉（暴力、性侵犯、金钱）：对指控提出异议并避免定罪",
+          "content": null
+        },
+        {
           "title": "Comores : un appel au dialogue pour mettre fin à la grève à l’Université",
           "source": "Le Journal de Mayotte",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUndCcnpsNl9ZdlVqX1pfYVpCRzFjMFliNS12NkFaRE80NWZDaGdDYWlsWWNNNm9QaVYzVHJoN1E2LXVQM2hUR3dhY3I4NmRDbnFvOV84OXBIdXFKQjVTOFZiVHFxT1IwZG1LNTlFUmZWTDZORlZaTWw1MWRlaGg0QzdYcGRWeEFuWkhMSk1wd0xTT0tPck9rNkhkYUNLQ01tREozcDZxazdzZE55?oc=5",
-          "publishedAt": "2026-12-28T01:32:28.000Z",
+          "publishedAt": "2026-12-28T01:32:23.000Z",
           "severity": "medium",
           "titleZh": "科摩罗：呼吁对话以结束大学罢工",
           "content": null
@@ -231,12 +404,12 @@
           "content": null
         },
         {
-          "title": "À Bastille, les malheurs de Turandot",
-          "source": "Forum Opéra",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhdmxhWTB6cEZjcmVDbHJ0WjAwTTV6QVMtdTMwRU0tOGcxVnk3X2s2Z2lnNlZ2SF83OFIwVnpBUS13eUlsUU83bFBCam05el9rZUlXSDZ5azY1aDZ5TF9hVXpkMVpDYl9DbURrSnRLeFAwazl3M01XdQ?oc=5",
-          "publishedAt": "2026-12-27T19:47:14.000Z",
+          "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes",
+          "source": "franceinfo",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPektIOUJ1amFyY0V4VXdQc3BqS05YZ2R6aW0tU01NUTRlWDNXbkVTQmNJNlpDTmgwME5TNGdnSno2QmxBdzAzbVBUSC1mS3RfZWxYbUQ3cXZsNnJ0dUM0ZUxNS3VGT2tXRVNWckNUVC12WHY5bE1fNmlfWVVzSzRtaHBKZmpRdm5JTUJTSEpBOTgwdkkyNmd6azRLMUJtdGk3dGx3ZW1xejBzNGY2VG1uM3VpckJvT1Q3Sktuc0lhYTVkbFA1WVFQU3Y4eVlpUndzVjYzLVZ1SkpNbkhBZWVDRW1UTTZseG1DRWp4S3dMc2g1aHo1dldlMHZ1QXBydDhrdnhQZGo1WQ?oc=5",
+          "publishedAt": "2026-12-27T20:19:55.000Z",
           "severity": "info",
-          "titleZh": "在巴士底狱，图兰朵的不幸",
+          "titleZh": "“我们怎么能让这样的事情发生呢？” ：在巴黎，与即将永远关门的 BHV 痛苦告别",
           "content": null
         },
         {
@@ -247,225 +420,310 @@
           "severity": "info",
           "titleZh": "起义一开始就是骚乱",
           "content": null
-        },
-        {
-          "title": "2026, année de la révolte contre les violences sexuelles sur les enfants en France",
-          "source": "Le Temps",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3Jtc1JReHJZY1RtQlJyU3hyYVVwQUZ1VzBabHl4R3RvV3lfdHBRNkhkaktFNHV5ckE3VHJ0Q2pvWFFXTEVUMC1OTEExNS1mcEZ4aDUxZUh0MURjSXpBeWNBWTNaQkdPUW12c0k4R1ZrUEFlNHR1UVk2dGhIZjZWcVJ5Qmlzb05YSEJNR284M1lZQ1pjdC1XZ2t3RC1VZDFQdzNTVW9Vel9fSHkxOFVWSlB6ZWg0ckts?oc=5",
-          "publishedAt": "2026-12-27T18:38:06.000Z",
-          "severity": "high",
-          "titleZh": "2026 年，法国反对针对儿童的性暴力的反抗年",
-          "content": null
-        },
-        {
-          "title": "BHV Marais : incidents, vols, intervention policière... L'emblématique magasin parisien contraint de baisser le rideau plus tôt pour son dernier jour (vidéos)",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTm5VNHdTaV84S19FX0RvckNNTzhYQ1ZjMGM5c1dNRnlqcmNHblpkNFdsUHpIRFpoX1VCN3BOdHJOVzlNd2VDV284YzU0M0h6eGF0LWhNc3lWZDBBdFBUMGlHQzZWeHFocDFaVXJsdG1vSko3NDBzdWtJOHl4enJYWnB6bEE3WkVZMldhbWprSG5FNXEtZ3plam15YWE2cVNpdEhYUllMSGo1SHMycndMY2RiSmNvVkpnM1E?oc=5",
-          "publishedAt": "2026-12-27T18:34:02.000Z",
-          "severity": "info",
-          "titleZh": "BHV Marais：事故、盗窃、警方干预……这家标志性的巴黎商店被迫在最后一天提前拉下帷幕（视频）",
-          "content": null
-        },
-        {
-          "title": "Beirut airport resumes flights after Hezbollah road blockade strands travelers and cancels at least 53 services",
-          "source": "Latin Times",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM2RCZGFGUUNvV0U1ZS12d0hpR3BiME1XQks2ckRTUmtzLUNJV3pOM1JORVI0RTRsT01reGVOWVBlZHN2SXJVcldpR2xSZXg2U1IzQS1WQWZ6bUhYd0ZXOHQ2WkZlbWhkMHF1bEo2TENmNXVITFV5MnpVNDlPMktWX0NxQWxxckVi?oc=5",
-          "publishedAt": "2026-12-27T18:17:05.000Z",
-          "severity": "info",
-          "titleZh": "真主党道路封锁导致旅客滞留并取消至少 53 趟航班后，贝鲁特机场恢复航班",
-          "content": null
-        },
-        {
-          "title": "What two years in Latin America taught me about staying safe",
-          "source": "The Age",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzdNbHB3TjJBZE9XN25vaE5TaVJ0NlppWmJPQ3hlLW1BOTRDYTNWOVRSUDFOSXA2eml2YXN5WnRRS0pkSkRkNFMyZVdDODRTRU5UNXRSQ0Q1dDNLZVdubjVwUW1DRWc0ck9OYmdKb0JxWGtXeUYzRE40aW1lcThHeFBTS3lLY3piLTBVM3FkUnpaUW85Qy1PWGVXM1VRQUpHd25iYzdCTE9rcG95cGV5d2hXWVlCZnQyRS12eTFYcVRORGFKa3BYc3NDTnFGR2N6N0E?oc=5",
-          "publishedAt": "2026-12-27T18:00:00.000Z",
-          "severity": "info",
-          "titleZh": "在拉丁美洲的两年教会了我如何保持安全",
-          "content": null
-        },
-        {
-          "title": "Scènes de chaos et de pillage cet après-midi pour le dernier jour du BHV à Paris, contraint de fermer ses portes plus tôt que prévu – Les forces de l'ordre sont intervenues pour protéger le magasin et les salariés",
-          "source": "Jean-Marc Morandini",
-          "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOdTJXSkwyalVId2ZIQnB2MTJWZlJZZGlaM3JLTnFaaE1wM2VJei1PQXhTaERZc09TQWRQNUtKS0NTMC1FMm5wWDFjRnBTQmVobm45TUQtaFY5aVpXWW1VdUhnRWJ6V2szZlNhamg3MVZHODNKQmI5VUttMTVrOXRzUGZjNEQ4QXJqN2lvQ0I5cGkxTXF3bVZFMXRRZWVnWkJPNl9rZmVzUklPQm1TUUpsWjJxMTVQc0s2ay1ZQmhKUnVGNHp2dTgxcGFpakpQMTJaLS1Ma015bC1GNTlNRl8wYUlIWk4xZW9ZaGUxMEZWclBGbUFqbE1UYmNKcGVzMXQxdjNfYmRxZEVhMFlYQzBybkdzRnpOQk1tMTAwSnItaTUwRUdfT0ltTlJpLVlROGYwdy1RWXhoeWVaSEdWWWozXzF0TGFTdEhVQ3U4RElYSk40YjFQclZHc0RCbUp5ck1TeXVYTUUxVzhuaF8zVTRuWFZJbXhicWtncVJadQ?oc=5",
-          "publishedAt": "2026-12-27T17:42:39.000Z",
-          "severity": "info",
-          "titleZh": "巴黎 BHV 最后一天下午出现混乱和抢劫场面，被迫提前关门——警方介入保护商店和员工",
-          "content": null
-        },
-        {
-          "title": "Beirut airport reopens after protest",
-          "source": "Travelling for Business",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xXzBrRmFDMmtIOC1oMjdZSHplSVlEakc1WFB6eG9hQng2QVFUM2dxcXdZRkhlbUR1czMtWEk3M0JOWHVUN09DWEQ4WDUyUG9HYzNFSDFKc3M1dDM4MmtCZHUzc3ZVakxRWHNIZzdVZUlyXzhnU0J3QVpzejUtQk0?oc=5",
-          "publishedAt": "2026-12-27T17:00:10.000Z",
-          "severity": "medium",
-          "titleZh": "贝鲁特机场在抗议后重新开放",
-          "content": null
-        },
-        {
-          "title": "News : Le prochain album de Tom McRae enregistré en public",
-          "source": "Sound Of Violence",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUpIa3hQM1NXMWpzVUx0amV6bGZvQjg5aG9mSmUwdHRaVzI1RUw1X21uM01aNjltSW4tbTVIOWZjNDhCWlhaZzRvLWpqc3VOeEpsWVdKSkNJZmJUOTZTRDhST1BnZzhLSkN0TERkU1J5Y3k3RWMyZEN6X1pQMWNfb2FuOVZBNl91eFRNNldreHhMb3BzbDZQRVJBQVpHVGpjOFU0RU1FOA?oc=5",
-          "publishedAt": "2026-12-27T16:58:29.000Z",
-          "severity": "info",
-          "titleZh": "新闻：汤姆·麦克雷的下一张专辑公开录制",
-          "content": null
-        },
-        {
-          "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
-          "source": "https://horticulture-abadie-pyrenees.com/",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
-          "publishedAt": "2026-12-27T16:31:25.000Z",
-          "severity": "info",
-          "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
-          "content": null
-        },
-        {
-          "title": "Fermeture du BHV à Paris après 170 ans d'histoire commerciale",
-          "source": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSE9TeXlHSzlRS2FKOWlGZEoxc3c2ejdjdE1ZS2I0Ym5ydmZJX2phbzh3S2ZmU0E3dnhOQkpER05ubGhoXzFPM1ZEdkthR2VrR2lvaWNCLXpmem12RUlFN1FHZERKT0lORUZzVEhqenZXNUhXUXlQc1RLc1FjZHdoY005VGo0OUNJVENiaU82a1dRTEI3dldMb01iTGltMWZkaHkwVG5maw?oc=5",
-          "publishedAt": "2026-12-27T16:16:03.000Z",
-          "severity": "info",
-          "titleZh": "拥有 170 年商业历史的巴黎 BHV 关闭",
-          "content": null
-        },
-        {
-          "title": "Jean-Marie Le Pen au second tour en 2002 : le jour où la France a basculé",
-          "source": "Le Nouvel Obs",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTREaEJ3NlVteDdqZ3lvX3pKQjVycmNFblZuSDdmRWQyT0dNczNoTWVXWHRKRjBiMFdHX3prY3o3cmZnQUhKMkw3cWJZQ3dIVmhZQl95aTYtZkJSOHJRRFlyVktoZUxKR1BoYWFuNmV4LTBVR1daWmdXcldGcE1LXzNBOWNJSk9QOWNnMUVGSk1hc3l2VE1IeS1UdlZ1WVlkUHJfOS13S2FWOGtXdzdrR1pkRlFfWHotQjUydnRuVl91a0FDZExfOGhYUQ?oc=5",
-          "publishedAt": "2026-12-27T16:00:06.000Z",
-          "severity": "info",
-          "titleZh": "2002 年第二轮让-马里·勒庞：法国改变的那一天",
-          "content": null
-        },
-        {
-          "title": "Violences : alerte aux manifestations sauvages dans Paris, la préfecture de police sur le qui-vive",
-          "source": "Le Figaro",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSExHeUxDQl9ucVVlNnpZc1RBLVA5QUJmcURmYThKNmtwWTlnVHlaa0c4SGdiU2Z5MGwzTkZTQWo2NmhFUEUwUVJBbEktSW9NTVRRb00wTWllWWxRQWlRN3JQMmEwOXd1YUpVU1hXVmpVOGRhWGlHU25Za3F4Wm5FemtzZ2JZc2pyN3d5NW9sVm5DbE0wcTFDRDFvOGhXS3paVGRsaVhMeHJEbnVvQmVYWmxON241YXJaTzdkZGdKQ1E5eUdRbkVYeUVGXzFGV2NpSDdyTnV1VFZxb3pDZkJVNVQwejBvMTg?oc=5",
-          "publishedAt": "2026-12-27T15:32:17.000Z",
-          "severity": "high",
-          "titleZh": "暴力事件：巴黎警惕疯狂示威，警察总部保持戒备",
-          "content": null
-        },
-        {
-          "title": "Quand toucherez-vous une avance si votre voiture brûle dans une émeute ?",
-          "source": "Mediaterranee",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGRxUUlvZDRfLTBMRkQtMmVGSVNHUDExMHpsWDZlM2VxTHdoQUhKS0o3dkl5dllnTTZScVpQdm5yMlpfVmFRMUx6cjBMWWFLWGFyOGhyaU9GVGpfZFNadWRoaW9rUE5aQ0ZXVUFZZWU5MXdGenVZZUJya0lXeFl4bXhuTVpmeUZ0ZnpPb1RreXhEWFR2X1dGc3JDS2RYSjNVbHZTbEF3QjM1LVZOR3N3VXBHOA?oc=5",
-          "publishedAt": "2026-12-27T15:32:04.000Z",
-          "severity": "info",
-          "titleZh": "如果您的汽车在骚乱中被烧毁，您什么时候可以获得预付款？",
-          "content": null
-        },
-        {
-          "title": "Mères et Pères Noël en pagaille, travaux, grève... Que s'est-il passé à Rouen cette dernière semaine de l'année 2026 ?",
-          "source": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWRCUXl4cklRUW9wc3JEMUVOODBaRTZXandocjVPZGFFUnF0UV81Qi1Qa1lrVjc4c0w2MkJQQThMY1ZhNmhZLWR0SzRyOTA5bjZ6M3h3LU9BU1phNmN4LXlTWmNnOWRZOFRHOU0yaVBuR0F4Ry1BT3dGUkNQampzck8wYTJ4aEdRSzAtalI4RmV0UjA?oc=5",
-          "publishedAt": "2026-12-27T14:25:00.000Z",
-          "severity": "medium",
-          "titleZh": "混乱中的母亲和圣诞老人​​、工作、罢工……2026 年的最后一周，鲁昂发生了什么？",
-          "content": null
-        },
-        {
-          "title": "Stéphane Plaza construit des projets sur une île située à plus de 6834 km de l'hexagone",
-          "source": "Purepeople",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUd2NkpvMlNYaGxvSzBkUGMxZ2FUWEFEWWhpeVhldjhtWnk5R0RnbTAzUE1TTTRXUXZIY3NaQlJUTENZME1QYktVcWpGUlk4ekJjM0xOOHRYazcwX0xsVlN4X09uallrMnZvLTlEN0hfY3BudE1IMXZhVVNsVkNmTGNFZkhORUdRU0x4Q3BqbDliUEV0OVVSdGhReEJVYUhsVkpOZ0xfR2N6M0tUa0Nzd19KOXFSSXA3TmdleVF3bmhueUpLZmtXakNYMWo4SzJtUHAyRlJBUjI1Rm0yNkVzZzlDS1Y4eGRTOHJoZUI4VUhiWXlfanpmUHd5VVpNdFBUX3Mw?oc=5",
-          "publishedAt": "2026-12-27T14:06:00.000Z",
-          "severity": "info",
-          "titleZh": "Stéphane Plaza 在距法国 6,834 多公里的岛屿上建设项目",
-          "content": null
-        },
-        {
-          "title": "On a retrouvé Pascal Nouma, ancien du PSG devenu star absolue en Turquie : « Dès que je mets un pied dehors, c’est l’émeute",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQWHo0YjhxWlJMMkJXMl9TV3VWc3M0QTk0RGJiN1JaaEZ3NjM4LVJRUF82Nm92TG0wd0MzN29mR3ItVjdSYXAwdTRWUTNPQmUwaTZnWGZUZ1ZFQ3YwVGZZOG9DbFhTZHVlMmtXc3BMdm5KNDJSd2oyQW5FY3VVMnlPelZUZnNndTFTTHVDcGNHTW1LMW8yc2FKbG9PZHliX09NZmVhNWhTV3QyUlVtdW5WTC1vbjVqWWpWTTBxR2tBWl9aMUhMN1Y2aGlMSEc1TndoLVotWVdNaks4eV9UWFNQOG5qQWpyeE5JVUgtbTEtXzlOc0owVnliaEoxRllEVnNvSHRsZ1gzcWtDTFk5bUtoVWVkSVlHbGZnTldQRXNkWDNoZ0RobzJiMVlUaw?oc=5",
-          "publishedAt": "2026-12-27T14:03:19.000Z",
-          "severity": "info",
-          "titleZh": "我们找到了前巴黎圣日耳曼的帕斯卡尔·努马，他在土耳其成为了绝对的明星：“我一踏出家门，就会发生骚乱",
-          "content": null
-        },
-        {
-          "title": "The young Catholics denouncing the Church's patriarchal culture: 'It's unbearable to see women confined to the role of mother or nun'",
-          "source": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPU3dNV25NWWpFU0dDN1BKMVBIajZxRGZkV0ZpUzQ2QkdMdml2UUszbGc2dDJmWmxxWkFFT1BXTl82cDJaMHpaVWFGbGhLQXprVFR6bUFvOC1aV082eGZFcGJqYmZKdkd6ejlLd2Y0My13TUtNa0JSLWNIOENWLWdUZkZwVjZpbERzMHFQS2pWbEctWjk1UjV1cFRDYmx6akZ6ZkRiTU93d1BXTTNxbEtQYU0zejdrYkVuOExsWllVUzNXbVBvRjFBd2gwOGtvY3k1dl9qdWVYVnpKOWdiN0prNXlteFpKTzc3Q3VVZVg5bVZjSmZnVWVHLUh4N1dyRzZpYndEUEMtV3lteWNKRnZUcXYyVGVfLW0xZ0l4bDRoWlM1SUU?oc=5",
-          "publishedAt": "2026-12-27T13:58:34.000Z",
-          "severity": "info",
-          "titleZh": "年轻的天主教徒谴责教会的父权文化：“看到妇女仅限于母亲或修女的角色是令人难以忍受的”",
-          "content": null
-        },
-        {
-          "title": "Les bijoutiers tunisiens font grève sans date de fin contre la loi sur l'or",
-          "source": "Mediaterranee",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmlXWmRVMkZiVzVKYm9fMFB4aUJQeDZWck5BTGRxdkZjVHdRRTlTRHBQSjd3X2tVWHZ3Rmg0MFdvM0JPbEJIYmJtalRIbFcxUEtMVjNqNWpCM2pKQk1hRmhQakx2Z3Bsdl9hbldGOERhejk4MHJONzdFWU53VFpPRDhwNGNNR1JUNXZyS3pGbnFZcVZ1SzhyTmRqUGk1a1NjN3RQbTF5YU5USmhCLWJvWFBLVDF5UFlx?oc=5",
-          "publishedAt": "2026-12-27T13:41:50.000Z",
-          "severity": "medium",
-          "titleZh": "突尼斯珠宝商罢工没有结束日期，违反黄金法",
-          "content": null
-        },
-        {
-          "title": "Que réclamer si la grève au Portugal annule votre vol Ryanair ?",
-          "source": "Mediaterranee",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ0RjNnI0X0cyWXBvRGphUzBLOWhsNWo5TGJsZFYtS2JOeE1oVlhObWc3aFJaY0xpYUhPaFRsSmNoX1UwdVdkNHB1X3ZFMVlMOG1zWmVjQVpKQ1pKUlJtcExFT0p4QnBJVEFsa0w2U0FKTXh5MURQY3gydVBBNm9zRzZvOTNURXBuYzEwY2tyRjRKeG9uUnNaQmROY21PTG5FeTZySGdKWQ?oc=5",
-          "publishedAt": "2026-12-27T13:32:34.000Z",
-          "severity": "medium",
-          "titleZh": "如果葡萄牙罢工导致瑞安航空航班取消，该怎么索赔？",
-          "content": null
-        },
-        {
-          "title": "Israël au bord de la grève des transports: 86% des conducteurs ont peur d'aller travailler · EIA",
-          "source": "eia.media",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTGtvSWJjX1F2bEQzanNwbWtiUUYxbGx0YVNYZ3ZyOGwzdGd5ZEFKSy00Q3JaOF9EcHh6UG5kVlZpd0t0Q0pxcml3b1UzdTl1bXRHU3g2QnpIVGprTjRWQndZa1p1Qk1paXphVUFKYUd5MmlmdV81YTlQcTZoX1RCaDdKTm41UDdXdmxFNi1yaVRfdW5Xc0tNSWhPdWZQNzVXLUlaaGptTmstQU5wNDY1azFqT19neHZJSEZz?oc=5",
-          "publishedAt": "2026-12-27T13:18:26.000Z",
-          "severity": "medium",
-          "titleZh": "以色列交通罢工濒临：86%司机不敢上班·EIA",
-          "content": null
-        },
-        {
-          "title": "Paris Zoo Closed January 4 to February 2, 2027: Go This Week",
-          "source": "https://deeparrival.com/",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EZTFYV0lOVlRwRHVDTVVNb1pZdjdfb3RqVkwxQnFYc3dXaXNSZW9NMHBuYnR0djEweEE1YkQtMklfRFBiRC02RXBZNm1LNEFWSHRzSnppS2dMaHlROFZhYUFsVHV2SS1RaTBPVFJLOS1EUmR6cVFfTWl0aWY?oc=5",
-          "publishedAt": "2026-12-27T12:51:08.000Z",
-          "severity": "info",
-          "titleZh": "巴黎动物园于 2027 年 1 月 4 日至 2 月 2 日���闭：本周前往",
-          "content": null
-        },
-        {
-          "title": "France : Poursuite de la protestation dans plusieurs secteurs sur fond de crise sociale - Info en continu",
-          "source": "Le soir d'Algérie",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcmVlTHFyckluamgtQXJnS3B5VHUzZHhjNFE4dnROX0pSQzVwM3AwemV2eVpjQ1FjTGQzOVZ3OUN4N2ZpYUpEUDJTbUE5NzFqd0lJTEN5SlI5WlRrOUFpNmRzV3k0dURwczFvVDRfUTlsWjJENGg1TWJodFE3cHU5OGc0MWtIcWRVQzFfWkZLNk84aDZpLUd4VG5ZNjRUTno0U2RxODNGUWVtZHpBQ3RqdDRVNVNvTGdmcGNPZ0RR?oc=5",
-          "publishedAt": "2026-12-27T12:00:00.000Z",
-          "severity": "medium",
-          "titleZh": "法国：社会危机背景下多个行业抗议活动持续 - 连续新闻",
-          "content": null
-        },
-        {
-          "title": "France: Protests Continue Across Several Sectors Amid Social Crisis",
-          "source": "أفريكا نيوز",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXJiQXkwZTNoOVd6Z2VOQ21nMFgzY1VzamppR1pHWUpqRTNMU1Z4bDBMYkpUT01QR0lSTnFMeS1BdmtGUFNZTzlmT0t3eDZTODFoYXBna3plN0xjTXJwQWdPM1FuY3V0QmNrQ2xzQ3pZMEhWSE1sRVZPYzVsREVxVFNMX0hjVEplY2cyRFNlNDFBTUNnd25QQXczdGJwdjVrQXZuMFZKZkZQS1FWQzZnT2xZWDc?oc=5",
-          "publishedAt": "2026-12-27T11:52:05.000Z",
-          "severity": "medium",
-          "titleZh": "法国：社会危机中多个行业的抗议活动仍在继续",
-          "content": null
         }
       ],
       "places": [
-        "巴士底 Bastille"
+        "歌剧院 Opéra",
+        "巴士底 Bastille",
+        "民族广场 Nation"
       ],
       "districts": [
+        2,
         4,
+        9,
         11,
         12
       ],
-      "articleCount": 29,
-      "clashCount": 3,
+      "articleCount": 32,
+      "clashCount": 6,
       "status": "unknown"
     }
   ],
   "latest": [
     {
+      "title": "Des vols Ryanair annulés entre l'aéroport de Tours et Porto après Noël : pourquoi les avions n'ont pas décollé ?",
+      "source": "Actu.fr",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdXZ5ZzFjUnV2MTRjMzFMQ0NkWkN1MGlNbXVIdGRxbl9KeVlqM2tocVVYYXk2TXY4d1BSdjdLVVJMSDJoZUh6OGcyRGJlazVKNmEyWVE0MjcyU1Q5SWJXMWJTZlBGUFpvQWRsd0NnOE5EX2hVMWd4SDJ5QUhKNmx0QWxVWEN5N1huUnY2bHBVVmw3LVc4al9FODBOTVdRSFpUckJJSVpUc3VpeDN6TmpFcWRQUjBQX2tkczljRHk0akJLaGJFSEFrZ0V1d0d2bDBpRTdaUGhFVjdBSDkyWVRjNkJxOGV2Rm1KZWFYZ0cxTUh4d29pUzRfd09SY2w?oc=5",
+      "publishedAt": "2026-12-28T09:08:29.000Z",
+      "severity": "info",
+      "titleZh": "圣诞节后瑞安航空取消了图尔机场和波尔图之间的航班：为什么飞机没有起飞？",
+      "content": null
+    },
+    {
+      "title": "The photographs that defined 2026 – and the stories behind them",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRVNfUm4zbXVLQ0d1eWM1UnJjeUNHUm1Ud255dkhOT2kxMnhoZlJId0VoWU5OTXZKZWtTUm9mWktzdnpqNEYwa3VUQkhHUVQwUXlJWXpaNXFhc1dFVDNfTnRISXllMjJQWmV4azRsX2xhSWpwWWJicS1UZFRTOU5QTWpvaUlCN2dKNlNRWnhTc1lwa1lfUHhLeGVRUy1mZw?oc=5",
+      "publishedAt": "2026-12-28T09:08:00.000Z",
+      "severity": "info",
+      "titleZh": "定义 2026 年的照片及其背后的故事",
+      "content": null
+    },
+    {
+      "title": "Grève à l’Opéra de Paris : Turandot en version de concert ce 27 décembre",
+      "source": "ResMusica",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0JZM0EzSVJ5NGw2QWNMV3pFSDRBUm4ta2VMT3dLUmlRS1FzRUxrZWlrbUYyaFZsaWUtbEFtOW1sd2NlWllyWV9VZWFrXzlBbTFuYzhkemhXMVY1NmdaVWRVWVZGeTBQR3ZGUXlKU19YNDlRSWROSWhCRk50S0JFaXB1T3UxTUxlRXNFRGVXcXJ3ZS1GQ0M2TnJDNTIzUWZWUVQ5Y01uTWRKV2c?oc=5",
+      "publishedAt": "2026-12-28T08:58:05.000Z",
+      "severity": "medium",
+      "titleZh": "巴黎歌剧院罢工：音乐会版《图兰朵》将于 12 月 27 日举行",
+      "content": null
+    },
+    {
+      "title": "Vols, intervention policière… Le BHV Marais ferme ses portes dans le chaos",
+      "source": "lejdd.fr",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNkFvbFRqWkpDc2owTkZuQm8tbDZfeHExOGd0ZE14UjBZbTJ4VVZoeXk0MHdpbGs4V3VaS3pPcl9UNzFJeVJPcngyS0ZmVl90b2NibFV4alFiRHdFRzQ3NWJrNjdmTzZyTDVOSVNvTnZKdmRWSGlIOG15M0xvelMySFd1LWdkRXNpczlVRm5SaHFGdXNxUUxnaVUxX1pKQXZLa0F6WjVwMW43blo5?oc=5",
+      "publishedAt": "2026-12-28T08:24:32.000Z",
+      "severity": "info",
+      "titleZh": "盗窃、警察干预……BHV Marais 在混乱中关门",
+      "content": null
+    },
+    {
+      "title": "Janvier 2027 : aperçu des sorties gratuites à Paris et en Île-de-France",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEllaGNCY2U2cjhBZjl1ZkRPRFlrU0tLM3JsdUFUSWQ0Ry12ajdTd1NLWEdELTJjVGpUdk1DaEJibnFPUFFHSE5qYWE4QlVxQlpRSkZ2NTYyYjQxMi1KQUJ3Mm43TldiU3M2SDVDNFJWZmlZNnN0MHlvaVUzVGxsUUNsdU4tY1pPSUk3cjB1NkhVZTVhLXloTnZDVzFGV1lNZlBaWE1UTC1HUzdPbHVlczRkQll3Y3BLeFk2Vg?oc=5",
+      "publishedAt": "2026-12-28T08:00:01.000Z",
+      "severity": "info",
+      "titleZh": "2027 年 1 月：巴黎和法兰西岛免费郊游概览",
+      "content": null
+    },
+    {
+      "title": "Aperçu des sorties qui s’achèvent en janvier 2027 à Paris et en Île-de-France",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU09uV1FZdVpCem5rcWhGd21jWjBFYlV1OGFSUklibkRQdG8wUXJaa3pwNlFfRmFtTU5yZ2VzZnF4TEE0TjMzVVFHUTZVbC1NVU9sdVdEa1NMdzdGY3NpTU5XNFZJNDhHaVN2ZGg5d1JaOFJSbFBta3p6Z1liSVpGdmNGLV9HSzMyU0J0ZF9TLXVQMjZYTzU5cTlfd0MtZzc4TVhnNVpkS3FacUFkbFlPTEJxZk1vYTM3SUFvWFpQV0NzMzh6anA1YlBPS3RBcjcxeTVwWkQ3QmM1TnBUbHVwRw?oc=5",
+      "publishedAt": "2026-12-28T08:00:01.000Z",
+      "severity": "info",
+      "titleZh": "2027 年 1 月巴黎和法兰西岛郊游活动概览",
+      "content": null
+    },
+    {
+      "title": "France gripped by strikes, protests by over 1 million vs. pension reform",
+      "source": "Manila Standard",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2pNNkNlZWtvY2FrMjNSNDh0azVBNUFnV2hSS2NXY0lNRjYtdmFMb2loWnlyOVNNNGNsZTV2dm5NSmwwZFV6TW9zNjdfYnd2dTlLeWU0ZDYyajhZRDZ6RzlhX1FtN2I2TXVNeFZuVVF2MGZwQW1TYnJuWEJnTmFVUVBjeUJneEw0NUU4Sjc2MWpmWGUxU1NmMDNqREYxbTFxaEY1bQ?oc=5",
+      "publishedAt": "2026-12-28T07:58:44.000Z",
+      "severity": "medium",
+      "titleZh": "法国罢工抗议逾百万人反对养老金改革",
+      "content": null
+    },
+    {
+      "title": "SEPCAB 2027 : L’HÉRITAGE DE CHEIKH AHMADOU BAMBA AU CŒUR D’UNE SEMAINE CULTURELLE À PARIS",
+      "source": "RADIO TELEVISION SENEGALAISE",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV1c5M2NndUMyelNQbGdSeGpkbXU2dnd2U1lkNXhQMnkzUmx0ME05Q182c3Y0VEFORE1ZbVlxUXM5Nk5fWURqNktqWnJSTEU0eU1hb0tPMzlUYmNxWUc0VVlOYUxsalg1RG9OM2RVYjkxNHAtNTdsVmRrY3ZRdzZNYVZyV0JMNEMzUU84Q0J5a0hDWEEyQXQ0dnVKUjkyT0JxT0VJSmF6Sjc0VEhyNFBkZzBBMjFKdmY5OXpYaEtGR3JmRVA3QUFiUTQ1cw?oc=5",
+      "publishedAt": "2026-12-28T07:49:06.000Z",
+      "severity": "info",
+      "titleZh": "SEPCAB 2027：巴黎文化周核心的谢赫·艾哈迈杜·班巴的遗产",
+      "content": null
+    },
+    {
+      "title": "Accusé de violences en réunion sans avoir frappé (présent, ou vous avez filmé) : contester la plainte et limiter la peine",
+      "source": "Hassan KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2N2NEdGQVh0d0t2bTUwWEItX2RpWGVTakp4T09MWFJ5ZExuUUNCUlNtaU4xZXVVVW54MFJjbnRVdExUaTVfSjBWRWFVUWtkdUV5YVEtbXhVVnFMMjR6WFAtcWFnQWx5eTJEaXB0MThmVXRYdldHNXJocXF2eEVHYldySi04M0pTb2EtLVJOS1phVXRCVWN4SVNNajhmN1hpUXdXOFZaYjdrX2VkSjRsaw?oc=5",
+      "publishedAt": "2026-12-28T07:49:00.000Z",
+      "severity": "high",
+      "titleZh": "被指控在没有罢工的情况下在会议上使用暴力（在场，或您拍摄）：对投诉提出异议并限制刑期",
+      "content": null
+    },
+    {
+      "title": "Grève à l'aéroport de Charleroi : les syndicats policiers forment un barrage filtrant",
+      "source": "parismatch.be",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQLW85RDdIcUxlOHVoeXN3QlNseVQ3b0VyRHZzUDlPTHRhakxGcFhLZEp3eUprbUtGc2ltUDBLbGk3RnhPTGZLVW4zTHNMVzljMGpXQ094b3FnRW5RRUtHZ0xzdE1QZ2d4dG9fczlIM0oxWXc4aV9Sams1Y2FJSEl0N2hJVHRVeWY0YUkwek81empuS2poT2dzT1FrZm9EVjhwNVZ1RzdHT1lqQVhjNHlnbFJsSkVYRVlzalVHWElicF9zV3BGTjJIMXlZMkhIdWZ3SlJOeWNDc2gyemgyODA4cjh4cFNqTFlCLXlfTWI1bw?oc=5",
+      "publishedAt": "2026-12-28T07:33:00.000Z",
+      "severity": "medium",
+      "titleZh": "沙勒罗瓦机场罢工：警察工会形成过滤屏障",
+      "content": null
+    },
+    {
+      "title": "2026 was the year of protest; 2027 can be the year of solutions",
+      "source": "Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnNweDNOVzFtSkQ3S3NDUWZLY0xzNlhJdG1hRWVHUnI5ZHpWeDlpNWtva0dCN2QzbTZXNTVGZ25nN2RNMklsNDJMZGZHUDRvcmlkUW42ZzFUZmt5dldQRGNTU3FPODZnZTd0ZWZpUG9Dd2taYncxbWVRNlhKMU8zeWVUbzl5Wk56TlB2LWtRaEtGa0VxeEJ1ZzR1TzRiYndEOHZDMTFlaUxHVWln0gGyAUFVX3lxTFBicGFZT2NINEI1MGFzUGVxbWV2dTFObzJxak5pMnFKb1Y0WWJobUtoOEpYLTFZY2JCTWE1dzJOYjZfQ2JPQjl2TkdJU2ItTm1zS3E2R2tUbm0xZDI3SVZEcDdRcTFkdThGMWpIRm9ldS1vRDJtSC1GLVpHMjdqRUdSN05SWE5MczlJdFNPakQxMXNWWTNFUDBEWm9sNjhnaktxSk1aOVNlS1pTZ3FaUEpKbnc?oc=5",
+      "publishedAt": "2026-12-28T07:31:48.000Z",
+      "severity": "medium",
+      "titleZh": "2026年是抗议之年； 2027 年可能是解决方案之年",
+      "content": null
+    },
+    {
+      "title": "Violences urbaines : «Je voudrais adresser tout mon soutien aux forces de l'ordre», déclare Romain Eskenazi",
+      "source": "CNews",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWRTQTJnTjIyWWpTTlpnMW9Gbmc4NnFUQU9lVmJTMjhfeUJpX0ZndTBIYmJmQWlLd3NiVmRRdDhnaW51dDYyanlMZEI0VDFPQm5ZWlZVVXhQbkhTbEJwN0RpS1BmTGk2Tm4zb1JETDNYU3NyVXZmTWNpVy1KZ1Z5NzNHcTFBS3FGRHJHMGpKR25SREJGLTE2RElZNnBFbFFUSk5KLWNrVk9KcXZZTktDZ2VuY3dPMWs?oc=5",
+      "publishedAt": "2026-12-28T07:19:51.000Z",
+      "severity": "high",
+      "titleZh": "城市暴力：“我想向警方提供所有支持”，罗曼·埃斯肯纳齐 (Romain Eskenazi) 说道",
+      "content": null
+    },
+    {
+      "title": "Grève dans les prisons : une trentaine de réquisitions lundi parmi le personnel pour assurer le service minimum",
+      "source": "parismatch.be",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWWFWT1ZhMFRod3RaakFyRmxsV0haZV9CUUMxbzZVTzhEWGtNSHAwcEhOVTg1MGxWTW1pMklRazVRLXNBU0h4X0s5dTJGSG9kcFVzM0w3NlZXTzRKeThLYTFtNWFjNkFTMEY5T09fYTI3eHRJX3l6NXBGSnE3aEwzZHV2NzNRWi1jT3hKNzNfQzl4NElGRjFXN25IdDNyUXFrTzRTdlh5Qld4U1pIMVJBdlhJeUlwNEtLRmVwbUtjSGF3ekJDWDI1dXhid3ZoTnNidWRJcENGUWwwWUNkeTBLaFY5SWxVdDZVY3RRNjNBUEcwRGh5X1RlSEZfUXN6UmlOcno3c05vSTBfMVp5aV9tRFdPdw?oc=5",
+      "publishedAt": "2026-12-28T07:14:00.000Z",
+      "severity": "medium",
+      "titleZh": "监狱罢工：周一工作人员发出约三十份请求，以确保最低限度的服务",
+      "content": null
+    },
+    {
+      "title": "Pillages : «Les assurances doivent s'adapter pour rembourser le mieux possible nos commerçants qui n'ont rien demandé», pointe Romain Eskenazi",
+      "source": "CNews",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODV3Rnp4UUJSUTRKeGZ0M3FFRzlsVnc3ODlXdXl6T2UwVVdvazBCUkEtVmlvVnZ1a1AyS2NGQWl1Q2ZXYjJ0YlVhQktMXzJUU3ltZVpaOEcwMjZfUHlJZmticW5rYmxpdm93VmZ2Q3ptdTlVZURjT0lnSUxOckZsbDQ3YU5XVWJURkR6WE9KQUd2bFd2Y3dodVByN29NMmxoQXViYml6bGFXQnNGSzFMWW9SZ2piT2Nl?oc=5",
+      "publishedAt": "2026-12-28T07:13:46.000Z",
+      "severity": "info",
+      "titleZh": "抢劫：罗曼·埃斯肯纳齐 (Romain Eskenazi) 指出，“保险公司必须适应，尽可能最好地补偿我们没有提出任何要求的交易员”",
+      "content": null
+    },
+    {
+      "title": "Que faire cette semaine du 28 décembre 2026 au 3 janvier 2027 : vos sorties pour une semaine mémorable à Paris",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeWxCQW1PcWFyS2xrVUpsX1ZVMVFpTks1YzZBdTVTbllsYjl0ZnVMNmEtU1ZmdFVKenR4ak1CeXJYam1PblJIdEpTaHlUcW44U201cU9hcnpDbEI5N3NGSWt6UldJUl9wUjMyWjZlVk1SX0FvWTk5aUVITWF1VTVQYk1WeXU4dzBvMUJtb3ptSDZYbTMyZHhSWG5mQS0xaW43QkdjRl9zdXNWUkhkUENKcnEwbFJkVTVkb0dEWGtMak8zZ1pNNVZycUc1TVp2X2h6bkE3eWIydnl5RFk0a2ZaSU9VaVZNQkQ4bUxlbVlwd25HdGNNSDRlN3NuZ211dw?oc=5",
+      "publishedAt": "2026-12-28T07:08:03.000Z",
+      "severity": "info",
+      "titleZh": "2026年12月28日至2027年1月3日这周做什么：在巴黎度过难忘的一周",
+      "content": null
+    },
+    {
+      "title": "Métro, RER : les perturbations cette semaine du 28 décembre 2026 au 3 janvier 2027",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYWszLVBBaHBMSjA5Ty1hWHBnQkpqM0pQUFJEVDdWWFBUZ01uWDNrWEFwRGVjX2RLTWdtSUlGTTVuWEJyT3FSU0JPQTllWllUWjVnOVBGZTNJOWFVbTNHYTRFY3ZjVU5pRzhCdDVmY3VRYkpaNzZfWXJKT2Y3dnd3a1I4b202aUZBTVZmOUpnWktKbDBDY01xcGZjVVdmUFA5d193Snc0UkNzVU0wN2JvRUktYkVTUVlpUFdBcWVqLW9iRmMzVlBmXzRUOElzNm44dURLR2pCRXJNM28?oc=5",
+      "publishedAt": "2026-12-28T06:49:20.000Z",
+      "severity": "info",
+      "titleZh": "地铁、RER：2026年12月28日至2027年1月3日本周中断",
+      "content": null
+    },
+    {
+      "title": "Iran News in Brief – December 28, 2026",
+      "source": "National Council of Resistance of Iran - NCRI",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwTzJuczVZcTRDd3hfWjJlR2dqbVlKbVdUajRjcE15OURKLVFQRnF2U0lQcFplTmpYYkZPTW53cGVRRE1mb3YxR1NxbW82YXpBdl9ONVVETlB4c2JTOVc2VmJEc05Yay1lN0tYcHNjN1ZOQ2JOd25LNQ?oc=5",
+      "publishedAt": "2026-12-28T06:39:35.000Z",
+      "severity": "info",
+      "titleZh": "伊朗新闻简讯 – 2026 年 12 月 28 日",
+      "content": null
+    },
+    {
+      "title": "Assurance au tiers simple : votre voiture reste sans garantie émeutes en 2027",
+      "source": "Stéphane Larue News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3l5cEE2Wm83VXRiM3VDRzA0X0NJVDRINEUtWHlGc3Nob19IcTZtSzdzekFWeDBrSGkyRW5TaWkxQkJBc19xclNTUGt4cnFDaktfQTkxd2Zpa0tUS2M5czBoS0FZaUNXY3NZcTJWUHh5UGJGMjVfRloxdUVyQUctNG5qZHRRUTdzNDgyeXpCZW40R0hXdXhXQWZOTTNya0VaZ2NNZQ?oc=5",
+      "publishedAt": "2026-12-28T06:35:39.000Z",
+      "severity": "info",
+      "titleZh": "简单的第三方保险：2027年你的车仍然没有防暴保障",
+      "content": null
+    },
+    {
+      "title": "Expulsion demandée pour insultes ou menaces envers le gardien ou le bailleur : contester et garder son logement",
+      "source": "Reda KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmVCLU5jZlN1Q2FEQ2JtX24yb21QYXRPV04xRmo5VVkxTmdqVWtFakZoTHMySXlVUTJCalRGR3dMVDIwcHlJV2J4dk5jSVFHVEoxc3FVRlY3WU41UEhrSzIwb21WbHpRLW85bFBERkdyS3FFd3JJZWF6ejZfWWJlQjJ4TXFaOE9BdFpGTkZ1VGhwZktJMktVZU5rd2hxNDVaOVJQeUthNVE?oc=5",
+      "publishedAt": "2026-12-28T06:06:00.000Z",
+      "severity": "info",
+      "titleZh": "因侮辱或威胁监护人或房东而要求驱逐：提出异议并保留您的住宿",
+      "content": null
+    },
+    {
+      "title": "Du Pays de Gex à l’Opéra de Paris, Maïna vit un véritable conte de fées",
+      "source": "La Voix de l'Ain",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFVHZ3bGhPVGstenExTDhJRzYyelctU3Ztc1Q4ODJMenJrMmlFWk53RWV6RzJvTTM4NWxrNTA1eUhZaXE4UHdEaDRmbzRka3oxWjROOEFaWTIxTkZoOUJLMmkycXMwLW9UajRzRXBVanR2dw?oc=5",
+      "publishedAt": "2026-12-28T05:45:00.000Z",
+      "severity": "info",
+      "titleZh": "从热克斯地区到巴黎歌剧院，Maïna 生活在一个真实的童话故事中",
+      "content": null
+    },
+    {
+      "title": "Grève SNCF : les trains circulent-ils le 5 novembre ?",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeU91VkxhWmhiMlZmbVVWaDdPMXQtbUZTTmtyU09aeEJVcHJmNXd3WHhteUg5MFc4WUpmblIwdWlWNml1TEh1R2RLYXRsUnAtS3dLY0pKZGNGZW80SXllQjkzdnlEbm5uQmVDM255QUFYdUFNMG10dGhPUXJFTEg5OVFudk1vZGJmd1RPQzhTcWhhZw?oc=5",
+      "publishedAt": "2026-12-28T05:37:05.000Z",
+      "severity": "medium",
+      "titleZh": "SNCF罢工：11月5日火车运行吗？",
+      "content": null
+    },
+    {
+      "title": "Émeutes : les assureurs pourront saisir la commission, les maires devront passer par un intermédiaire",
+      "source": "Politique Matin",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZi10TXBvcWsxbVcyRW5SWHN5cTZ3T1JHQ1JRWnlqTERxamgxMGRfUG9QV2dHN3hsUE9JMEVYUWt4QkwxU2VSNXdVS0t6eVBQVzEwZXZxS0pHbWZlNjNpTk5CMG91LVpvWjk4Y0s2MlhWZEhDU3NQemVvMUljT3lNcTRjQnRULXUwcV9OV2RYNE1MQQ?oc=5",
+      "publishedAt": "2026-12-28T05:00:00.000Z",
+      "severity": "info",
+      "titleZh": "骚乱：保险公司将能够将此事提交给委员会，市长将必须通过中间人",
+      "content": null
+    },
+    {
+      "title": "Mon mari ou mon compagnon a porté plainte contre moi pour violences conjugales : contester l'accusation et limiter la peine",
+      "source": "Hassan KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEZiMWhmTjNPZnViSm0yenNfSkhSdlBycnNVOVdGMUlJT3I4ZEttVFRmN240NG1lSDRXUVFuZmxYV1ZUS3ltc1ptT0Vfdzd4NlF2UWlYNGpQLTFxWGIxdUI3Z0owSVFVd3Q0LWs0OGJxbUcwSVZDVzlYSnZKN1N4M051d25ob1poU1U0RElvcmRRdVZDQmdOVy0wRlpRbjIwbkhZNGpubEFNMnNLa0VvUVBmSEwwOXU5UmxFeA?oc=5",
+      "publishedAt": "2026-12-28T04:37:00.000Z",
+      "severity": "high",
+      "titleZh": "我的丈夫或伴侣对我提出家庭暴力投诉：对指控提出异议并限制刑期",
+      "content": null
+    },
+    {
+      "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
+      "source": "https://horticulture-abadie-pyrenees.com/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
+      "publishedAt": "2026-12-28T04:31:07.000Z",
+      "severity": "info",
+      "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
+      "content": null
+    },
+    {
+      "title": "Trésors chinois, ferme de Rambouillet et théâtre lundi 28 décembre",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0ZBQ0x4SmRrMzhXRnN0ZS16ZXQyOG9ZQmhtZlYwMlBVYU0yT1g5cVVkNnc3VHR2SmgtU2RpZWt4cS1uVUFFUE1EYVd4dTEyNW04VEMyaWVLQ1hzTWNaZGM0YzZXM2lFakgzVkwyRWdxOGdoMmZvUEtrVVYxX3hIdk1RdnBmc3A5NkRVeXdKSXlyNFplbVBiM2lBcFdsTEJKd2pSTEdhUGR5UmoxS1dOWGU2TVlTMDhNQlVCdnhlRDFnWXM?oc=5",
+      "publishedAt": "2026-12-28T04:01:26.000Z",
+      "severity": "info",
+      "titleZh": "中国宝藏、朗布依埃农场和剧院 12 月 28 日星期一",
+      "content": null
+    },
+    {
+      "title": "À Bastille, les malheurs de Turandot",
+      "source": "Forum Opéra",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhdmxhWTB6cEZjcmVDbHJ0WjAwTTV6QVMtdTMwRU0tOGcxVnk3X2s2Z2lnNlZ2SF83OFIwVnpBUS13eUlsUU83bFBCam05el9rZUlXSDZ5azY1aDZ5TF9hVXpkMVpDYl9DbURrSnRLeFAwazl3M01XdQ?oc=5",
+      "publishedAt": "2026-12-28T03:58:57.000Z",
+      "severity": "info",
+      "titleZh": "在巴士底狱，图兰朵的不幸",
+      "content": null
+    },
+    {
+      "title": "Les douaniers calédoniens en grève pour obtenir des mutations auprès de leurs familles",
+      "source": "Outre-mer La 1ère",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzEydHRTY2FHT2x0Uy1JQWpRSWk5Y0hSUjdOaEhlZEE0ZUJXYlZ6bXhZU1B2T3hLLUhwWjNlcHZONm5vQWVwaGI5WjZkZi1QS0JyY1lYZkgtLXN3ci1vTUtyM2lxN1gtc0ljbkVXZzVwUThBVWlwaFJPREZxOW1qc1FrZ3NuTEQ5QnZ5b2ExYTYwbkY0SENKbkFnN19GMUpvbUVhUjFISmo1Zk9qekppcXZULUZBakVyNWp2MklrUGthaXhZaGh3LTdwMTRneFBHS3RKMmpEdWJzRkV4NXpJ?oc=5",
+      "publishedAt": "2026-12-28T02:15:55.000Z",
+      "severity": "medium",
+      "titleZh": "喀里多尼亚海关官员罢工，要求家人转账",
+      "content": null
+    },
+    {
+      "title": "Accusé de violences psychologiques ou d'emprise dans votre divorce : contester les torts exclusifs et protéger vos droits",
+      "source": "Hassan KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmcyM0t2dTJlSDdSYkRWWWhOSUM1ZTM5dWxMTWtQdl83X1lmV2ZiZnZKNlU5T0NCOThsZE1KQlRwX1VTVFhGYVB4UmdvOERLZmdocmdSM3lyX0NYUzB6T2FRa05vbURRRjhRNFpaSEpkWlV2WENOYjZDRzhjUlFLdEtYdW1sTVJIV2JhTkpLNW9hcE54bFlzZ004TFhMQzdtSTZDdHd0MlE4RGlnWnBXLXYxWDZHQQ?oc=5",
+      "publishedAt": "2026-12-28T01:58:00.000Z",
+      "severity": "high",
+      "titleZh": "离婚时被指控心理暴力或控制：对排他性错误提出异议并保护您的权利",
+      "content": null
+    },
+    {
+      "title": "Tina Fey Criticizes Paris Hilton Over SNL Hosting Experience",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ySDUtNTVHamFhOUNjd2pIUFhvMEtReEs5M3lhY3IxT0prSFBYN0ZiQld4STN0N3lPZUpWR1VnLWc0Vi1aZFF1bEt1VnBBUnRMOXFrNk0xaVEzdDE0WWkyOHBPUmpUaFRvcHNN?oc=5",
+      "publishedAt": "2026-12-28T01:54:03.000Z",
+      "severity": "info",
+      "titleZh": "蒂娜·菲批评帕丽斯·希尔顿主持《周六夜现场》的经历",
+      "content": null
+    },
+    {
+      "title": "Tina Fey Recalls Paris Hilton SNL Hosting Conflicts",
+      "source": "Peradaban.id",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtcmtZLVlwTVBESHhaczZIZi1CZnc3U2k3eW1GVWo2TWdLYzVyQi16MjZzbHpLaXpuWHpubmZxYmVva04zbHZvUDRHdjdwSHptOTlhWk1FUndaX1doOThOM2RZendSNllMZlhF?oc=5",
+      "publishedAt": "2026-12-28T01:50:46.000Z",
+      "severity": "info",
+      "titleZh": "蒂娜·菲回忆帕丽斯·希尔顿 SNL 主持冲突",
+      "content": null
+    },
+    {
+      "title": "Ma fille ou mon fils a porté plainte contre moi (violences, agression sexuelle, argent) : contester les accusations et éviter une condamnation",
+      "source": "Hassan KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFlOT3pna3Z6UkZNb29RQ3VVM19WYnNIcVhlaEJOaVY3QmFac3lRWGU0VThsVW9xNHd6ZHVFSTAzVUpfR1BPb3FScHo0MDV3V2ZORTVZOWY4aEN6anpNMVpmbTZCS21HZ0pVemgyNEgxQmg1UndkTkdoLUF2WkZRVjBKUG5EXzAzU29tS3BOSVZnSmEzM3BOZmdLYUNKODc5UUxvdQ?oc=5",
+      "publishedAt": "2026-12-28T01:36:00.000Z",
+      "severity": "high",
+      "titleZh": "我的女儿或儿子对我提出投诉（暴力、性侵犯、金钱）：对指控提出异议并避免定罪",
+      "content": null
+    },
+    {
       "title": "Comores : un appel au dialogue pour mettre fin à la grève à l’Université",
       "source": "Le Journal de Mayotte",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUndCcnpsNl9ZdlVqX1pfYVpCRzFjMFliNS12NkFaRE80NWZDaGdDYWlsWWNNNm9QaVYzVHJoN1E2LXVQM2hUR3dhY3I4NmRDbnFvOV84OXBIdXFKQjVTOFZiVHFxT1IwZG1LNTlFUmZWTDZORlZaTWw1MWRlaGg0QzdYcGRWeEFuWkhMSk1wd0xTT0tPck9rNkhkYUNLQ01tREozcDZxazdzZE55?oc=5",
-      "publishedAt": "2026-12-28T01:32:28.000Z",
+      "publishedAt": "2026-12-28T01:32:23.000Z",
       "severity": "medium",
       "titleZh": "科摩罗：呼吁对话以结束大学罢工",
       "content": null
@@ -492,7 +750,7 @@
       "title": "Que faire à Paris aujourd’hui, lundi 28 décembre 2026 ? Nos idées de sorties",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb1dZQ0luWEVlTWNfUXcwNjRxYjBnNXVzZVZWLWRaa2pYckdhSWNfVmJhR1hENy1DSzBiSmlPZWl0VjE2Tk5uVU5VVnViSTBIVHFSOHh3MUpkcjV4YU1GTy1RU0dRU0l0WF9vajNUV1lmQVRCT2dtaXZWSHRTOThVZHlQcnBmSUpRTnZEbzl3YWV2a0NpMnJlOHV2YkMxUFFBSnhnS09jYnVHaHdVNkNGNU1kU3V1dmlKSXBOTHk5MWZfbF90dTc5Q0k5ek9CNnM?oc=5",
-      "publishedAt": "2026-12-27T23:00:03.000Z",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
       "severity": "info",
       "titleZh": "2026 年 12 月 28 日星期一，今天在巴黎可以做什么？我们的郊游想法",
       "content": null
@@ -525,12 +783,12 @@
       "content": null
     },
     {
-      "title": "À Bastille, les malheurs de Turandot",
-      "source": "Forum Opéra",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhdmxhWTB6cEZjcmVDbHJ0WjAwTTV6QVMtdTMwRU0tOGcxVnk3X2s2Z2lnNlZ2SF83OFIwVnpBUS13eUlsUU83bFBCam05el9rZUlXSDZ5azY1aDZ5TF9hVXpkMVpDYl9DbURrSnRLeFAwazl3M01XdQ?oc=5",
-      "publishedAt": "2026-12-27T19:47:14.000Z",
+      "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes",
+      "source": "franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPektIOUJ1amFyY0V4VXdQc3BqS05YZ2R6aW0tU01NUTRlWDNXbkVTQmNJNlpDTmgwME5TNGdnSno2QmxBdzAzbVBUSC1mS3RfZWxYbUQ3cXZsNnJ0dUM0ZUxNS3VGT2tXRVNWckNUVC12WHY5bE1fNmlfWVVzSzRtaHBKZmpRdm5JTUJTSEpBOTgwdkkyNmd6azRLMUJtdGk3dGx3ZW1xejBzNGY2VG1uM3VpckJvT1Q3Sktuc0lhYTVkbFA1WVFQU3Y4eVlpUndzVjYzLVZ1SkpNbkhBZWVDRW1UTTZseG1DRWp4S3dMc2g1aHo1dldlMHZ1QXBydDhrdnhQZGo1WQ?oc=5",
+      "publishedAt": "2026-12-27T20:19:55.000Z",
       "severity": "info",
-      "titleZh": "在巴士底狱，图兰朵的不幸",
+      "titleZh": "“我们怎么能让这样的事情发生呢？” ：在巴黎，与即将永远关门的 BHV 痛苦告别",
       "content": null
     },
     {
@@ -540,285 +798,6 @@
       "publishedAt": "2026-12-27T18:41:03.000Z",
       "severity": "info",
       "titleZh": "起义一开始就是骚乱",
-      "content": null
-    },
-    {
-      "title": "2026, année de la révolte contre les violences sexuelles sur les enfants en France",
-      "source": "Le Temps",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3Jtc1JReHJZY1RtQlJyU3hyYVVwQUZ1VzBabHl4R3RvV3lfdHBRNkhkaktFNHV5ckE3VHJ0Q2pvWFFXTEVUMC1OTEExNS1mcEZ4aDUxZUh0MURjSXpBeWNBWTNaQkdPUW12c0k4R1ZrUEFlNHR1UVk2dGhIZjZWcVJ5Qmlzb05YSEJNR284M1lZQ1pjdC1XZ2t3RC1VZDFQdzNTVW9Vel9fSHkxOFVWSlB6ZWg0ckts?oc=5",
-      "publishedAt": "2026-12-27T18:38:06.000Z",
-      "severity": "high",
-      "titleZh": "2026 年，法国反对针对儿童的性暴力的反抗年",
-      "content": null
-    },
-    {
-      "title": "BHV Marais : incidents, vols, intervention policière... L'emblématique magasin parisien contraint de baisser le rideau plus tôt pour son dernier jour (vidéos)",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTm5VNHdTaV84S19FX0RvckNNTzhYQ1ZjMGM5c1dNRnlqcmNHblpkNFdsUHpIRFpoX1VCN3BOdHJOVzlNd2VDV284YzU0M0h6eGF0LWhNc3lWZDBBdFBUMGlHQzZWeHFocDFaVXJsdG1vSko3NDBzdWtJOHl4enJYWnB6bEE3WkVZMldhbWprSG5FNXEtZ3plam15YWE2cVNpdEhYUllMSGo1SHMycndMY2RiSmNvVkpnM1E?oc=5",
-      "publishedAt": "2026-12-27T18:34:02.000Z",
-      "severity": "info",
-      "titleZh": "BHV Marais：事故、盗窃、警方干预……这家标志性的巴黎商店被迫在最后一天提前拉下帷幕（视频）",
-      "content": null
-    },
-    {
-      "title": "Beirut airport resumes flights after Hezbollah road blockade strands travelers and cancels at least 53 services",
-      "source": "Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM2RCZGFGUUNvV0U1ZS12d0hpR3BiME1XQks2ckRTUmtzLUNJV3pOM1JORVI0RTRsT01reGVOWVBlZHN2SXJVcldpR2xSZXg2U1IzQS1WQWZ6bUhYd0ZXOHQ2WkZlbWhkMHF1bEo2TENmNXVITFV5MnpVNDlPMktWX0NxQWxxckVi?oc=5",
-      "publishedAt": "2026-12-27T18:17:05.000Z",
-      "severity": "info",
-      "titleZh": "真主党道路封锁导致旅客滞留并取消至少 53 趟航班后，贝鲁特机场恢复航班",
-      "content": null
-    },
-    {
-      "title": "What two years in Latin America taught me about staying safe",
-      "source": "The Age",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzdNbHB3TjJBZE9XN25vaE5TaVJ0NlppWmJPQ3hlLW1BOTRDYTNWOVRSUDFOSXA2eml2YXN5WnRRS0pkSkRkNFMyZVdDODRTRU5UNXRSQ0Q1dDNLZVdubjVwUW1DRWc0ck9OYmdKb0JxWGtXeUYzRE40aW1lcThHeFBTS3lLY3piLTBVM3FkUnpaUW85Qy1PWGVXM1VRQUpHd25iYzdCTE9rcG95cGV5d2hXWVlCZnQyRS12eTFYcVRORGFKa3BYc3NDTnFGR2N6N0E?oc=5",
-      "publishedAt": "2026-12-27T18:00:00.000Z",
-      "severity": "info",
-      "titleZh": "在拉丁美洲的两年教会了我如何保持安全",
-      "content": null
-    },
-    {
-      "title": "Scènes de chaos et de pillage cet après-midi pour le dernier jour du BHV à Paris, contraint de fermer ses portes plus tôt que prévu – Les forces de l'ordre sont intervenues pour protéger le magasin et les salariés",
-      "source": "Jean-Marc Morandini",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOdTJXSkwyalVId2ZIQnB2MTJWZlJZZGlaM3JLTnFaaE1wM2VJei1PQXhTaERZc09TQWRQNUtKS0NTMC1FMm5wWDFjRnBTQmVobm45TUQtaFY5aVpXWW1VdUhnRWJ6V2szZlNhamg3MVZHODNKQmI5VUttMTVrOXRzUGZjNEQ4QXJqN2lvQ0I5cGkxTXF3bVZFMXRRZWVnWkJPNl9rZmVzUklPQm1TUUpsWjJxMTVQc0s2ay1ZQmhKUnVGNHp2dTgxcGFpakpQMTJaLS1Ma015bC1GNTlNRl8wYUlIWk4xZW9ZaGUxMEZWclBGbUFqbE1UYmNKcGVzMXQxdjNfYmRxZEVhMFlYQzBybkdzRnpOQk1tMTAwSnItaTUwRUdfT0ltTlJpLVlROGYwdy1RWXhoeWVaSEdWWWozXzF0TGFTdEhVQ3U4RElYSk40YjFQclZHc0RCbUp5ck1TeXVYTUUxVzhuaF8zVTRuWFZJbXhicWtncVJadQ?oc=5",
-      "publishedAt": "2026-12-27T17:42:39.000Z",
-      "severity": "info",
-      "titleZh": "巴黎 BHV 最后一天下午出现混乱和抢劫场面，被迫提前关门——警方介入保护商店和员工",
-      "content": null
-    },
-    {
-      "title": "Beirut airport reopens after protest",
-      "source": "Travelling for Business",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xXzBrRmFDMmtIOC1oMjdZSHplSVlEakc1WFB6eG9hQng2QVFUM2dxcXdZRkhlbUR1czMtWEk3M0JOWHVUN09DWEQ4WDUyUG9HYzNFSDFKc3M1dDM4MmtCZHUzc3ZVakxRWHNIZzdVZUlyXzhnU0J3QVpzejUtQk0?oc=5",
-      "publishedAt": "2026-12-27T17:00:10.000Z",
-      "severity": "medium",
-      "titleZh": "贝鲁特机场在抗议后重新开放",
-      "content": null
-    },
-    {
-      "title": "News : Le prochain album de Tom McRae enregistré en public",
-      "source": "Sound Of Violence",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUpIa3hQM1NXMWpzVUx0amV6bGZvQjg5aG9mSmUwdHRaVzI1RUw1X21uM01aNjltSW4tbTVIOWZjNDhCWlhaZzRvLWpqc3VOeEpsWVdKSkNJZmJUOTZTRDhST1BnZzhLSkN0TERkU1J5Y3k3RWMyZEN6X1pQMWNfb2FuOVZBNl91eFRNNldreHhMb3BzbDZQRVJBQVpHVGpjOFU0RU1FOA?oc=5",
-      "publishedAt": "2026-12-27T16:58:29.000Z",
-      "severity": "info",
-      "titleZh": "新闻：汤姆·麦克雷的下一张专辑公开录制",
-      "content": null
-    },
-    {
-      "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
-      "publishedAt": "2026-12-27T16:49:30.000Z",
-      "severity": "medium",
-      "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
-      "content": null
-    },
-    {
-      "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
-      "source": "https://horticulture-abadie-pyrenees.com/",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
-      "publishedAt": "2026-12-27T16:31:25.000Z",
-      "severity": "info",
-      "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
-      "content": null
-    },
-    {
-      "title": "Grève dans les prisons belges : actions annoncées lundi et mardi",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2RtZkZTclJ6WDhyb3N5dkcwNFlQZjZxVHhweFdZZ2Y4aFBMMHVOVXpVeGhjVGpIRjd4ZjBjSjBibFR4SW1QOFhoLVZueGVsVHVjY19ZSUotY3Q3Vkk2OW1Icmt0YnFrbFdQV0lFSy1MN01qMXdlTzZ3OENvaUFaU3JhbzhxU2YtYWg0aDh6Y2x6R25SY0hpNzhIczRBN2hLUHBvTkQ1T1c?oc=5",
-      "publishedAt": "2026-12-27T16:20:00.000Z",
-      "severity": "medium",
-      "titleZh": "比利时监狱罢工：周一和周二宣布行动",
-      "content": null
-    },
-    {
-      "title": "Grève dans les prisons: le personnel pénitentiaire mènera des actions dans lundi et mardi",
-      "source": "parismatch.be",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOei1POHo5R1hwN2k1UzFCOTVjLTA4TVR2N084R2MtZWNobjhtZzJPSVZWOU50SVJ1RkNmcmxNVXQweHVBUk9KSVVnTjRKTWZWWXVPSXVlX1hlYzBlRENCTVNmaC1BWlNfZEgtOWo1VnlSUWEtN3ZMWVhHMkFLMzFfV2ZER2JyZTZDTVUzZkRfR2t5aUtSNDBnTmFmZ2E0aU1qdHdhNFFTVDU2UE96dEFnT3F2Sjc2Y0dmcG44SFhmU1NNRzJFLUItSVNwcE53Y1NXNkh4OE9EVDNScWozaHVUb1pDMkNXeHgtWm1XaEg1WEZhOVpfYUhaOW54YXczUmstTWc?oc=5",
-      "publishedAt": "2026-12-27T16:18:00.000Z",
-      "severity": "medium",
-      "titleZh": "监狱罢工：监狱工作人员将于周一和周二采取行动",
-      "content": null
-    },
-    {
-      "title": "Fermeture du BHV à Paris après 170 ans d'histoire commerciale",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSE9TeXlHSzlRS2FKOWlGZEoxc3c2ejdjdE1ZS2I0Ym5ydmZJX2phbzh3S2ZmU0E3dnhOQkpER05ubGhoXzFPM1ZEdkthR2VrR2lvaWNCLXpmem12RUlFN1FHZERKT0lORUZzVEhqenZXNUhXUXlQc1RLc1FjZHdoY005VGo0OUNJVENiaU82a1dRTEI3dldMb01iTGltMWZkaHkwVG5maw?oc=5",
-      "publishedAt": "2026-12-27T16:16:03.000Z",
-      "severity": "info",
-      "titleZh": "拥有 170 年商业历史的巴黎 BHV 关闭",
-      "content": null
-    },
-    {
-      "title": "Jean-Marie Le Pen au second tour en 2002 : le jour où la France a basculé",
-      "source": "Le Nouvel Obs",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTREaEJ3NlVteDdqZ3lvX3pKQjVycmNFblZuSDdmRWQyT0dNczNoTWVXWHRKRjBiMFdHX3prY3o3cmZnQUhKMkw3cWJZQ3dIVmhZQl95aTYtZkJSOHJRRFlyVktoZUxKR1BoYWFuNmV4LTBVR1daWmdXcldGcE1LXzNBOWNJSk9QOWNnMUVGSk1hc3l2VE1IeS1UdlZ1WVlkUHJfOS13S2FWOGtXdzdrR1pkRlFfWHotQjUydnRuVl91a0FDZExfOGhYUQ?oc=5",
-      "publishedAt": "2026-12-27T16:00:06.000Z",
-      "severity": "info",
-      "titleZh": "2002 年第二轮让-马里·勒庞：法国改变的那一天",
-      "content": null
-    },
-    {
-      "title": "Paris : des cortèges sauvages sèment le chaos samedi, 28 personnes interpellées",
-      "source": "lejdd.fr",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1JVMk5qVFVweW55QmJhVG5XMzN1b2NIWC1ONmd3VWlMdjFuWXAwMVREcUlRdk5OVlFjMDBsNExpbXdDOEg3cGFJOExyb0x3N1FJOXpYeHVNY1hpeE5naGs0XzhvSmxIRFBGTml1MmZxRk9nUmtLbEVqaXEyb0M5ZE40cnRUVnJFSlNqS1hfU28zbW81djdTR0RabldkZmdZZnF2VHZ2SmFmX19MOE1mdHRB?oc=5",
-      "publishedAt": "2026-12-27T15:59:20.000Z",
-      "severity": "info",
-      "titleZh": "巴黎：周六疯狂游行制造混乱，28人被捕",
-      "content": null
-    },
-    {
-      "title": "Violences : alerte aux manifestations sauvages dans Paris, la préfecture de police sur le qui-vive",
-      "source": "Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSExHeUxDQl9ucVVlNnpZc1RBLVA5QUJmcURmYThKNmtwWTlnVHlaa0c4SGdiU2Z5MGwzTkZTQWo2NmhFUEUwUVJBbEktSW9NTVRRb00wTWllWWxRQWlRN3JQMmEwOXd1YUpVU1hXVmpVOGRhWGlHU25Za3F4Wm5FemtzZ2JZc2pyN3d5NW9sVm5DbE0wcTFDRDFvOGhXS3paVGRsaVhMeHJEbnVvQmVYWmxON241YXJaTzdkZGdKQ1E5eUdRbkVYeUVGXzFGV2NpSDdyTnV1VFZxb3pDZkJVNVQwejBvMTg?oc=5",
-      "publishedAt": "2026-12-27T15:32:17.000Z",
-      "severity": "high",
-      "titleZh": "暴力事件：巴黎警惕疯狂示威，警察总部保持戒备",
-      "content": null
-    },
-    {
-      "title": "Quand toucherez-vous une avance si votre voiture brûle dans une émeute ?",
-      "source": "Mediaterranee",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGRxUUlvZDRfLTBMRkQtMmVGSVNHUDExMHpsWDZlM2VxTHdoQUhKS0o3dkl5dllnTTZScVpQdm5yMlpfVmFRMUx6cjBMWWFLWGFyOGhyaU9GVGpfZFNadWRoaW9rUE5aQ0ZXVUFZZWU5MXdGenVZZUJya0lXeFl4bXhuTVpmeUZ0ZnpPb1RreXhEWFR2X1dGc3JDS2RYSjNVbHZTbEF3QjM1LVZOR3N3VXBHOA?oc=5",
-      "publishedAt": "2026-12-27T15:32:04.000Z",
-      "severity": "info",
-      "titleZh": "如果您的汽车在骚乱中被烧毁，您什么时候可以获得预付款？",
-      "content": null
-    },
-    {
-      "title": "Autoroutes au Sénégal : un préavis de grève vise la Segea à partir du 3 janvier",
-      "source": "Stéphane Larue News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObllaVEMzRnFhWmx6dHFQRGtxM0FhNUl4a2NyQWo4dkM5S0pUeFA5Z2tXQ1kyZzFhelJwdDFUS0w5aFRfSWVHTXZqVXNFZ0IxVlRSXy1fLVoyNE1hRERXakx0ZG42OFItUkpXWWpQZTFKMEZySGlGZmtmZ3dLSVQ2YjBUNDRsZ2Y3czhOZWxVZmpnVkVuR2U2YXpscGEwdS1jaURaVnVmMA?oc=5",
-      "publishedAt": "2026-12-27T15:08:09.000Z",
-      "severity": "medium",
-      "titleZh": "塞内加尔高速公路：1月3日起罢工通知以Segea为目标",
-      "content": null
-    },
-    {
-      "title": "Paris : les taxis se mobilisent jeudi contre le « chaos » des VTC à Orly et Roissy",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZNjdmLTB2S3M4WjlwWUFKRGlPTTlEUEFvZU5XbVFOSW1LR1M3MnRSM2lmYkZfczhRa1VZWHptZ1Vma3QyTVoxc3JRSTJKeG5IOVg3eDREclNMcUJuY3JhaVpQQmo5LWV6azY0?oc=5",
-      "publishedAt": "2026-12-27T14:48:50.000Z",
-      "severity": "info",
-      "titleZh": "巴黎：周四出租车动员起来，应对奥利和鲁瓦西 VTC 的“混乱”",
-      "content": null
-    },
-    {
-      "title": "Bijoutiers en Tunisie : la grève du 26 décembre peut bloquer vos achats d’or",
-      "source": "Stéphane Larue News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLU16TVdMbTItWEREcFd3WUV4WmV4YXJ2QzBFRkFIaEphcTZaTThubnduRXhZdzBIUmpycWlsZlpSYWM0Z1d2UWgyYjNZWEpnTE5DdFlfN2VERnE0Sk94NnNKeXVfN05YY1R3c1V1czJfTlBuMFpGUmw0cVVIalQ0WXVNZzRRZjR0NWtaZTJ3aXFLOGNPYzR6d1hVcXJNb1U1a05r?oc=5",
-      "publishedAt": "2026-12-27T14:29:39.000Z",
-      "severity": "medium",
-      "titleZh": "突尼斯珠宝商：12 月 26 日的罢工可能会阻止您购买黄金",
-      "content": null
-    },
-    {
-      "title": "Mères et Pères Noël en pagaille, travaux, grève... Que s'est-il passé à Rouen cette dernière semaine de l'année 2026 ?",
-      "source": "Head Topics",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWRCUXl4cklRUW9wc3JEMUVOODBaRTZXandocjVPZGFFUnF0UV81Qi1Qa1lrVjc4c0w2MkJQQThMY1ZhNmhZLWR0SzRyOTA5bjZ6M3h3LU9BU1phNmN4LXlTWmNnOWRZOFRHOU0yaVBuR0F4Ry1BT3dGUkNQampzck8wYTJ4aEdRSzAtalI4RmV0UjA?oc=5",
-      "publishedAt": "2026-12-27T14:25:00.000Z",
-      "severity": "medium",
-      "titleZh": "混乱中的母亲和圣诞老人​​、工作、罢工……2026 年的最后一周，鲁昂发生了什么？",
-      "content": null
-    },
-    {
-      "title": "Stéphane Plaza construit des projets sur une île située à plus de 6834 km de l'hexagone",
-      "source": "Purepeople",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUd2NkpvMlNYaGxvSzBkUGMxZ2FUWEFEWWhpeVhldjhtWnk5R0RnbTAzUE1TTTRXUXZIY3NaQlJUTENZME1QYktVcWpGUlk4ekJjM0xOOHRYazcwX0xsVlN4X09uallrMnZvLTlEN0hfY3BudE1IMXZhVVNsVkNmTGNFZkhORUdRU0x4Q3BqbDliUEV0OVVSdGhReEJVYUhsVkpOZ0xfR2N6M0tUa0Nzd19KOXFSSXA3TmdleVF3bmhueUpLZmtXakNYMWo4SzJtUHAyRlJBUjI1Rm0yNkVzZzlDS1Y4eGRTOHJoZUI4VUhiWXlfanpmUHd5VVpNdFBUX3Mw?oc=5",
-      "publishedAt": "2026-12-27T14:06:00.000Z",
-      "severity": "info",
-      "titleZh": "Stéphane Plaza 在距法国 6,834 多公里的岛屿上建设项目",
-      "content": null
-    },
-    {
-      "title": "On a retrouvé Pascal Nouma, ancien du PSG devenu star absolue en Turquie : « Dès que je mets un pied dehors, c’est l’émeute",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQWHo0YjhxWlJMMkJXMl9TV3VWc3M0QTk0RGJiN1JaaEZ3NjM4LVJRUF82Nm92TG0wd0MzN29mR3ItVjdSYXAwdTRWUTNPQmUwaTZnWGZUZ1ZFQ3YwVGZZOG9DbFhTZHVlMmtXc3BMdm5KNDJSd2oyQW5FY3VVMnlPelZUZnNndTFTTHVDcGNHTW1LMW8yc2FKbG9PZHliX09NZmVhNWhTV3QyUlVtdW5WTC1vbjVqWWpWTTBxR2tBWl9aMUhMN1Y2aGlMSEc1TndoLVotWVdNaks4eV9UWFNQOG5qQWpyeE5JVUgtbTEtXzlOc0owVnliaEoxRllEVnNvSHRsZ1gzcWtDTFk5bUtoVWVkSVlHbGZnTldQRXNkWDNoZ0RobzJiMVlUaw?oc=5",
-      "publishedAt": "2026-12-27T14:03:19.000Z",
-      "severity": "info",
-      "titleZh": "我们找到了前巴黎圣日耳曼的帕斯卡尔·努马，他在土耳其成为了绝对的明星：“我一踏出家门，就会发生骚乱",
-      "content": null
-    },
-    {
-      "title": "Mimi Cracra à la BnF et Noël à Montmartre : les bons plans du 28 décembre au 3 janvier",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjRTWjJ4Z0pNbl83TjFCeWRlcFpsak1zVDNtUURXeFRfSHRUdDYzNURPUGxhY2Z3LWZTa0FfMm5HUlNRQUxFVl9OZmdVeThWUGRPTTZISWJJR3Jvem5QbEpXTTJINHZCMHB3X3BRcUtoQnhUTHBBbFN0aVlmWVFCclZOQU0wR0t3VWNqSVB1cEhpSjVPMG1IQ0FyamdHcnRSU0NuYXBoNlBpXy10UWFKOVV1MkJqUy1tRVE3bGVzLVB1dUVUb2dRNTUzQmI?oc=5",
-      "publishedAt": "2026-12-27T14:02:54.000Z",
-      "severity": "info",
-      "titleZh": "Mimi Cracra 在 BnF 和蒙马特圣诞节：12 月 28 日至 1 月 3 日期间超值优惠",
-      "content": null
-    },
-    {
-      "title": "The young Catholics denouncing the Church's patriarchal culture: 'It's unbearable to see women confined to the role of mother or nun'",
-      "source": "Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPU3dNV25NWWpFU0dDN1BKMVBIajZxRGZkV0ZpUzQ2QkdMdml2UUszbGc2dDJmWmxxWkFFT1BXTl82cDJaMHpaVWFGbGhLQXprVFR6bUFvOC1aV082eGZFcGJqYmZKdkd6ejlLd2Y0My13TUtNa0JSLWNIOENWLWdUZkZwVjZpbERzMHFQS2pWbEctWjk1UjV1cFRDYmx6akZ6ZkRiTU93d1BXTTNxbEtQYU0zejdrYkVuOExsWllVUzNXbVBvRjFBd2gwOGtvY3k1dl9qdWVYVnpKOWdiN0prNXlteFpKTzc3Q3VVZVg5bVZjSmZnVWVHLUh4N1dyRzZpYndEUEMtV3lteWNKRnZUcXYyVGVfLW0xZ0l4bDRoWlM1SUU?oc=5",
-      "publishedAt": "2026-12-27T13:58:34.000Z",
-      "severity": "info",
-      "titleZh": "年轻的天主教徒谴责教会的父权文化：“看到妇女仅限于母亲或修女的角色是令人难以忍受的”",
-      "content": null
-    },
-    {
-      "title": "Les bijoutiers tunisiens font grève sans date de fin contre la loi sur l'or",
-      "source": "Mediaterranee",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmlXWmRVMkZiVzVKYm9fMFB4aUJQeDZWck5BTGRxdkZjVHdRRTlTRHBQSjd3X2tVWHZ3Rmg0MFdvM0JPbEJIYmJtalRIbFcxUEtMVjNqNWpCM2pKQk1hRmhQakx2Z3Bsdl9hbldGOERhejk4MHJONzdFWU53VFpPRDhwNGNNR1JUNXZyS3pGbnFZcVZ1SzhyTmRqUGk1a1NjN3RQbTF5YU5USmhCLWJvWFBLVDF5UFlx?oc=5",
-      "publishedAt": "2026-12-27T13:41:50.000Z",
-      "severity": "medium",
-      "titleZh": "突尼斯珠宝商罢工没有结束日期，违反黄金法",
-      "content": null
-    },
-    {
-      "title": "Que réclamer si la grève au Portugal annule votre vol Ryanair ?",
-      "source": "Mediaterranee",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ0RjNnI0X0cyWXBvRGphUzBLOWhsNWo5TGJsZFYtS2JOeE1oVlhObWc3aFJaY0xpYUhPaFRsSmNoX1UwdVdkNHB1X3ZFMVlMOG1zWmVjQVpKQ1pKUlJtcExFT0p4QnBJVEFsa0w2U0FKTXh5MURQY3gydVBBNm9zRzZvOTNURXBuYzEwY2tyRjRKeG9uUnNaQmROY21PTG5FeTZySGdKWQ?oc=5",
-      "publishedAt": "2026-12-27T13:32:34.000Z",
-      "severity": "medium",
-      "titleZh": "如果葡萄牙罢工导致瑞安航空航班取消，该怎么索赔？",
-      "content": null
-    },
-    {
-      "title": "Israël au bord de la grève des transports: 86% des conducteurs ont peur d'aller travailler · EIA",
-      "source": "eia.media",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTGtvSWJjX1F2bEQzanNwbWtiUUYxbGx0YVNYZ3ZyOGwzdGd5ZEFKSy00Q3JaOF9EcHh6UG5kVlZpd0t0Q0pxcml3b1UzdTl1bXRHU3g2QnpIVGprTjRWQndZa1p1Qk1paXphVUFKYUd5MmlmdV81YTlQcTZoX1RCaDdKTm41UDdXdmxFNi1yaVRfdW5Xc0tNSWhPdWZQNzVXLUlaaGptTmstQU5wNDY1azFqT19neHZJSEZz?oc=5",
-      "publishedAt": "2026-12-27T13:18:26.000Z",
-      "severity": "medium",
-      "titleZh": "以色列交通罢工濒临：86%司机不敢上班·EIA",
-      "content": null
-    },
-    {
-      "title": "Paris Zoo Closed January 4 to February 2, 2027: Go This Week",
-      "source": "https://deeparrival.com/",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EZTFYV0lOVlRwRHVDTVVNb1pZdjdfb3RqVkwxQnFYc3dXaXNSZW9NMHBuYnR0djEweEE1YkQtMklfRFBiRC02RXBZNm1LNEFWSHRzSnppS2dMaHlROFZhYUFsVHV2SS1RaTBPVFJLOS1EUmR6cVFfTWl0aWY?oc=5",
-      "publishedAt": "2026-12-27T12:51:08.000Z",
-      "severity": "info",
-      "titleZh": "巴黎动物园于 2027 年 1 月 4 日至 2 月 2 日���闭：本周前往",
-      "content": null
-    },
-    {
-      "title": "17 octobre, affaire Lyhanna, éclipse, municipales… Ce qui a marqué l’année 2026 en France",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWNRMW0yYUozcl9uRFpMS1BLN0t2ZWFUWnFIQXNXWHpDWkoxbDRRWnF0SkxBWllVVWpUdm9UTHRHTVJsS1h6WXFLcFdiWGxFNExBZHZRajFBNXAtQzdaMjJUV1N5cS1EZDNzaGR1bkFiSGhWRlBEWVZRcXBVYVpiRXhGLV9WeklUdDNzLU13R0Y0aDlZZUxMTzhneG9hOF9oVWdMSlQwOFZ0dHgzMnZESmljNXNzMVQ1UEZrSkZJRDlNZHNveDVyMzIwZ1hsT2FBUmtJNVdMMDZKXzRiVWdLOFVXNl95eDlTLS1aVGdiVVBfaGM5X3hrWTczWTZlZw?oc=5",
-      "publishedAt": "2026-12-27T12:12:03.000Z",
-      "severity": "info",
-      "titleZh": "10 月 17 日，莱哈纳事件、日食、市政选举……法国 2026 年的标志是什么",
-      "content": null
-    },
-    {
-      "title": "France : Poursuite de la protestation dans plusieurs secteurs sur fond de crise sociale - Info en continu",
-      "source": "Le soir d'Algérie",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcmVlTHFyckluamgtQXJnS3B5VHUzZHhjNFE4dnROX0pSQzVwM3AwemV2eVpjQ1FjTGQzOVZ3OUN4N2ZpYUpEUDJTbUE5NzFqd0lJTEN5SlI5WlRrOUFpNmRzV3k0dURwczFvVDRfUTlsWjJENGg1TWJodFE3cHU5OGc0MWtIcWRVQzFfWkZLNk84aDZpLUd4VG5ZNjRUTno0U2RxODNGUWVtZHpBQ3RqdDRVNVNvTGdmcGNPZ0RR?oc=5",
-      "publishedAt": "2026-12-27T12:00:00.000Z",
-      "severity": "medium",
-      "titleZh": "法国：社会危机背景下多个行业抗议活动持续 - 连续新闻",
-      "content": null
-    },
-    {
-      "title": "France: Protests Continue Across Several Sectors Amid Social Crisis",
-      "source": "أفريكا نيوز",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXJiQXkwZTNoOVd6Z2VOQ21nMFgzY1VzamppR1pHWUpqRTNMU1Z4bDBMYkpUT01QR0lSTnFMeS1BdmtGUFNZTzlmT0t3eDZTODFoYXBna3plN0xjTXJwQWdPM1FuY3V0QmNrQ2xzQ3pZMEhWSE1sRVZPYzVsREVxVFNMX0hjVEplY2cyRFNlNDFBTUNnd25QQXczdGJwdjVrQXZuMFZKZkZQS1FWQzZnT2xZWDc?oc=5",
-      "publishedAt": "2026-12-27T11:52:05.000Z",
-      "severity": "medium",
-      "titleZh": "法国：社会危机中多个行业的抗议活动仍在继续",
       "content": null
     }
   ]
