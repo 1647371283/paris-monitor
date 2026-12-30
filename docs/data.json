@@ -1,11 +1,20 @@
 {
   "success": true,
   "today": "2026-12-30",
-  "updatedAt": "2026-12-30T16:29:24.998Z",
+  "updatedAt": "2026-12-30T22:25:46.303Z",
   "events": [
     {
       "date": "2026-12-31",
       "articles": [
+        {
+          "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
+          "source": "Ville de Paris",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
+          "publishedAt": "2026-12-30T19:35:35.000Z",
+          "severity": "info",
+          "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
+          "content": null
+        },
         {
           "title": "Agenda hebdomadaire économique international du jeudi 31 décembre 2026 au jeudi 7 janvier 2027",
           "source": "TradingView",
@@ -13,15 +22,6 @@
           "publishedAt": "2026-12-30T15:43:06.000Z",
           "severity": "info",
           "titleZh": "2026年12月31日星期四至2027年1月7日星期四的每周国际经济议程",
-          "content": null
-        },
-        {
-          "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
-          "source": "Ville de Paris",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
-          "publishedAt": "2026-12-30T13:33:37.000Z",
-          "severity": "info",
-          "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
           "content": null
         },
         {
@@ -44,8 +44,8 @@
         }
       ],
       "places": [
-        "民族广场 Nation",
-        "香榭丽舍 Champs-Élysées"
+        "香榭丽舍 Champs-Élysées",
+        "民族广场 Nation"
       ],
       "districts": [
         8,
@@ -57,71 +57,15 @@
       "status": "recent"
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "articles": [
         {
-          "title": "Habitation, auto : combien la taxe émeutes vous coûtera dès vendredi, selon Olivier Moustacakis (Assurland)",
-          "source": "Capital.fr",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSDNCeUZxc2NfdGFucUphb0lSbG1DQWdtamtmd1M5dE8wTjBXQWcxSjJLbE5aenBtQ3M0TG81Y0NVblZlRU9TWnp6Z0lqaVNEZ2J2Rm45NlFoNHlUQ1pUV1gzOXFNT3hYV0xtVmwyTlh6Um90VEhYMFdJNFp1c1BBZGxTWnpQRi1DQXM1cUdvd0FiV0V5QWhxWUx0VTRlaFlGS0tHUW5GUVlFT2czelRIRllhcm1sWUJyQmJJWjVvcTFiaWt3X1gwb2pBTGpoQUwtQ0dLZjVfc1JVUG1xeHphV0tJX0Nsdw?oc=5",
-          "publishedAt": "2026-12-30T09:02:14.000Z",
-          "severity": "info",
-          "titleZh": "房屋、汽车：奥利维尔·穆斯塔卡基斯 (Olivier Moustacakis)（Assurland）表示，从周五开始，防暴税将花费您多少钱",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-01-03",
-      "articles": [
-        {
-          "title": "Les personnels de cabine d'EasyJet au Portugal en grève jusqu'au 3 janvier, 280 vols annulés",
-          "source": "Yahoo Finance France",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVE5TNFU5UEMzQmVvdTJIcURlTi1qMGgtR0lNQjF6dTBLSm5aWnh5M2RmV0NlRS1KZEg5VHI1S2dlRmpwUkpYcmM0SlBJQWttR3Y2cEJVc2tKamptdklLbVhua3R1ME1OcVZzQmxnWHR5NDh3WHFJYlI4bk9vWEQzUGdBbXhfZ2lOeFZaQWVPN0FoMTRlYVZqQUtadC1oOU9pZjF4NmZqQmg0TkE?oc=5",
-          "publishedAt": "2026-12-30T09:25:00.000Z",
-          "severity": "medium",
-          "titleZh": "葡萄牙易捷航空机组人员罢工至1月3日 280个航班取消",
-          "content": null
-        },
-        {
-          "title": "Grève des membres d’équipage d’EasyJet au Portugal jusqu’au 3 janvier, 280 vols annulés",
-          "source": "Euronews",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUViRjlXSW1aa0dqVS1YVjZmT3BEeGlOMUZELXliSWdsVUo5WVpBUmdiek1CVnMtVGVoV3otRjZtLUg0STVhMV9IU2VkUl9ob2p1TENRNi1NaGpYdnYxd0Fha1VaMENpOFF0SVMxZ1Y0U09sUlpUZmhZbUlCb3BYY25ha2JmNUVuZ1dad2hkVjFpQnNEd3JtVTFUUzJQVWNWY29lZlJzbERUdEJLd2EzX3pFdjk5WWRFa0E?oc=5",
-          "publishedAt": "2026-12-30T08:25:47.000Z",
-          "severity": "medium",
-          "titleZh": "葡萄牙易捷航空机组人员罢工至1月3日 280个航班取消",
-          "content": null
-        },
-        {
-          "title": "Les hôtesses et stewards portugais d'EasyJet en grève jusqu'au 3 janvier, 280 vols annulés",
-          "source": "Euronews",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0o2dGZ1MzZkWG1KVHNoRDlxZTg3aDNvQmdtenIzSFo1T2U5NHV3TlJic1FPN3o2QjU4WFkxdTNheEhXcmVxNVozN2Q1ZURqd1FESTRXNExyaXRJcmVwanptTEhldnBoYXhkZjJHS052RDRNRHdLejNCclFyV3dOaUhBOVNXZDhDVHJNWU1VR0psSHZKclpKS2JTVng0dDVNVlpXV2pwVkZPOTF4ZXBTWVhXZlcyT29kVmQyVDBJRQ?oc=5",
-          "publishedAt": "2026-12-30T08:25:47.000Z",
-          "severity": "medium",
-          "titleZh": "葡萄牙易捷航空空乘人员罢工至1月3日 280个航班取消",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 3,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-08-15",
-      "articles": [
-        {
-          "title": "Grève historique chez EasyJet : plus de 100 vols annulés et des milliers de passagers bloqués pendant le week-end du 15 août",
+          "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
           "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rN3VCRGRUZDFKVmdfS0FpNk1LQjNaSG5iVmdNMTNnbG52X0tDazV1OFFsUXY5WFd3d0xVUUJDUXdzMTg2MC1aSXZHTTVuSy1idzBIU2ZfNHFhM21FM3BTSTBXZ2Nkenlxel94cg?oc=5",
-          "publishedAt": "2026-12-30T09:30:41.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+          "publishedAt": "2026-12-30T17:46:59.000Z",
           "severity": "medium",
-          "titleZh": "易捷航空历史性罢工：8月15日周末100多个航班取消，数千名乘客滞留",
+          "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
           "content": null
         }
       ],
@@ -132,15 +76,34 @@
       "status": "recent"
     },
     {
-      "date": "2027-12-30",
+      "date": "2027-09-28",
       "articles": [
         {
-          "title": "Que faire à Paris aujourd’hui, mercredi 30 décembre 2026 ? Nos idées de sorties",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZHNuOTlGYklOWmFCeVpnY05maU1LTkxjNXJaUlR6dFA4SUxubHdFNTVyZVM4Z1lVeXI4V083N1FnRWxaeTJvLVFrZW54ZHJwTnkzZ2pnZTlZSm9nYW1nSkNlcXUyTkRMaXpqVlpXdHI4MFcxZ0ZQdWY2VjR4T0Yyd3c5ZG9DVGtHb3RzYUxpZEtJalZnREdITjVRZEUwWVBwZFhuLW8xVGZ3emIzelFlVGJMT1ExTzlqSGRkaFk4WmZUaTNsTjlDMmNjTXIyTUFLeEVv?oc=5",
-          "publishedAt": "2026-12-30T11:05:56.000Z",
+          "title": "RATP : la grève illimitée de la CGT débute le 28 septembre",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnczQzZPOHZYbjE4Yi13MnlDLVNvM2pQOFlYcnBBZUFheTNBeUlGdnUxWnNKQ3NuQXh5TFVrRFlKSzhrZy1IM2lEc1lUMmRmSDg1QVFwLVFUZWJmbjExSkVaWDRtWnliNnc3Z0N5c2FaZzJUR3pFa2UzR2RuQjAxWWo2NEZILTNvTXJiYkxZaDI?oc=5",
+          "publishedAt": "2026-12-30T19:13:50.000Z",
+          "severity": "medium",
+          "titleZh": "RATP：无限期CGT罢工将于9月28日开始",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-12-28",
+      "articles": [
+        {
+          "title": "Cuba — Solidarité avec la population, mobilisation à Paris le 28 décembre 2026",
+          "source": "Pressenza - International Press Agency",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXJfNkl6VzFSRU1HcHZDbVJlemZmZ0pkMGwzZV83dE5VVVVEVklfWEdScDV0aGRXZzAyS0I4YXNFUnQ3NnpwSmlvV0xfQ0N3OGlKbmZTZGFUNHY0VTMzcEk5OUExQ1JOaTllUGxua3lwLTE4ZTNwUHV2YUg1bEpudjhjakF0MkdZT1pnRk9PYmR1U2R3SVdVeXhyakh4ODBCeXdjMVpCOFRVdG1McjNZOGV4VQ?oc=5",
+          "publishedAt": "2026-12-30T13:23:01.000Z",
           "severity": "info",
-          "titleZh": "2026 年 12 月 30 日星期三今天在巴黎可以做什么？我们的郊游想法",
+          "titleZh": "古巴——声援民众，2026 年 12 月 28 日在巴黎动员",
           "content": null
         }
       ],
@@ -154,21 +117,156 @@
       "date": "unknown",
       "articles": [
         {
+          "title": "Blessée en sautant d’un balcon ou d’une fenêtre pour échapper à des coups : faire reconnaître les violences et être indemnisée",
+          "source": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlGTm1BM3loanVYZDJmcy1XY2k0ME11ZkdHaVEyRFdCczktXzZTU3hjRWpNQ3diYjY4U1NVUzRDQWlEZ093eGt5c2lxVW9tME1QNV9MZXRIaFpXRlM3d1FoS2tnZElHZUhWQl9Pblp5RFJjZy1yZGp0Q3EtcU50MlVNLXRaSzc4eURwTmNzMW1objdrUkdHbExqd1RQcWFqczhoUVFrczBvWkkxdFFYUE5fSQ?oc=5",
+          "publishedAt": "2026-12-30T21:53:00.000Z",
+          "severity": "high",
+          "titleZh": "为躲避殴打而从阳台或窗户跳下受伤：承认暴力行为并获得赔偿",
+          "content": null
+        },
+        {
           "title": "La garantie « émeutes », le dispositif pour indemniser les collectivités et commerçants, entre en vigueur ce 1er janvier 2027",
           "source": "Ouest-France",
           "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVXZDQ0ZiT0NJTjU1aHFtZFRHazNpYlVEdHZ5SWtwcVpmYU16RDJXUG5uYS1SWVoteWNmVUNpR3VJeE1nUldOczJjUlhVc2VRZk50VWRiZGl4UUtUX25ZWXBlemxhM0FBXzZPSFJwWHZ4NHVsVDA4R3VNOXhqeDE4WlpnT1JPeWdsRkphSjBWeXdXS1JzM1RsSjdNbF9Xa3RCeEZ3ZC12NU84bXRfYmlWN01WYXlnQmFEaXUwZWVFaW0ya1ZHc3BNWFdKNDNyZzFFVnFPMGVoUFVWQlBwOFpKSmxnZU9FX09Lel9xM0thTWxDN3pzYTg0RTkwVHlYWVRualBPTWFsSVBXbFYxTWFUdnlqWXRIVE9XNUtIOUkzTzlBMXVNQU9MYThRNA?oc=5",
-          "publishedAt": "2026-12-30T15:48:43.000Z",
+          "publishedAt": "2026-12-30T21:48:43.000Z",
           "severity": "info",
           "titleZh": "“骚乱”保障，即补偿社区和贸易商的制度，将于 2027 年 1 月 1 日生效",
           "content": null
         },
         {
-          "title": "Didier Lallement nommé «expert en sécurité publique» dans la nouvelle commission de qualification des émeutes",
+          "title": "Une coalition arabe israélienne réclame une enquête à la Fifa après des chants racistes scandés par des supporters du Beitar Jérusalem",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNckFCbUxneTE3aWtVa05wNjgtWGVwTnpiSEprRVRTazlUN1dHMGNUYS1TSWlvX0JTLVViRWw2dDBSNlFpQlg0LVNpMHo1V0k4VE1NWFRBckJtblFFamFWeXRrZF9fZUVKaUtRRWtpMmRzRVNZU0NPVDlGbEFUN1czVGdya1h0djdkeDFNMmpwdUdjY29jX2F0NWppdEJrX2lPZHpBN1VmV1dzVzFfdXU2WE9NeHo0dlRVdGlnYUNrRGNyRV9PbFpINGh0NVZwc0pXSXdiSlpsMUZzSFdwaEY5VUdIVmVPMS1CQzNCSWN2TDdraUJsMXZEdDdrV0VERnlXZG16UTZxcEpaQkVWZlBNX0NUUFJQenNpSlpicWN3d0RYNFNNOFV1bk1PWko4cEdCa0VaaWJmWlYxRmVzaXpn?oc=5",
+          "publishedAt": "2026-12-30T21:29:53.000Z",
+          "severity": "info",
+          "titleZh": "以色列阿拉伯联盟呼吁国际足联对耶路撒冷贝塔支持者高喊种族主义口号进行调查",
+          "content": null
+        },
+        {
+          "title": "RER B coupé au sud de Paris : ce que la RATP dit de la réouverture",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZzMxdWpMSzZkcldxTWhJWjlMM1lHNHRhQVV2YTNEeXE4Q2pseE4wdE9mNWJRN0NFUkl2dW9ycEFycW85Wm5LU1B1NHNPdnU5TkcxakhIUU9Mc2lhbC1GNDdwRGF6d0JLTnVqekVXMC02TnQwbGxnSTA3QmlRQWRJVGRwT0NSVVR2Tk1NTzh3aU92bEJvVUlTVVFhRWhBT0RPSTU0N2RBZU1HM2RNSTdLbGI0a0c0Wm5aZG5XQ1dLNjltc1VmSXFj?oc=5",
+          "publishedAt": "2026-12-30T21:07:40.000Z",
+          "severity": "info",
+          "titleZh": "RER B 线从巴黎南部缩短：RATP 对重新开放的看法",
+          "content": null
+        },
+        {
+          "title": "Didier Lallement, ancien préfet de police de Paris, siégera en tant qu’expert à la commission de qualification des émeutes",
+          "source": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONDl6Wk5SeHBoZXNXV1ZqMVlTaWVudmc4N2hLQmRWR1lqVmVVY3lseWhsRGpxSWRZWEs2LUVKY2txZ1BQYVVPY2NzVXJ4M3pwdUFrU1MxajlPZFpILUMySjBCVGdsc1dpVDhqdmhnaUdia0FBZzE1NVZwN1FKT0tCZkRpSFBsUFNJZFFBajJUZjFVTlp6c0JVNk50aGtvamVmMFdRdERIODljU1BEd0RiX2h0RThzVE84VHA2RG5ZNzlPY0kyVEVFZlJ5dW9veXNwQzNSXzNHb0p0SEVsclF4bVZfdW15NEQzdm9BMEpsLU9RZjlpX3JVSXpPb2t2MDFtRHlNeGJtbDN1d0VvN0lxQ3UwU3hlcms?oc=5",
+          "publishedAt": "2026-12-30T20:30:41.000Z",
+          "severity": "info",
+          "titleZh": "前巴黎警察局长迪迪埃·拉勒门特(Didier Lallement)将担任防暴资格委员会专家",
+          "content": null
+        },
+        {
+          "title": "Garantie émeutes : l’ex-préfet de police de Paris Didier Lallement nommé expert",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTHVPZXdzMWxmeU9sb1FGMzctalJSUXQzTzdkYmJkNVNXZ3dLemkzSVItNmZ1TkdUWERjT2hkV2g1TnRCNkhzNEVBeVA4eG43WkYwMENjMU9ualowLU5hTFR2T1NLVU1lZGFPZjVPOEFuaHdMeHhXbXozVEpNdl9VbGE2TUlqMzBaUXZrNzBEZU1FbHhoM2U1NFJaN1A5NUEzcGw3N3piOWZoVGozNjZhTXloYXU0T2JVVHkzWVZSSnBWUElOcGc2QUltTjJqRm9ZdDRPWkRQM1RlNVQ0NC03VHhuY0lNRjBzSVJHM0pR?oc=5",
+          "publishedAt": "2026-12-30T20:12:53.000Z",
+          "severity": "info",
+          "titleZh": "防暴保证：前巴黎警察局长迪迪埃·拉莱门特被任命为专家",
+          "content": null
+        },
+        {
+          "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
+          "publishedAt": "2026-12-30T19:59:50.000Z",
+          "severity": "info",
+          "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
+          "content": null
+        },
+        {
+          "title": "Tel-Aviv : face aux émeutes, des habitants s’enferment dans leurs abris",
+          "source": "Stéphane Larue News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEw3eGR0Wi1tbHJuMjZtakFCMU9QMVRPRGxKaGlsN2NRd0N0WE9uQmt5RmdjbTU2ZjBTV2dWT24zamFaNVljYWFOWGdUc18wY24yMVhQN1Ztd1VRS0x1OHMxUHpUVFRaLWtRX0ZDaEQ4N2FQamppUWJlUThWbWFxZ004d1hVcnRnbjBHckhkbUk3MUxta0RDZGV3?oc=5",
+          "publishedAt": "2026-12-30T19:39:06.000Z",
+          "severity": "info",
+          "titleZh": "特拉维夫：面对骚乱，居民将自己锁在避难所内",
+          "content": null
+        },
+        {
+          "title": "Colère sociale, défiance envers la politique… Ce pays éclaté qu’Emmanuel Macron laisse derrière lui",
+          "source": "Le Temps",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQODNESG1FS1FwOFg1WW1KX0F1Z1prUDJhRXpvNk5lWUYtUmk4dEJmQ2VDV2MxYnpGX0dqdXlvTHpwU1VJSy1PcmVBYU9ZTE5pVE1POFRMR3BabG1EZWpfTk41eDcxM1J5Qjd2VzlNSm1uYkhjMEl3ZUVGN3pMbWpNWDhjNGZoUFZyLWVOYjQyakQ5bnE5Vk1MdGVmdzg4SF95Y25rbk9TOFh5Wm5uMEt3bHRpR0w2LW1SOHUyMV9sbXNPbFlLbmh0ZWJEaGtyUQ?oc=5",
+          "publishedAt": "2026-12-30T19:36:13.000Z",
+          "severity": "info",
+          "titleZh": "社会愤怒、对政治的不信任……埃马纽埃尔·马克龙留下的这个破碎的国家",
+          "content": null
+        },
+        {
+          "title": "Didier Lallement, le «boucher des gilets jaunes», nommé «expert en sécurité publique» dans la commission de qualification des émeutes",
           "source": "Libération",
           "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQX0N4NTBpQkNPb1VwbVJrOGVRRzRRTHRNSmVjZHlhZ1EwTlowUVlrYVJYeERzZFFCd1VtZXpuOUNWV3VQemkwZVVPODUyd19VN1lIbDBzQWZZNUp3SkJUSWRfVnBMV3p2UUd3bXgtNzJRd0YtZXBfUklVdmM3djlIbzBPNzhNMmk4dnRkVmdjRV9tR0lXWm41a2wxQnZRZjNoSGNfMXg1bHJlZlpLUGwzZDR1cHRWYW9KT3M3YlNBUVRFY0VacDFUdFRaWk1tT1FzRFpCeFlSOHNhOVVsZEdEOWRjV0JUUkp2WFZzSDRIZ3hyRnJyM3JZeE9SeFEzamtodmZNem1GRWt0VDFZZTJtd3B4QWNWNjZILUhNam1B?oc=5",
-          "publishedAt": "2026-12-30T15:44:19.000Z",
+          "publishedAt": "2026-12-30T19:14:00.000Z",
           "severity": "info",
-          "titleZh": "迪迪埃·拉门特 (Didier Lallement) 在新的防暴资格委员会中被评为“公共安全专家”",
+          "titleZh": "“黄背心屠夫”迪迪埃·拉门特被评为防暴资格委员会“公共安全专家”",
+          "content": null
+        },
+        {
+          "title": "Violences dans le Morbihan : le tribunal ordonne le placement de l’enfant de la communauté des gens du voyage chez sa tante",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRDRwT1NrVWJDUVFXb2xzZTIxbk5Vd29ZZEJjYlpwX1gwWXhNclItMlhqRnh0Z1ZENFJoY1k2ei1ubW5hQkFNWlFPZWtQN2lnM3RId3hlOTRSaTQ4akxaY2s0ZUYxUkhGTDFrOFhrZXNwQXBMbDllMUl1MXEtS09BT2hvUm12UTk4NURoNENtNGhkeEZLM1ZpMjBtTnVEVjFZYjJ1dEJGWmRONWw3ZmdUWVdUbU9pLVQwV1BxeWpqTDR1dVNNQXpGNXFLZjZXNnk2dzVlWU9xQTJ4eVZzRzVuRlhVaTBsVUNyNUdPVVFBYUhUeFpUUVFkLUlIa3UtRmwwM3psSHhBUkJua2R4R0Q3UXc4cHFSWmRpZFk2dHR4eElIWFZqUjh1NA?oc=5",
+          "publishedAt": "2026-12-30T18:52:08.000Z",
+          "severity": "high",
+          "titleZh": "莫尔比昂省的暴力事件：法院下令将流浪者社区的孩子安置在他的姑妈身边",
+          "content": null
+        },
+        {
+          "title": "Un centrafricain condamné à du sursis pour avoir tenté de violer une femme qui avait son nourrisson dans ses bras à Montreuil",
+          "source": "Police & Réalités",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLWhWQ0N3QVI2aG56MmZlTmgyUjJ5SkFnN1l2Tkt4TDNrN0hwMFByLVpCX3Z4OGN3N0NHbmkyVnJWc2V1QVNXa0ZJbzdfY0NfZzVXb1RuMWhuNVRqck9BLTN6UGlVMWY1cWRIbW1PUW9ROTlQeFI1c19ZWlRDTEc0dFRoUWk5aDI5LU9fd183MVJ6ZGVDTkdNWWRWdlBzZG9mNWkwM1NUd2NQS1NiVW9QN2tpR2h1c084eUgxMmZWNWl1T0k3YnBLQXQzWkg5WnBSVXI0SVBhWmdoTXdhQVFZZHNtWDVpdU9XYUFtWFJFQU0wM3AtbmtXVVdB?oc=5",
+          "publishedAt": "2026-12-30T18:20:36.000Z",
+          "severity": "info",
+          "titleZh": "蒙特勒伊一名中非人因试图强奸一名抱着婴儿的妇女而被判缓刑",
+          "content": null
+        },
+        {
+          "title": "Israël : le président Isaac Herzog fustige les attaques « répugnantes » qui se multiplient contre la minorité arabe",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUTdMSkd0aVJLaTR0YUdqNnJsNEJORWhMUW9UcFh1amF3NDJVMzRlOWpKcXhRaWJray1FVnoxOUJDWldGbGtHTkc2TS1zcnQ0aWRQdXlMTVNvNnlOUlpsdV9fY0lfMjhHZG5udUk1UjFuT0hwODAxQm5YOXZKVEtSUmlmQVBUT29HYlZIYk1NUk41RE5mcWZwQ0RFbDdaOWhSVjZEajZVeVVHSnVTTnN4WlVGX3ZRUTkwTzgyY3RwMlEtcTdCU0I2RTJUM2thZHVBbTNOZmlUcGI0OS1CaHNGUTg4SElZT0xOZDY5cnQya2dQTjlNN0R4UFlkRUhzeHZFRXVhWTJMVldkOTFTNzNkdW5SMzVwWk1fY2pjdGo0dWdGUUtZ?oc=5",
+          "publishedAt": "2026-12-30T18:03:59.000Z",
+          "severity": "info",
+          "titleZh": "以色列：总统艾萨克·赫尔佐格严厉谴责针对阿拉伯少数群体的“令人反感”的袭击",
+          "content": null
+        },
+        {
+          "title": "\"Garantie émeutes\": l'ex-préfet Didier Lallement nommé membre de la commission dédiée",
+          "source": "LCP-Assemblée nationale",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVlwWkVTN093bWk3c1plYVprdUlmbHV2cnoyOVd0RmVyeXR3bE5wU0NWeUhkTVRaQUNZdi1YcnRrQ1UyOW9ocUJNcDdIWG5PVjhqb0c3X3dFRHd5UkpqUWhZVjQ0cDFVUl9aeWdjbUpsSS1hRkZKZUFrN3VlMGNKS3EwVEgxa3RES2VGY2JvU2RGXzNDb21rNHZLbHBBYmpLUzdzWmlrSHhneTNH?oc=5",
+          "publishedAt": "2026-12-30T17:40:13.000Z",
+          "severity": "info",
+          "titleZh": "“防暴保证”：前省长迪迪埃·拉门特被任命为专门委员会成员",
+          "content": null
+        },
+        {
+          "title": "Aucun TER ne circulera sur plusieurs lignes des Hauts-de-France, ce 1er janvier 2027 : une mesure \"en prévision du passage de la tempête Eric\"",
+          "source": "France 3 Régions",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZm5nNnJtZFkwMGdXbUZQdFd3SVhnY3B0SXhRN1VZV1dMVDZ5MHZYamlBaFV1ZjJub0pfYnd4U0pRQjBPY1hITEZQQ3dGYURHcGlhemhCTkxLdmpoTnZSWDEzdXMzWkxrU1YwaEpGQzNxSWlWYnZ0QzdScC1ZUFYwaXNpamJqZjg3RS1ucEZRRFFVSzl3Ymt6LTZVZGZHeVp5VDdiMWkxQUdFSnEyckE2bVhvclgtM0RQYkNnQTFTX3JnNWx6RWkzODlLUjNsUFR3YXdiZG5ob1h1Rk5mWHYwT2ZlMzRiRmV5ZklDVzVyMjhMdXFoRmFkVEVJX3ppU1JhYS1iWVdXaU9FeUdTVWVMdTBaT1hwM2JOdmQ4b29aVkYxY011ZjBpaDl3bXZudkZlNWZV?oc=5",
+          "publishedAt": "2026-12-30T17:21:12.000Z",
+          "severity": "info",
+          "titleZh": "2027 年 1 月 1 日起，上法兰西省的多条线路将不再运行 TER：“为应对风暴埃里克的到来而采取的措施”",
+          "content": null
+        },
+        {
+          "title": "Un slogan israélien: «L’Europe est foutue» par Linda Dayan",
+          "source": "Le Club de Mediapart",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnVFRzhnX1FuV3oxUlM2dm5LQVJhN1lXSDFCMTl4SHRfTno4ZWxKZzk1WEdPYThzNWRtVzZLbFEtMXB6NWxDenhjWFk1amNvaHVJbEtDMURURHRlWWVGTVlHOE5zS00tRGhBQWJaSFJ5TVVRNjhiSlpPUmp6N3dVc2o0ajNxeXNQWjRCMzctU0N3Smlqa09NcE5LVV9acUtESVR4LTZjVi0yZw?oc=5",
+          "publishedAt": "2026-12-30T16:47:21.000Z",
+          "severity": "info",
+          "titleZh": "以色列口号：琳达·达扬（Linda Dayan）的“欧洲完蛋了”",
+          "content": null
+        },
+        {
+          "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
+          "source": "https://horticulture-abadie-pyrenees.com/",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
+          "publishedAt": "2026-12-30T16:02:58.000Z",
+          "severity": "info",
+          "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
           "content": null
         },
         {
@@ -208,21 +306,21 @@
           "content": null
         },
         {
-          "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
-          "publishedAt": "2026-12-30T14:59:18.000Z",
-          "severity": "info",
-          "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
-          "content": null
-        },
-        {
           "title": "La garantie émeutes pour que des quartiers ne deviennent pas inassurables",
           "source": "20 Minutes",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWnp5RThzOGNCRUJvMUtKTzc2UUIyY0lzV0NUNEhQMFRhRXE1VEcyQ21FbGpkN3Y3bmZrQ1A1SktNSVk0MV9LOGU2bVVBUlZVX09LVkE4d1JheVRkTFBtVDQtaHZtTVFqSk1TWVpOMUVPUm56SE5HVjZCNTZsRHZEdVZ1OWdoTTlNWGttZGtnQVlDZnFSWVpMVkY1WDRVMFJBdFZGcWhVZzRONGcxSDJDMTBUOFY3ZGR2S2ZwcnRvNjZRRkU1SW9tQk1zTi1QNy1QVE1rZ293N3c?oc=5",
           "publishedAt": "2026-12-30T14:40:00.000Z",
           "severity": "info",
           "titleZh": "防暴保证使社区不会变得无法投保",
+          "content": null
+        },
+        {
+          "title": "Tempête Eric. Aucun TER ne circulera dans les Pays de la Loire le 1er janvier",
+          "source": "France 3 Régions",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOExHTHVvd1A0cmxma2U3UjJMOU1DZWJiQnI3NXBGZjItOFhjMjlmdzlKNk9rY0hoZ3FPVHpyb045aTM0M2k2VDRVNGpldGhzalJzX240VmRoYU1OTTdOdDJQQ1ZHbHhPNEpnU0pYeW05dDlXNjBRbXZRM2NSUlhBLTluM2ota2N3cVZMUlcyNzZlNDVQS3diU0ttN1RYVTlEbEZJWmRyQ1NkMk9CbC1sREE0bGZ3OGk0TGM5NUp5Nkx0Y0dmWnFqVEFqOFdWTVdiclY1MHVoWHRBVUU5VHNvSjRrem53NlhYM2JvNFVwSURMZVhvelpuSlhLM1k?oc=5",
+          "publishedAt": "2026-12-30T14:25:39.000Z",
+          "severity": "info",
+          "titleZh": "风暴埃里克. 1 月 1 日，卢瓦尔河地区将不再流通 TER",
           "content": null
         },
         {
@@ -285,7 +383,7 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckZBVkhabXUxb3ExRExXOEtiNF9NS3ctaXRwVlZVdnA0ZjFjSnRxMHVnMDJIV3ZsTnhZNEJBdk9vT0FMd0xhWjdmNW1DSGR3UHA1R0dIeUEzdktHRHRVRE51Wkk0YWxUbHBEeDhBR2FJUEhkMzh6UnhFalhiLUhzOUhCTHprbVduQ3l1czVZaUNMNXZ2d2c?oc=5",
           "publishedAt": "2026-12-30T13:02:00.000Z",
           "severity": "info",
-          "titleZh": "莱尼·克拉维茨 (Lenny Kravitz)：巴黎暴力入室盗窃案一年后，遗弃的珠宝、DNA 和三名嫌疑人被捕",
+          "titleZh": "莱尼·克拉维茨 (Lenny Kravitz)：巴黎暴力入室盗窃案一年后，遗弃的珠宝、DNA 和三名嫌���人被捕",
           "content": null
         },
         {
@@ -314,148 +412,200 @@
           "severity": "high",
           "titleZh": "拉巴特大主教红衣主教克里斯托瓦尔·洛佩兹·罗梅罗因性暴力指控而辞职",
           "content": null
-        },
-        {
-          "title": "Candidat déclaré à la présidentielle, Teddy Riner dévisse dans le classement des personnalités préférées des Français",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZHI5ZXhyMnFCQ2c5a1I2eFJBY05Bay1qSnlOMlF3cWFpRGpoY04zWnp2Z3Fxd3R5VmxnVkVOMWdfNGxZMTh4QVl2X1NQWGxpbmdZY0l1REJ5SzJlRWxGZy1DYnd0Y0tteVZpMjZaN0lSX1p0NS1BMzdYcU1HN0VSZXRsb2ExY3BMWGZjeFU0RE1xMlEtS1dIRlNBa3AtbVZ6bmV3blBMSng5Ty0wR1BudTVndWhMQlBCZkFDVEdCa0pCMmp6QjQteGNsQ3R6U2o0a1M0NG5YVUJ1MHM5eS1GTmtTSW5jYUVFUlZtMEhMMTUwMEFkUVlXX1UtSmVjSncxRDJCei0zWVdGdmhJYk51NUlMTnNkQmx3cHQyb2dJTU0tS1JVT1ZVOWlsaUFFT2Q4eE9r?oc=5",
-          "publishedAt": "2026-12-30T11:55:48.000Z",
-          "severity": "info",
-          "titleZh": "被宣布为总统候选人的泰迪·里纳 (Teddy Riner) 跻身法国民众最喜爱人物排行榜",
-          "content": null
-        },
-        {
-          "title": "Vatican : l’archevêque de Rabat démissionne après des accusations de violences sexuelles",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQa0ZuMV9LQzl5SkU4UjYxanZDaWtHYlFISUZWd3BHMzlwbkM0ZlBTeXNTYjlPQ0wzejktVnFyZUZ1TE1sb0FtVXdTNWo3ZlFhVVNFODFPVHMzQ09XNTNCVUlvc2w3N0lPLUc3SmNxSEFmc3F3cDNFa3pTMFZZZ0wwQnppUDVoMHViNVpnbmM2Ti1INmlsNW1pek9kOFRhd1kxNmltZ0syZU55a1AxMkRrbC1BN3lldlJMNHNuSjVVYXhxLWFvUWpwbFI4TFcxMHR2VklxX2pkWGFIVVJkVUZwd3NtWUdtR0Myd0habFhxRkRqUnhoRkdNSUVn?oc=5",
-          "publishedAt": "2026-12-30T11:35:45.000Z",
-          "severity": "high",
-          "titleZh": "梵蒂冈：拉巴特总主教因性暴力指控辞职",
-          "content": null
-        },
-        {
-          "title": "Grève dans les transports à Nice : des perturbations sur les lignes de tramways et de bus",
-          "source": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1hGbmZrQmFPQi1tSS10YkZ4N2FOTlZDdG9zZmxnT3VHRFpBRFBDUmRJdFFWU2N6UTZtazd4cHFyZUVISG1hQTVxbHBGbjI2ZjVXTWl1ZV9vSVY4MzhfM3YtTGVUTUlaTWhPTThrdk5EcUtvSDRma1VhQjZZZXhzWmVOdWdYcWZfRHN3TnlOS2FlYlZBU2dhd3Fn?oc=5",
-          "publishedAt": "2026-12-30T11:27:00.000Z",
-          "severity": "medium",
-          "titleZh": "尼斯交通罢工：电车和巴士线路中断",
-          "content": null
-        },
-        {
-          "title": "Chiffre de la semaine : 156 féminicides en France en 2026",
-          "source": "Le Courrier de l'Atlas",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1pOUjVCY3FuTm9ROTMzVHZiM0VDbDI5eXhyZDJYX2NmNy1VdmY3b3RBVFJJUHZiZU9WeFFSOTdHV2hacjZZbVFvYUc5MXl5LUhfOWNIa2o2TVF2eE1fbFAxOFhuejlwNjJBWUtRVlpkRDJCa0c5MHhaY0FublBaMGdST2FpbmtpS1ZPeDc2N2IxSjd4?oc=5",
-          "publishedAt": "2026-12-30T11:21:18.000Z",
-          "severity": "info",
-          "titleZh": "本周数字：2026 年法国发生 156 起杀害女性事件",
-          "content": null
-        },
-        {
-          "title": "Nouvel An à Paris : une « safe place » sur les Champs-Élysées pour accompagner les victimes de violences sexistes et sexuelles",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSldlaE5XOGhuc2lkcGZ1dFc0ZE14R2Zad2JnQlp5YmJhYlY5Q0ZBaThPQnpXaVlWXzBRSGhRZU40VlZHMVMtWDZiZnZMaUhlekhWX29zbmRxNE1yN3lFcVRHX3ZUZFBlS0tJQ2lvdGZjaUpEYzRxNmd4OGo2QXFnUm1yVTZDZjVKSW1DRTVhdFNvbmpfRjAxem1rMXRMSjFYVWNlZ0hPWWRIRERYdk9zSUFwM2xMd2tTcTdfTjN0OFRVNHU3ZXZEaW1TR3dVeXhRQmh0bFVFNVRNaHVLUUJjUHpDRHFhUTRxVUplVzRkcDVnTWZUbWVoR0NwaEplT3BERmpfb1RlX0M3bEpqX3hNVGl3cUYwMkdzVlh0c3A3XzZjaW8?oc=5",
-          "publishedAt": "2026-12-30T11:04:27.000Z",
-          "severity": "high",
-          "titleZh": "巴黎新年：香榭丽舍大街上的“安全之地”，为性别暴力和性暴力受害者提供支持",
-          "content": null
-        },
-        {
-          "title": "Grève easyJet aujourd’hui : 280 vols annulés au Portugal, la France également concernée",
-          "source": "infostourisme.com",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUZDOUFNczRoMUtMTXpmNGJDWXVjU1pqMngwcDFLYXE0V0U3OFNLdlhNUC04c1I1d2lrVW0wUE5DMGgtQjRBT0RJWVlaRmd1WDFVZ0RpazFoRUVkUXRsU2VhODhNRUxYUmZUeE80TkpvUldNVl9rUUJhNW9ycU9MdUpNMnZPV3dmOVpJSGIxdEs?oc=5",
-          "publishedAt": "2026-12-30T10:57:19.000Z",
-          "severity": "medium",
-          "titleZh": "EasyJet今日罢工：葡萄牙、法国280个航班取消也受影响",
-          "content": null
-        },
-        {
-          "title": "Un avion Air France reliant Paris à Miami immobilisé à son arrivée en raison d’une « menace anonyme",
-          "source": "La Voix du Nord",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeHFSNS13UVMxRXRRUFNxaW5LNU5LMlJBY0E1RUFqdkNUbFk4WGJjTUh3THUtSm81VmY5dzlYQUxxR1lnUkdnUXBiY29rVHJzUWVMd2ZORXpRMnoyOEJvRXh4WWVHTk5HbmJhd3JnektxOWk0WjhPX2M5Sy0yNTNseHQydmRSQXF2aFNJUUFlRklNLThPUVV0SzVtbnRGZmFTMTBVSkpZZjRpck5ULVlnSVp3Y1hyZUxXOXJxUWhlUVV2ZGJIbUJwZDNfcDFiQQ?oc=5",
-          "publishedAt": "2026-12-30T09:47:50.000Z",
-          "severity": "info",
-          "titleZh": "由于“匿名威胁”，一架从巴黎飞往迈阿密的法航飞机在抵达时停飞",
-          "content": null
-        },
-        {
-          "title": "Transports en Île-de-France : toutes les nouveautés attendues en 2027",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmxTTHN4dUFBLTZpanFMSlhCbTd1eWl2M21pcTFuNHUwMEJxeWQxcW5zdWl1YWpSOGNxdEpCUmZrVDRHS3BIUFNOT3BxSUkxQzJ2anVJdTh1anRqdmp5TnZOTWNLc1BhbTNURWllSDVTWU9pc3lWb2Y1aTFhYTYzeklwZWJ1N2JwUEN0SEFxMHR4Q0JBWHFzN1NObVdXZ1I0SVR0TVhyZ29pZzVKRlFXcXhaYVdkQlk2Yk9KMXZzWU5ROUtldWxGUmMzOA?oc=5",
-          "publishedAt": "2026-12-30T09:43:15.000Z",
-          "severity": "info",
-          "titleZh": "法兰西岛交通：预计 2027 年出现的所有新功能",
-          "content": null
-        },
-        {
-          "title": "Grève d’easyJet au Portugal : 280 vols annulés",
-          "source": "Pax Nouvelles",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRF8zb3NMSGdkT1lISUV3TktybVR5SDZCa3RFZHVQamM0bkRLb0VTd2VmMWt6S1dudEtSWW5yN2Y2eHJqTFJqdHhweEgzODRKYjV3UXhaSG80QU05QzliZFR4akV5b2pOMG5qRFJiZ3J3aVZER0c1ZWpCSTJTajBlQjVqc2R4R20xaEpIbk5FNFNQbWhuRmc?oc=5",
-          "publishedAt": "2026-12-30T09:35:00.000Z",
-          "severity": "medium",
-          "titleZh": "葡萄牙易捷航空罢工：280个航班取消",
-          "content": null
-        },
-        {
-          "title": "\"On s'en fout, on s'en fout pas\" : Le top 2026 des personnalités préférées des Français - 30/12",
-          "source": "RMC",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMXQ3YkVzWFJVaEhGdUlJNWhlYzVneTc0RTlCaldSbnRreFJsS3dfRVJhZ0lsWjVScUVOZnIyc3RsbVlVN3A4R1JZU1ZVU015ckFRamF3cWNQbkh0MFJoSHJhMktnb1VIem9PZFlYLVZKandwWWpmRVF1M3VtakRhRU1oUHZLYVdNc3BLSGl4aDRENzYtNEFIaTVwWEhTcm1vX0p4dHpqeUtaUVprcEpiQ25teW1CMGpWaExTOXFmV0JOdTFYMnZVbDMxYXhoZ3FBLVVjazMySVJiclA4SlJSc0dwdnBiUjZzLVIyZWVlbXpVWEtPcVhRNk15ZGQ?oc=5",
-          "publishedAt": "2026-12-30T09:04:21.000Z",
-          "severity": "info",
-          "titleZh": "“我们不在乎，我们不在乎”：2026 年法国人最喜欢的人物 - 30/12",
-          "content": null
-        },
-        {
-          "title": "\"L’émeute est devenue un risque ordinaire\": cette nouvelle taxe pour les assurances agace et risque de nous coûter cher",
-          "source": "RMC",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYnFvODZSa2tYZzV1UGx1aGR5LTJMRmplMzVDZEhJXzh3UkVudlBzVU9Uc29kR1VPYm4xWDcyLUdCNXo0UjdJRVJTSDRSVUxhQUZJWnhTYjJ5WDZvaGFFYjI4bzl1azl4ZldZbE1hd2xYYjRWYUs3QzFNT0xpejhBUk5FSXdrWVhiVkRIZlBPWk9NcUdGZWlSN2Z6UlpsVi1qUGFhc3VVT3FXYWtyUFU4RldJbWhZNi0zVEppRTAyZDJrVFJVdEdxaE5oM281QUdPNndIdzB5MXRrZElWSzU4NlNKM0c5UDRUVG9qSC1IOVhLemtVdmx4OGRnT1NjcHZqVXVOQnBRa25QbzA?oc=5",
-          "publishedAt": "2026-12-30T08:46:19.000Z",
-          "severity": "info",
-          "titleZh": "“骚乱已成为普通风险”：新的保险税让我们烦恼，风险让我们损失惨重",
-          "content": null
-        },
-        {
-          "title": "Week-end du Nouvel An : ces RER et métros qui vont compliquer vos retours",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYjExc09jZzVidjNOTHM5TXNGaE5xYUxpZlBEY1Z6bldvZC1BTTluMmxaRWRiazRDR2lwNlpvUGRmWTZ2bFdaTDB6cDhEZHlmWVA5VDkzNzdmWmdjWXBRLXk2ZVlKWXVMSzQxbU9FdnFCdnhqUFhZY2RPU0VzSE1ZSjMxeTZLTV8xSkJkVk5VUlZTeW94TlNLUHRST1ItbnZheHJCZ3ZfREgzNTIxQlo4b2t5T1hZT0paV250TktGSi1MMmlZckI3bW9PMUZVTi11RE03aVV4cVNMekU?oc=5",
-          "publishedAt": "2026-12-30T08:40:12.000Z",
-          "severity": "info",
-          "titleZh": "新年周末：这些 RER 和地铁列车会让您的返程变得复杂",
-          "content": null
         }
       ],
       "places": [
-        "歌剧院 Opéra",
-        "香榭丽舍 Champs-Élysées"
+        "歌剧院 Opéra"
       ],
       "districts": [
         1,
         2,
-        8,
         9
       ],
-      "articleCount": 30,
+      "articleCount": 33,
       "clashCount": 7,
       "status": "unknown"
     }
   ],
   "latest": [
     {
+      "title": "Blessée en sautant d’un balcon ou d’une fenêtre pour échapper à des coups : faire reconnaître les violences et être indemnisée",
+      "source": "Hassan KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlGTm1BM3loanVYZDJmcy1XY2k0ME11ZkdHaVEyRFdCczktXzZTU3hjRWpNQ3diYjY4U1NVUzRDQWlEZ093eGt5c2lxVW9tME1QNV9MZXRIaFpXRlM3d1FoS2tnZElHZUhWQl9Pblp5RFJjZy1yZGp0Q3EtcU50MlVNLXRaSzc4eURwTmNzMW1objdrUkdHbExqd1RQcWFqczhoUVFrczBvWkkxdFFYUE5fSQ?oc=5",
+      "publishedAt": "2026-12-30T21:53:00.000Z",
+      "severity": "high",
+      "titleZh": "为躲避殴打而从阳台或窗户跳下受伤：承认暴力行为并获得赔偿",
+      "content": null
+    },
+    {
       "title": "La garantie « émeutes », le dispositif pour indemniser les collectivités et commerçants, entre en vigueur ce 1er janvier 2027",
       "source": "Ouest-France",
       "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVXZDQ0ZiT0NJTjU1aHFtZFRHazNpYlVEdHZ5SWtwcVpmYU16RDJXUG5uYS1SWVoteWNmVUNpR3VJeE1nUldOczJjUlhVc2VRZk50VWRiZGl4UUtUX25ZWXBlemxhM0FBXzZPSFJwWHZ4NHVsVDA4R3VNOXhqeDE4WlpnT1JPeWdsRkphSjBWeXdXS1JzM1RsSjdNbF9Xa3RCeEZ3ZC12NU84bXRfYmlWN01WYXlnQmFEaXUwZWVFaW0ya1ZHc3BNWFdKNDNyZzFFVnFPMGVoUFVWQlBwOFpKSmxnZU9FX09Lel9xM0thTWxDN3pzYTg0RTkwVHlYWVRualBPTWFsSVBXbFYxTWFUdnlqWXRIVE9XNUtIOUkzTzlBMXVNQU9MYThRNA?oc=5",
-      "publishedAt": "2026-12-30T15:48:43.000Z",
+      "publishedAt": "2026-12-30T21:48:43.000Z",
       "severity": "info",
       "titleZh": "“骚乱”保障，即补偿社区和贸易商的制度，将于 2027 年 1 月 1 日生效",
       "content": null
     },
     {
-      "title": "Didier Lallement nommé «expert en sécurité publique» dans la nouvelle commission de qualification des émeutes",
+      "title": "Une coalition arabe israélienne réclame une enquête à la Fifa après des chants racistes scandés par des supporters du Beitar Jérusalem",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNckFCbUxneTE3aWtVa05wNjgtWGVwTnpiSEprRVRTazlUN1dHMGNUYS1TSWlvX0JTLVViRWw2dDBSNlFpQlg0LVNpMHo1V0k4VE1NWFRBckJtblFFamFWeXRrZF9fZUVKaUtRRWtpMmRzRVNZU0NPVDlGbEFUN1czVGdya1h0djdkeDFNMmpwdUdjY29jX2F0NWppdEJrX2lPZHpBN1VmV1dzVzFfdXU2WE9NeHo0dlRVdGlnYUNrRGNyRV9PbFpINGh0NVZwc0pXSXdiSlpsMUZzSFdwaEY5VUdIVmVPMS1CQzNCSWN2TDdraUJsMXZEdDdrV0VERnlXZG16UTZxcEpaQkVWZlBNX0NUUFJQenNpSlpicWN3d0RYNFNNOFV1bk1PWko4cEdCa0VaaWJmWlYxRmVzaXpn?oc=5",
+      "publishedAt": "2026-12-30T21:29:53.000Z",
+      "severity": "info",
+      "titleZh": "以色列阿拉伯联盟呼吁国际足联对耶路撒冷贝塔支持者高喊种族主义口号进行调查",
+      "content": null
+    },
+    {
+      "title": "RER B coupé au sud de Paris : ce que la RATP dit de la réouverture",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZzMxdWpMSzZkcldxTWhJWjlMM1lHNHRhQVV2YTNEeXE4Q2pseE4wdE9mNWJRN0NFUkl2dW9ycEFycW85Wm5LU1B1NHNPdnU5TkcxakhIUU9Mc2lhbC1GNDdwRGF6d0JLTnVqekVXMC02TnQwbGxnSTA3QmlRQWRJVGRwT0NSVVR2Tk1NTzh3aU92bEJvVUlTVVFhRWhBT0RPSTU0N2RBZU1HM2RNSTdLbGI0a0c0Wm5aZG5XQ1dLNjltc1VmSXFj?oc=5",
+      "publishedAt": "2026-12-30T21:07:40.000Z",
+      "severity": "info",
+      "titleZh": "RER B 线从巴黎南部缩短：RATP 对重新开放的看法",
+      "content": null
+    },
+    {
+      "title": "Didier Lallement, ancien préfet de police de Paris, siégera en tant qu’expert à la commission de qualification des émeutes",
+      "source": "Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONDl6Wk5SeHBoZXNXV1ZqMVlTaWVudmc4N2hLQmRWR1lqVmVVY3lseWhsRGpxSWRZWEs2LUVKY2txZ1BQYVVPY2NzVXJ4M3pwdUFrU1MxajlPZFpILUMySjBCVGdsc1dpVDhqdmhnaUdia0FBZzE1NVZwN1FKT0tCZkRpSFBsUFNJZFFBajJUZjFVTlp6c0JVNk50aGtvamVmMFdRdERIODljU1BEd0RiX2h0RThzVE84VHA2RG5ZNzlPY0kyVEVFZlJ5dW9veXNwQzNSXzNHb0p0SEVsclF4bVZfdW15NEQzdm9BMEpsLU9RZjlpX3JVSXpPb2t2MDFtRHlNeGJtbDN1d0VvN0lxQ3UwU3hlcms?oc=5",
+      "publishedAt": "2026-12-30T20:30:41.000Z",
+      "severity": "info",
+      "titleZh": "前巴黎警察局长迪迪埃·拉勒门特(Didier Lallement)将担任防暴资格委员会专家",
+      "content": null
+    },
+    {
+      "title": "Garantie émeutes : l’ex-préfet de police de Paris Didier Lallement nommé expert",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTHVPZXdzMWxmeU9sb1FGMzctalJSUXQzTzdkYmJkNVNXZ3dLemkzSVItNmZ1TkdUWERjT2hkV2g1TnRCNkhzNEVBeVA4eG43WkYwMENjMU9ualowLU5hTFR2T1NLVU1lZGFPZjVPOEFuaHdMeHhXbXozVEpNdl9VbGE2TUlqMzBaUXZrNzBEZU1FbHhoM2U1NFJaN1A5NUEzcGw3N3piOWZoVGozNjZhTXloYXU0T2JVVHkzWVZSSnBWUElOcGc2QUltTjJqRm9ZdDRPWkRQM1RlNVQ0NC03VHhuY0lNRjBzSVJHM0pR?oc=5",
+      "publishedAt": "2026-12-30T20:12:53.000Z",
+      "severity": "info",
+      "titleZh": "防暴保证：前巴黎警察局长迪迪埃·拉莱门特被任命为专家",
+      "content": null
+    },
+    {
+      "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
+      "publishedAt": "2026-12-30T19:59:50.000Z",
+      "severity": "info",
+      "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
+      "content": null
+    },
+    {
+      "title": "Tel-Aviv : face aux émeutes, des habitants s’enferment dans leurs abris",
+      "source": "Stéphane Larue News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEw3eGR0Wi1tbHJuMjZtakFCMU9QMVRPRGxKaGlsN2NRd0N0WE9uQmt5RmdjbTU2ZjBTV2dWT24zamFaNVljYWFOWGdUc18wY24yMVhQN1Ztd1VRS0x1OHMxUHpUVFRaLWtRX0ZDaEQ4N2FQamppUWJlUThWbWFxZ004d1hVcnRnbjBHckhkbUk3MUxta0RDZGV3?oc=5",
+      "publishedAt": "2026-12-30T19:39:06.000Z",
+      "severity": "info",
+      "titleZh": "特拉维夫：面对骚乱，居民将自己锁在避难所内",
+      "content": null
+    },
+    {
+      "title": "Colère sociale, défiance envers la politique… Ce pays éclaté qu’Emmanuel Macron laisse derrière lui",
+      "source": "Le Temps",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQODNESG1FS1FwOFg1WW1KX0F1Z1prUDJhRXpvNk5lWUYtUmk4dEJmQ2VDV2MxYnpGX0dqdXlvTHpwU1VJSy1PcmVBYU9ZTE5pVE1POFRMR3BabG1EZWpfTk41eDcxM1J5Qjd2VzlNSm1uYkhjMEl3ZUVGN3pMbWpNWDhjNGZoUFZyLWVOYjQyakQ5bnE5Vk1MdGVmdzg4SF95Y25rbk9TOFh5Wm5uMEt3bHRpR0w2LW1SOHUyMV9sbXNPbFlLbmh0ZWJEaGtyUQ?oc=5",
+      "publishedAt": "2026-12-30T19:36:13.000Z",
+      "severity": "info",
+      "titleZh": "社会愤怒、对政治的不信任……埃马纽埃尔·马克龙留下的这个破碎的国家",
+      "content": null
+    },
+    {
+      "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
+      "source": "Ville de Paris",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
+      "publishedAt": "2026-12-30T19:35:35.000Z",
+      "severity": "info",
+      "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
+      "content": null
+    },
+    {
+      "title": "Didier Lallement, le «boucher des gilets jaunes», nommé «expert en sécurité publique» dans la commission de qualification des émeutes",
       "source": "Libération",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQX0N4NTBpQkNPb1VwbVJrOGVRRzRRTHRNSmVjZHlhZ1EwTlowUVlrYVJYeERzZFFCd1VtZXpuOUNWV3VQemkwZVVPODUyd19VN1lIbDBzQWZZNUp3SkJUSWRfVnBMV3p2UUd3bXgtNzJRd0YtZXBfUklVdmM3djlIbzBPNzhNMmk4dnRkVmdjRV9tR0lXWm41a2wxQnZRZjNoSGNfMXg1bHJlZlpLUGwzZDR1cHRWYW9KT3M3YlNBUVRFY0VacDFUdFRaWk1tT1FzRFpCeFlSOHNhOVVsZEdEOWRjV0JUUkp2WFZzSDRIZ3hyRnJyM3JZeE9SeFEzamtodmZNem1GRWt0VDFZZTJtd3B4QWNWNjZILUhNam1B?oc=5",
-      "publishedAt": "2026-12-30T15:44:19.000Z",
+      "publishedAt": "2026-12-30T19:14:00.000Z",
       "severity": "info",
-      "titleZh": "迪迪埃·拉门特 (Didier Lallement) 在新的防暴资格委员会中被评为“公共安全专家”",
+      "titleZh": "“黄背心屠夫”迪迪埃·拉门特被评为防暴资格委员会“公共安全专家”",
+      "content": null
+    },
+    {
+      "title": "RATP : la grève illimitée de la CGT débute le 28 septembre",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnczQzZPOHZYbjE4Yi13MnlDLVNvM2pQOFlYcnBBZUFheTNBeUlGdnUxWnNKQ3NuQXh5TFVrRFlKSzhrZy1IM2lEc1lUMmRmSDg1QVFwLVFUZWJmbjExSkVaWDRtWnliNnc3Z0N5c2FaZzJUR3pFa2UzR2RuQjAxWWo2NEZILTNvTXJiYkxZaDI?oc=5",
+      "publishedAt": "2026-12-30T19:13:50.000Z",
+      "severity": "medium",
+      "titleZh": "RATP：无限期CGT罢工将于9月28日开始",
+      "content": null
+    },
+    {
+      "title": "Violences dans le Morbihan : le tribunal ordonne le placement de l’enfant de la communauté des gens du voyage chez sa tante",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRDRwT1NrVWJDUVFXb2xzZTIxbk5Vd29ZZEJjYlpwX1gwWXhNclItMlhqRnh0Z1ZENFJoY1k2ei1ubW5hQkFNWlFPZWtQN2lnM3RId3hlOTRSaTQ4akxaY2s0ZUYxUkhGTDFrOFhrZXNwQXBMbDllMUl1MXEtS09BT2hvUm12UTk4NURoNENtNGhkeEZLM1ZpMjBtTnVEVjFZYjJ1dEJGWmRONWw3ZmdUWVdUbU9pLVQwV1BxeWpqTDR1dVNNQXpGNXFLZjZXNnk2dzVlWU9xQTJ4eVZzRzVuRlhVaTBsVUNyNUdPVVFBYUhUeFpUUVFkLUlIa3UtRmwwM3psSHhBUkJua2R4R0Q3UXc4cHFSWmRpZFk2dHR4eElIWFZqUjh1NA?oc=5",
+      "publishedAt": "2026-12-30T18:52:08.000Z",
+      "severity": "high",
+      "titleZh": "莫尔比昂省的暴力事件：法院下令将流浪者社区的孩子安置在他的姑妈身边",
+      "content": null
+    },
+    {
+      "title": "Un centrafricain condamné à du sursis pour avoir tenté de violer une femme qui avait son nourrisson dans ses bras à Montreuil",
+      "source": "Police & Réalités",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLWhWQ0N3QVI2aG56MmZlTmgyUjJ5SkFnN1l2Tkt4TDNrN0hwMFByLVpCX3Z4OGN3N0NHbmkyVnJWc2V1QVNXa0ZJbzdfY0NfZzVXb1RuMWhuNVRqck9BLTN6UGlVMWY1cWRIbW1PUW9ROTlQeFI1c19ZWlRDTEc0dFRoUWk5aDI5LU9fd183MVJ6ZGVDTkdNWWRWdlBzZG9mNWkwM1NUd2NQS1NiVW9QN2tpR2h1c084eUgxMmZWNWl1T0k3YnBLQXQzWkg5WnBSVXI0SVBhWmdoTXdhQVFZZHNtWDVpdU9XYUFtWFJFQU0wM3AtbmtXVVdB?oc=5",
+      "publishedAt": "2026-12-30T18:20:36.000Z",
+      "severity": "info",
+      "titleZh": "蒙特勒伊一名中非人因试图强奸一名抱着婴儿的妇女而被判缓刑",
+      "content": null
+    },
+    {
+      "title": "Israël : le président Isaac Herzog fustige les attaques « répugnantes » qui se multiplient contre la minorité arabe",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUTdMSkd0aVJLaTR0YUdqNnJsNEJORWhMUW9UcFh1amF3NDJVMzRlOWpKcXhRaWJray1FVnoxOUJDWldGbGtHTkc2TS1zcnQ0aWRQdXlMTVNvNnlOUlpsdV9fY0lfMjhHZG5udUk1UjFuT0hwODAxQm5YOXZKVEtSUmlmQVBUT29HYlZIYk1NUk41RE5mcWZwQ0RFbDdaOWhSVjZEajZVeVVHSnVTTnN4WlVGX3ZRUTkwTzgyY3RwMlEtcTdCU0I2RTJUM2thZHVBbTNOZmlUcGI0OS1CaHNGUTg4SElZT0xOZDY5cnQya2dQTjlNN0R4UFlkRUhzeHZFRXVhWTJMVldkOTFTNzNkdW5SMzVwWk1fY2pjdGo0dWdGUUtZ?oc=5",
+      "publishedAt": "2026-12-30T18:03:59.000Z",
+      "severity": "info",
+      "titleZh": "以色列：总统艾萨克·赫尔佐格严厉谴责针对阿拉伯少数群体的“令人反感”的袭击",
+      "content": null
+    },
+    {
+      "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
+      "publishedAt": "2026-12-30T17:46:59.000Z",
+      "severity": "medium",
+      "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
+      "content": null
+    },
+    {
+      "title": "\"Garantie émeutes\": l'ex-préfet Didier Lallement nommé membre de la commission dédiée",
+      "source": "LCP-Assemblée nationale",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVlwWkVTN093bWk3c1plYVprdUlmbHV2cnoyOVd0RmVyeXR3bE5wU0NWeUhkTVRaQUNZdi1YcnRrQ1UyOW9ocUJNcDdIWG5PVjhqb0c3X3dFRHd5UkpqUWhZVjQ0cDFVUl9aeWdjbUpsSS1hRkZKZUFrN3VlMGNKS3EwVEgxa3RES2VGY2JvU2RGXzNDb21rNHZLbHBBYmpLUzdzWmlrSHhneTNH?oc=5",
+      "publishedAt": "2026-12-30T17:40:13.000Z",
+      "severity": "info",
+      "titleZh": "“防暴保证”：前省长迪迪埃·拉门特被任命为专门委员会成员",
+      "content": null
+    },
+    {
+      "title": "Aucun TER ne circulera sur plusieurs lignes des Hauts-de-France, ce 1er janvier 2027 : une mesure \"en prévision du passage de la tempête Eric\"",
+      "source": "France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZm5nNnJtZFkwMGdXbUZQdFd3SVhnY3B0SXhRN1VZV1dMVDZ5MHZYamlBaFV1ZjJub0pfYnd4U0pRQjBPY1hITEZQQ3dGYURHcGlhemhCTkxLdmpoTnZSWDEzdXMzWkxrU1YwaEpGQzNxSWlWYnZ0QzdScC1ZUFYwaXNpamJqZjg3RS1ucEZRRFFVSzl3Ymt6LTZVZGZHeVp5VDdiMWkxQUdFSnEyckE2bVhvclgtM0RQYkNnQTFTX3JnNWx6RWkzODlLUjNsUFR3YXdiZG5ob1h1Rk5mWHYwT2ZlMzRiRmV5ZklDVzVyMjhMdXFoRmFkVEVJX3ppU1JhYS1iWVdXaU9FeUdTVWVMdTBaT1hwM2JOdmQ4b29aVkYxY011ZjBpaDl3bXZudkZlNWZV?oc=5",
+      "publishedAt": "2026-12-30T17:21:12.000Z",
+      "severity": "info",
+      "titleZh": "2027 年 1 月 1 日起，上法兰西省的多条线路将不再运行 TER：“为应对风暴埃里克的到来而采取的措施”",
+      "content": null
+    },
+    {
+      "title": "Un slogan israélien: «L’Europe est foutue» par Linda Dayan",
+      "source": "Le Club de Mediapart",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnVFRzhnX1FuV3oxUlM2dm5LQVJhN1lXSDFCMTl4SHRfTno4ZWxKZzk1WEdPYThzNWRtVzZLbFEtMXB6NWxDenhjWFk1amNvaHVJbEtDMURURHRlWWVGTVlHOE5zS00tRGhBQWJaSFJ5TVVRNjhiSlpPUmp6N3dVc2o0ajNxeXNQWjRCMzctU0N3Smlqa09NcE5LVV9acUtESVR4LTZjVi0yZw?oc=5",
+      "publishedAt": "2026-12-30T16:47:21.000Z",
+      "severity": "info",
+      "titleZh": "以色列口号：琳达·达扬（Linda Dayan）的“欧洲完蛋了”",
+      "content": null
+    },
+    {
+      "title": "Volotea annule des vols à Brest : passagers abandonnés et coûts exorbitants avant les vacances de Pâques",
+      "source": "https://horticulture-abadie-pyrenees.com/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVVg2djJ5TnhLMUxRczEzVm5pbTdjRi1PUUdfZW1TdG9JekcwaTBFcFJhMzNxTFBKTURKQXdQVjQwMGkzZnh3WlF0OFRHWjFmZGFYWmkxaUM5NHRpME9OaU8yOHluc29WeFE?oc=5",
+      "publishedAt": "2026-12-30T16:02:58.000Z",
+      "severity": "info",
+      "titleZh": "Volotea取消飞往布雷斯特的航班：复活节假期前被遗弃的乘客和高昂的费用",
       "content": null
     },
     {
@@ -504,21 +654,21 @@
       "content": null
     },
     {
-      "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
-      "publishedAt": "2026-12-30T14:59:18.000Z",
-      "severity": "info",
-      "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
-      "content": null
-    },
-    {
       "title": "La garantie émeutes pour que des quartiers ne deviennent pas inassurables",
       "source": "20 Minutes",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWnp5RThzOGNCRUJvMUtKTzc2UUIyY0lzV0NUNEhQMFRhRXE1VEcyQ21FbGpkN3Y3bmZrQ1A1SktNSVk0MV9LOGU2bVVBUlZVX09LVkE4d1JheVRkTFBtVDQtaHZtTVFqSk1TWVpOMUVPUm56SE5HVjZCNTZsRHZEdVZ1OWdoTTlNWGttZGtnQVlDZnFSWVpMVkY1WDRVMFJBdFZGcWhVZzRONGcxSDJDMTBUOFY3ZGR2S2ZwcnRvNjZRRkU1SW9tQk1zTi1QNy1QVE1rZ293N3c?oc=5",
       "publishedAt": "2026-12-30T14:40:00.000Z",
       "severity": "info",
       "titleZh": "防暴保证使社区不会变得无法投保",
+      "content": null
+    },
+    {
+      "title": "Tempête Eric. Aucun TER ne circulera dans les Pays de la Loire le 1er janvier",
+      "source": "France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOExHTHVvd1A0cmxma2U3UjJMOU1DZWJiQnI3NXBGZjItOFhjMjlmdzlKNk9rY0hoZ3FPVHpyb045aTM0M2k2VDRVNGpldGhzalJzX240VmRoYU1OTTdOdDJQQ1ZHbHhPNEpnU0pYeW05dDlXNjBRbXZRM2NSUlhBLTluM2ota2N3cVZMUlcyNzZlNDVQS3diU0ttN1RYVTlEbEZJWmRyQ1NkMk9CbC1sREE0bGZ3OGk0TGM5NUp5Nkx0Y0dmWnFqVEFqOFdWTVdiclY1MHVoWHRBVUU5VHNvSjRrem53NlhYM2JvNFVwSURMZVhvelpuSlhLM1k?oc=5",
+      "publishedAt": "2026-12-30T14:25:39.000Z",
+      "severity": "info",
+      "titleZh": "风暴埃里克. 1 月 1 日，卢瓦尔河地区将不再流通 TER",
       "content": null
     },
     {
@@ -549,12 +699,12 @@
       "content": null
     },
     {
-      "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
-      "source": "Ville de Paris",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
-      "publishedAt": "2026-12-30T13:33:37.000Z",
+      "title": "Cuba — Solidarité avec la population, mobilisation à Paris le 28 décembre 2026",
+      "source": "Pressenza - International Press Agency",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXJfNkl6VzFSRU1HcHZDbVJlemZmZ0pkMGwzZV83dE5VVVVEVklfWEdScDV0aGRXZzAyS0I4YXNFUnQ3NnpwSmlvV0xfQ0N3OGlKbmZTZGFUNHY0VTMzcEk5OUExQ1JOaTllUGxua3lwLTE4ZTNwUHV2YUg1bEpudjhjakF0MkdZT1pnRk9PYmR1U2R3SVdVeXhyakh4ODBCeXdjMVpCOFRVdG1McjNZOGV4VQ?oc=5",
+      "publishedAt": "2026-12-30T13:23:01.000Z",
       "severity": "info",
-      "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
+      "titleZh": "古巴——声援民众，2026 年 12 月 28 日在巴黎动员",
       "content": null
     },
     {
@@ -590,7 +740,7 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckZBVkhabXUxb3ExRExXOEtiNF9NS3ctaXRwVlZVdnA0ZjFjSnRxMHVnMDJIV3ZsTnhZNEJBdk9vT0FMd0xhWjdmNW1DSGR3UHA1R0dIeUEzdktHRHRVRE51Wkk0YWxUbHBEeDhBR2FJUEhkMzh6UnhFalhiLUhzOUhCTHprbVduQ3l1czVZaUNMNXZ2d2c?oc=5",
       "publishedAt": "2026-12-30T13:02:00.000Z",
       "severity": "info",
-      "titleZh": "莱尼·克拉维茨 (Lenny Kravitz)：巴黎暴力入室盗窃案一年后，遗弃的珠宝、DNA 和三名嫌疑人被捕",
+      "titleZh": "莱尼·克拉维茨 (Lenny Kravitz)：巴黎暴力入室盗窃案一年后，遗弃的珠宝、DNA 和三名嫌���人被捕",
       "content": null
     },
     {
@@ -630,174 +780,12 @@
       "content": null
     },
     {
-      "title": "Candidat déclaré à la présidentielle, Teddy Riner dévisse dans le classement des personnalités préférées des Français",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZHI5ZXhyMnFCQ2c5a1I2eFJBY05Bay1qSnlOMlF3cWFpRGpoY04zWnp2Z3Fxd3R5VmxnVkVOMWdfNGxZMTh4QVl2X1NQWGxpbmdZY0l1REJ5SzJlRWxGZy1DYnd0Y0tteVZpMjZaN0lSX1p0NS1BMzdYcU1HN0VSZXRsb2ExY3BMWGZjeFU0RE1xMlEtS1dIRlNBa3AtbVZ6bmV3blBMSng5Ty0wR1BudTVndWhMQlBCZkFDVEdCa0pCMmp6QjQteGNsQ3R6U2o0a1M0NG5YVUJ1MHM5eS1GTmtTSW5jYUVFUlZtMEhMMTUwMEFkUVlXX1UtSmVjSncxRDJCei0zWVdGdmhJYk51NUlMTnNkQmx3cHQyb2dJTU0tS1JVT1ZVOWlsaUFFT2Q4eE9r?oc=5",
-      "publishedAt": "2026-12-30T11:55:48.000Z",
-      "severity": "info",
-      "titleZh": "被宣布为总统候选人的泰迪·里纳 (Teddy Riner) 跻身法国民众最喜爱人物排行榜",
-      "content": null
-    },
-    {
       "title": "Métro du 31 décembre : coupures à Lyon, stations fermées à Paris dès 14 h",
       "source": "Stéphane Larue News",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3BlVzdpbzVXNm1Gc3R5SjlJV0U1dnIwNkpBTWRrQXJzQjlfazVBaEdZcS1WM3FWVy15aGhoRFVlUHhDY0lPQ1o5S0steE9XM0ZaLXd4THk4alpZSVMyU3JKc3pOd3I1WDk4RkNaemhteWlQYzhVc2R6RkZvQWJmYVQ5cE52TlF2Q1g0Tkg3WDB0LWlQY3lWUXRKbldUQQ?oc=5",
       "publishedAt": "2026-12-30T11:52:00.000Z",
       "severity": "info",
       "titleZh": "12月31日地铁：里昂地铁减班，巴黎车站从下午2点起关闭",
-      "content": null
-    },
-    {
-      "title": "Vatican : l’archevêque de Rabat démissionne après des accusations de violences sexuelles",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQa0ZuMV9LQzl5SkU4UjYxanZDaWtHYlFISUZWd3BHMzlwbkM0ZlBTeXNTYjlPQ0wzejktVnFyZUZ1TE1sb0FtVXdTNWo3ZlFhVVNFODFPVHMzQ09XNTNCVUlvc2w3N0lPLUc3SmNxSEFmc3F3cDNFa3pTMFZZZ0wwQnppUDVoMHViNVpnbmM2Ti1INmlsNW1pek9kOFRhd1kxNmltZ0syZU55a1AxMkRrbC1BN3lldlJMNHNuSjVVYXhxLWFvUWpwbFI4TFcxMHR2VklxX2pkWGFIVVJkVUZwd3NtWUdtR0Myd0habFhxRkRqUnhoRkdNSUVn?oc=5",
-      "publishedAt": "2026-12-30T11:35:45.000Z",
-      "severity": "high",
-      "titleZh": "梵蒂冈：拉巴特总主教因性暴力指控辞职",
-      "content": null
-    },
-    {
-      "title": "Grève dans les transports à Nice : des perturbations sur les lignes de tramways et de bus",
-      "source": "Head Topics",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1hGbmZrQmFPQi1tSS10YkZ4N2FOTlZDdG9zZmxnT3VHRFpBRFBDUmRJdFFWU2N6UTZtazd4cHFyZUVISG1hQTVxbHBGbjI2ZjVXTWl1ZV9vSVY4MzhfM3YtTGVUTUlaTWhPTThrdk5EcUtvSDRma1VhQjZZZXhzWmVOdWdYcWZfRHN3TnlOS2FlYlZBU2dhd3Fn?oc=5",
-      "publishedAt": "2026-12-30T11:27:00.000Z",
-      "severity": "medium",
-      "titleZh": "尼斯交通罢工：电车和巴士线路中断",
-      "content": null
-    },
-    {
-      "title": "Chiffre de la semaine : 156 féminicides en France en 2026",
-      "source": "Le Courrier de l'Atlas",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1pOUjVCY3FuTm9ROTMzVHZiM0VDbDI5eXhyZDJYX2NmNy1VdmY3b3RBVFJJUHZiZU9WeFFSOTdHV2hacjZZbVFvYUc5MXl5LUhfOWNIa2o2TVF2eE1fbFAxOFhuejlwNjJBWUtRVlpkRDJCa0c5MHhaY0FublBaMGdST2FpbmtpS1ZPeDc2N2IxSjd4?oc=5",
-      "publishedAt": "2026-12-30T11:21:18.000Z",
-      "severity": "info",
-      "titleZh": "本周数字：2026 年法国发生 156 起杀害女性事件",
-      "content": null
-    },
-    {
-      "title": "Que faire à Paris aujourd’hui, mercredi 30 décembre 2026 ? Nos idées de sorties",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZHNuOTlGYklOWmFCeVpnY05maU1LTkxjNXJaUlR6dFA4SUxubHdFNTVyZVM4Z1lVeXI4V083N1FnRWxaeTJvLVFrZW54ZHJwTnkzZ2pnZTlZSm9nYW1nSkNlcXUyTkRMaXpqVlpXdHI4MFcxZ0ZQdWY2VjR4T0Yyd3c5ZG9DVGtHb3RzYUxpZEtJalZnREdITjVRZEUwWVBwZFhuLW8xVGZ3emIzelFlVGJMT1ExTzlqSGRkaFk4WmZUaTNsTjlDMmNjTXIyTUFLeEVv?oc=5",
-      "publishedAt": "2026-12-30T11:05:56.000Z",
-      "severity": "info",
-      "titleZh": "2026 年 12 月 30 日星期三今天在巴黎可以做什么？我们的郊游想法",
-      "content": null
-    },
-    {
-      "title": "Nouvel An à Paris : une « safe place » sur les Champs-Élysées pour accompagner les victimes de violences sexistes et sexuelles",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSldlaE5XOGhuc2lkcGZ1dFc0ZE14R2Zad2JnQlp5YmJhYlY5Q0ZBaThPQnpXaVlWXzBRSGhRZU40VlZHMVMtWDZiZnZMaUhlekhWX29zbmRxNE1yN3lFcVRHX3ZUZFBlS0tJQ2lvdGZjaUpEYzRxNmd4OGo2QXFnUm1yVTZDZjVKSW1DRTVhdFNvbmpfRjAxem1rMXRMSjFYVWNlZ0hPWWRIRERYdk9zSUFwM2xMd2tTcTdfTjN0OFRVNHU3ZXZEaW1TR3dVeXhRQmh0bFVFNVRNaHVLUUJjUHpDRHFhUTRxVUplVzRkcDVnTWZUbWVoR0NwaEplT3BERmpfb1RlX0M3bEpqX3hNVGl3cUYwMkdzVlh0c3A3XzZjaW8?oc=5",
-      "publishedAt": "2026-12-30T11:04:27.000Z",
-      "severity": "high",
-      "titleZh": "巴黎新年：香榭丽舍大街上的“安全之地”，为性别暴力和性暴力受害者提供支持",
-      "content": null
-    },
-    {
-      "title": "Grève easyJet aujourd’hui : 280 vols annulés au Portugal, la France également concernée",
-      "source": "infostourisme.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUZDOUFNczRoMUtMTXpmNGJDWXVjU1pqMngwcDFLYXE0V0U3OFNLdlhNUC04c1I1d2lrVW0wUE5DMGgtQjRBT0RJWVlaRmd1WDFVZ0RpazFoRUVkUXRsU2VhODhNRUxYUmZUeE80TkpvUldNVl9rUUJhNW9ycU9MdUpNMnZPV3dmOVpJSGIxdEs?oc=5",
-      "publishedAt": "2026-12-30T10:57:19.000Z",
-      "severity": "medium",
-      "titleZh": "EasyJet今日罢工：葡萄牙、法国280个航班取消也受影响",
-      "content": null
-    },
-    {
-      "title": "Un avion Air France reliant Paris à Miami immobilisé à son arrivée en raison d’une « menace anonyme",
-      "source": "La Voix du Nord",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeHFSNS13UVMxRXRRUFNxaW5LNU5LMlJBY0E1RUFqdkNUbFk4WGJjTUh3THUtSm81VmY5dzlYQUxxR1lnUkdnUXBiY29rVHJzUWVMd2ZORXpRMnoyOEJvRXh4WWVHTk5HbmJhd3JnektxOWk0WjhPX2M5Sy0yNTNseHQydmRSQXF2aFNJUUFlRklNLThPUVV0SzVtbnRGZmFTMTBVSkpZZjRpck5ULVlnSVp3Y1hyZUxXOXJxUWhlUVV2ZGJIbUJwZDNfcDFiQQ?oc=5",
-      "publishedAt": "2026-12-30T09:47:50.000Z",
-      "severity": "info",
-      "titleZh": "由于“匿名威胁”，一架从巴黎飞往迈阿密的法航飞机在抵达时停飞",
-      "content": null
-    },
-    {
-      "title": "Transports en Île-de-France : toutes les nouveautés attendues en 2027",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmxTTHN4dUFBLTZpanFMSlhCbTd1eWl2M21pcTFuNHUwMEJxeWQxcW5zdWl1YWpSOGNxdEpCUmZrVDRHS3BIUFNOT3BxSUkxQzJ2anVJdTh1anRqdmp5TnZOTWNLc1BhbTNURWllSDVTWU9pc3lWb2Y1aTFhYTYzeklwZWJ1N2JwUEN0SEFxMHR4Q0JBWHFzN1NObVdXZ1I0SVR0TVhyZ29pZzVKRlFXcXhaYVdkQlk2Yk9KMXZzWU5ROUtldWxGUmMzOA?oc=5",
-      "publishedAt": "2026-12-30T09:43:15.000Z",
-      "severity": "info",
-      "titleZh": "法兰西岛交通：预计 2027 年出现的所有新功能",
-      "content": null
-    },
-    {
-      "title": "Grève d’easyJet au Portugal : 280 vols annulés",
-      "source": "Pax Nouvelles",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRF8zb3NMSGdkT1lISUV3TktybVR5SDZCa3RFZHVQamM0bkRLb0VTd2VmMWt6S1dudEtSWW5yN2Y2eHJqTFJqdHhweEgzODRKYjV3UXhaSG80QU05QzliZFR4akV5b2pOMG5qRFJiZ3J3aVZER0c1ZWpCSTJTajBlQjVqc2R4R20xaEpIbk5FNFNQbWhuRmc?oc=5",
-      "publishedAt": "2026-12-30T09:35:00.000Z",
-      "severity": "medium",
-      "titleZh": "葡萄牙易捷航空罢工：280个航班取消",
-      "content": null
-    },
-    {
-      "title": "Grève historique chez EasyJet : plus de 100 vols annulés et des milliers de passagers bloqués pendant le week-end du 15 août",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rN3VCRGRUZDFKVmdfS0FpNk1LQjNaSG5iVmdNMTNnbG52X0tDazV1OFFsUXY5WFd3d0xVUUJDUXdzMTg2MC1aSXZHTTVuSy1idzBIU2ZfNHFhM21FM3BTSTBXZ2Nkenlxel94cg?oc=5",
-      "publishedAt": "2026-12-30T09:30:41.000Z",
-      "severity": "medium",
-      "titleZh": "易捷航空历史性罢工：8月15日周末100多个航班取消，数千名乘客滞留",
-      "content": null
-    },
-    {
-      "title": "Les personnels de cabine d'EasyJet au Portugal en grève jusqu'au 3 janvier, 280 vols annulés",
-      "source": "Yahoo Finance France",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVE5TNFU5UEMzQmVvdTJIcURlTi1qMGgtR0lNQjF6dTBLSm5aWnh5M2RmV0NlRS1KZEg5VHI1S2dlRmpwUkpYcmM0SlBJQWttR3Y2cEJVc2tKamptdklLbVhua3R1ME1OcVZzQmxnWHR5NDh3WHFJYlI4bk9vWEQzUGdBbXhfZ2lOeFZaQWVPN0FoMTRlYVZqQUtadC1oOU9pZjF4NmZqQmg0TkE?oc=5",
-      "publishedAt": "2026-12-30T09:25:00.000Z",
-      "severity": "medium",
-      "titleZh": "葡萄牙易捷航空机组人员罢工至1月3日 280个航班取消",
-      "content": null
-    },
-    {
-      "title": "\"On s'en fout, on s'en fout pas\" : Le top 2026 des personnalités préférées des Français - 30/12",
-      "source": "RMC",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMXQ3YkVzWFJVaEhGdUlJNWhlYzVneTc0RTlCaldSbnRreFJsS3dfRVJhZ0lsWjVScUVOZnIyc3RsbVlVN3A4R1JZU1ZVU015ckFRamF3cWNQbkh0MFJoSHJhMktnb1VIem9PZFlYLVZKandwWWpmRVF1M3VtakRhRU1oUHZLYVdNc3BLSGl4aDRENzYtNEFIaTVwWEhTcm1vX0p4dHpqeUtaUVprcEpiQ25teW1CMGpWaExTOXFmV0JOdTFYMnZVbDMxYXhoZ3FBLVVjazMySVJiclA4SlJSc0dwdnBiUjZzLVIyZWVlbXpVWEtPcVhRNk15ZGQ?oc=5",
-      "publishedAt": "2026-12-30T09:04:21.000Z",
-      "severity": "info",
-      "titleZh": "“我们不在乎，我们不在乎”：2026 年法国人最喜欢的人物 - 30/12",
-      "content": null
-    },
-    {
-      "title": "Habitation, auto : combien la taxe émeutes vous coûtera dès vendredi, selon Olivier Moustacakis (Assurland)",
-      "source": "Capital.fr",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSDNCeUZxc2NfdGFucUphb0lSbG1DQWdtamtmd1M5dE8wTjBXQWcxSjJLbE5aenBtQ3M0TG81Y0NVblZlRU9TWnp6Z0lqaVNEZ2J2Rm45NlFoNHlUQ1pUV1gzOXFNT3hYV0xtVmwyTlh6Um90VEhYMFdJNFp1c1BBZGxTWnpQRi1DQXM1cUdvd0FiV0V5QWhxWUx0VTRlaFlGS0tHUW5GUVlFT2czelRIRllhcm1sWUJyQmJJWjVvcTFiaWt3X1gwb2pBTGpoQUwtQ0dLZjVfc1JVUG1xeHphV0tJX0Nsdw?oc=5",
-      "publishedAt": "2026-12-30T09:02:14.000Z",
-      "severity": "info",
-      "titleZh": "房屋、汽车：奥利维尔·穆斯塔卡基斯 (Olivier Moustacakis)（Assurland）表示，从周五开始，防暴税将花费您多少钱",
-      "content": null
-    },
-    {
-      "title": "\"L’émeute est devenue un risque ordinaire\": cette nouvelle taxe pour les assurances agace et risque de nous coûter cher",
-      "source": "RMC",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYnFvODZSa2tYZzV1UGx1aGR5LTJMRmplMzVDZEhJXzh3UkVudlBzVU9Uc29kR1VPYm4xWDcyLUdCNXo0UjdJRVJTSDRSVUxhQUZJWnhTYjJ5WDZvaGFFYjI4bzl1azl4ZldZbE1hd2xYYjRWYUs3QzFNT0xpejhBUk5FSXdrWVhiVkRIZlBPWk9NcUdGZWlSN2Z6UlpsVi1qUGFhc3VVT3FXYWtyUFU4RldJbWhZNi0zVEppRTAyZDJrVFJVdEdxaE5oM281QUdPNndIdzB5MXRrZElWSzU4NlNKM0c5UDRUVG9qSC1IOVhLemtVdmx4OGRnT1NjcHZqVXVOQnBRa25QbzA?oc=5",
-      "publishedAt": "2026-12-30T08:46:19.000Z",
-      "severity": "info",
-      "titleZh": "“骚乱已成为普通风险”：新的保险税让我们烦恼，风险让我们损失惨重",
-      "content": null
-    },
-    {
-      "title": "Week-end du Nouvel An : ces RER et métros qui vont compliquer vos retours",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYjExc09jZzVidjNOTHM5TXNGaE5xYUxpZlBEY1Z6bldvZC1BTTluMmxaRWRiazRDR2lwNlpvUGRmWTZ2bFdaTDB6cDhEZHlmWVA5VDkzNzdmWmdjWXBRLXk2ZVlKWXVMSzQxbU9FdnFCdnhqUFhZY2RPU0VzSE1ZSjMxeTZLTV8xSkJkVk5VUlZTeW94TlNLUHRST1ItbnZheHJCZ3ZfREgzNTIxQlo4b2t5T1hZT0paV250TktGSi1MMmlZckI3bW9PMUZVTi11RE03aVV4cVNMekU?oc=5",
-      "publishedAt": "2026-12-30T08:40:12.000Z",
-      "severity": "info",
-      "titleZh": "新年周末：这些 RER 和地铁列车会让您的返程变得复杂",
-      "content": null
-    },
-    {
-      "title": "Grève des membres d’équipage d’EasyJet au Portugal jusqu’au 3 janvier, 280 vols annulés",
-      "source": "Euronews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUViRjlXSW1aa0dqVS1YVjZmT3BEeGlOMUZELXliSWdsVUo5WVpBUmdiek1CVnMtVGVoV3otRjZtLUg0STVhMV9IU2VkUl9ob2p1TENRNi1NaGpYdnYxd0Fha1VaMENpOFF0SVMxZ1Y0U09sUlpUZmhZbUlCb3BYY25ha2JmNUVuZ1dad2hkVjFpQnNEd3JtVTFUUzJQVWNWY29lZlJzbERUdEJLd2EzX3pFdjk5WWRFa0E?oc=5",
-      "publishedAt": "2026-12-30T08:25:47.000Z",
-      "severity": "medium",
-      "titleZh": "葡萄牙易捷航空机组人员罢工至1月3日 280个航班取消",
-      "content": null
-    },
-    {
-      "title": "Les hôtesses et stewards portugais d'EasyJet en grève jusqu'au 3 janvier, 280 vols annulés",
-      "source": "Euronews",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0o2dGZ1MzZkWG1KVHNoRDlxZTg3aDNvQmdtenIzSFo1T2U5NHV3TlJic1FPN3o2QjU4WFkxdTNheEhXcmVxNVozN2Q1ZURqd1FESTRXNExyaXRJcmVwanptTEhldnBoYXhkZjJHS052RDRNRHdLejNCclFyV3dOaUhBOVNXZDhDVHJNWU1VR0psSHZKclpKS2JTVng0dDVNVlpXV2pwVkZPOTF4ZXBTWVhXZlcyT29kVmQyVDBJRQ?oc=5",
-      "publishedAt": "2026-12-30T08:25:47.000Z",
-      "severity": "medium",
-      "titleZh": "葡萄牙易捷航空空乘人员罢工至1月3日 280个航班取消",
       "content": null
     }
   ]
