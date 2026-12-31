@@ -1,61 +1,8 @@
 {
   "success": true,
-  "today": "2026-12-30",
-  "updatedAt": "2026-12-30T22:25:46.303Z",
+  "today": "2026-12-31",
+  "updatedAt": "2026-12-31T03:00:26.933Z",
   "events": [
-    {
-      "date": "2026-12-31",
-      "articles": [
-        {
-          "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
-          "source": "Ville de Paris",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
-          "publishedAt": "2026-12-30T19:35:35.000Z",
-          "severity": "info",
-          "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
-          "content": null
-        },
-        {
-          "title": "Agenda hebdomadaire économique international du jeudi 31 décembre 2026 au jeudi 7 janvier 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2YWlUelRjVlgtdHBkNkNtYVdDTk5WRURLTEVzSGMxYm1IVjlkYmo1T2phSS1wMlFQMjd5RElTMnZWUlA3YjZ2UVdabVY1a1FDVUdYYnFmQ3BCQkthZU1PLWJ3?oc=5",
-          "publishedAt": "2026-12-30T15:43:06.000Z",
-          "severity": "info",
-          "titleZh": "2026年12月31日星期四至2027年1月7日星期四的每周国际经济议程",
-          "content": null
-        },
-        {
-          "title": "Réveillon du 31 décembre à Nice : bus et trams Lignes d’Azur roulent malgré la grève",
-          "source": "stephanelarue.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1NEcUM4S0JWY0kwTjhlS0J4MFUzQXVSRGVUdFBseFdMVlZ0NUF0Y3BERHRwRDhmTnlMcGRDaVg2NHhKQU1rQXpNOVNJbmFsd3BsejY0QlNfczAyNzNDXzJrTUlBdzJVM2lOeVdVSkNCSm5WbXlwTXZQVkxmTGNlallwLWg0U1lVTVFTOGZGb1lKMkdyY2QtSnlaMGM2MGNZWWtYdmhzbXg5YnB0d2c?oc=5",
-          "publishedAt": "2026-12-30T12:31:59.000Z",
-          "severity": "medium",
-          "titleZh": "12 月 31 日尼斯除夕夜：尽管罢工，Lignes d'Azur 巴士和电车仍照常运行",
-          "content": null
-        },
-        {
-          "title": "Métro du 31 décembre : coupures à Lyon, stations fermées à Paris dès 14 h",
-          "source": "Stéphane Larue News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3BlVzdpbzVXNm1Gc3R5SjlJV0U1dnIwNkpBTWRrQXJzQjlfazVBaEdZcS1WM3FWVy15aGhoRFVlUHhDY0lPQ1o5S0steE9XM0ZaLXd4THk4alpZSVMyU3JKc3pOd3I1WDk4RkNaemhteWlQYzhVc2R6RkZvQWJmYVQ5cE52TlF2Q1g0Tkg3WDB0LWlQY3lWUXRKbldUQQ?oc=5",
-          "publishedAt": "2026-12-30T11:52:00.000Z",
-          "severity": "info",
-          "titleZh": "12月31日地铁：里昂地铁减班，巴黎车站从下午2点起关闭",
-          "content": null
-        }
-      ],
-      "places": [
-        "香榭丽舍 Champs-Élysées",
-        "民族广场 Nation"
-      ],
-      "districts": [
-        8,
-        11,
-        12
-      ],
-      "articleCount": 4,
-      "clashCount": 0,
-      "status": "recent"
-    },
     {
       "date": "2027-01-02",
       "articles": [
@@ -66,6 +13,25 @@
           "publishedAt": "2026-12-30T17:46:59.000Z",
           "severity": "medium",
           "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-01-07",
+      "articles": [
+        {
+          "title": "Paris : les taxis se mobilisent jeudi contre le « chaos » des VTC à Orly et Roissy",
+          "source": "horticulture-abadie-pyrenees.com",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZNjdmLTB2S3M4WjlwWUFKRGlPTTlEUEFvZU5XbVFOSW1LR1M3MnRSM2lmYkZfczhRa1VZWHptZ1Vma3QyTVoxc3JRSTJKeG5IOVg3eDREclNMcUJuY3JhaVpQQmo5LWV6azY0?oc=5",
+          "publishedAt": "2026-12-30T22:43:10.000Z",
+          "severity": "info",
+          "titleZh": "巴黎：周四出租车动员起来，应对奥利和鲁瓦西 VTC 的“混乱”",
           "content": null
         }
       ],
@@ -114,8 +80,125 @@
       "status": "recent"
     },
     {
+      "date": "2027-12-30",
+      "articles": [
+        {
+          "title": "Que faire à Paris aujourd’hui, mercredi 30 décembre 2026 ? Nos idées de sorties",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZHNuOTlGYklOWmFCeVpnY05maU1LTkxjNXJaUlR6dFA4SUxubHdFNTVyZVM4Z1lVeXI4V083N1FnRWxaeTJvLVFrZW54ZHJwTnkzZ2pnZTlZSm9nYW1nSkNlcXUyTkRMaXpqVlpXdHI4MFcxZ0ZQdWY2VjR4T0Yyd3c5ZG9DVGtHb3RzYUxpZEtJalZnREdITjVRZEUwWVBwZFhuLW8xVGZ3emIzelFlVGJMT1ExTzlqSGRkaFk4WmZUaTNsTjlDMmNjTXIyTUFLeEVv?oc=5",
+          "publishedAt": "2026-12-30T21:38:14.000Z",
+          "severity": "info",
+          "titleZh": "2026 年 12 月 30 日星期三今天在巴黎可以做什么？我们的郊游想法",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 1,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-12-31",
+      "articles": [
+        {
+          "title": "Que faire à Paris aujourd’hui ? Les meilleures sorties du Jeudi 31 décembre 2026",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEtUT2txUUhqejJwOFB2SVN6R21FVVVTR2I4SzdtZDdOOG5uazg3elF5RUEyckdna1NVODNvMHRiQzh5UFBOODBuelZsSTlWQ256MGtOVmlWOFJzR0MyMG9hV2tVLWg4aUJ1YmR6cDZfNmt4MEVWbFdDVTRVYldrTVZmemNUWGZBaXpWTEpwM2NybkQ3SV9JVUVxUldyRTBTY29qekFGUnV3ZlV1Rl9qdFZVeUNWS3NY?oc=5",
+          "publishedAt": "2026-12-31T00:28:29.000Z",
+          "severity": "info",
+          "titleZh": "今天在巴黎可以做什么？ 2026 年 12 月 31 日星期四最佳发布",
+          "content": null
+        },
+        {
+          "title": "Grève SNCF : quels trains sont menacés du 31 décembre au 4 janvier 2027",
+          "source": "Stéphane Larue News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzgxOEk4aEhCLWw5djNSYzFYajhkOFFMdHVtcmZrc2xIUTBHbmN6TWxwanZIanlYcTJWYWxSSkM3V01DNWFNb2JJQnJDczZieENUMXlaRmJGZGJhX3E4LWlHbGtpSnFrRXVEUEV1eURVWVQ4RTh4ek5nRENNYnY1bnNBLXBvRXRlU3h2ZU5WUWh6dVZZdEdHMzJsZTc?oc=5",
+          "publishedAt": "2026-12-30T23:17:35.000Z",
+          "severity": "medium",
+          "titleZh": "SNCF罢工：2027年12月31日至2027年1月4日期间哪些列车受到威胁",
+          "content": null
+        },
+        {
+          "title": "Que faire à Paris aujourd’hui, jeudi 31 décembre 2026 ? Les sorties du jour",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1JtSDlPYThKeDFHU1ZVVDJKRG1jRHl4UkZ2V1dTVk5XYVBobXkzQUF1WFlQWXZtMDcxR3RCV2NzbTlHMG55WXZabmJPYy00ZEczWkUzbTRJMGVnaEdocHRndzZvNzA5bUlpWVdCVGowdU5fdTYzVUZCdDNXOWhyTl9xbEVlMmhxN1k1SDdrd21fd09sb1AyTEduUTRWMzN3OXRfQUg4bEdxV2wwNzlqNmFKTjZMa0VVc3pHWjFQZDZaYjhoeUFfUE5ZczNNdHc?oc=5",
+          "publishedAt": "2026-12-30T23:00:03.000Z",
+          "severity": "info",
+          "titleZh": "2026 年 12 月 31 日星期四，今天在巴黎可以做什么？今天的郊游",
+          "content": null
+        },
+        {
+          "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
+          "source": "Ville de Paris",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
+          "publishedAt": "2026-12-30T22:34:41.000Z",
+          "severity": "info",
+          "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
+          "content": null
+        },
+        {
+          "title": "Agenda hebdomadaire économique international du jeudi 31 décembre 2026 au jeudi 7 janvier 2027",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2YWlUelRjVlgtdHBkNkNtYVdDTk5WRURLTEVzSGMxYm1IVjlkYmo1T2phSS1wMlFQMjd5RElTMnZWUlA3YjZ2UVdabVY1a1FDVUdYYnFmQ3BCQkthZU1PLWJ3?oc=5",
+          "publishedAt": "2026-12-30T15:43:06.000Z",
+          "severity": "info",
+          "titleZh": "2026年12月31日星期四至2027年1月7日星期四的每周国际经济议程",
+          "content": null
+        }
+      ],
+      "places": [
+        "香榭丽舍 Champs-Élysées",
+        "民族广场 Nation"
+      ],
+      "districts": [
+        8,
+        11,
+        12
+      ],
+      "articleCount": 5,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
       "date": "unknown",
       "articles": [
+        {
+          "title": "La garantie « émeutes », le dispositif pour indemniser les collectivités et commerçants, entre en vigueur ce 1er janvier 2027",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVXZDQ0ZiT0NJTjU1aHFtZFRHazNpYlVEdHZ5SWtwcVpmYU16RDJXUG5uYS1SWVoteWNmVUNpR3VJeE1nUldOczJjUlhVc2VRZk50VWRiZGl4UUtUX25ZWXBlemxhM0FBXzZPSFJwWHZ4NHVsVDA4R3VNOXhqeDE4WlpnT1JPeWdsRkphSjBWeXdXS1JzM1RsSjdNbF9Xa3RCeEZ3ZC12NU84bXRfYmlWN01WYXlnQmFEaXUwZWVFaW0ya1ZHc3BNWFdKNDNyZzFFVnFPMGVoUFVWQlBwOFpKSmxnZU9FX09Lel9xM0thTWxDN3pzYTg0RTkwVHlYWVRualBPTWFsSVBXbFYxTWFUdnlqWXRIVE9XNUtIOUkzTzlBMXVNQU9MYThRNA?oc=5",
+          "publishedAt": "2026-12-31T02:18:43.000Z",
+          "severity": "info",
+          "titleZh": "“骚乱”保障，即补偿社区和贸易商的制度，将于 2027 年 1 月 1 日生效",
+          "content": null
+        },
+        {
+          "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
+          "publishedAt": "2026-12-31T01:52:40.000Z",
+          "severity": "info",
+          "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
+          "content": null
+        },
+        {
+          "title": "Didier Lallement nommé à la commission de qualification des émeutes",
+          "source": "www.prudencia.media",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjZUY3ZTSmpaR21qeTE1WHV4Q3Vtam9aaHhld1dUdldWVGZKWXVwSkJOZHVaY1A5Tjg3SWRZWERDaUpJWkozQmpfX2FXWFFyQlJXTW5NeTJxRXVyN01xdDQ3NXVPM0lNSVRVOWRncW85bGpid3JNUkN0MkJCeHd6TkU0cThxdW91MUhaVjlFV19JbG95Tm1nU0VTeXNsOElfelBybnVybS1CbDRNS2plbWVyZw?oc=5",
+          "publishedAt": "2026-12-31T00:39:42.000Z",
+          "severity": "info",
+          "titleZh": "Didier Lallement 被任命为防暴资格委员会成员",
+          "content": null
+        },
+        {
+          "title": "RER B coupé au sud de Paris : ce que la RATP dit de la réouverture",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZzMxdWpMSzZkcldxTWhJWjlMM1lHNHRhQVV2YTNEeXE4Q2pseE4wdE9mNWJRN0NFUkl2dW9ycEFycW85Wm5LU1B1NHNPdnU5TkcxakhIUU9Mc2lhbC1GNDdwRGF6d0JLTnVqekVXMC02TnQwbGxnSTA3QmlRQWRJVGRwT0NSVVR2Tk1NTzh3aU92bEJvVUlTVVFhRWhBT0RPSTU0N2RBZU1HM2RNSTdLbGI0a0c0Wm5aZG5XQ1dLNjltc1VmSXFj?oc=5",
+          "publishedAt": "2026-12-31T00:34:28.000Z",
+          "severity": "info",
+          "titleZh": "RER B 线从巴黎南部缩短：RATP 对重新开放的看法",
+          "content": null
+        },
         {
           "title": "Blessée en sautant d’un balcon ou d’une fenêtre pour échapper à des coups : faire reconnaître les violences et être indemnisée",
           "source": "Hassan KOHEN",
@@ -123,15 +206,6 @@
           "publishedAt": "2026-12-30T21:53:00.000Z",
           "severity": "high",
           "titleZh": "为躲避殴打而从阳台或窗户跳下受伤：承认暴力行为并获得赔偿",
-          "content": null
-        },
-        {
-          "title": "La garantie « émeutes », le dispositif pour indemniser les collectivités et commerçants, entre en vigueur ce 1er janvier 2027",
-          "source": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVXZDQ0ZiT0NJTjU1aHFtZFRHazNpYlVEdHZ5SWtwcVpmYU16RDJXUG5uYS1SWVoteWNmVUNpR3VJeE1nUldOczJjUlhVc2VRZk50VWRiZGl4UUtUX25ZWXBlemxhM0FBXzZPSFJwWHZ4NHVsVDA4R3VNOXhqeDE4WlpnT1JPeWdsRkphSjBWeXdXS1JzM1RsSjdNbF9Xa3RCeEZ3ZC12NU84bXRfYmlWN01WYXlnQmFEaXUwZWVFaW0ya1ZHc3BNWFdKNDNyZzFFVnFPMGVoUFVWQlBwOFpKSmxnZU9FX09Lel9xM0thTWxDN3pzYTg0RTkwVHlYWVRualBPTWFsSVBXbFYxTWFUdnlqWXRIVE9XNUtIOUkzTzlBMXVNQU9MYThRNA?oc=5",
-          "publishedAt": "2026-12-30T21:48:43.000Z",
-          "severity": "info",
-          "titleZh": "“骚乱”保障，即补偿社区和贸易商的制度，将于 2027 年 1 月 1 日生效",
           "content": null
         },
         {
@@ -144,48 +218,12 @@
           "content": null
         },
         {
-          "title": "RER B coupé au sud de Paris : ce que la RATP dit de la réouverture",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZzMxdWpMSzZkcldxTWhJWjlMM1lHNHRhQVV2YTNEeXE4Q2pseE4wdE9mNWJRN0NFUkl2dW9ycEFycW85Wm5LU1B1NHNPdnU5TkcxakhIUU9Mc2lhbC1GNDdwRGF6d0JLTnVqekVXMC02TnQwbGxnSTA3QmlRQWRJVGRwT0NSVVR2Tk1NTzh3aU92bEJvVUlTVVFhRWhBT0RPSTU0N2RBZU1HM2RNSTdLbGI0a0c0Wm5aZG5XQ1dLNjltc1VmSXFj?oc=5",
-          "publishedAt": "2026-12-30T21:07:40.000Z",
-          "severity": "info",
-          "titleZh": "RER B 线从巴黎南部缩短：RATP 对重新开放的看法",
-          "content": null
-        },
-        {
-          "title": "Didier Lallement, ancien préfet de police de Paris, siégera en tant qu’expert à la commission de qualification des émeutes",
-          "source": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONDl6Wk5SeHBoZXNXV1ZqMVlTaWVudmc4N2hLQmRWR1lqVmVVY3lseWhsRGpxSWRZWEs2LUVKY2txZ1BQYVVPY2NzVXJ4M3pwdUFrU1MxajlPZFpILUMySjBCVGdsc1dpVDhqdmhnaUdia0FBZzE1NVZwN1FKT0tCZkRpSFBsUFNJZFFBajJUZjFVTlp6c0JVNk50aGtvamVmMFdRdERIODljU1BEd0RiX2h0RThzVE84VHA2RG5ZNzlPY0kyVEVFZlJ5dW9veXNwQzNSXzNHb0p0SEVsclF4bVZfdW15NEQzdm9BMEpsLU9RZjlpX3JVSXpPb2t2MDFtRHlNeGJtbDN1d0VvN0lxQ3UwU3hlcms?oc=5",
-          "publishedAt": "2026-12-30T20:30:41.000Z",
-          "severity": "info",
-          "titleZh": "前巴黎警察局长迪迪埃·拉勒门特(Didier Lallement)将担任防暴资格委员会专家",
-          "content": null
-        },
-        {
           "title": "Garantie émeutes : l’ex-préfet de police de Paris Didier Lallement nommé expert",
           "source": "Le Parisien",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTHVPZXdzMWxmeU9sb1FGMzctalJSUXQzTzdkYmJkNVNXZ3dLemkzSVItNmZ1TkdUWERjT2hkV2g1TnRCNkhzNEVBeVA4eG43WkYwMENjMU9ualowLU5hTFR2T1NLVU1lZGFPZjVPOEFuaHdMeHhXbXozVEpNdl9VbGE2TUlqMzBaUXZrNzBEZU1FbHhoM2U1NFJaN1A5NUEzcGw3N3piOWZoVGozNjZhTXloYXU0T2JVVHkzWVZSSnBWUElOcGc2QUltTjJqRm9ZdDRPWkRQM1RlNVQ0NC03VHhuY0lNRjBzSVJHM0pR?oc=5",
           "publishedAt": "2026-12-30T20:12:53.000Z",
           "severity": "info",
           "titleZh": "防暴保证：前巴黎警察局长迪迪埃·拉莱门特被任命为专家",
-          "content": null
-        },
-        {
-          "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
-          "publishedAt": "2026-12-30T19:59:50.000Z",
-          "severity": "info",
-          "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
-          "content": null
-        },
-        {
-          "title": "Tel-Aviv : face aux émeutes, des habitants s’enferment dans leurs abris",
-          "source": "Stéphane Larue News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEw3eGR0Wi1tbHJuMjZtakFCMU9QMVRPRGxKaGlsN2NRd0N0WE9uQmt5RmdjbTU2ZjBTV2dWT24zamFaNVljYWFOWGdUc18wY24yMVhQN1Ztd1VRS0x1OHMxUHpUVFRaLWtRX0ZDaEQ4N2FQamppUWJlUThWbWFxZ004d1hVcnRnbjBHckhkbUk3MUxta0RDZGV3?oc=5",
-          "publishedAt": "2026-12-30T19:39:06.000Z",
-          "severity": "info",
-          "titleZh": "特拉维夫：面对骚乱，居民将自己锁在避难所内",
           "content": null
         },
         {
@@ -204,6 +242,15 @@
           "publishedAt": "2026-12-30T19:14:00.000Z",
           "severity": "info",
           "titleZh": "“黄背心屠夫”迪迪埃·拉门特被评为防暴资格委员会“公共安全专家”",
+          "content": null
+        },
+        {
+          "title": "Paris : ces terrains de padel avec vue sur la tour Eiffel devraient laisser place à un espace paysager",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd25abThoWEUtZE9CZFlXRDhSb0ktc3F3OHA0QktuQUszN0hNT1FMMl9OX0VOUDZXbElESjd4eE1YRnp5R1lnNFEyUmdSQkViVGVPSDJoVXh5Vzd3VkpINklWZzNuTHRJM3d0VFBkUUxPSjZGU0JVaW5pRjg4RDF5ZWZ5SXZqNUU2OExHeWxNNjAzMGhTUVFjSGlfMks1aXRSUVV0eldrWUlGU0hwTjA3ampOOEtMOXVWVkplZ3pFUW1nSk5VNUVZS3lUalFuWkttbjgzMWdBOXZ1M043Nmh3eVEyU0d2V3BtLUtaTHhLOVo3YUttakRV?oc=5",
+          "publishedAt": "2026-12-30T19:06:47.000Z",
+          "severity": "info",
+          "titleZh": "巴黎：这些可以欣赏埃菲尔铁塔景色的板球场应该让位于景观区",
           "content": null
         },
         {
@@ -231,6 +278,15 @@
           "publishedAt": "2026-12-30T18:03:59.000Z",
           "severity": "info",
           "titleZh": "以色列：总统艾萨克·赫尔佐格严厉谴责针对阿拉伯少数群体的“令人反感”的袭击",
+          "content": null
+        },
+        {
+          "title": "Athanor, Narumi, Jonathan… Ces dix procès criminels qui ont marqué 2026",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRlZxbnNpY19Ed3dESUl2d0RldHZhOVktdFJYNURrc2dpdGxzbHhxYklueXRXVkM4NGtOT1o0bkt4ZGYxYTdGQnRBODFnVmVjVHA2S09xSi1meGJxa0pZLTNCT3hvMV9vN21kTXpERjh4YlJyVGs2a0dLOUxZOF9mSHc5ZHVuaTN4WDlxbmg3ZERsek5GeGprWW1Da21jbWEzc0tYZE4yUHFOOXhjN0ZDR3k0Z1gtQjR5bW14QzJLVXRKY2hkQl9Ob1hsTXBwbEFpenMtODhvUXUwRkd0OG50NnpaVQ?oc=5",
+          "publishedAt": "2026-12-30T18:00:00.000Z",
+          "severity": "info",
+          "titleZh": "Athanor、Narumi、Jonathan……这十起标志着 2026 年的刑事审判",
           "content": null
         },
         {
@@ -306,6 +362,15 @@
           "content": null
         },
         {
+          "title": "« C’était organisé et prémédité » : à Paris, les commerçants des marchés de Noël victimes de voleurs « professionnels »",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNX0Z4VmpIQ0tMT245eHBSd0dHWEhCeGRDQ3FqVm55d1RBT1c1VEFxaDEyb3JQT1VpdDJDSW5iT2JsRWFDYTBoX1VlWlJqV1JOMXQzZjB1Sy04X0tOMHNDOGdXbkhsaE5RSnVFRUpfb1FCeWN2cDdLWWdlXzV1WlhET3FHbXpWTXpiNTRQc25vbkxjbTdZNTMxX0s5czYxRzRKTC1wdURJbmJVWTg3dG9DNnRHdEt0WloyOEp0dXR1dHp3eGFvM0NsdDdQUFJDWVRfVGpXNFFjSEppVy1kYzdrUTkyWW1lWGVadk1oQUc1Nzd0R0JjTzEwX1FPa2dTbkpSNVNDV2FWRlZUZFJSYUs3U3JwOG9YSzg?oc=5",
+          "publishedAt": "2026-12-30T14:46:16.000Z",
+          "severity": "info",
+          "titleZh": "“这是有组织和有预谋的”：巴黎圣诞市场商贩成为“职业”小偷的受害者",
+          "content": null
+        },
+        {
           "title": "La garantie émeutes pour que des quartiers ne deviennent pas inassurables",
           "source": "20 Minutes",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWnp5RThzOGNCRUJvMUtKTzc2UUIyY0lzV0NUNEhQMFRhRXE1VEcyQ21FbGpkN3Y3bmZrQ1A1SktNSVk0MV9LOGU2bVVBUlZVX09LVkE4d1JheVRkTFBtVDQtaHZtTVFqSk1TWVpOMUVPUm56SE5HVjZCNTZsRHZEdVZ1OWdoTTlNWGttZGtnQVlDZnFSWVpMVkY1WDRVMFJBdFZGcWhVZzRONGcxSDJDMTBUOFY3ZGR2S2ZwcnRvNjZRRkU1SW9tQk1zTi1QNy1QVE1rZ293N3c?oc=5",
@@ -351,6 +416,15 @@
           "content": null
         },
         {
+          "title": "Réveillon du Nouvel An 2027 sur les Champs-Élysées : quels sont les objets interdits ?",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSjRxWHZ0VmFneDNhX1V4WnBmWS1hcUpuVnYtWTBUazh2bXgxaHdzZHRTSkdaYVlQc0ZvUUtBUWM1UjNncjNkdDNkZUZkSHlTcGswZkdTNmdFa2NwUHRPN1VNYU9PX1dURWZKbjJmME5SZUNVQ21iaE5GLUJ6YnhxejJMdnRYbXhHNG5xbmNha0Q0WmptMjVkU2FxOU9sZU1sRU1BVWhtV3VPeUs1R2R2TXptM0ZRMm1kUlVCdUEzR0RURURGcll3RndtRHZQNThmQlZCLWRzSXdQQnNEeVlN?oc=5",
+          "publishedAt": "2026-12-30T13:34:10.000Z",
+          "severity": "info",
+          "titleZh": "香榭丽舍大街 2027 年除夕：违禁物品有哪些？",
+          "content": null
+        },
+        {
           "title": "Mis en examen pour violences ayant entraîné la mort après une bagarre ou un coup de poing : contester le lien avec le décès et réduire la peine",
           "source": "Hassan KOHEN",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ05nbXFFUlpXMjZMVklpS1FXYVFPWm1jdDZFNEU4c0taTXFoOGxhb2dZNVNZcDY1TlY2YUM3QklPU3AzSFRBSTRvb3d2a2RJc3hqM3o5OWJNVTBHRVhVa3pfRkdPRktQX0tiTEI4X2VvMGtnZFNSandUQnZFVEpKclJtSG5RTlU3TFdiVGp3cVc5ZzFmLUxadXRUeHNlQ3pnNnZmSjNpNnVObm5NVlNF?oc=5",
@@ -358,76 +432,102 @@
           "severity": "high",
           "titleZh": "被指控因打架或殴打后导致死亡的暴力行为：质疑与死亡的联系并减刑",
           "content": null
-        },
-        {
-          "title": "Didier Lallement nommé à la commission de qualification des émeutes",
-          "source": "Politique Matin",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3pjdFdNWUY5ZDJ3cXBGMW5qclZyQVE4cWg0WW9aT2JXMHcwUkZDaWJ4NGp5bjJ1SXJMX3M4UHZ4SjNMa3VYWGd3VXBLc25SVnh3dmVUSDE1UGVHbHV1NGozSGYtcmxfejZwNmF1R3owZi1idjhMcHUtTnhQZERkSGtHTl9Ma2k1dlZjM2dRdmt3WVVx?oc=5",
-          "publishedAt": "2026-12-30T13:13:40.000Z",
-          "severity": "info",
-          "titleZh": "Didier Lallement 被任命为防暴资格委员会成员",
-          "content": null
-        },
-        {
-          "title": "France: mouvement de grève à l'Opéra de Paris, des représentations perturbées",
-          "source": "RFI",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDFJQy1jSTRueVJPSm94dnlic0E5bkh6bUg2ejBnX3hHZVQxMGFEbmR6dVU3ajVEM1RyMkVsNFRrWEhRTHVERXhsUS1PSjc3Si1jN3cyVVhndTRGeHIxdjF2WGt0bGh0MXBjbVI0emJPNnJaOUN3ZFp0UkFTaWdWX0lISVVGRkgxN25OeWtUaXRhZVU2dFBqWjZDX1Z1ZnVwQlEtd3Z4QjJWUGxReHN2Q2ZLY0lURVNlNFJFbEE3MS1CaVg3MHBUQzBfd3dZUjRINnVGRg?oc=5",
-          "publishedAt": "2026-12-30T13:11:47.000Z",
-          "severity": "medium",
-          "titleZh": "法国：巴黎歌剧院罢工，演出中断",
-          "content": null
-        },
-        {
-          "title": "Lenny Kravitz : un bijou abandonné, de l’ADN et trois suspects arrêtés un an après le violent cambriolage à Paris",
-          "source": "Le Tribunal du Net",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckZBVkhabXUxb3ExRExXOEtiNF9NS3ctaXRwVlZVdnA0ZjFjSnRxMHVnMDJIV3ZsTnhZNEJBdk9vT0FMd0xhWjdmNW1DSGR3UHA1R0dIeUEzdktHRHRVRE51Wkk0YWxUbHBEeDhBR2FJUEhkMzh6UnhFalhiLUhzOUhCTHprbVduQ3l1czVZaUNMNXZ2d2c?oc=5",
-          "publishedAt": "2026-12-30T13:02:00.000Z",
-          "severity": "info",
-          "titleZh": "莱尼·克拉维茨 (Lenny Kravitz)：巴黎暴力入室盗窃案一年后，遗弃的珠宝、DNA 和三名嫌���人被捕",
-          "content": null
-        },
-        {
-          "title": "« On est sur de la violence gratuite » : de Paris à Deauville, l’itinéraire de deux arracheurs de bijoux à trottinette",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOUTJIWHI4MnRuMEJQbnZBZWRHNlJ3U01EdllqbWlQTHBnMWwwRE9PTkg2MUVGdFBlVGlNNDJDcXYyUTRZMXh3a0NoRmR0WXJRUzVNS3NZNG1FQ0ZyLWlaejBIYzRPWk1PX291VUI1N1E4WFVqN2VTM2ZhTjB5bDJ0TVVfd0Y0UjFTVGFJY0toTTBKV3pVS3RvbTNWei1la1o5NFFsY2FDM3Y5Tm5McWt6UXBPVy1pb3FlNmZIYU16Y0MzSS0zYjJ6NndTTTF0MExkSGt6dUxiNXFUazU0eFRoY3dUQjRXdzBPRDRzX01SbnZpMGdnQ1pxWk1TWlgzdktRQVRyLWs0bXYzTTN0d0tBTU02eEMxMWJCcnBn?oc=5",
-          "publishedAt": "2026-12-30T12:58:39.000Z",
-          "severity": "high",
-          "titleZh": "“我们正在应对无端的暴力”：从巴黎到多维尔，两名骑着摩托车的珠宝抢夺者的行程",
-          "content": null
-        },
-        {
-          "title": "Ligne TER Marseille-Nice : le syndicat Sud-Rail appelle à la grève à pour les 31 et 1er janvier",
-          "source": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0czVkhhTURDakVCX0RtMjJNSTNPN2RQa2VRVTV6MEllWUR4enJoNC1CZURacVltMDNSWVprQnl2MURGXzIySnVMWHJydjkxWDdGRGhBYVFvczBIQWpoODRsbnlkR1h4TUhEUW54VERnLS12YVN3cEd4TjdFNjVvd2RhRWM1SHFNOVotN1FDUk5VZWJ6dncySnJ1bw?oc=5",
-          "publishedAt": "2026-12-30T12:47:00.000Z",
-          "severity": "medium",
-          "titleZh": "TER 马赛-尼斯线：Sud-Rail 工会呼吁 1 月 31 日至 1 日举行罢工",
-          "content": null
-        },
-        {
-          "title": "L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles",
-          "source": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMnFkZE1DbUF1dDJnWThaeW9XU3hwN0c5bEN3bHlWakRZWU9IeEpnVUdhNGkxYXFtTFdPT2dvYk5Tb2NHQzVveU9sVlAzU3FQbW1VSk5pSE9UMkNrLTUxcjJfbG9MREpIRjNaTjdfWjRRaDVqSFJUakx6ZXRmSmdxRk9ES3hnaG95YVY3RUJubGNhLUs2dm5SUVhkUEdUMW51TlduUnY2akM4SUFxWHlaRzhqa1ZjU0dPaGRQd2t2ZTJ4Yy1lb3BxeXJOZEh1M3ZINE9ZeU5TaVJtNlF5cVZJU1ZVUGRaUmRIQ3dRb1RnRC02SHNiR0phY1pKQ0xHMnk3NTlnVWtVZnR3YkNSYXc?oc=5",
-          "publishedAt": "2026-12-30T12:38:20.000Z",
-          "severity": "high",
-          "titleZh": "拉巴特大主教红衣主教克里斯托瓦尔·洛佩兹·罗梅罗因性暴力指控而辞职",
-          "content": null
         }
       ],
       "places": [
-        "歌剧院 Opéra"
+        "香榭丽舍 Champs-Élysées"
       ],
       "districts": [
         1,
-        2,
-        9
+        8
       ],
-      "articleCount": 33,
-      "clashCount": 7,
+      "articleCount": 30,
+      "clashCount": 5,
       "status": "unknown"
     }
   ],
   "latest": [
+    {
+      "title": "La garantie « émeutes », le dispositif pour indemniser les collectivités et commerçants, entre en vigueur ce 1er janvier 2027",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVXZDQ0ZiT0NJTjU1aHFtZFRHazNpYlVEdHZ5SWtwcVpmYU16RDJXUG5uYS1SWVoteWNmVUNpR3VJeE1nUldOczJjUlhVc2VRZk50VWRiZGl4UUtUX25ZWXBlemxhM0FBXzZPSFJwWHZ4NHVsVDA4R3VNOXhqeDE4WlpnT1JPeWdsRkphSjBWeXdXS1JzM1RsSjdNbF9Xa3RCeEZ3ZC12NU84bXRfYmlWN01WYXlnQmFEaXUwZWVFaW0ya1ZHc3BNWFdKNDNyZzFFVnFPMGVoUFVWQlBwOFpKSmxnZU9FX09Lel9xM0thTWxDN3pzYTg0RTkwVHlYWVRualBPTWFsSVBXbFYxTWFUdnlqWXRIVE9XNUtIOUkzTzlBMXVNQU9MYThRNA?oc=5",
+      "publishedAt": "2026-12-31T02:18:43.000Z",
+      "severity": "info",
+      "titleZh": "“骚乱”保障，即补偿社区和贸易商的制度，将于 2027 年 1 月 1 日生效",
+      "content": null
+    },
+    {
+      "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
+      "publishedAt": "2026-12-31T01:52:40.000Z",
+      "severity": "info",
+      "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
+      "content": null
+    },
+    {
+      "title": "Didier Lallement nommé à la commission de qualification des émeutes",
+      "source": "www.prudencia.media",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjZUY3ZTSmpaR21qeTE1WHV4Q3Vtam9aaHhld1dUdldWVGZKWXVwSkJOZHVaY1A5Tjg3SWRZWERDaUpJWkozQmpfX2FXWFFyQlJXTW5NeTJxRXVyN01xdDQ3NXVPM0lNSVRVOWRncW85bGpid3JNUkN0MkJCeHd6TkU0cThxdW91MUhaVjlFV19JbG95Tm1nU0VTeXNsOElfelBybnVybS1CbDRNS2plbWVyZw?oc=5",
+      "publishedAt": "2026-12-31T00:39:42.000Z",
+      "severity": "info",
+      "titleZh": "Didier Lallement 被任命为防暴资格委员会成员",
+      "content": null
+    },
+    {
+      "title": "RER B coupé au sud de Paris : ce que la RATP dit de la réouverture",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZzMxdWpMSzZkcldxTWhJWjlMM1lHNHRhQVV2YTNEeXE4Q2pseE4wdE9mNWJRN0NFUkl2dW9ycEFycW85Wm5LU1B1NHNPdnU5TkcxakhIUU9Mc2lhbC1GNDdwRGF6d0JLTnVqekVXMC02TnQwbGxnSTA3QmlRQWRJVGRwT0NSVVR2Tk1NTzh3aU92bEJvVUlTVVFhRWhBT0RPSTU0N2RBZU1HM2RNSTdLbGI0a0c0Wm5aZG5XQ1dLNjltc1VmSXFj?oc=5",
+      "publishedAt": "2026-12-31T00:34:28.000Z",
+      "severity": "info",
+      "titleZh": "RER B 线从巴黎南部缩短：RATP 对重新开放的看法",
+      "content": null
+    },
+    {
+      "title": "Que faire à Paris aujourd’hui ? Les meilleures sorties du Jeudi 31 décembre 2026",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEtUT2txUUhqejJwOFB2SVN6R21FVVVTR2I4SzdtZDdOOG5uazg3elF5RUEyckdna1NVODNvMHRiQzh5UFBOODBuelZsSTlWQ256MGtOVmlWOFJzR0MyMG9hV2tVLWg4aUJ1YmR6cDZfNmt4MEVWbFdDVTRVYldrTVZmemNUWGZBaXpWTEpwM2NybkQ3SV9JVUVxUldyRTBTY29qekFGUnV3ZlV1Rl9qdFZVeUNWS3NY?oc=5",
+      "publishedAt": "2026-12-31T00:28:29.000Z",
+      "severity": "info",
+      "titleZh": "今天在巴黎可以做什么？ 2026 年 12 月 31 日星期四最佳发布",
+      "content": null
+    },
+    {
+      "title": "Grève SNCF : quels trains sont menacés du 31 décembre au 4 janvier 2027",
+      "source": "Stéphane Larue News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzgxOEk4aEhCLWw5djNSYzFYajhkOFFMdHVtcmZrc2xIUTBHbmN6TWxwanZIanlYcTJWYWxSSkM3V01DNWFNb2JJQnJDczZieENUMXlaRmJGZGJhX3E4LWlHbGtpSnFrRXVEUEV1eURVWVQ4RTh4ek5nRENNYnY1bnNBLXBvRXRlU3h2ZU5WUWh6dVZZdEdHMzJsZTc?oc=5",
+      "publishedAt": "2026-12-30T23:17:35.000Z",
+      "severity": "medium",
+      "titleZh": "SNCF罢工：2027年12月31日至2027年1月4日期间哪些列车受到威胁",
+      "content": null
+    },
+    {
+      "title": "Que faire à Paris aujourd’hui, jeudi 31 décembre 2026 ? Les sorties du jour",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1JtSDlPYThKeDFHU1ZVVDJKRG1jRHl4UkZ2V1dTVk5XYVBobXkzQUF1WFlQWXZtMDcxR3RCV2NzbTlHMG55WXZabmJPYy00ZEczWkUzbTRJMGVnaEdocHRndzZvNzA5bUlpWVdCVGowdU5fdTYzVUZCdDNXOWhyTl9xbEVlMmhxN1k1SDdrd21fd09sb1AyTEduUTRWMzN3OXRfQUg4bEdxV2wwNzlqNmFKTjZMa0VVc3pHWjFQZDZaYjhoeUFfUE5ZczNNdHc?oc=5",
+      "publishedAt": "2026-12-30T23:00:03.000Z",
+      "severity": "info",
+      "titleZh": "2026 年 12 月 31 日星期四，今天在巴黎可以做什么？今天的郊游",
+      "content": null
+    },
+    {
+      "title": "Paris : les taxis se mobilisent jeudi contre le « chaos » des VTC à Orly et Roissy",
+      "source": "horticulture-abadie-pyrenees.com",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZNjdmLTB2S3M4WjlwWUFKRGlPTTlEUEFvZU5XbVFOSW1LR1M3MnRSM2lmYkZfczhRa1VZWHptZ1Vma3QyTVoxc3JRSTJKeG5IOVg3eDREclNMcUJuY3JhaVpQQmo5LWV6azY0?oc=5",
+      "publishedAt": "2026-12-30T22:43:10.000Z",
+      "severity": "info",
+      "titleZh": "巴黎：周四出租车动员起来，应对奥利和鲁瓦西 VTC 的“混乱”",
+      "content": null
+    },
+    {
+      "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
+      "source": "Ville de Paris",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
+      "publishedAt": "2026-12-30T22:34:41.000Z",
+      "severity": "info",
+      "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
+      "content": null
+    },
     {
       "title": "Blessée en sautant d’un balcon ou d’une fenêtre pour échapper à des coups : faire reconnaître les violences et être indemnisée",
       "source": "Hassan KOHEN",
@@ -438,12 +538,12 @@
       "content": null
     },
     {
-      "title": "La garantie « émeutes », le dispositif pour indemniser les collectivités et commerçants, entre en vigueur ce 1er janvier 2027",
-      "source": "Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVXZDQ0ZiT0NJTjU1aHFtZFRHazNpYlVEdHZ5SWtwcVpmYU16RDJXUG5uYS1SWVoteWNmVUNpR3VJeE1nUldOczJjUlhVc2VRZk50VWRiZGl4UUtUX25ZWXBlemxhM0FBXzZPSFJwWHZ4NHVsVDA4R3VNOXhqeDE4WlpnT1JPeWdsRkphSjBWeXdXS1JzM1RsSjdNbF9Xa3RCeEZ3ZC12NU84bXRfYmlWN01WYXlnQmFEaXUwZWVFaW0ya1ZHc3BNWFdKNDNyZzFFVnFPMGVoUFVWQlBwOFpKSmxnZU9FX09Lel9xM0thTWxDN3pzYTg0RTkwVHlYWVRualBPTWFsSVBXbFYxTWFUdnlqWXRIVE9XNUtIOUkzTzlBMXVNQU9MYThRNA?oc=5",
-      "publishedAt": "2026-12-30T21:48:43.000Z",
+      "title": "Que faire à Paris aujourd’hui, mercredi 30 décembre 2026 ? Nos idées de sorties",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZHNuOTlGYklOWmFCeVpnY05maU1LTkxjNXJaUlR6dFA4SUxubHdFNTVyZVM4Z1lVeXI4V083N1FnRWxaeTJvLVFrZW54ZHJwTnkzZ2pnZTlZSm9nYW1nSkNlcXUyTkRMaXpqVlpXdHI4MFcxZ0ZQdWY2VjR4T0Yyd3c5ZG9DVGtHb3RzYUxpZEtJalZnREdITjVRZEUwWVBwZFhuLW8xVGZ3emIzelFlVGJMT1ExTzlqSGRkaFk4WmZUaTNsTjlDMmNjTXIyTUFLeEVv?oc=5",
+      "publishedAt": "2026-12-30T21:38:14.000Z",
       "severity": "info",
-      "titleZh": "“骚乱”保障，即补偿社区和贸易商的制度，将于 2027 年 1 月 1 日生效",
+      "titleZh": "2026 年 12 月 30 日星期三今天在巴黎可以做什么？我们的郊游想法",
       "content": null
     },
     {
@@ -456,24 +556,6 @@
       "content": null
     },
     {
-      "title": "RER B coupé au sud de Paris : ce que la RATP dit de la réouverture",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZzMxdWpMSzZkcldxTWhJWjlMM1lHNHRhQVV2YTNEeXE4Q2pseE4wdE9mNWJRN0NFUkl2dW9ycEFycW85Wm5LU1B1NHNPdnU5TkcxakhIUU9Mc2lhbC1GNDdwRGF6d0JLTnVqekVXMC02TnQwbGxnSTA3QmlRQWRJVGRwT0NSVVR2Tk1NTzh3aU92bEJvVUlTVVFhRWhBT0RPSTU0N2RBZU1HM2RNSTdLbGI0a0c0Wm5aZG5XQ1dLNjltc1VmSXFj?oc=5",
-      "publishedAt": "2026-12-30T21:07:40.000Z",
-      "severity": "info",
-      "titleZh": "RER B 线从巴黎南部缩短：RATP 对重新开放的看法",
-      "content": null
-    },
-    {
-      "title": "Didier Lallement, ancien préfet de police de Paris, siégera en tant qu’expert à la commission de qualification des émeutes",
-      "source": "Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONDl6Wk5SeHBoZXNXV1ZqMVlTaWVudmc4N2hLQmRWR1lqVmVVY3lseWhsRGpxSWRZWEs2LUVKY2txZ1BQYVVPY2NzVXJ4M3pwdUFrU1MxajlPZFpILUMySjBCVGdsc1dpVDhqdmhnaUdia0FBZzE1NVZwN1FKT0tCZkRpSFBsUFNJZFFBajJUZjFVTlp6c0JVNk50aGtvamVmMFdRdERIODljU1BEd0RiX2h0RThzVE84VHA2RG5ZNzlPY0kyVEVFZlJ5dW9veXNwQzNSXzNHb0p0SEVsclF4bVZfdW15NEQzdm9BMEpsLU9RZjlpX3JVSXpPb2t2MDFtRHlNeGJtbDN1d0VvN0lxQ3UwU3hlcms?oc=5",
-      "publishedAt": "2026-12-30T20:30:41.000Z",
-      "severity": "info",
-      "titleZh": "前巴黎警察局长迪迪埃·拉勒门特(Didier Lallement)将担任防暴资格委员会专家",
-      "content": null
-    },
-    {
       "title": "Garantie émeutes : l’ex-préfet de police de Paris Didier Lallement nommé expert",
       "source": "Le Parisien",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTHVPZXdzMWxmeU9sb1FGMzctalJSUXQzTzdkYmJkNVNXZ3dLemkzSVItNmZ1TkdUWERjT2hkV2g1TnRCNkhzNEVBeVA4eG43WkYwMENjMU9ualowLU5hTFR2T1NLVU1lZGFPZjVPOEFuaHdMeHhXbXozVEpNdl9VbGE2TUlqMzBaUXZrNzBEZU1FbHhoM2U1NFJaN1A5NUEzcGw3N3piOWZoVGozNjZhTXloYXU0T2JVVHkzWVZSSnBWUElOcGc2QUltTjJqRm9ZdDRPWkRQM1RlNVQ0NC03VHhuY0lNRjBzSVJHM0pR?oc=5",
@@ -483,39 +565,12 @@
       "content": null
     },
     {
-      "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
-      "publishedAt": "2026-12-30T19:59:50.000Z",
-      "severity": "info",
-      "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
-      "content": null
-    },
-    {
-      "title": "Tel-Aviv : face aux émeutes, des habitants s’enferment dans leurs abris",
-      "source": "Stéphane Larue News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEw3eGR0Wi1tbHJuMjZtakFCMU9QMVRPRGxKaGlsN2NRd0N0WE9uQmt5RmdjbTU2ZjBTV2dWT24zamFaNVljYWFOWGdUc18wY24yMVhQN1Ztd1VRS0x1OHMxUHpUVFRaLWtRX0ZDaEQ4N2FQamppUWJlUThWbWFxZ004d1hVcnRnbjBHckhkbUk3MUxta0RDZGV3?oc=5",
-      "publishedAt": "2026-12-30T19:39:06.000Z",
-      "severity": "info",
-      "titleZh": "特拉维夫：面对骚乱，居民将自己锁在避难所内",
-      "content": null
-    },
-    {
       "title": "Colère sociale, défiance envers la politique… Ce pays éclaté qu’Emmanuel Macron laisse derrière lui",
       "source": "Le Temps",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQODNESG1FS1FwOFg1WW1KX0F1Z1prUDJhRXpvNk5lWUYtUmk4dEJmQ2VDV2MxYnpGX0dqdXlvTHpwU1VJSy1PcmVBYU9ZTE5pVE1POFRMR3BabG1EZWpfTk41eDcxM1J5Qjd2VzlNSm1uYkhjMEl3ZUVGN3pMbWpNWDhjNGZoUFZyLWVOYjQyakQ5bnE5Vk1MdGVmdzg4SF95Y25rbk9TOFh5Wm5uMEt3bHRpR0w2LW1SOHUyMV9sbXNPbFlLbmh0ZWJEaGtyUQ?oc=5",
       "publishedAt": "2026-12-30T19:36:13.000Z",
       "severity": "info",
       "titleZh": "社会愤怒、对政治的不信任……埃马纽埃尔·马克龙留下的这个破碎的国家",
-      "content": null
-    },
-    {
-      "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
-      "source": "Ville de Paris",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
-      "publishedAt": "2026-12-30T19:35:35.000Z",
-      "severity": "info",
-      "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
       "content": null
     },
     {
@@ -534,6 +589,15 @@
       "publishedAt": "2026-12-30T19:13:50.000Z",
       "severity": "medium",
       "titleZh": "RATP：无限期CGT罢工将于9月28日开始",
+      "content": null
+    },
+    {
+      "title": "Paris : ces terrains de padel avec vue sur la tour Eiffel devraient laisser place à un espace paysager",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd25abThoWEUtZE9CZFlXRDhSb0ktc3F3OHA0QktuQUszN0hNT1FMMl9OX0VOUDZXbElESjd4eE1YRnp5R1lnNFEyUmdSQkViVGVPSDJoVXh5Vzd3VkpINklWZzNuTHRJM3d0VFBkUUxPSjZGU0JVaW5pRjg4RDF5ZWZ5SXZqNUU2OExHeWxNNjAzMGhTUVFjSGlfMks1aXRSUVV0eldrWUlGU0hwTjA3ampOOEtMOXVWVkplZ3pFUW1nSk5VNUVZS3lUalFuWkttbjgzMWdBOXZ1M043Nmh3eVEyU0d2V3BtLUtaTHhLOVo3YUttakRV?oc=5",
+      "publishedAt": "2026-12-30T19:06:47.000Z",
+      "severity": "info",
+      "titleZh": "巴黎：这些可以欣赏埃菲尔铁塔景色的板球场应该让位于景观区",
       "content": null
     },
     {
@@ -561,6 +625,15 @@
       "publishedAt": "2026-12-30T18:03:59.000Z",
       "severity": "info",
       "titleZh": "以色列：总统艾萨克·赫尔佐格严厉谴责针对阿拉伯少数群体的“令人反感”的袭击",
+      "content": null
+    },
+    {
+      "title": "Athanor, Narumi, Jonathan… Ces dix procès criminels qui ont marqué 2026",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRlZxbnNpY19Ed3dESUl2d0RldHZhOVktdFJYNURrc2dpdGxzbHhxYklueXRXVkM4NGtOT1o0bkt4ZGYxYTdGQnRBODFnVmVjVHA2S09xSi1meGJxa0pZLTNCT3hvMV9vN21kTXpERjh4YlJyVGs2a0dLOUxZOF9mSHc5ZHVuaTN4WDlxbmg3ZERsek5GeGprWW1Da21jbWEzc0tYZE4yUHFOOXhjN0ZDR3k0Z1gtQjR5bW14QzJLVXRKY2hkQl9Ob1hsTXBwbEFpenMtODhvUXUwRkd0OG50NnpaVQ?oc=5",
+      "publishedAt": "2026-12-30T18:00:00.000Z",
+      "severity": "info",
+      "titleZh": "Athanor、Narumi、Jonathan……这十起标志着 2026 年的刑事审判",
       "content": null
     },
     {
@@ -654,6 +727,15 @@
       "content": null
     },
     {
+      "title": "« C’était organisé et prémédité » : à Paris, les commerçants des marchés de Noël victimes de voleurs « professionnels »",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNX0Z4VmpIQ0tMT245eHBSd0dHWEhCeGRDQ3FqVm55d1RBT1c1VEFxaDEyb3JQT1VpdDJDSW5iT2JsRWFDYTBoX1VlWlJqV1JOMXQzZjB1Sy04X0tOMHNDOGdXbkhsaE5RSnVFRUpfb1FCeWN2cDdLWWdlXzV1WlhET3FHbXpWTXpiNTRQc25vbkxjbTdZNTMxX0s5czYxRzRKTC1wdURJbmJVWTg3dG9DNnRHdEt0WloyOEp0dXR1dHp3eGFvM0NsdDdQUFJDWVRfVGpXNFFjSEppVy1kYzdrUTkyWW1lWGVadk1oQUc1Nzd0R0JjTzEwX1FPa2dTbkpSNVNDV2FWRlZUZFJSYUs3U3JwOG9YSzg?oc=5",
+      "publishedAt": "2026-12-30T14:46:16.000Z",
+      "severity": "info",
+      "titleZh": "“这是有组织和有预谋的”：巴黎圣诞市场商贩成为“职业”小偷的受害者",
+      "content": null
+    },
+    {
       "title": "La garantie émeutes pour que des quartiers ne deviennent pas inassurables",
       "source": "20 Minutes",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWnp5RThzOGNCRUJvMUtKTzc2UUIyY0lzV0NUNEhQMFRhRXE1VEcyQ21FbGpkN3Y3bmZrQ1A1SktNSVk0MV9LOGU2bVVBUlZVX09LVkE4d1JheVRkTFBtVDQtaHZtTVFqSk1TWVpOMUVPUm56SE5HVjZCNTZsRHZEdVZ1OWdoTTlNWGttZGtnQVlDZnFSWVpMVkY1WDRVMFJBdFZGcWhVZzRONGcxSDJDMTBUOFY3ZGR2S2ZwcnRvNjZRRkU1SW9tQk1zTi1QNy1QVE1rZ293N3c?oc=5",
@@ -699,6 +781,15 @@
       "content": null
     },
     {
+      "title": "Réveillon du Nouvel An 2027 sur les Champs-Élysées : quels sont les objets interdits ?",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSjRxWHZ0VmFneDNhX1V4WnBmWS1hcUpuVnYtWTBUazh2bXgxaHdzZHRTSkdaYVlQc0ZvUUtBUWM1UjNncjNkdDNkZUZkSHlTcGswZkdTNmdFa2NwUHRPN1VNYU9PX1dURWZKbjJmME5SZUNVQ21iaE5GLUJ6YnhxejJMdnRYbXhHNG5xbmNha0Q0WmptMjVkU2FxOU9sZU1sRU1BVWhtV3VPeUs1R2R2TXptM0ZRMm1kUlVCdUEzR0RURURGcll3RndtRHZQNThmQlZCLWRzSXdQQnNEeVlN?oc=5",
+      "publishedAt": "2026-12-30T13:34:10.000Z",
+      "severity": "info",
+      "titleZh": "香榭丽舍大街 2027 年除夕：违禁物品有哪些？",
+      "content": null
+    },
+    {
       "title": "Cuba — Solidarité avec la population, mobilisation à Paris le 28 décembre 2026",
       "source": "Pressenza - International Press Agency",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXJfNkl6VzFSRU1HcHZDbVJlemZmZ0pkMGwzZV83dE5VVVVEVklfWEdScDV0aGRXZzAyS0I4YXNFUnQ3NnpwSmlvV0xfQ0N3OGlKbmZTZGFUNHY0VTMzcEk5OUExQ1JOaTllUGxua3lwLTE4ZTNwUHV2YUg1bEpudjhjakF0MkdZT1pnRk9PYmR1U2R3SVdVeXhyakh4ODBCeXdjMVpCOFRVdG1McjNZOGV4VQ?oc=5",
@@ -714,78 +805,6 @@
       "publishedAt": "2026-12-30T13:17:00.000Z",
       "severity": "high",
       "titleZh": "被指控因打架或殴打后导致死亡的暴力行为：质疑与死亡的联系并减刑",
-      "content": null
-    },
-    {
-      "title": "Didier Lallement nommé à la commission de qualification des émeutes",
-      "source": "Politique Matin",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3pjdFdNWUY5ZDJ3cXBGMW5qclZyQVE4cWg0WW9aT2JXMHcwUkZDaWJ4NGp5bjJ1SXJMX3M4UHZ4SjNMa3VYWGd3VXBLc25SVnh3dmVUSDE1UGVHbHV1NGozSGYtcmxfejZwNmF1R3owZi1idjhMcHUtTnhQZERkSGtHTl9Ma2k1dlZjM2dRdmt3WVVx?oc=5",
-      "publishedAt": "2026-12-30T13:13:40.000Z",
-      "severity": "info",
-      "titleZh": "Didier Lallement 被任命为防暴资格委员会成员",
-      "content": null
-    },
-    {
-      "title": "France: mouvement de grève à l'Opéra de Paris, des représentations perturbées",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDFJQy1jSTRueVJPSm94dnlic0E5bkh6bUg2ejBnX3hHZVQxMGFEbmR6dVU3ajVEM1RyMkVsNFRrWEhRTHVERXhsUS1PSjc3Si1jN3cyVVhndTRGeHIxdjF2WGt0bGh0MXBjbVI0emJPNnJaOUN3ZFp0UkFTaWdWX0lISVVGRkgxN25OeWtUaXRhZVU2dFBqWjZDX1Z1ZnVwQlEtd3Z4QjJWUGxReHN2Q2ZLY0lURVNlNFJFbEE3MS1CaVg3MHBUQzBfd3dZUjRINnVGRg?oc=5",
-      "publishedAt": "2026-12-30T13:11:47.000Z",
-      "severity": "medium",
-      "titleZh": "法国：巴黎歌剧院罢工，演出中断",
-      "content": null
-    },
-    {
-      "title": "Lenny Kravitz : un bijou abandonné, de l’ADN et trois suspects arrêtés un an après le violent cambriolage à Paris",
-      "source": "Le Tribunal du Net",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckZBVkhabXUxb3ExRExXOEtiNF9NS3ctaXRwVlZVdnA0ZjFjSnRxMHVnMDJIV3ZsTnhZNEJBdk9vT0FMd0xhWjdmNW1DSGR3UHA1R0dIeUEzdktHRHRVRE51Wkk0YWxUbHBEeDhBR2FJUEhkMzh6UnhFalhiLUhzOUhCTHprbVduQ3l1czVZaUNMNXZ2d2c?oc=5",
-      "publishedAt": "2026-12-30T13:02:00.000Z",
-      "severity": "info",
-      "titleZh": "莱尼·克拉维茨 (Lenny Kravitz)：巴黎暴力入室盗窃案一年后，遗弃的珠宝、DNA 和三名嫌���人被捕",
-      "content": null
-    },
-    {
-      "title": "« On est sur de la violence gratuite » : de Paris à Deauville, l’itinéraire de deux arracheurs de bijoux à trottinette",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOUTJIWHI4MnRuMEJQbnZBZWRHNlJ3U01EdllqbWlQTHBnMWwwRE9PTkg2MUVGdFBlVGlNNDJDcXYyUTRZMXh3a0NoRmR0WXJRUzVNS3NZNG1FQ0ZyLWlaejBIYzRPWk1PX291VUI1N1E4WFVqN2VTM2ZhTjB5bDJ0TVVfd0Y0UjFTVGFJY0toTTBKV3pVS3RvbTNWei1la1o5NFFsY2FDM3Y5Tm5McWt6UXBPVy1pb3FlNmZIYU16Y0MzSS0zYjJ6NndTTTF0MExkSGt6dUxiNXFUazU0eFRoY3dUQjRXdzBPRDRzX01SbnZpMGdnQ1pxWk1TWlgzdktRQVRyLWs0bXYzTTN0d0tBTU02eEMxMWJCcnBn?oc=5",
-      "publishedAt": "2026-12-30T12:58:39.000Z",
-      "severity": "high",
-      "titleZh": "“我们正在应对无端的暴力”：从巴黎到多维尔，两名骑着摩托车的珠宝抢夺者的行程",
-      "content": null
-    },
-    {
-      "title": "Ligne TER Marseille-Nice : le syndicat Sud-Rail appelle à la grève à pour les 31 et 1er janvier",
-      "source": "Head Topics",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0czVkhhTURDakVCX0RtMjJNSTNPN2RQa2VRVTV6MEllWUR4enJoNC1CZURacVltMDNSWVprQnl2MURGXzIySnVMWHJydjkxWDdGRGhBYVFvczBIQWpoODRsbnlkR1h4TUhEUW54VERnLS12YVN3cEd4TjdFNjVvd2RhRWM1SHFNOVotN1FDUk5VZWJ6dncySnJ1bw?oc=5",
-      "publishedAt": "2026-12-30T12:47:00.000Z",
-      "severity": "medium",
-      "titleZh": "TER 马赛-尼斯线：Sud-Rail 工会呼吁 1 月 31 日至 1 日举行罢工",
-      "content": null
-    },
-    {
-      "title": "L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles",
-      "source": "Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMnFkZE1DbUF1dDJnWThaeW9XU3hwN0c5bEN3bHlWakRZWU9IeEpnVUdhNGkxYXFtTFdPT2dvYk5Tb2NHQzVveU9sVlAzU3FQbW1VSk5pSE9UMkNrLTUxcjJfbG9MREpIRjNaTjdfWjRRaDVqSFJUakx6ZXRmSmdxRk9ES3hnaG95YVY3RUJubGNhLUs2dm5SUVhkUEdUMW51TlduUnY2akM4SUFxWHlaRzhqa1ZjU0dPaGRQd2t2ZTJ4Yy1lb3BxeXJOZEh1M3ZINE9ZeU5TaVJtNlF5cVZJU1ZVUGRaUmRIQ3dRb1RnRC02SHNiR0phY1pKQ0xHMnk3NTlnVWtVZnR3YkNSYXc?oc=5",
-      "publishedAt": "2026-12-30T12:38:20.000Z",
-      "severity": "high",
-      "titleZh": "拉巴特大主教红衣主教克里斯托瓦尔·洛佩兹·罗梅罗因性暴力指控而辞职",
-      "content": null
-    },
-    {
-      "title": "Réveillon du 31 décembre à Nice : bus et trams Lignes d’Azur roulent malgré la grève",
-      "source": "stephanelarue.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1NEcUM4S0JWY0kwTjhlS0J4MFUzQXVSRGVUdFBseFdMVlZ0NUF0Y3BERHRwRDhmTnlMcGRDaVg2NHhKQU1rQXpNOVNJbmFsd3BsejY0QlNfczAyNzNDXzJrTUlBdzJVM2lOeVdVSkNCSm5WbXlwTXZQVkxmTGNlallwLWg0U1lVTVFTOGZGb1lKMkdyY2QtSnlaMGM2MGNZWWtYdmhzbXg5YnB0d2c?oc=5",
-      "publishedAt": "2026-12-30T12:31:59.000Z",
-      "severity": "medium",
-      "titleZh": "12 月 31 日尼斯除夕夜：尽管罢工，Lignes d'Azur 巴士和电车仍照常运行",
-      "content": null
-    },
-    {
-      "title": "Métro du 31 décembre : coupures à Lyon, stations fermées à Paris dès 14 h",
-      "source": "Stéphane Larue News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3BlVzdpbzVXNm1Gc3R5SjlJV0U1dnIwNkpBTWRrQXJzQjlfazVBaEdZcS1WM3FWVy15aGhoRFVlUHhDY0lPQ1o5S0steE9XM0ZaLXd4THk4alpZSVMyU3JKc3pOd3I1WDk4RkNaemhteWlQYzhVc2R6RkZvQWJmYVQ5cE52TlF2Q1g0Tkg3WDB0LWlQY3lWUXRKbldUQQ?oc=5",
-      "publishedAt": "2026-12-30T11:52:00.000Z",
-      "severity": "info",
-      "titleZh": "12月31日地铁：里昂地铁减班，巴黎车站从下午2点起关闭",
       "content": null
     }
   ]
