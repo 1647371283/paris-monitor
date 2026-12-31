@@ -1,67 +1,18 @@
 {
   "success": true,
   "today": "2026-12-31",
-  "updatedAt": "2026-12-31T10:37:13.472Z",
+  "updatedAt": "2026-12-31T18:09:57.975Z",
   "events": [
     {
       "date": "2027-01-01",
       "articles": [
         {
-          "title": "Tempête Éric : quels trains sont supprimés vers et depuis Paris ce vendredi 1er janvier ?",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORjdVeENmemFyM01WbXU5cFlvUlBILXZob0lWQlVUWWxjNnBBT3NrNzNqQUpsZkVSS1dIN0NSX205Q2Voa2p0enB1djBoV1Q3aWdxQVJEMlpDZjNQb212QW16d1VlQnhUdUxCZ3E0dUtPX0NialNRMTVEaHFPMUhIZXZ1VTNhVkx5VUhyLXFBaE1QX2tQTjdZNWRHTnFGZjFpdnJfT3JSLVEtd0psVWE0dWR2LWRicGhyblBaZ2pQYlA1N3B3QUVqdjNQU2RNNUVoWnROVEVqVzNUXzBTRjU2OGFkVQ?oc=5",
-          "publishedAt": "2026-12-31T08:10:51.000Z",
+          "title": "Agenda mensuel économique international du vendredi 1 janvier 2027 au dimanche 31 janvier 2027",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HTjhaUWNhdmlMU1pWcTZtOXZ5OWJ1QUhXSEhKeDBvaGNtODFtQnBPLWtnU0ZLR0J6bWdVbmZYQmVXS1N4aVkzRGJNVXpkUnlsaUtISGdaX2VPbjdONWNNenVR?oc=5",
+          "publishedAt": "2026-12-31T15:38:03.000Z",
           "severity": "info",
-          "titleZh": "Tempête Éric：1 月 1 日星期五，哪些往返巴黎的火车被取消？",
-          "content": null
-        },
-        {
-          "title": "Tempête Éric : Paris et l'Île-de-France en vigilance jaune vendredi 1er janvier",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOENDNXpuS3hNT2Rab3hNV0h0R0FFeXFZSE5WaVRFcU0tSElPUW9nX1Eyd3BQV3M3TFV5YUZiNVZhMXJaaDc0V3NQVkNBRUxpU2RIWVZqWE9nNFZSbHVhWVJjT254OGhvYUpSZEJGQVJ6VWFBT09yZzJkXy1CLXQtWlZybTB2RTNSTXdpWGJzbFRtSnFtUkdsbThKaXZrMGNEWUJ2WkpwdTNodmprZGRrUml6WUY5X2tfSERHVTdfZjFEbTY0X1BfNWFnRmxxeWcxNU9heG5wNXo?oc=5",
-          "publishedAt": "2026-12-31T07:54:45.000Z",
-          "severity": "info",
-          "titleZh": "埃里克风暴：巴黎和法兰西岛于 1 月 1 日星期五进入黄色警报",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [
-        1
-      ],
-      "articleCount": 2,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-01-02",
-      "articles": [
-        {
-          "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
-          "publishedAt": "2026-12-31T08:41:19.000Z",
-          "severity": "medium",
-          "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-01-04",
-      "articles": [
-        {
-          "title": "Urgences : Pourquoi une grève nationale du Samu est annoncée à partir du 4 janvier",
-          "source": "20 Minutes",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcF9kNW9jUDZNZXlSaXFJOVJudE4tYjRjX0xNWk5Dc2hveU9OdzJER1ZjUGtXWHZHS1E2UnZvRjZPemxDbVFOS2tqWGRVZkZ6dTRETEh0ZUF3NF8xRjR3NkVZNmxSU2dkUk9UU2RPUzhSTEdVd1pJWjBtZ3pZQjZad3FOS2FlaE5LaWdQbzUzODhDeG1TMEdRUm1hakVLdlM3MloxeWt1TkM5UlVldmJFaE5zdjRjX2lDMGtyRA?oc=5",
-          "publishedAt": "2026-12-31T09:21:00.000Z",
-          "severity": "medium",
-          "titleZh": "紧急情况：为什么 Samu 宣布从 1 月 4 日起全国罢工",
+          "titleZh": "2027年1月1日星期五至2027年1月31日星期日每月国际经济议程",
           "content": null
         }
       ],
@@ -77,15 +28,43 @@
       "status": "recent"
     },
     {
-      "date": "2027-01-07",
+      "date": "2027-01-04",
       "articles": [
         {
-          "title": "Réveillon du Nouvel An : 93 000 policiers et gendarmes mobilisés en France ce jeudi soir, annonce Laurent Nuñez",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRzZFbFZTWUFRRlM0dE1SZ214YnRvSWpJRFk4eTlmUEktenllY2J3dHFhVzRsTk4yUzR4RVhQNWVZV1RSR215LTRlRlhTOU5JME9FakdsckJGbmpySU5UbnRjTUVkRkVfVjEwVjRzYVR6YVVZQVhZb0tjRUJJNVVoR2xVWHZMYXZ5TzRqaERlTlJieVpGeFFtMDFaZkpsTG13ODhXX2o5SWRKbWloRUVVdkVseWtuS2hGQ0lDTmVyRUJzampEVXB0Y25CWlM1eWxyLXdkVmxwamJvMFBBaVNkV1R5ZV85bGxSX3huSG42UGRKZkd0?oc=5",
-          "publishedAt": "2026-12-31T07:40:59.000Z",
+          "title": "Paris : les rassemblements près de lycées et sites universitaires interdits dès lundi",
+          "source": "La Croix",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnU0NFR3TDgzOHlsUzlmaVdURTR5M3lkVFBpaFFRckxvc1FYTDdvalBNTzZpd1l6azRaa05yTWhNOFA2dGFZekpPS0tLVlJmMU1mVVN5SHBITkpxUlpQTEQ0djVtNEdLd05rSTZ6OVY3ZmhJcE5KOHIxZFJubms1cTZwb2dRODI1QUplZWtNSzRKNVg0SFV1MEJfbUY4WmtabmtkTzV0ZlBoWEZwVkczQm9pbFI1c2ppYlQ5cGZWQklCUnc?oc=5",
+          "publishedAt": "2026-12-31T17:48:08.000Z",
           "severity": "info",
-          "titleZh": "新年前夜：洛朗·努涅斯 (Laurent Nuñez) 宣布，本周四晚上法国将动员 93,000 名警察和宪兵",
+          "titleZh": "巴黎：周一起禁止在高中和大学附近举行聚会",
+          "content": null
+        },
+        {
+          "title": "Paris : la préfecture de police annonce l’interdiction des rassemblements près de lycées et sites universitaires dès lundi",
+          "source": "Le Figaro",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdEQ1M1UxLTJzWmo0M2FLZW1KSXlBM1hrbHVFS2V2TzRNcHRIbTRzQ2NUWi16RG4yUlFHUG5oMDA0VFdfcGtTYUJOd203cnlwTU9LY2xlR09ocktmREFqQU9LUmdiNGU2Q29tYk54UnlQeEVJRXBfcWFkSDVBZVpaQzk5OGdJcTdnUzNnQ21rYzdHdTFnNmZxLWIzeXRiS3hmVmIxVW1JaWZfR1lHTFAtc2FqZ3U0bFFURlpqM1lVQS1PdEhnUld1OGh1T2tVc0tyWnZ5cDI1STdEX0RhU1ZoNkFUYml0UC1QTnRyRlVnVTVjSVhXZzhkaG9RMGhVTzA?oc=5",
+          "publishedAt": "2026-12-31T17:43:20.000Z",
+          "severity": "info",
+          "titleZh": "巴黎：警察总部宣布从周一开始禁止高中和大学附近的集会",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 2,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-01-31",
+      "articles": [
+        {
+          "title": "Free2move quitte Paris le 31 janvier 2027 : trajets, crédits et remboursement",
+          "source": "Stéphane Larue News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFc0aXMxanBvZ1gxNjhSN1l5X3phY1ZkV2RVQm1NYU50NlFmZUg0Z3RKbEdQeGMxMmthY0hXN2dkWEYtN0JKWTR2RkdjeWdfQTlRTDVIRmNESnBvaGF6ZFJoZlhmZjlNZDYwSm5HdDRrc3d2UVJ3eXVDamo2eUM0RHNTbUc5bHZIQXhReV9RUnF4V3h3VndpNWZiZVZNeWxzVUlB?oc=5",
+          "publishedAt": "2026-12-31T17:32:17.000Z",
+          "severity": "info",
+          "titleZh": "Free2move 将于 2027 年 1 月 31 日离开巴黎：旅程、积分和报销",
           "content": null
         }
       ],
@@ -96,63 +75,60 @@
       "status": "recent"
     },
     {
-      "date": "2027-01-30",
+      "date": "2027-10-17",
       "articles": [
         {
-          "title": "Plateau Danse MPAA/Saint-Germain – Maison des Pratiques Artistiques Amateurs PARIS – 30 janvier 2027",
-          "source": "Unidivers",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVTVKVktHdDRzYUxmY1ZfcGN1MXl4TWROQkRKcXpGWVhCb1lZU0JzR1dzTW9tczVQZU1YRWZIc0RQNmJPU1pna2p2ZHg0NE5DUjZMQUhKeFFwV2k2OHpUY0RNVnROTDY1TGRuNlktTGhub2FuNGRhUkFQTlVLUVc2cTE1QmVBbHlHVFU2LWI4TWFFLUdvTUx0TklUQUk2REZvRDRDQV9jdUI1NklPeEc3eVMtdkRPdEJlUUNiWlluaWZWN3Q0NjVfZ2ZHRjkxUUc0dHc?oc=5",
-          "publishedAt": "2026-12-31T08:44:44.000Z",
-          "severity": "info",
-          "titleZh": "MPAA/圣日耳曼舞蹈舞台 – 巴黎业余艺术实践之家 – 2027 年 1 月 30 日",
+          "title": "Violences du 17 octobre à Lyon : Grégory Doucet sera auditionné au Sénat le 7 janvier",
+          "source": "Lyon Mag",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXRXUGJmdXJRUFRjbG9ZRUtYM0xLR1dGLVVqNFBKakJJejJTWVpfS00wUzdlQzJibHE2UnYydHZ3anNhUFN2RlhQOF9PX3E0VUktS0dQVzZBN0FwMU96NFBjZXkyNVQ0azFGOUY3THNuQm5UTzF1bHpEcjB4eDM2eU5Xd0xoSlcwVU44Z0wxaF84M28wczlodU1lYTE4QnB3d25aMVN0aWs1MVR0ZmpIQw?oc=5",
+          "publishedAt": "2026-12-31T13:00:00.000Z",
+          "severity": "high",
+          "titleZh": "里昂 10 月 17 日暴力事件：格雷戈里·杜塞 (Grégory Doucet) 将于 1 月 7 日在参议院接受听证",
           "content": null
         }
       ],
       "places": [],
       "districts": [],
       "articleCount": 1,
-      "clashCount": 0,
+      "clashCount": 1,
       "status": "recent"
     },
     {
       "date": "2027-12-31",
       "articles": [
         {
-          "title": "Grève à l'Opéra de Paris : 15 représentations annulées, préavis jusqu'au 31 décembre",
-          "source": "Arts in the City",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1J2VmhpTjl0UGhIbW5YdldtZ0lsakNhNVZPS1RkdDVEVEt6LUw0RV9CSGFiRmlURndXVGd0TVlGMjVxSlp6QlpSLXUtcTlnQzV3TGRpZ0N5Q09pVFBkZUhmQzJDek43a2NsRWRoRXJnVWVhalFVNWNTNElFOW1Lb2hxZ2lYUWQwS1JXRlBabmxFaWotSmQwYmVqU09vM1lp?oc=5",
-          "publishedAt": "2026-12-31T10:04:00.000Z",
-          "severity": "medium",
-          "titleZh": "巴黎歌剧院罢工：15场演出取消，通知截止至12月31日",
-          "content": null
-        },
-        {
           "title": "Que faire à Paris aujourd’hui ? Les meilleures sorties du Jeudi 31 décembre 2026",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEtUT2txUUhqejJwOFB2SVN6R21FVVVTR2I4SzdtZDdOOG5uazg3elF5RUEyckdna1NVODNvMHRiQzh5UFBOODBuelZsSTlWQ256MGtOVmlWOFJzR0MyMG9hV2tVLWg4aUJ1YmR6cDZfNmt4MEVWbFdDVTRVYldrTVZmemNUWGZBaXpWTEpwM2NybkQ3SV9JVUVxUldyRTBTY29qekFGUnV3ZlV1Rl9qdFZVeUNWS3NY?oc=5",
-          "publishedAt": "2026-12-31T08:10:50.000Z",
+          "publishedAt": "2026-12-31T16:07:37.000Z",
           "severity": "info",
           "titleZh": "今天在巴黎可以做什么？ 2026 年 12 月 31 日星期四最佳发布",
+          "content": null
+        },
+        {
+          "title": "Grève TER Marseille-Nice : au moins 11 trains supprimés le 31 décembre",
+          "source": "Mediaterranee",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNakItYnRxaUcwNmg1RFdMeXhSSEc0RG1KQUNGS2VJMFFQWndHMDM5RklqYjZ3ZjFINVMyLXhiNzhYNGJqNlFVcmxQVHZPeHBzSGk4YkxHRnZCZ0hQeWdOMVRNRXZiWW9BTFA5eHZXcU5CMWJheGZGSFh0My1tQXZUUDI5b0dYVFgzLWoydU82XzJsNHZ4cm16bnVVUzFGQU5CY1VyN0dwR3NQZGpaN3RZejBtdDM4RHBueVZsRWtTNFV2Zw?oc=5",
+          "publishedAt": "2026-12-31T15:14:05.000Z",
+          "severity": "medium",
+          "titleZh": "马赛-尼斯 TER 罢工：12 月 31 日至少 11 趟列车取消",
           "content": null
         },
         {
           "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
           "source": "Ville de Paris",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
-          "publishedAt": "2026-12-31T07:40:02.000Z",
+          "publishedAt": "2026-12-31T13:44:11.000Z",
           "severity": "info",
           "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
           "content": null
         }
       ],
       "places": [
-        "歌剧院 Opéra",
         "香榭丽舍 Champs-Élysées"
       ],
       "districts": [
-        2,
-        8,
-        9
+        8
       ],
       "articleCount": 3,
       "clashCount": 0,
@@ -162,663 +138,666 @@
       "date": "unknown",
       "articles": [
         {
-          "title": "Nouvel An à Paris : une \"safe place\" installée sur les Champs-Élysées pour prévenir les violences",
-          "source": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0FYLURBTlc1MjRibkZxNEVDZU5HMnRfb3lQeVdfLWRtZDVOUGxFeGloU3NfLUh1Mk8zUXE0OVFUaVkwTjQ5bHFrX3lfZ1B1UG5VVkxRdFljVndRWlVvU1FnR016WkduNk5LSkF6QlZVaHBVYWdLblB1b01fZEwtMEVNV2gtLVBXRlFsaUdvZDE3YS1YT0tDNUZ5aFAwZnpkaG12LXdLNVVYYkdCQkd5ZF8xSDRORFBtMXZvNGo1Wm5tMVVMSzhiZXRqUERnbjhtVWJjTU1XcWRMNGE0NWNILTlLUQ?oc=5",
-          "publishedAt": "2026-12-31T10:29:32.000Z",
-          "severity": "high",
-          "titleZh": "巴黎新年：香榭丽舍大街设置“安全场所”以防止暴力",
-          "content": null
-        },
-        {
-          "title": "Les 13 faits qui ont marqué la France en 2026",
-          "source": "TIME France",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVJFWUNoYk1VTjNKX3pnNTJBUXBrZnptR3hmNF9MSHVoRXNnNndhR1dQQy1sc1NvMmRMWXNIZHpjVHQ5My1YWkZXZTNLLXduYzlLOGV1U0xSby04UzhBbW1SVDc0ck5wX1QtOURSS3c1YmxLRC1ORkxjOVpEZ2RpSl84VWF5SVE?oc=5",
-          "publishedAt": "2026-12-31T10:00:13.000Z",
-          "severity": "info",
-          "titleZh": "2026 年法国的 13 个事实",
-          "content": null
-        },
-        {
-          "title": "Enquête Fil Santé Jeunes : 90% des jeunes ont subi des violences",
-          "source": "Presse Agence",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVBJR3ktNF9Da0NuWkwwRlp3U19USll6a0ZUNWpCY0NVcUhoWjBfR0JOcklTa3NvS2F5X2NGWEJRb0FGOHc5ZmxkdTc4by14X090cVBoTms5T3ZNUEVUTmFDWFN1Y0ppdXd1LVNtRmpCVGVOVzlwZUxDYjlCaTkwV1k0TFh1V1ctU3lJTDFYRnRDN1NuLXVLSW9kMFBndlU0Q0tXazN0M1BFdnJSdVdHZTlzNHU2YURQTkE?oc=5",
-          "publishedAt": "2026-12-31T10:00:00.000Z",
-          "severity": "high",
-          "titleZh": "Fil Santé Jeunes调查：90%的年轻人遭受过暴力",
-          "content": null
-        },
-        {
-          "title": "Réveillon du Nouvel An : 93.000 policiers et gendarmes mobilisés en France, annonce le ministre de l'Intérieur",
-          "source": "ici.fr",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWE5ORnZlZnh1ZjBNeHlTdy1HUDFWRUVRRk9sZUVsbHdXMVFxZzJzeTJzTDVWdlAzTVpRbWVIVU4zOTdpTFdGZGVwSC1qaVFDbnJja0c5Umplc3RKc0g3SnpjeTBaX0plWE10Q2ZHTl9aTWVjOXRzbG04cXhmazRrak5VVTM0WVVXVFk1UlJuZTZHU2M4VUU5ZDZkaXBGV3FqM05LUmZSWl9RczN6OUtaMFU4eFQtX0FBRndFWkQyODNfaGdNSkVsVFIxVFhLUVZqYlpsVHhxa3E2ZVFPdXBsZXNWN0p2UQ?oc=5",
-          "publishedAt": "2026-12-31T09:49:37.000Z",
-          "severity": "info",
-          "titleZh": "跨年夜：法国内政部长宣布动员 93,000 名警察和宪兵",
-          "content": null
-        },
-        {
-          "title": "Paris : le détail des transports ouverts toute la nuit du Nouvel An 2027",
+          "title": "Avant-première surprise à Clichy, patinoire du Grand Palais et galette du Lutetia",
           "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTW5TMWVrV3YtSlNlN0lBSTR5M1h0eTFTcGRGc080T0dQNjg3RXc0cFB3R1NKcU5WYWVfN3J4NksxZThGMHJYb0hIUmdPRm51d3preVpkSURna1BYZEY2azVnWVQzZjJyeFBVdWpmVXFZT2VSOXdrMlVsSWJTbXdUODNwWGRBQ1NKQ3dJb0ZGc0VIVS05eUh0a1RBR2EyckY5bUJla0pTM3BjaGFvNnB1Ui0yMHNzdkZCQUJCcG9VV0F0NXA1cXZLS01qbnV3UQ?oc=5",
-          "publishedAt": "2026-12-31T09:37:26.000Z",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQzQtTFFsMFRTNk8zQUE5TkdOU0lsUS1fcmlfYWNWbm80ZFMtNFZJenlsUmYxOWd1LWhOTTg5dGhoU0lPaklIV0NLOFZVZDVDUi1pTVdfNGQ4YjdoU2VSbVpJb3hHNkRYMktYc0pPSXc4V1FSVGtOcmZJZ2l6RUlEdWVUeUNYamRqemJrWW1UX2VaeUdmTmJWV19laThzVU0zaTZCOTdLamUyZ0tabEdfcWJtY3Q3UEE2aDRqbEhtWmZiNmRoZVY0?oc=5",
+          "publishedAt": "2026-12-31T18:01:36.000Z",
           "severity": "info",
-          "titleZh": "巴黎：2027 年除夕夜交通详情",
+          "titleZh": "克利希、大皇宫溜冰场和卢泰西亚国王饼的惊喜预览",
           "content": null
         },
         {
           "title": "« Un risque ordinaire » : la garantie émeutes entrera en vigueur le 1er janvier 2027, vers une augmentation du prix des assurances",
           "source": "Le Parisien",
           "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPX1U5Y25ULUJ5T21FVFF5Q0lzY2ZhTV9DcFVKcFB1VkhiZmZXUXpDZ1JZdjFDejVCWjFZdWFvZmtJYUR1ekJScGgtRG9XdmY2c2VveWg5N0dJQlFMSF80YkY3dlgtUGdPeF9KdEFwNzhvenZNOFB3cGFxU3Z2Z2dORE9McHIxdEdmUmFnOXdBOWxOai0wSWtyanFsT2x2aVJoUHJNSGdaWV9ibnNENkpZMV82NlFvREJUa1RhNU0wa2Fza2R1dkE5c2p6d2JDUGxsejNZSmlPbW11Yjhrd2NXR2xXdThlbEFaR2lVdWJZMTJnbmxvT0JjMkpkWEZybUhock80OVNJdlE1bW5UM0E3R0k3bGVZQmN5Zmh3dDlRcDNhUV9aaVBF?oc=5",
-          "publishedAt": "2026-12-31T09:33:08.000Z",
+          "publishedAt": "2026-12-31T17:56:41.000Z",
           "severity": "info",
           "titleZh": "“普通风险”：防暴保障将于2027年1月1日生效，导致保险价格上涨",
           "content": null
         },
         {
-          "title": "Nouvel An : 93 000 policiers et gendarmes mobilisés, Laurent Nuñez met en garde «tous les fauteurs de troubles»",
-          "source": "Actu17",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM1A5cDBNVlZZVXNZQTNXMWtTcHg0b2pKQkVwUkpfdmxIdVhtV0lZcjdzT0g5anZWS1VzM05MTzhZX1VOQlpESnhDb2xkWW1FSDJvUnF4R3h2Y3VUcTVwdXJZZ1RRRUZ5Z29Yd0o3WEppVnlVMUhSX01uS1RWTTB6R0VsdTBnckQ0T0ZXd3VjNVdVS28yM05LNDRvX0F0VnVpSEwwa2Z2STZJZElDMWRwV1phNHQ2NlhxdWktMUJqaWdHWjRhYm50cGl3THRDTUJvMVRz?oc=5",
-          "publishedAt": "2026-12-31T09:33:00.000Z",
+          "title": "PHOTO GALLERY: 2026 top shots of the year",
+          "source": "Ahram Online",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zdlo4RlNtb1BYUWFQdzFhUVl4enhJLTVkaVEyMzdzVHJqa05HNGNZM0ZQTTU1SEszZDFEQ3o2aVdKX1NrVGpSVVVlZHdNTExDWUttc1YzMUFWT1ljbnR3VzgxU0J3R2hyeE1rTVlQaC0tWURDbE1J?oc=5",
+          "publishedAt": "2026-12-31T17:53:18.000Z",
           "severity": "info",
-          "titleZh": "新年：洛朗·努涅斯警告“所有麻烦制造者”，93,000名警察和宪兵动员起来",
+          "titleZh": "照片库：2026 年度最佳照片",
           "content": null
         },
         {
-          "title": "Grève à l’Opéra de Paris : au moins 6,2 millions d’euros de pertes depuis fin novembre",
-          "source": "Le Figaro",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaktTQVkzU2czVldrQTV0RHNZV0pseWxzWlhNZFVUVzU3Q1h2OGUxQnF5YnNuc2thaWplQThvOFZqWmdZOXowWjluV3d4UDE1Y3JCOUg5VE53MkNzeC0yb0tmV1JxQ2ZWdTJSVEVjNjZFT1FMeFh5cHZnNjE0cEhfYTdLTE1oeGNYdHZoVWxkbWw4VnljN1lkbEpUTDYwaWh4UU9SbkNIeWJTUG9yZnRLbHZMQ0Fpa3dZTHBCUU5pcE1Vblk?oc=5",
-          "publishedAt": "2026-12-31T09:27:56.000Z",
+          "title": "Blocages et manifestations des étudiants : à Paris, les rassemblements interdits près des lycées et universités lors de la rentrée",
+          "source": "Libération",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOaGtNRTViSlU1MmxGTlcyVmV4enlDT3ZwWC1UekVqVTd3aHFFX0drZW5qODRydzY1dXhwUUwtS09oRXN4S1o3M1ZTQjF5RWNnNXk1c29SLVBMd2NWeGoyNGx5b29kZjBkRmJfRm5IYzFxVHJ4NEw2WXQwdlk1ZE8wNERiWGowN3BaLUVRNlA3ZXBMVTJJR3VsMDV3VzNqV184SVVSTzRzSXQ4MzRLTXMyNTR0Mk1XUEZFVHNVY0tSOUtXU2ppNkRqZ0JHLVgzbHhqU2V0cUtzc2w1bHhkM3FzVjlwMEoxajJ3dnRycTVpdEw0T0VUOE9HZ2xYU1ZoMktUdW9YQzVZbWpLTnYwbEVkNm1NSEstQ3pFZG1GaDlnTVdlRXphdXpadXNEZnNMU0kyNVE?oc=5",
+          "publishedAt": "2026-12-31T17:50:24.000Z",
           "severity": "medium",
-          "titleZh": "巴黎歌剧院罢工：自11月底以来损失至少620万欧元",
-          "content": null
-        },
-        {
-          "title": "L’ex-préfet Lallement intègre une commission sur les émeutes, une « provocation »",
-          "source": "Le HuffPost",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeFlJc2JULWhQVklOSlV6d0t4ZGxVcTBDdFlNMk5zcVRjVXdRYXdya1NlUzJYZktMN0xodDhWLWNhM3oxY1Fnbl83ckgyQl91TGRsZmd0Uy1JVnpVRmxDZ2kzenAtaFB1bE9McmVUYVo2RDlvM0xjTy1YdE5hdk9iTFNXb2ZtMFFHaGtBSm00c2U1b0hOdEE3UHZSTGpHUnJicEsyMkVzZ0xjaTZfcU1JdmI0eW11YXd4T0VmVTkzM1BvNlB5bkhtQ2Q4c3VaX0hfX0xnQnpyNl9HWFNhR2tEdFQ2MVJyTU1YYk1GUXVMVQ?oc=5",
-          "publishedAt": "2026-12-31T09:23:33.000Z",
-          "severity": "info",
-          "titleZh": "前省长拉门特加入骚乱委员会，这是一次“挑衅”",
-          "content": null
-        },
-        {
-          "title": "« Il a voulu nous piéger » : éloigné de son fils, le père violent d’Argenteuil harcèle sa famille à Noël",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOT0xGY1RYVk5ZNkIwZEhmUGxVUWNyOHBJLVBla29yOXNNUXltdG1hcl9mbzZucnRLZGlLNUhBM0lDeGo2eHczNmxtSDlYUkNjWnpQOGhuWGNKMXBkVTY2Vms0RnRmVE82ZVpGLXpRRC1hbl84bFF3ZVdKOVlUTGVvZHNieHB4RkVSLTJlNmUtN0tXenlMXzh0SW84MzlPaHA3YnliTjVLdVFFTC1ieFJJYmpaT0JqY3h2QkxuSVc1Y1diSzdWVWRQN0p2TlNoSzg2cGwteElZNU81MUdjcm84eWw4YkVOUHNCeXhxSnNzdTBzODZGQjVpM1YxMzdnM3lxRl9WQTFzVnZoUQ?oc=5",
-          "publishedAt": "2026-12-31T09:21:17.000Z",
-          "severity": "info",
-          "titleZh": "“他想陷害我们”：阿让特伊的暴力父亲与儿子疏远，在圣诞节骚扰他的家人",
-          "content": null
-        },
-        {
-          "title": "Nouvel An 2027 à Paris : un hommage à Kavinsky lors du feu d'artifice sur les Champs-Élysées",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPME5vb3Y5YU15WEY4cjV0bjZaWnp6bDhYamdlbmkxNHhSaXFvdnlkcWtTam5lNFVFVjdnYTZSaDVsMVd2M1c2X2FqanB6S3NTU0REV1JieVlqOHZ5LUMwV2dhU3AxQnNkOFF0T2tmYXNVdE9USmtDQm9qY0NBZ2Y2LVlWRHZxaXR1cTJOdGdYUDl1cWtLalVpNUF1WGg0d3RxYzNFR1kzOVVSczNaYU1MVlZveVRVVW9LbU1sekZaZEdIWHNSdWU3RmE1U3VSOVNsS24tZVh6cDEtWXpHdWwyTGdZWHBLOUNTSlE?oc=5",
-          "publishedAt": "2026-12-31T09:10:35.000Z",
-          "severity": "info",
-          "titleZh": "巴黎 2027 年新年：香榭丽舍大街烟花表演向卡文斯基致敬",
-          "content": null
-        },
-        {
-          "title": "Nouvel An 2027 : le feu d'artifice illumine les Champs-Élysées",
-          "source": "Presse Agence",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2xvS1FVT3VlVGU3UnpmRlhjUnpKRkd5RjVGbWRRYUlJd2prY3NhM2RRb1dEQnEwUXlvYWNWb19nWlJxcWo5RWROclJ4ckRRVnhicXUxbWFXS0JZdndmQ2R2QW5hbC1BcDJiX3FfWDhfYWJkeGVnZHZsdnpqNVNzZnhKSFdkeDhhTklnTmZkSlNCTDI2cGZLb19kOVRQb0VFS1pOa3Bn?oc=5",
-          "publishedAt": "2026-12-31T09:00:00.000Z",
-          "severity": "info",
-          "titleZh": "2027 年新年：烟花点亮香榭丽舍大街",
-          "content": null
-        },
-        {
-          "title": "« Le boucher des Gilets jaunes » : la nomination de Didier Lallement fait bondir Mélenchon",
-          "source": "l'Opinion",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU0xBZGNJeGN1bDRKRFBDX2UzbndMbjJINTVUY2VTYjVxdzhDdkQ1VmVNdUVGYzRyUUlLSjZSekpRRXdRZm5UNlgtX1lYN05ERExpZlpONUxvdGRTOW9TMWVUR1dORG13V1ZHb20wMFN1TWZlaGxlMl9kWXlqcnFrbzYtN0E4ZUpsSmxVX1JSR2FoR08yNGxsdFBXZVBldTJKM2kwU0VRZldwaExBX2xKVXotdVZYaGY3Y0ZISFgxOWY3eVdoMmxkckZsMFF3TTRHN3g4bFNtUjZHeUg0ZUFNbFdoSlB0VEtzUVQ4?oc=5",
-          "publishedAt": "2026-12-31T08:55:00.000Z",
-          "severity": "info",
-          "titleZh": "“黄背心屠夫”：迪迪埃·拉莱门特的任命让梅朗雄跃跃欲试",
-          "content": null
-        },
-        {
-          "title": "Laurent Nuñez annonce une « tolérance zéro » et 93 000 policiers et gendarmes mobilisés pour le Nouvel An 2027",
-          "source": "Police & Réalités",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeldMNjQ3VUhqWGdnX2RWbW02V3Qzb2JnVlZJemdndnFiQnI5ektlZHc1bE5JMk9QX21GUzVqY0hrdXAyTUpnZEZGOFRWZEZpZldWcjBMUTN2NlNNeFppa2l4V2RFUEMyNW96aWJRRWxDSW12MWtzcTZFRVQwLVQ2QlJfSmlKZ2JqbG9RTmZicW4wWTZHN3B2aDFnM1ZvZW1pbEt5X2luYTRIcVk2R2JGdlJQZDhjN2dtMmcyT09CUnppM2pGclpENjJlSVlZM2NNd0hjcmNTck5sWkhuNklGRw?oc=5",
-          "publishedAt": "2026-12-31T08:51:38.000Z",
-          "severity": "info",
-          "titleZh": "洛朗·努涅斯宣布“零容忍”并动员 93,000 名警察和宪兵迎接 2027 年新年",
-          "content": null
-        },
-        {
-          "title": "À l’Unesco, d’anciens salariés dénoncent le management de l’ère Azoulay",
-          "source": "Mediaterranee",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGdNZDJnUUtvSGN2OWVGQkgta3NBRTFOdVhCM2d1M09VTFhFUTc0X005U1NyVy03RXczMllSTFJobFh2WVFHTFBXbnhfeTVfRjlfbWp6eUpGQUVybzJaS0lUWE0wLUltQXpiSG42X0hpRHZHVlFBR1pRQkp5ZnFPam5rTl9sbFZhN21jeERTWElJWFdiUWJvanFtSXR4dERzaVJ1dDB6aUZYR2t1?oc=5",
-          "publishedAt": "2026-12-31T08:49:05.000Z",
-          "severity": "info",
-          "titleZh": "联合国教科文组织前雇员谴责阿祖莱时代的管理",
-          "content": null
-        },
-        {
-          "title": "Nouvel An lunaire 2027 à Paris 13e : les premières dates du programme gratuit",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRS0zT2kzOGt6QVdhc1cxWFNpXzVEbGQ1aWNEOEZUa29TWTFQYUhUMVQzd2REdTRVT0s3cEpqTUllRmlUMjlLeks1RmxFRmlHdmExNXlDdmhudC1xQkU5dEY2U21JYnZLOUhBRUtNWmtQbjhsRU9KWTlndFBJcnc5N2hmdVNjTFpJck0zeEtSZEtTd0VWNHZWR2RVMHFGaTFkTWVZZ2R3d1JVZFFDcHp3OXNLM0QyZk1wcTZFcXF6cGlybVY2MWVOWl9vT2dldlE0N1I1UVBtM3c3MkRaeEpjSG1ZMA?oc=5",
-          "publishedAt": "2026-12-31T08:47:54.000Z",
-          "severity": "info",
-          "titleZh": "2027 年巴黎农历新年 13 日：免费节目的首个日期",
-          "content": null
-        },
-        {
-          "title": "Lallement nommé à la commission qui dira ce qui est une émeute",
-          "source": "Mediaterranee",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR2tKYVlYUTRWbHFSTno0NS1LLW1fSjludVBiYlRYaWdIWG5YNVM4bVMzUDF0eGpNUFZNNWhhSmJBUm92OVAzYW5qSG5yVXR0dXExSzhXX1FzM1NvQ3drMUZZZWpNR3R3aWI4Tm91d2xKWXVqbjBIZHU5NkxSRmNFSDVTRUZCNjVqOG5HUzRlNFg0OUtjVG9RcHMwUWxEX19TR0hTdFhn?oc=5",
-          "publishedAt": "2026-12-31T08:47:00.000Z",
-          "severity": "info",
-          "titleZh": "拉勒被任命为委员会成员，该委员会将说明什么是骚乱",
-          "content": null
-        },
-        {
-          "title": "93 000 policiers et gendarmes mobilisés pour le réveillon de la Saint-Sylvestre, annonce Laurent Nuñez",
-          "source": "Nice-Matin",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcHdSUnZWei1BVER3SFgwUVh1aUNUT3RJS0lvZ2pELS1RdUVScVV6aTNqUDF6WWM4UVBNdXpVUEwyb0E1OXNEc1o3amNlZHFHZE4xQmFJMlBlV29KNGM1QW1LUWZGS1RfdnZaaEtwRldGVjZKVDhoclBxX2FfQUFYdjlRbG5SaW00bHk1MGw2OXhQbE1tWkd5MGNMMzlHV3FXdktmNGFrc0VWUTVXUnFRU0dxYkxMcXM0U0w1NzlJeGhfdEQ2QTRWVm9nUnFqY1RlMlNwNTVFeFp4SE0?oc=5",
-          "publishedAt": "2026-12-31T08:41:09.000Z",
-          "severity": "info",
-          "titleZh": "洛朗·努涅斯 (Laurent Nuñez) 宣布，跨年夜动员了 93,000 名警察和宪兵",
-          "content": null
-        },
-        {
-          "title": "Saint-Sylvestre : 93.000 policiers et gendarmes mobilisés, annonce Nuñez",
-          "source": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNldwWEw1MkVkOGlZWmxCZUpyMnFoMG5yVVJGdkM5b2FvT0l1ZHNWS0tYSDBBN1N4TWdmby1ITmhUR0YtcjdWMFA2S0JXT3hxUHM1bTI3QnBXb3NNaFpNZVV2aV9MMWlYYmh5Uy11anlPcEluck1TTUV2YXFMMUlHeldvazhRamstdWVaQlhLQVVyOHZKSkFKaTQ1Y3ZGTTd5ZnB4ZDV4RDhEaW9pNTJBQ1l6ajNMLVFjRGFnQXkzODI4VUNNQXRqYUhDbEE?oc=5",
-          "publishedAt": "2026-12-31T08:38:17.000Z",
-          "severity": "info",
-          "titleZh": "新年前夜：努涅斯宣布动员 93,000 名警察和宪兵",
-          "content": null
-        },
-        {
-          "title": "Tempête Éric en Île-de-France : des perturbations à prévoir sur le RER et Transilien",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZXNtV3ZoZWhnWEp6T0MyZ0JSakZtVUR1ZXUyYnR4LXZmUTNDWTNGU0pySk8wRXVWczJaQ3g2TUk5Q1hObWE3VlIzb0NZSXh5SVVYbFIwTmlOa2tzZFBmcEdEQy1aX2lkdEp2Tl9qMENXb1c2WGlRYzNGemdWLWNpY1U2YkI3REVMZDZwN01JSGZNdFJRUEtScnFMbXFvNmhoZHhYb1NBdHpDV1hfTVQ4R2xDcmVBamxhZ0FmekV4b0lIbnFVMk5BbG8tZjdSd0JpSHRHSGpGcEpFVnRFZGRN?oc=5",
-          "publishedAt": "2026-12-31T08:38:16.000Z",
-          "severity": "info",
-          "titleZh": "法兰西岛的埃里克风暴：RER 和 Transilien 预计将受到干扰",
-          "content": null
-        },
-        {
-          "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
-          "publishedAt": "2026-12-31T08:36:24.000Z",
-          "severity": "info",
-          "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
-          "content": null
-        },
-        {
-          "title": "Défilé du Nouvel An lunaire à Paris 13e en 2027 : date et infos sur le cortège",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc1I5Nm9ISUpDZnkyb05uM3RzcDY4Q3RyekdRaFdlS2o0bVc1Qm1Hci1LSFA2UUUtMWttWjlLU2JjOThuZlhLU3U4T2MybERjeXhhVS1oSUNpX3lTVHEzR3EzOXZ6cm81ZlNSVXJJVjVNOEpvR0h0R3AtSTV5cW5xUUVJd1k0RkN1eU5VaFBHTXlJYUNJUUFBM000TnBKUm5NVWNnQXk5cUdBcnNRZ3NzWUQtSlFaNUVuZ0NmVlkwd2huZzl2MVdvYUxwdXByYWs5MGpMUzBuSUNXcndVRnp0VXNyMA?oc=5",
-          "publishedAt": "2026-12-31T08:23:00.000Z",
-          "severity": "info",
-          "titleZh": "2027年巴黎13日农历新年游行：游行日期和信息",
-          "content": null
-        },
-        {
-          "title": "Nouvel an: Laurent Nuñez annonce \"93.000\" forces de l'ordre mobilisées pour le réveillon",
-          "source": "Orange Actualités",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOTRwbGI1M25MUW92Y3JBbzRFcWpNNnM2V3lUcThTdlJYdmZlckRmcnBoeUJOek9jeDBkcDlOLTRvZ28tcE83VjFNV1R5RnlNTHhIdEtkZFlEZ0NfblJuenhzMmN2ZzNmU1hIRzBKd3lodDhjQmw4dGN4eEljcmcwZEc5eEpIUWFDWUpqSnI1bngwWDk5RkNYeExTMU8wZGN6THVpVWtWSnNIV3pFcy1USTRPSTR4SGhPRlAyWkxDRHlJdGp3b0ZLV3YweVlwdXRuUXRMMDNOSXFDN2NZbXc?oc=5",
-          "publishedAt": "2026-12-31T08:17:58.000Z",
-          "severity": "info",
-          "titleZh": "新年：洛朗·努涅斯 (Laurent Nuñez) 宣布为除夕夜动员“93,000”名执法人员",
-          "content": null
-        },
-        {
-          "title": "Un journaliste menacé pour un pari sur la guerre, loin du contrôle de Washington",
-          "source": "Social Mag",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSjUwY054LUl5TXlvbjhlQ3V1SXBtcEhjYkNDbmlRd2xRRVA0UmF6V1RiaXBDU05mZ2pWTlFGWUllVnF6U3ZtRGMzSGtFNnpENzh4Ukp1RnItU1gzaV90UGN1TE5fakMwdHVmQlpvSXpmNURnMzJGbTB0dU40dEFRRHhYaTRBT3VYNGU0cVdMS2JuY0JmaGRDT0Z5aHFXQQ?oc=5",
-          "publishedAt": "2026-12-31T08:00:00.000Z",
-          "severity": "info",
-          "titleZh": "一名记者威胁要对远离华盛顿控制的战争下注",
-          "content": null
-        },
-        {
-          "title": "Vœux d'Emmanuel Macron : «Le président doit porter son bilan, beaucoup de choses ont été bien faites», revendique Sylvain Maillard",
-          "source": "Europe 1",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQam9GaF9qRTF3VFlKRHpsRjNRN09nWFFGYW4tUkFoY1plSEc2YWUwNWdRQWJIRGZBZVVDUEFkeGVOMENPRFk0ajNhbExtYUM5NnE1ZGNseGVWSGlvb0tWVnNPR2Vya2U1SUVhcEJ5blpHN1diVExrVkJZSWdIbnBscE9yTzAxeHNELWFQM1NuWWtDdVFNTjU0NF9pWFV3eHdHQXlRNDFpUHpCUXV3QjcydVhrcmF0cnp5bXM2TmI1cGU1Ujk1aVNXLTI4X0NZUWJHUzFYZTNhQlczZ2pmMWY2NkZBX1BQQ0JRZzJiZkhOaldENkFRTTMwVw?oc=5",
-          "publishedAt": "2026-12-31T07:59:30.000Z",
-          "severity": "info",
-          "titleZh": "埃马纽埃尔·马克龙的愿望：“总统必须进行盘点，很多事情都做得很好”，西尔万·梅拉德声称",
+          "titleZh": "学生封锁和示威：在巴黎，学年开始时高中和大学附近禁止集会",
           "content": null
         },
         {
           "title": "Pass Navigo 2027 : les nouveaux tarifs en vigueur dès ce 1er janvier",
           "source": "Sortir à Paris",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWg5OV9CRXBkb0dfMHl3MlpVQmVVUmdCT0V3MEFyZEJESS1Qbm5DZkJMQVc3a1VSQ2gzS1MzcE15MmdEM3A2Y1NrX09ldzA4NldWWTFNLXRNckxPQ0s3WG5SZzBrUG9aRTZWQ05nQjZjOXVxRUZVdVhTQXQzX0Zqa1ZyNGV1YmFDbEN6clNXd25VNUppdHJxaWlJQVhYc3hLWm9pWThNSmt5ejVfenVseXRqeUhuZ0M4NFU3ZVF3Rk9CTnN2SWpCR2pB?oc=5",
-          "publishedAt": "2026-12-31T07:57:25.000Z",
+          "publishedAt": "2026-12-31T17:44:12.000Z",
           "severity": "info",
           "titleZh": "Navigo Pass 2027：新价格自 1 月 1 日起生效",
           "content": null
         },
         {
-          "title": "Réveillon du Nouvel An : Laurent Nuñez annonce un « gros dispositif » pour ce soir, avec le déploiement de 93 000 policiers et gendarmes",
-          "source": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYXNidUpOLTd1SHMyNmdlWExlRXE2OU5uZVVObGFUMGNRWG5iVllxdjhEdmJrWUkyUkQxNkVNY05ZLTdjZVhULWotLUtUMVZFWGxRR25nNTg4MzZpOVMtcjFLYlNOTjVIcml4dzhkUnFSRnQxRURSWnh2QTRUYXg1Wi03RkMzRHBDZHFOREM0YUF1ay14azFNcWJicFUxSlF1NlVISkZYTDJzcVI4Q1puM3kyYUtJTlNGYkNXdHdLU2V3Q1JZQnp2RmM2cUJEM0xtdkx2THZQaWtDbHdVOTFvcFlDT3hXZkRVUUR3VUpLX3pkZVprUzY0MHZ3a21TUmNDRFlwcGZadWd2UlBObzBEYzU4SU9rLUVrMTN6OHU5N2l6NnBzRDUycmptQWxTVHd0TTA1bmV2V29Pck9fVzQ0?oc=5",
-          "publishedAt": "2026-12-31T07:56:33.000Z",
+          "title": "\"50 auteurs et 50 autrices, beaucoup d'ouvrages féministes\" : \"EnDirect2laBibliothèque\", 100 livres lus en 2026 pour éveiller les jeunes et les hommes",
+          "source": "France 3 Régions",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNOUthNlFhZGpzT1FnaTJVNGpoY3g4UVQ3b054b3U0VTV6cWhOT2FrNWtpb016TmNRU3k2MWFNUXRuWjRwei1uYnNpTk1ZSzNScldTWklPcHEyZmI4ZHFmX1NDakg2Zk9oSjRJQWpJTkF6THFhNnlGLUdSUnhtWkFjMFBtdTBEanh1S25xdkFfU2F5dVh6WXMzazloYUJWeUs2U2UzWGFFamZESDlsVmtWSUIyTGJYUXU5SlV2R3dqWDdfTGJSbV9IY1pPNFJSMkhCbVJGS1FXVkNpSzMyamF6em1XWVNNQWRVMnZiaTdxUUt6XzJ5bkM2b01TczR0RkNET2NTakJRZm5oWFNrRVYtNk4ta1VhcGhMMzR0bm5acDZuWHRhQ3ZUa2FBV0hnRmFUYmpCbmRBdGs1Z19Fc0FCMA?oc=5",
+          "publishedAt": "2026-12-31T17:32:26.000Z",
           "severity": "info",
-          "titleZh": "新年前夜：洛朗·努涅斯今晚宣布一项“大计划”，部署 93,000 名警察和宪兵",
+          "titleZh": "“50 位作家，许多女权主义作品”：“EnDirect2laBibliothèque”，2026 年阅读 100 本书，以唤醒年轻人和男性",
           "content": null
         },
         {
-          "title": "Dispositif policier pour le Nouvel An : «Une violence s'est installée, un vivre-ensemble a disparu», regrette Sylvain Maillard",
-          "source": "Europe 1",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM3FlZFVnN0JmNDFHVTk2dk5xMUVWdEZJWWdFQ1FiVmZIZ2hnVHpGaGZ0cUoydEhabFdqUTA0T1Q0UU94ck53RDdNS3Zoa00zTjh0US1FZUwxOGRzeGZGSjhKZk5aYVQ0SVhiUUlicDhfTmE4UWRCNG1uR2JUczJwaGc3Vk9oeXd0c0ZNRGhNMElkNHlXMEFmTTZlMGlDbFc1UV9JTzVTT2w1TjJORmtuVENlSTdGam1uYzRZZUFaRkpWOUFoWGNfd2hqbkRaMFNFck1pZ216UGRyWW1aYUVXazZfY2l4N2FnczJqc3JBdjdzUQ?oc=5",
-          "publishedAt": "2026-12-31T07:46:00.000Z",
-          "severity": "high",
-          "titleZh": "警察系统新年：“暴力已经蔓延，同居已经消失”，西尔万·梅拉德遗憾地说",
+          "title": "93 000 policiers et gendarmes mobilisés pour le réveillon du Nouvel An",
+          "source": "www.prudencia.media",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnhJQ29NRWVqdXhDYjhza0JrN2xQU25QV1J6UGRkUHhxOGppQklHczlOVWxhYzJ0WGZuZ3NQSHR4Y2xnQlVlZnpQbVgyYzVzMUxuUm41UXNIN2oxZnJiMzJscTlnMHhoVXk4YmQwZ0k3WmJ5dUI3bXNqVXFMWFFtNFNIRmx6V2JLeGdwX3BDeTJtdFdEcnJDVmdsSkhiSkZTQk44THpyUlZKTjFBRWZ6eGt5NzFXaUk?oc=5",
+          "publishedAt": "2026-12-31T17:15:32.000Z",
+          "severity": "info",
+          "titleZh": "93,000名警察和宪兵出动迎接新年前夜",
           "content": null
         },
         {
-          "title": "Comment inscrire son enfant au casting de « Prodiges » sur France 2 ?",
+          "title": "Paris : le détail des transports ouverts toute la nuit du Nouvel An 2027",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTW5TMWVrV3YtSlNlN0lBSTR5M1h0eTFTcGRGc080T0dQNjg3RXc0cFB3R1NKcU5WYWVfN3J4NksxZThGMHJYb0hIUmdPRm51d3preVpkSURna1BYZEY2azVnWVQzZjJyeFBVdWpmVXFZT2VSOXdrMlVsSWJTbXdUODNwWGRBQ1NKQ3dJb0ZGc0VIVS05eUh0a1RBR2EyckY5bUJla0pTM3BjaGFvNnB1Ui0yMHNzdkZCQUJCcG9VV0F0NXA1cXZLS01qbnV3UQ?oc=5",
+          "publishedAt": "2026-12-31T17:10:04.000Z",
+          "severity": "info",
+          "titleZh": "巴黎：2027 年除夕夜交通详情",
+          "content": null
+        },
+        {
+          "title": "Voici les 12 romans étrangers de 2026 à ne surtout pas manquer",
+          "source": "Le Nouvel Obs",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0NFd0tPTk5Pdlg3NHdRNzhZR1BKaDFWWFBhbW9Ca3hkRUtXaVdwOUctNWFXaTZZbEpxQzdZbW9hNXNVWVJtZkYwcUlGYlVJRWVsQXdHR0VkdDl6RDZQbTdublRvVjBFaU5xd010bXNDX0JSTnNlQU42OUpvZEpzR25LTkQ2bTNKZlZBSFkyN2JlNWdOcUV6RXRsQmg5NUlPWjRqbE4wQy1pY0R2N1pLeThUWWgySkRSWFV2SC1n?oc=5",
+          "publishedAt": "2026-12-31T17:00:18.000Z",
+          "severity": "info",
+          "titleZh": "2026年不可错过的12本外国小说",
+          "content": null
+        },
+        {
+          "title": "Assurances : qu’est-ce que la garantie émeutes, qui entre en vigueur au 1er janvier 2027 ?",
+          "source": "Libération",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRHNVUzc3Sms1d09YWnIxdkFhbm9iLUYzWEVTZFNNNUpOSVpzbFdyempfVDRpcjBGakdRbVFXTWFoWGVHd2xaWDhCdkhkV0w5RmJ6eUxhZWRNYjR2c3JsNXQtMmNzLVZQNTNZUnlGTjZvcGJxcUVRWEdIUVBxb0RVRi1ESW1fZzI5WldrQkJMWnRvZVNfRzZwMEthb0N1VHNFUWRmRFA5V0ZVYkxXM3FMNHVpTW10c09iRnhGY2hmZGVsRVM3TF94VGtzRS0xLVlQVHZHTzVoUVZXek05QVZodkpHU3ZQVGRJYmFPZQ?oc=5",
+          "publishedAt": "2026-12-31T16:54:47.000Z",
+          "severity": "info",
+          "titleZh": "保险：2027年1月1日生效的防暴保障是什么？",
+          "content": null
+        },
+        {
+          "title": "Tempête Eric : de nombreuses perturbations en vue dans les transports pour le jour de l'An",
+          "source": "Les Echos",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZUJQMjljLWJneWs2MWJFSjZVLVh1bXl3aDdYTmNpeGVHeWhoeVdmZmk1a2JaQUF4SlI0SzhVSDRzRVFEX2tUbXFrQzJqclR0US1HQVRVM2F1OG9NTW5xOEpHMnZ0Rnh2aWo1MzBXRTdfTllBaF85TlJnOWdZdEdDRXdDbFhkUFZQU1ZiRldoVHVESFRYM1Bnc0IwVmRnODdNWFdscUt1MS1lZENkMTZKWk1XYUlRYnRxb1dob0ZYWmxiLTdoQVpFMEN2czdGTTlydnEwVGtvY0VzRmNGVkN2TjBSUEtackRlY09XR2JR?oc=5",
+          "publishedAt": "2026-12-31T16:24:25.000Z",
+          "severity": "info",
+          "titleZh": "风暴埃里克：预计元旦期间交通将出现严重中断",
+          "content": null
+        },
+        {
+          "title": "Russia-Ukraine New Year truce appears to hold",
+          "source": "New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZUxHVG00Nkk5eHpmVTJVTU0xbmxnS1FsU3p0UGxIbXZGeXpGN0F2cF9rQVBLdXVyeC1vb0d3anVpOXhuVjlxeTJJWDdNd2taYkF4T3ozaHVfZV9GYzZYbG5nLTBlNTZTOEZyWm1LYVpDdWJUZ1d2UENqWXB0U0F3RkxidzBUY1M1YThYY1BqWFNpYzQ?oc=5",
+          "publishedAt": "2026-12-31T16:15:08.000Z",
+          "severity": "info",
+          "titleZh": "俄罗斯和乌克兰新年休战似乎仍有效",
+          "content": null
+        },
+        {
+          "title": "Turkey urges US to lift sanctions quickly",
+          "source": "New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVdTSDZtM1ZhSmRiV2xRUXF3VkV2SFhxS2tzTEg2YW43M01jQnVFSzZUMkp1cmFqbjUtX0YtQ244OGxubmdqQmZ1YjVlMEFOVS10YU02S2lvbzFQS2s1LWFpNy1wVEhGbWxSaG1DQkxYdFcyWEtSN1c0SWQzQTIySG5DRl9Yck1sbXlnRjB3?oc=5",
+          "publishedAt": "2026-12-31T16:15:01.000Z",
+          "severity": "info",
+          "titleZh": "土耳其敦促美国尽快解除制裁",
+          "content": null
+        },
+        {
+          "title": "Neymar devient père pour la cinquième fois avec la naissance de Mariah",
           "source": "Mediaterranee",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbGx6YzBsMzRBSFd4UXBjWDJ4N1A0VVdtbmhaTTJpTXowQ2h4RUtxRnZKR3g0NFhHUDItSmhmR0x5a2thVFAxSnREQW8xOEJBRF80V1Y2MDdoTnFnNDhHU09vNWRaNVg3UkZvcDEzcFdFU3ptQUhjN0VXOHNWeHYtS0FUY2JqanlZZEM1V1B1UWhsejZMX1ZpZF9MNzhDZDVET0xxVk5KY2lCZw?oc=5",
-          "publishedAt": "2026-12-31T07:44:09.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSXF0RHh5VDJDRTI0MlpzUm9IMEV5TzlORTNrUFdIRmZNRHZBU25uNXgtMVRPVVB1c2hmcmlDMnJmNEZlaGtQNjg5alFGeWpxUjVVWmEwbk52SnlFZThuOWdKa3hUVi1pRmFHbkw3YUdJNWtQbllXMTF5TGMwc3NVQi1QNVRkYlZGa0hMeVo5UU5PZkE5SERxUkZDanlRbGRvajNoUDV6b1pfZU9uUzgzM1BORQ?oc=5",
+          "publishedAt": "2026-12-31T16:01:35.000Z",
           "severity": "info",
-          "titleZh": "如何为您的孩子报名参加《法国2》《神童》选角？",
+          "titleZh": "随着玛丽亚的出生，内马尔第五次成为父亲",
           "content": null
         },
         {
-          "title": "Europe: pourquoi le virage politique de l’UE plaide contre les bilatérales III",
+          "title": "La garantie « émeutes », le dispositif pour indemniser les collectivités et commerçants, entre en vigueur ce 1er janvier 2027",
+          "source": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVXZDQ0ZiT0NJTjU1aHFtZFRHazNpYlVEdHZ5SWtwcVpmYU16RDJXUG5uYS1SWVoteWNmVUNpR3VJeE1nUldOczJjUlhVc2VRZk50VWRiZGl4UUtUX25ZWXBlemxhM0FBXzZPSFJwWHZ4NHVsVDA4R3VNOXhqeDE4WlpnT1JPeWdsRkphSjBWeXdXS1JzM1RsSjdNbF9Xa3RCeEZ3ZC12NU84bXRfYmlWN01WYXlnQmFEaXUwZWVFaW0ya1ZHc3BNWFdKNDNyZzFFVnFPMGVoUFVWQlBwOFpKSmxnZU9FX09Lel9xM0thTWxDN3pzYTg0RTkwVHlYWVRualBPTWFsSVBXbFYxTWFUdnlqWXRIVE9XNUtIOUkzTzlBMXVNQU9MYThRNA?oc=5",
+          "publishedAt": "2026-12-31T15:52:30.000Z",
+          "severity": "info",
+          "titleZh": "“骚乱”保障，即补偿社区和贸易商的制度，将于 2027 年 1 月 1 日生效",
+          "content": null
+        },
+        {
+          "title": "Les États-Unis interdisent les paris sur la guerre et la mort",
+          "source": "Next.ink",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3RDMi0yR3VsY19HdXBubWthR091cGM2QnRza3dZTmJycnhzOUhSWHpVeTJjZmhrWGxsN3UtbzhxTnBQNDNNQ05rYXBJUXh0MGFsaDMxaHdNMnZybS1vcDg1QUpBSkNDanE4LWNsc25JbjFGMEYyV0h2bjB0Q2ZnOGNWNmpEc2FoNWN1a1ZLTQ?oc=5",
+          "publishedAt": "2026-12-31T15:44:52.000Z",
+          "severity": "info",
+          "titleZh": "美国禁止对战争和死亡进行投注",
+          "content": null
+        },
+        {
+          "title": "« On a appelé notre première fille “Soline” » : Max et Axel, un amour né dans la lutte contre les mégabassines",
+          "source": "Reporterre, le média de l'écologie",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVJuNEdRVUg0cXN3VUNwY1g4NDlXcGhoRDNGdDJXdEFSYkVoTnphQlFHSjRKZ2hFQkQ2TXB1d0VvbjBiQncyU3g4RGVFS2RVclAwcXZoZS03ek8xanJsbUpXTEw2ckFDM2d4Z2Q4S1h2MW5ZVTZ4SEpZbk5fZm8xdGVhNFhmZ1hBQVJEaXBmMnc3cFFxZ1B0aUpUbU51X1lWWmdTZ19FS01qZHoyN1E5dw?oc=5",
+          "publishedAt": "2026-12-31T15:43:00.000Z",
+          "severity": "info",
+          "titleZh": "“我们将我们的第一个女儿命名为“Soline””：麦克斯和阿克塞尔，在与巨型盆地的斗争中诞生的爱情",
+          "content": null
+        },
+        {
+          "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
+          "publishedAt": "2026-12-31T15:33:29.000Z",
+          "severity": "info",
+          "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
+          "content": null
+        },
+        {
+          "title": "Politique, terrorisme, crash d'avion : ces grands procès et décisions attendus en 2027 à Paris et en Île-de-France",
+          "source": "France 3 Régions",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONTQ2bVVuTVFUeExWRTQxUHNzZWZiV1hZTlgyc1VxREtHZ1VmX19MbjltVkJXZ0ZaY1JacnNwWW54cVNYUzYxcU9KNUdJT1c5XzJaZ1hOYTVyUDNyMjFhd2pYM01GUzUteURibDg3N1V4VHY3UjJMWkswVHBmR1FaNkwxS1FSamowdFY3SG9nVUxNSUo2c3lSbG5ubDdMbzFkRVFpVDVLcUk3cTJneURZNk51Rk5GeDF1ZHNqS3l4WlhybWxqTm5TeDZOWFl2aW5nNXdtaW8tczdKN2hLSXI4Wjl0QjNRSG15S3ZxUlkxOHhiUDdsUGJWNi1IdGlwcG9tc191SVF2bjllQXVPRFREbjh6Slc1Zw?oc=5",
+          "publishedAt": "2026-12-31T15:31:59.000Z",
+          "severity": "info",
+          "titleZh": "政治、恐怖主义、空难：这些重大审判和决定预计将于 2027 年在巴黎和法兰西岛进行",
+          "content": null
+        },
+        {
+          "title": "\"Intimidations permanentes\" : à l'Opéra de Paris, de profondes dissensions entre les syndicats",
+          "source": "Radio France",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcU5Lbi11b1ZDQ2FyTlYzbFBpWURtd3R0aFo5QnZRYmNFZnBzUWRjNzI4YWlZVWRjNlpzclprNWhMcmM1Wjd6RWpuV2VPcWNqVXBRVFE2T25JdjkyVFJnYjdPenZlWXQxSExrQ3NVTlFRaFAwLUVCWE8ydHJNbUVhUFE4LWU0OUxPUm9rWnVfNnFPWFpaa0NEaEtVckFXVDQ3VUp1cDJiVjNfSU5uYkZ2X3FfWEhZQmFGMlhHV2p5LVllWTN4YVlZMmVKaW9RZXBuR3ZfWg?oc=5",
+          "publishedAt": "2026-12-31T14:50:03.000Z",
+          "severity": "info",
+          "titleZh": "“永久的恐吓”：巴黎歌剧院工会之间的深刻分歧",
+          "content": null
+        },
+        {
+          "title": "France deploys 93,000 police officers for a high-security New Year's Eve",
           "source": "Le Temps",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTN2SFRtNWlxNEd0enE1Vm9USjJINlZpYXM5aTlqUGZnRFBCSnl3M1NXUzJzR2M2MG5Day1iR0VnWHMzaDU5MnJYQmRPM2hkQ1Z2NzYyVUxWd01rUWZVVG9UT3JmRFF2bENyY25LSWtxM1ZQbEhycDhleGdFS1A5S2ZMOWQzQjlabmY5em5jUFZ5cFBpbm5mQWEyNWpDNXdibkRrUjZsbnVxYUNKbmc?oc=5",
-          "publishedAt": "2026-12-31T07:34:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3JFWXV6YXdLc1hfTUM2NUlvcGFjcVphTXRyZ1pOelVLaGhkNWIxS29aamQ4UlV5Z0NiQ1NtR3E2cGRfV3lWOXJKMjZqMXRFVmd3aVB4RTNJT2xOeFoxa28wdHlDXzFTWUhFWkhxU2ZhRTE1ekFuV1Q2MEdPNVp2QV9tU1I3VVZZZlNLeFFVWGZLeTI3MkF6UGNGcXl6VjBXY1FJRk1VZmhZN1VHa0JIVw?oc=5",
+          "publishedAt": "2026-12-31T14:44:22.000Z",
           "severity": "info",
-          "titleZh": "欧洲：为何欧盟的政治转变不利于双边关系 III",
+          "titleZh": "法国部署93,000名警察以维持高度戒备的新年前夜",
           "content": null
         },
         {
-          "title": "Taxes émeutes : «Il est essentiel que les casseurs payent», assure Sylvain Maillard",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN042Zko1bnBMb0dHTjgxT1ZQd25Sbmc1UktCWE54N1FtWGtDRFUzNlNRbTFPWlZWVi00SDZoQXhheEZTaDk5S0ZWUUNfeXNSbjVNeFJVdFhNel81ZWdFb3h6T1hJb0lKWVJ6dkpaNHRPX0NYczU4V3VsU1ZJVExWRDNvMlk1MTVXZXZJSzdhbVI3N3otQklrWV80MGhESnBDSG5xLWRHOFVZWUhKbWRuWkw0b3ZzQQ?oc=5",
-          "publishedAt": "2026-12-31T07:24:06.000Z",
+          "title": "La France mobilise 93 000 policiers pour un réveillon de la Saint-Sylvestre sous haute sécurité",
+          "source": "Le Temps",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVGlSWHROTGRaOEk0Z0xPWUs3QmxkUFF6UXllOTQydGxKdVNuX1hKN2hvM3ZSbUdsV2VJcF9IaHVjaWVOb1hfU1dNRExHMzNzSERJSW9HMjVPVEd6bVBFblZQSmxHY3pOS3NhSVpKdEdBenNNX3pDaUJCV2hJVlZfNWdZSURGSkRLU0VMLVl5OGw5d1dfWjNzcEZfRzlkQWpnY280cGtwMWRkSldvREpndUtUSXBVUGpub3BFZEE0RVNTX0haTmUtTE5waw?oc=5",
+          "publishedAt": "2026-12-31T14:44:22.000Z",
           "severity": "info",
-          "titleZh": "防暴税：“暴徒必须缴纳税款，”西尔万·梅拉德保证道",
+          "titleZh": "法国出动9.3万名警察在高度戒备下过新年",
+          "content": null
+        },
+        {
+          "title": "«La moindre dégradation et la moindre violence donneront lieu à un traitement immédiat» Laurent Nuñez prévient les fauteurs de troubles avant le réveillon",
+          "source": "Gentside",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRFdWR19CVWd2cERlemlPY0ZfUU9WaXl5bTJoSG5tNk1ET1VxWjlfQnJuTWc4LTE5NTVBbWRlUWowNjFWWk1ILUlEbTZQck9UVkN6R005cjBzSF84aXlYcExnYkhHeGxmRUdSNVhJRUV3RnZZR1V0UVdrOUVCXzZoaV90c0tzVTdwLUpzMjkyMnM0N1F0YzhGbkluTkpYdEhQb0VCRUZGamo4ZTI3eTg4UVZMUXVpQjRncVlMWGpNU1NWNjdUSmxrXzNrMTFGNF8zRE1Kbg?oc=5",
+          "publishedAt": "2026-12-31T14:00:00.000Z",
+          "severity": "high",
+          "titleZh": "洛朗·努涅斯在新年前夜警告麻烦制造者：“最轻微的退化和最轻微的暴力都会导致立即治疗”",
+          "content": null
+        },
+        {
+          "title": "France deploys 93,000 police officers in tightening of New Year's Eve security",
+          "source": "Modern Ghana",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVZfeXd5VlJlNFhRSWNZc2RRZnZVR1BMN0VfOGVmNEY4MVdibGoyYUZUSWdGVVVJeFRTS1FPQzhKdVpOalVuRDQwZmNNY1hfNFp1LWdwV1A5Y0FUaEpqQU5KdVc3bml0b3F0cDh6ell2eG4zTkdSbm1BX28xVlV2b2ZZc2JST1dzcWZFWmpWTDJnTXVac001RlJFRdIBmgFBVV95cUxOblJTTWdvVU44UWJnMHhrV2ZPTlJKTEhLNE9FdUpBLUY1eW5IRmpZWmsxWjBvSzZYUFN1ZzRjT19Xb01aM3htS0lhMmNLcjhuMGlIWWxEOVBHSGZ0V2FBQVpGZmVBd1h0Tm1ucmtVRGR4bEV5NDRGTkN0ZDlaZ291eXQ0ZmIyZHhFWVBCLWNYUi1HaW5sSFhOUXR3?oc=5",
+          "publishedAt": "2026-12-31T13:42:00.000Z",
+          "severity": "info",
+          "titleZh": "法国部署93,000名警察加强除夕安全",
+          "content": null
+        },
+        {
+          "title": "Fact check: Claims about Welsh church fire use old photos, including from France",
+          "source": "London Evening Standard",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXpsRDlYUERIVDkzeEdqUXI4eFZNMTF3aG4zSzNHNl83Q3hjQklwaERxYWFveUZ5VVlmMXRkZV9relpmdzBFWTAzYURrX2FkRGgtMnBYbnhBSzBXZ3FLdEFCUVhzOXZGX3VfZXpGSC1lNkJsSEFsRDlEcUF4eWlOTC1aSmJxNndkUW9McjRR?oc=5",
+          "publishedAt": "2026-12-31T13:40:17.000Z",
+          "severity": "info",
+          "titleZh": "事实核查：有关威尔士教堂火灾的说法使用了旧照片，包括来自法国的照片",
+          "content": null
+        },
+        {
+          "title": "L'ex-préfet de police de Paris Didier Lallement nommé expert d'une commission sur les émeutes, Laurent Nuñez défend un profil \"particulièrement qualifié\"",
+          "source": "BFM",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNb3VkMW5sanJ3UXBjd0hkaVV5SE5ZVTNIeXFZVDBxMmM5bTNkRHF2X0VmbG5zVDUyTXkxYXFnaEZLcTJuZm1RWDdrYXl6M3JWa0ItOU9JdTl6RHBnaEpKWjhuai1YczBXVUQ0ZGx5bXVwSW9XVUFHTW1YU3JaRWViX3FfNkV3Y283M3NPMnV5OHEtTldPNExad2d5SEpSa2JwMURqSURQeTBQTkdZY1Jael9mYjQ4ZjVMcDJIMDFVeHZHX0RlQktZYXNvS1g0M3ZwSEVucllUdGxMeEk0c1N3dExnQ01uSFB0ZjhEWHRfSnQ4eWxDQmNhanRfR0hTRWNHdjRWMEFkVFJaeUV3WFYzNnZ1anNOSDFYcGRKNmZsQ3FxOWRwRVlVSHg0QXBfNFNTbkE?oc=5",
+          "publishedAt": "2026-12-31T13:34:56.000Z",
+          "severity": "info",
+          "titleZh": "前巴黎警察局长迪迪埃·拉莱门特（Didier Lallement）被任命为骚乱委员会专家，洛朗·努涅斯（Laurent Nuñez）捍卫“特别合格”的个人资料",
+          "content": null
+        },
+        {
+          "title": "Désormais, France Travail peut suspendre les allocations des chômeurs sur de simples soupçons : ce que change l’entrée en vigueur de la loi “anti-fraude”",
+          "source": "Le Nouvel Obs",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORDYwYTN3S2ZNT0VKTU1jRGE4SnN6c2tydjBpV25xaVhTUUxMT3JEdlp3cGhTaFpBMHhfZlVtZHY0elJRdndQTTRuMmtXQ1lneUNRZUw5eVFLbzRaSGpWeF9ENHRZYlBTd2I0YjdSQnhRdnFUQi1RZFFEYTg0MzM1WDBrbm93d25QNmtPeG94Q09sVDRIMklJVE9OWGI0RE9XYjZSem10Y1p4NzRJVzl4QWNmeU5iTHFYVVFIYmxGRjlWMUhZcGlIeGs0ZXREeWVPRXdmV1l2RFZzM2x5VU03VHJxTGJxVzZvUDdZRUlnUFQ1WE5OTHk4VTZIbk9tQm9VX2NLaFBaUzlVUjQzTjRpUldPbHpyLUlpZVBsSUFRdHVQamxPYTBrV2ExOVpydw?oc=5",
+          "publishedAt": "2026-12-31T13:33:02.000Z",
+          "severity": "info",
+          "titleZh": "即日起，法国劳工局可因简单怀疑而暂停失业救济金：“反欺诈”法的生效改变了什么",
+          "content": null
+        },
+        {
+          "title": "Réveillon du nouvel an: 10.500 personnes mobilisées à Paris pour sécuriser les festivités",
+          "source": "Orange Actualités",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeWNoOW1yR2NpVHdxSUMtNGFjeFFYeHB0SFRYR1RZQ2dIemR1ZExPeGFwMnNZSGJ1cEZKMTBZUWtXVW5TY3A3ZTVJeHR3emhQaDExVk5ZeE9BT2N6S0VFcEliTzRPU3RkdkpGTWRhZmtaTjJYaTlZazFFcWxaTlM3dWY0R0d2bmtvNW5LVmJkSHVCNVRjXzgtZGxKT1Fna2J5b1JCdHF2ejZrNzlpN1hnSkhuY0tPUGphYzlRYk44TFVCOG9id09DVHkxNVhHdTFfNGpmd2lRVkNJcnRQR2c?oc=5",
+          "publishedAt": "2026-12-31T13:22:37.000Z",
+          "severity": "info",
+          "titleZh": "新年前夜：巴黎动员 10,500 人确保庆祝活动",
+          "content": null
+        },
+        {
+          "title": "Didier Lallement named to riot commission, drawing Mélenchon’s protest",
+          "source": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTJlbktYRVloUnhUckU0RmhyanVTQjgzdGFWNzhQOEg2bjVxZmFyTXlXMEVwb2EtTkppaVFiX0loWEZEMmp4QXlBbE9sYW5HSURoQUdmeE9XaVV2aXZ5enRnbThiS1A1MjdfNl9PRUpCSlNOVXZMbEd0R1hMMlE4bkNUTl9pWmF3ekt3NnM3TXhyZ1Rwb1QxMzFEUGZVOXM?oc=5",
+          "publishedAt": "2026-12-31T12:54:09.000Z",
+          "severity": "medium",
+          "titleZh": "迪迪埃·拉门特（Didier Lallement）被任命为防暴委员会成员，引起梅朗雄的抗议",
+          "content": null
+        },
+        {
+          "title": "Polisario supporters protest 2027 Dakar Rally route through Sahara",
+          "source": "Yabiladi.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVktSHJBWl9uelFHU3FybjRCbUxaWEZ1Ny16TVdCQ1NQU0ZROEpadUQ2Nm5XYlp2VmpJWFpTVC1wSXNUTnE2WHhYMFY1SVNvZlh1Rkt4N0t1MXZsLUc5QzJSSVNhRC1ZUlQ2ZGhReE9IaDVtYnpUT0x4MWxCdXRhSm4tYWNWbHhsN1BTUDlnaUV4MmRtMDNn?oc=5",
+          "publishedAt": "2026-12-31T12:44:41.000Z",
+          "severity": "medium",
+          "titleZh": "波利萨里奥支持者抗议2027年达喀尔拉力赛路线穿越撒哈拉",
+          "content": null
+        },
+        {
+          "title": "Socialist Group That Praised October 7 Is Behind New York’s Pro-Cuba Protest and Its Leaders Are Getting Paid",
+          "source": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pMEtmVnZoajA3YnhJU2hOek1YRXZNaER5cXZNaEszV01aRmFaWkRSNW9JTHkzTkFLNnRn?oc=5",
+          "publishedAt": "2026-12-31T12:34:24.000Z",
+          "severity": "medium",
+          "titleZh": "纽约支持古巴抗议活动的幕后黑手是一个赞扬 10 月 7 日的社会主义组织，其领导人正在获得报酬",
+          "content": null
+        },
+        {
+          "title": "Mohammad Sadeghi Ahangar: How Tehran Cultivates Monarchist Activism Against Iran’s Resistance",
+          "source": "National Council of Resistance of Iran - NCRI",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUVd0RXI1YXVfbzZzZFdhU2Q4T0pMNExFaUdBY0x0REw4RXNpcjFHcktoVmZZeVQ1SmsycEVJOEY2a01uQXNkNVRyeDNNSmdxQVotUWxlMXR1X0tOU2JLeHExaXpJWXM5R0YwQ19TOU81VllRZ0RzazlNMjBoN0N0U25TZmVNOHZ1R1V2QlZMRU1FM1o5SFVMOFJweWxQc2lVNG9EZTRLWVAtX3hZVTVmbXhRZ0FocFNFZGJIRHNUZE43dFBXdGtkNlRtTFpTczByY3hLeV9qSkg?oc=5",
+          "publishedAt": "2026-12-31T12:31:18.000Z",
+          "severity": "info",
+          "titleZh": "穆罕默德·萨德吉·阿汉加尔：德黑兰如何培养君主主义激进主义来对抗伊朗的抵抗",
           "content": null
         }
       ],
       "places": [
-        "香榭丽舍 Champs-Élysées",
-        "歌剧院 Opéra",
-        "民族广场 Nation"
+        "歌剧院 Opéra"
       ],
       "districts": [
         1,
         2,
-        8,
-        9,
-        11,
-        12,
-        13
+        9
       ],
-      "articleCount": 31,
-      "clashCount": 3,
+      "articleCount": 32,
+      "clashCount": 1,
       "status": "unknown"
     }
   ],
   "latest": [
     {
-      "title": "Nouvel An à Paris : une \"safe place\" installée sur les Champs-Élysées pour prévenir les violences",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0FYLURBTlc1MjRibkZxNEVDZU5HMnRfb3lQeVdfLWRtZDVOUGxFeGloU3NfLUh1Mk8zUXE0OVFUaVkwTjQ5bHFrX3lfZ1B1UG5VVkxRdFljVndRWlVvU1FnR016WkduNk5LSkF6QlZVaHBVYWdLblB1b01fZEwtMEVNV2gtLVBXRlFsaUdvZDE3YS1YT0tDNUZ5aFAwZnpkaG12LXdLNVVYYkdCQkd5ZF8xSDRORFBtMXZvNGo1Wm5tMVVMSzhiZXRqUERnbjhtVWJjTU1XcWRMNGE0NWNILTlLUQ?oc=5",
-      "publishedAt": "2026-12-31T10:29:32.000Z",
-      "severity": "high",
-      "titleZh": "巴黎新年：香榭丽舍大街设置“安全场所”以防止暴力",
-      "content": null
-    },
-    {
-      "title": "Grève à l'Opéra de Paris : 15 représentations annulées, préavis jusqu'au 31 décembre",
-      "source": "Arts in the City",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1J2VmhpTjl0UGhIbW5YdldtZ0lsakNhNVZPS1RkdDVEVEt6LUw0RV9CSGFiRmlURndXVGd0TVlGMjVxSlp6QlpSLXUtcTlnQzV3TGRpZ0N5Q09pVFBkZUhmQzJDek43a2NsRWRoRXJnVWVhalFVNWNTNElFOW1Lb2hxZ2lYUWQwS1JXRlBabmxFaWotSmQwYmVqU09vM1lp?oc=5",
-      "publishedAt": "2026-12-31T10:04:00.000Z",
-      "severity": "medium",
-      "titleZh": "巴黎歌剧院罢工：15场演出取消，通知截止至12月31日",
-      "content": null
-    },
-    {
-      "title": "Les 13 faits qui ont marqué la France en 2026",
-      "source": "TIME France",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVJFWUNoYk1VTjNKX3pnNTJBUXBrZnptR3hmNF9MSHVoRXNnNndhR1dQQy1sc1NvMmRMWXNIZHpjVHQ5My1YWkZXZTNLLXduYzlLOGV1U0xSby04UzhBbW1SVDc0ck5wX1QtOURSS3c1YmxLRC1ORkxjOVpEZ2RpSl84VWF5SVE?oc=5",
-      "publishedAt": "2026-12-31T10:00:13.000Z",
-      "severity": "info",
-      "titleZh": "2026 年法国的 13 个事实",
-      "content": null
-    },
-    {
-      "title": "Enquête Fil Santé Jeunes : 90% des jeunes ont subi des violences",
-      "source": "Presse Agence",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVBJR3ktNF9Da0NuWkwwRlp3U19USll6a0ZUNWpCY0NVcUhoWjBfR0JOcklTa3NvS2F5X2NGWEJRb0FGOHc5ZmxkdTc4by14X090cVBoTms5T3ZNUEVUTmFDWFN1Y0ppdXd1LVNtRmpCVGVOVzlwZUxDYjlCaTkwV1k0TFh1V1ctU3lJTDFYRnRDN1NuLXVLSW9kMFBndlU0Q0tXazN0M1BFdnJSdVdHZTlzNHU2YURQTkE?oc=5",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "severity": "high",
-      "titleZh": "Fil Santé Jeunes调查：90%的年轻人遭受过暴力",
-      "content": null
-    },
-    {
-      "title": "Réveillon du Nouvel An : 93.000 policiers et gendarmes mobilisés en France, annonce le ministre de l'Intérieur",
-      "source": "ici.fr",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWE5ORnZlZnh1ZjBNeHlTdy1HUDFWRUVRRk9sZUVsbHdXMVFxZzJzeTJzTDVWdlAzTVpRbWVIVU4zOTdpTFdGZGVwSC1qaVFDbnJja0c5Umplc3RKc0g3SnpjeTBaX0plWE10Q2ZHTl9aTWVjOXRzbG04cXhmazRrak5VVTM0WVVXVFk1UlJuZTZHU2M4VUU5ZDZkaXBGV3FqM05LUmZSWl9RczN6OUtaMFU4eFQtX0FBRndFWkQyODNfaGdNSkVsVFIxVFhLUVZqYlpsVHhxa3E2ZVFPdXBsZXNWN0p2UQ?oc=5",
-      "publishedAt": "2026-12-31T09:49:37.000Z",
-      "severity": "info",
-      "titleZh": "跨年夜：法国内政部长宣布动员 93,000 名警察和宪兵",
-      "content": null
-    },
-    {
-      "title": "Paris : le détail des transports ouverts toute la nuit du Nouvel An 2027",
+      "title": "Avant-première surprise à Clichy, patinoire du Grand Palais et galette du Lutetia",
       "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTW5TMWVrV3YtSlNlN0lBSTR5M1h0eTFTcGRGc080T0dQNjg3RXc0cFB3R1NKcU5WYWVfN3J4NksxZThGMHJYb0hIUmdPRm51d3preVpkSURna1BYZEY2azVnWVQzZjJyeFBVdWpmVXFZT2VSOXdrMlVsSWJTbXdUODNwWGRBQ1NKQ3dJb0ZGc0VIVS05eUh0a1RBR2EyckY5bUJla0pTM3BjaGFvNnB1Ui0yMHNzdkZCQUJCcG9VV0F0NXA1cXZLS01qbnV3UQ?oc=5",
-      "publishedAt": "2026-12-31T09:37:26.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQzQtTFFsMFRTNk8zQUE5TkdOU0lsUS1fcmlfYWNWbm80ZFMtNFZJenlsUmYxOWd1LWhOTTg5dGhoU0lPaklIV0NLOFZVZDVDUi1pTVdfNGQ4YjdoU2VSbVpJb3hHNkRYMktYc0pPSXc4V1FSVGtOcmZJZ2l6RUlEdWVUeUNYamRqemJrWW1UX2VaeUdmTmJWV19laThzVU0zaTZCOTdLamUyZ0tabEdfcWJtY3Q3UEE2aDRqbEhtWmZiNmRoZVY0?oc=5",
+      "publishedAt": "2026-12-31T18:01:36.000Z",
       "severity": "info",
-      "titleZh": "巴黎：2027 年除夕夜交通详情",
+      "titleZh": "克利希、大皇宫溜冰场和卢泰西亚国王饼的惊喜预览",
       "content": null
     },
     {
       "title": "« Un risque ordinaire » : la garantie émeutes entrera en vigueur le 1er janvier 2027, vers une augmentation du prix des assurances",
       "source": "Le Parisien",
       "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPX1U5Y25ULUJ5T21FVFF5Q0lzY2ZhTV9DcFVKcFB1VkhiZmZXUXpDZ1JZdjFDejVCWjFZdWFvZmtJYUR1ekJScGgtRG9XdmY2c2VveWg5N0dJQlFMSF80YkY3dlgtUGdPeF9KdEFwNzhvenZNOFB3cGFxU3Z2Z2dORE9McHIxdEdmUmFnOXdBOWxOai0wSWtyanFsT2x2aVJoUHJNSGdaWV9ibnNENkpZMV82NlFvREJUa1RhNU0wa2Fza2R1dkE5c2p6d2JDUGxsejNZSmlPbW11Yjhrd2NXR2xXdThlbEFaR2lVdWJZMTJnbmxvT0JjMkpkWEZybUhock80OVNJdlE1bW5UM0E3R0k3bGVZQmN5Zmh3dDlRcDNhUV9aaVBF?oc=5",
-      "publishedAt": "2026-12-31T09:33:08.000Z",
+      "publishedAt": "2026-12-31T17:56:41.000Z",
       "severity": "info",
       "titleZh": "“普通风险”：防暴保障将于2027年1月1日生效，导致保险价格上涨",
       "content": null
     },
     {
-      "title": "Nouvel An : 93 000 policiers et gendarmes mobilisés, Laurent Nuñez met en garde «tous les fauteurs de troubles»",
-      "source": "Actu17",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM1A5cDBNVlZZVXNZQTNXMWtTcHg0b2pKQkVwUkpfdmxIdVhtV0lZcjdzT0g5anZWS1VzM05MTzhZX1VOQlpESnhDb2xkWW1FSDJvUnF4R3h2Y3VUcTVwdXJZZ1RRRUZ5Z29Yd0o3WEppVnlVMUhSX01uS1RWTTB6R0VsdTBnckQ0T0ZXd3VjNVdVS28yM05LNDRvX0F0VnVpSEwwa2Z2STZJZElDMWRwV1phNHQ2NlhxdWktMUJqaWdHWjRhYm50cGl3THRDTUJvMVRz?oc=5",
-      "publishedAt": "2026-12-31T09:33:00.000Z",
+      "title": "PHOTO GALLERY: 2026 top shots of the year",
+      "source": "Ahram Online",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zdlo4RlNtb1BYUWFQdzFhUVl4enhJLTVkaVEyMzdzVHJqa05HNGNZM0ZQTTU1SEszZDFEQ3o2aVdKX1NrVGpSVVVlZHdNTExDWUttc1YzMUFWT1ljbnR3VzgxU0J3R2hyeE1rTVlQaC0tWURDbE1J?oc=5",
+      "publishedAt": "2026-12-31T17:53:18.000Z",
       "severity": "info",
-      "titleZh": "新年：洛朗·努涅斯警告“所有麻烦制造者”，93,000名警察和宪兵动员起来",
+      "titleZh": "照片库：2026 年度最佳照片",
       "content": null
     },
     {
-      "title": "Grève à l’Opéra de Paris : au moins 6,2 millions d’euros de pertes depuis fin novembre",
-      "source": "Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaktTQVkzU2czVldrQTV0RHNZV0pseWxzWlhNZFVUVzU3Q1h2OGUxQnF5YnNuc2thaWplQThvOFZqWmdZOXowWjluV3d4UDE1Y3JCOUg5VE53MkNzeC0yb0tmV1JxQ2ZWdTJSVEVjNjZFT1FMeFh5cHZnNjE0cEhfYTdLTE1oeGNYdHZoVWxkbWw4VnljN1lkbEpUTDYwaWh4UU9SbkNIeWJTUG9yZnRLbHZMQ0Fpa3dZTHBCUU5pcE1Vblk?oc=5",
-      "publishedAt": "2026-12-31T09:27:56.000Z",
+      "title": "Blocages et manifestations des étudiants : à Paris, les rassemblements interdits près des lycées et universités lors de la rentrée",
+      "source": "Libération",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOaGtNRTViSlU1MmxGTlcyVmV4enlDT3ZwWC1UekVqVTd3aHFFX0drZW5qODRydzY1dXhwUUwtS09oRXN4S1o3M1ZTQjF5RWNnNXk1c29SLVBMd2NWeGoyNGx5b29kZjBkRmJfRm5IYzFxVHJ4NEw2WXQwdlk1ZE8wNERiWGowN3BaLUVRNlA3ZXBMVTJJR3VsMDV3VzNqV184SVVSTzRzSXQ4MzRLTXMyNTR0Mk1XUEZFVHNVY0tSOUtXU2ppNkRqZ0JHLVgzbHhqU2V0cUtzc2w1bHhkM3FzVjlwMEoxajJ3dnRycTVpdEw0T0VUOE9HZ2xYU1ZoMktUdW9YQzVZbWpLTnYwbEVkNm1NSEstQ3pFZG1GaDlnTVdlRXphdXpadXNEZnNMU0kyNVE?oc=5",
+      "publishedAt": "2026-12-31T17:50:24.000Z",
       "severity": "medium",
-      "titleZh": "巴黎歌剧院罢工：自11月底以来损失至少620万欧元",
+      "titleZh": "学生封锁和示威：在巴黎，学年开始时高中和大学附近禁止集会",
       "content": null
     },
     {
-      "title": "L’ex-préfet Lallement intègre une commission sur les émeutes, une « provocation »",
-      "source": "Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeFlJc2JULWhQVklOSlV6d0t4ZGxVcTBDdFlNMk5zcVRjVXdRYXdya1NlUzJYZktMN0xodDhWLWNhM3oxY1Fnbl83ckgyQl91TGRsZmd0Uy1JVnpVRmxDZ2kzenAtaFB1bE9McmVUYVo2RDlvM0xjTy1YdE5hdk9iTFNXb2ZtMFFHaGtBSm00c2U1b0hOdEE3UHZSTGpHUnJicEsyMkVzZ0xjaTZfcU1JdmI0eW11YXd4T0VmVTkzM1BvNlB5bkhtQ2Q4c3VaX0hfX0xnQnpyNl9HWFNhR2tEdFQ2MVJyTU1YYk1GUXVMVQ?oc=5",
-      "publishedAt": "2026-12-31T09:23:33.000Z",
+      "title": "Paris : les rassemblements près de lycées et sites universitaires interdits dès lundi",
+      "source": "La Croix",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnU0NFR3TDgzOHlsUzlmaVdURTR5M3lkVFBpaFFRckxvc1FYTDdvalBNTzZpd1l6azRaa05yTWhNOFA2dGFZekpPS0tLVlJmMU1mVVN5SHBITkpxUlpQTEQ0djVtNEdLd05rSTZ6OVY3ZmhJcE5KOHIxZFJubms1cTZwb2dRODI1QUplZWtNSzRKNVg0SFV1MEJfbUY4WmtabmtkTzV0ZlBoWEZwVkczQm9pbFI1c2ppYlQ5cGZWQklCUnc?oc=5",
+      "publishedAt": "2026-12-31T17:48:08.000Z",
       "severity": "info",
-      "titleZh": "前省长拉门特加入骚乱委员会，这是一次“挑衅”",
-      "content": null
-    },
-    {
-      "title": "« Il a voulu nous piéger » : éloigné de son fils, le père violent d’Argenteuil harcèle sa famille à Noël",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOT0xGY1RYVk5ZNkIwZEhmUGxVUWNyOHBJLVBla29yOXNNUXltdG1hcl9mbzZucnRLZGlLNUhBM0lDeGo2eHczNmxtSDlYUkNjWnpQOGhuWGNKMXBkVTY2Vms0RnRmVE82ZVpGLXpRRC1hbl84bFF3ZVdKOVlUTGVvZHNieHB4RkVSLTJlNmUtN0tXenlMXzh0SW84MzlPaHA3YnliTjVLdVFFTC1ieFJJYmpaT0JqY3h2QkxuSVc1Y1diSzdWVWRQN0p2TlNoSzg2cGwteElZNU81MUdjcm84eWw4YkVOUHNCeXhxSnNzdTBzODZGQjVpM1YxMzdnM3lxRl9WQTFzVnZoUQ?oc=5",
-      "publishedAt": "2026-12-31T09:21:17.000Z",
-      "severity": "info",
-      "titleZh": "“他想陷害我们”：阿让特伊的暴力父亲与儿子疏远，在圣诞节骚扰他的家人",
-      "content": null
-    },
-    {
-      "title": "Urgences : Pourquoi une grève nationale du Samu est annoncée à partir du 4 janvier",
-      "source": "20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcF9kNW9jUDZNZXlSaXFJOVJudE4tYjRjX0xNWk5Dc2hveU9OdzJER1ZjUGtXWHZHS1E2UnZvRjZPemxDbVFOS2tqWGRVZkZ6dTRETEh0ZUF3NF8xRjR3NkVZNmxSU2dkUk9UU2RPUzhSTEdVd1pJWjBtZ3pZQjZad3FOS2FlaE5LaWdQbzUzODhDeG1TMEdRUm1hakVLdlM3MloxeWt1TkM5UlVldmJFaE5zdjRjX2lDMGtyRA?oc=5",
-      "publishedAt": "2026-12-31T09:21:00.000Z",
-      "severity": "medium",
-      "titleZh": "紧急情况：为什么 Samu 宣布从 1 月 4 日起全国罢工",
-      "content": null
-    },
-    {
-      "title": "Nouvel An 2027 à Paris : un hommage à Kavinsky lors du feu d'artifice sur les Champs-Élysées",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPME5vb3Y5YU15WEY4cjV0bjZaWnp6bDhYamdlbmkxNHhSaXFvdnlkcWtTam5lNFVFVjdnYTZSaDVsMVd2M1c2X2FqanB6S3NTU0REV1JieVlqOHZ5LUMwV2dhU3AxQnNkOFF0T2tmYXNVdE9USmtDQm9qY0NBZ2Y2LVlWRHZxaXR1cTJOdGdYUDl1cWtLalVpNUF1WGg0d3RxYzNFR1kzOVVSczNaYU1MVlZveVRVVW9LbU1sekZaZEdIWHNSdWU3RmE1U3VSOVNsS24tZVh6cDEtWXpHdWwyTGdZWHBLOUNTSlE?oc=5",
-      "publishedAt": "2026-12-31T09:10:35.000Z",
-      "severity": "info",
-      "titleZh": "巴黎 2027 年新年：香榭丽舍大街烟花表演向卡文斯基致敬",
-      "content": null
-    },
-    {
-      "title": "Nouvel An 2027 : le feu d'artifice illumine les Champs-Élysées",
-      "source": "Presse Agence",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2xvS1FVT3VlVGU3UnpmRlhjUnpKRkd5RjVGbWRRYUlJd2prY3NhM2RRb1dEQnEwUXlvYWNWb19nWlJxcWo5RWROclJ4ckRRVnhicXUxbWFXS0JZdndmQ2R2QW5hbC1BcDJiX3FfWDhfYWJkeGVnZHZsdnpqNVNzZnhKSFdkeDhhTklnTmZkSlNCTDI2cGZLb19kOVRQb0VFS1pOa3Bn?oc=5",
-      "publishedAt": "2026-12-31T09:00:00.000Z",
-      "severity": "info",
-      "titleZh": "2027 年新年：烟花点亮香榭丽舍大街",
-      "content": null
-    },
-    {
-      "title": "« Le boucher des Gilets jaunes » : la nomination de Didier Lallement fait bondir Mélenchon",
-      "source": "l'Opinion",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU0xBZGNJeGN1bDRKRFBDX2UzbndMbjJINTVUY2VTYjVxdzhDdkQ1VmVNdUVGYzRyUUlLSjZSekpRRXdRZm5UNlgtX1lYN05ERExpZlpONUxvdGRTOW9TMWVUR1dORG13V1ZHb20wMFN1TWZlaGxlMl9kWXlqcnFrbzYtN0E4ZUpsSmxVX1JSR2FoR08yNGxsdFBXZVBldTJKM2kwU0VRZldwaExBX2xKVXotdVZYaGY3Y0ZISFgxOWY3eVdoMmxkckZsMFF3TTRHN3g4bFNtUjZHeUg0ZUFNbFdoSlB0VEtzUVQ4?oc=5",
-      "publishedAt": "2026-12-31T08:55:00.000Z",
-      "severity": "info",
-      "titleZh": "“黄背心屠夫”：迪迪埃·拉莱门特的任命让梅朗雄跃跃欲试",
-      "content": null
-    },
-    {
-      "title": "Laurent Nuñez annonce une « tolérance zéro » et 93 000 policiers et gendarmes mobilisés pour le Nouvel An 2027",
-      "source": "Police & Réalités",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeldMNjQ3VUhqWGdnX2RWbW02V3Qzb2JnVlZJemdndnFiQnI5ektlZHc1bE5JMk9QX21GUzVqY0hrdXAyTUpnZEZGOFRWZEZpZldWcjBMUTN2NlNNeFppa2l4V2RFUEMyNW96aWJRRWxDSW12MWtzcTZFRVQwLVQ2QlJfSmlKZ2JqbG9RTmZicW4wWTZHN3B2aDFnM1ZvZW1pbEt5X2luYTRIcVk2R2JGdlJQZDhjN2dtMmcyT09CUnppM2pGclpENjJlSVlZM2NNd0hjcmNTck5sWkhuNklGRw?oc=5",
-      "publishedAt": "2026-12-31T08:51:38.000Z",
-      "severity": "info",
-      "titleZh": "洛朗·努涅斯宣布“零容忍”并动员 93,000 名警察和宪兵迎接 2027 年新年",
-      "content": null
-    },
-    {
-      "title": "À l’Unesco, d’anciens salariés dénoncent le management de l’ère Azoulay",
-      "source": "Mediaterranee",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGdNZDJnUUtvSGN2OWVGQkgta3NBRTFOdVhCM2d1M09VTFhFUTc0X005U1NyVy03RXczMllSTFJobFh2WVFHTFBXbnhfeTVfRjlfbWp6eUpGQUVybzJaS0lUWE0wLUltQXpiSG42X0hpRHZHVlFBR1pRQkp5ZnFPam5rTl9sbFZhN21jeERTWElJWFdiUWJvanFtSXR4dERzaVJ1dDB6aUZYR2t1?oc=5",
-      "publishedAt": "2026-12-31T08:49:05.000Z",
-      "severity": "info",
-      "titleZh": "联合国教科文组织前雇员谴责阿祖莱时代的管理",
-      "content": null
-    },
-    {
-      "title": "Nouvel An lunaire 2027 à Paris 13e : les premières dates du programme gratuit",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRS0zT2kzOGt6QVdhc1cxWFNpXzVEbGQ1aWNEOEZUa29TWTFQYUhUMVQzd2REdTRVT0s3cEpqTUllRmlUMjlLeks1RmxFRmlHdmExNXlDdmhudC1xQkU5dEY2U21JYnZLOUhBRUtNWmtQbjhsRU9KWTlndFBJcnc5N2hmdVNjTFpJck0zeEtSZEtTd0VWNHZWR2RVMHFGaTFkTWVZZ2R3d1JVZFFDcHp3OXNLM0QyZk1wcTZFcXF6cGlybVY2MWVOWl9vT2dldlE0N1I1UVBtM3c3MkRaeEpjSG1ZMA?oc=5",
-      "publishedAt": "2026-12-31T08:47:54.000Z",
-      "severity": "info",
-      "titleZh": "2027 年巴黎农历新年 13 日：免费节目的首个日期",
-      "content": null
-    },
-    {
-      "title": "Lallement nommé à la commission qui dira ce qui est une émeute",
-      "source": "Mediaterranee",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR2tKYVlYUTRWbHFSTno0NS1LLW1fSjludVBiYlRYaWdIWG5YNVM4bVMzUDF0eGpNUFZNNWhhSmJBUm92OVAzYW5qSG5yVXR0dXExSzhXX1FzM1NvQ3drMUZZZWpNR3R3aWI4Tm91d2xKWXVqbjBIZHU5NkxSRmNFSDVTRUZCNjVqOG5HUzRlNFg0OUtjVG9RcHMwUWxEX19TR0hTdFhn?oc=5",
-      "publishedAt": "2026-12-31T08:47:00.000Z",
-      "severity": "info",
-      "titleZh": "拉勒被任命为委员会成员，该委员会将说明什么是骚乱",
-      "content": null
-    },
-    {
-      "title": "Plateau Danse MPAA/Saint-Germain – Maison des Pratiques Artistiques Amateurs PARIS – 30 janvier 2027",
-      "source": "Unidivers",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVTVKVktHdDRzYUxmY1ZfcGN1MXl4TWROQkRKcXpGWVhCb1lZU0JzR1dzTW9tczVQZU1YRWZIc0RQNmJPU1pna2p2ZHg0NE5DUjZMQUhKeFFwV2k2OHpUY0RNVnROTDY1TGRuNlktTGhub2FuNGRhUkFQTlVLUVc2cTE1QmVBbHlHVFU2LWI4TWFFLUdvTUx0TklUQUk2REZvRDRDQV9jdUI1NklPeEc3eVMtdkRPdEJlUUNiWlluaWZWN3Q0NjVfZ2ZHRjkxUUc0dHc?oc=5",
-      "publishedAt": "2026-12-31T08:44:44.000Z",
-      "severity": "info",
-      "titleZh": "MPAA/圣日耳曼舞蹈舞台 – 巴黎业余艺术实践之家 – 2027 年 1 月 30 日",
-      "content": null
-    },
-    {
-      "title": "Grève chez EasyJet : une quarantaine de vols annulés samedi en France, Lyon touchée",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xelY5dURteHoxck9JU1ZTVF9FN2ZGeXRFVmhUZHpwbTdRVDVJUG5KVkdTeEZ2c2dpZUxJUTVIMnZ6RUJaUDBrQ09yWXEwNmlnZC1od3VCZHJ5c0t0M3VaVzRkWFB2TjV3QlE?oc=5",
-      "publishedAt": "2026-12-31T08:41:19.000Z",
-      "severity": "medium",
-      "titleZh": "易捷航空罢工：周六法国约四十个航班取消，里昂受到影响",
-      "content": null
-    },
-    {
-      "title": "93 000 policiers et gendarmes mobilisés pour le réveillon de la Saint-Sylvestre, annonce Laurent Nuñez",
-      "source": "Nice-Matin",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcHdSUnZWei1BVER3SFgwUVh1aUNUT3RJS0lvZ2pELS1RdUVScVV6aTNqUDF6WWM4UVBNdXpVUEwyb0E1OXNEc1o3amNlZHFHZE4xQmFJMlBlV29KNGM1QW1LUWZGS1RfdnZaaEtwRldGVjZKVDhoclBxX2FfQUFYdjlRbG5SaW00bHk1MGw2OXhQbE1tWkd5MGNMMzlHV3FXdktmNGFrc0VWUTVXUnFRU0dxYkxMcXM0U0w1NzlJeGhfdEQ2QTRWVm9nUnFqY1RlMlNwNTVFeFp4SE0?oc=5",
-      "publishedAt": "2026-12-31T08:41:09.000Z",
-      "severity": "info",
-      "titleZh": "洛朗·努涅斯 (Laurent Nuñez) 宣布，跨年夜动员了 93,000 名警察和宪兵",
-      "content": null
-    },
-    {
-      "title": "Saint-Sylvestre : 93.000 policiers et gendarmes mobilisés, annonce Nuñez",
-      "source": "France 24",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNldwWEw1MkVkOGlZWmxCZUpyMnFoMG5yVVJGdkM5b2FvT0l1ZHNWS0tYSDBBN1N4TWdmby1ITmhUR0YtcjdWMFA2S0JXT3hxUHM1bTI3QnBXb3NNaFpNZVV2aV9MMWlYYmh5Uy11anlPcEluck1TTUV2YXFMMUlHeldvazhRamstdWVaQlhLQVVyOHZKSkFKaTQ1Y3ZGTTd5ZnB4ZDV4RDhEaW9pNTJBQ1l6ajNMLVFjRGFnQXkzODI4VUNNQXRqYUhDbEE?oc=5",
-      "publishedAt": "2026-12-31T08:38:17.000Z",
-      "severity": "info",
-      "titleZh": "新年前夜：努涅斯宣布动员 93,000 名警察和宪兵",
-      "content": null
-    },
-    {
-      "title": "Tempête Éric en Île-de-France : des perturbations à prévoir sur le RER et Transilien",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZXNtV3ZoZWhnWEp6T0MyZ0JSakZtVUR1ZXUyYnR4LXZmUTNDWTNGU0pySk8wRXVWczJaQ3g2TUk5Q1hObWE3VlIzb0NZSXh5SVVYbFIwTmlOa2tzZFBmcEdEQy1aX2lkdEp2Tl9qMENXb1c2WGlRYzNGemdWLWNpY1U2YkI3REVMZDZwN01JSGZNdFJRUEtScnFMbXFvNmhoZHhYb1NBdHpDV1hfTVQ4R2xDcmVBamxhZ0FmekV4b0lIbnFVMk5BbG8tZjdSd0JpSHRHSGpGcEpFVnRFZGRN?oc=5",
-      "publishedAt": "2026-12-31T08:38:16.000Z",
-      "severity": "info",
-      "titleZh": "法兰西岛的埃里克风暴：RER 和 Transilien 预计将受到干扰",
-      "content": null
-    },
-    {
-      "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
-      "publishedAt": "2026-12-31T08:36:24.000Z",
-      "severity": "info",
-      "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
-      "content": null
-    },
-    {
-      "title": "Défilé du Nouvel An lunaire à Paris 13e en 2027 : date et infos sur le cortège",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc1I5Nm9ISUpDZnkyb05uM3RzcDY4Q3RyekdRaFdlS2o0bVc1Qm1Hci1LSFA2UUUtMWttWjlLU2JjOThuZlhLU3U4T2MybERjeXhhVS1oSUNpX3lTVHEzR3EzOXZ6cm81ZlNSVXJJVjVNOEpvR0h0R3AtSTV5cW5xUUVJd1k0RkN1eU5VaFBHTXlJYUNJUUFBM000TnBKUm5NVWNnQXk5cUdBcnNRZ3NzWUQtSlFaNUVuZ0NmVlkwd2huZzl2MVdvYUxwdXByYWs5MGpMUzBuSUNXcndVRnp0VXNyMA?oc=5",
-      "publishedAt": "2026-12-31T08:23:00.000Z",
-      "severity": "info",
-      "titleZh": "2027年巴黎13日农历新年游行：游行日期和信息",
-      "content": null
-    },
-    {
-      "title": "Nouvel an: Laurent Nuñez annonce \"93.000\" forces de l'ordre mobilisées pour le réveillon",
-      "source": "Orange Actualités",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOTRwbGI1M25MUW92Y3JBbzRFcWpNNnM2V3lUcThTdlJYdmZlckRmcnBoeUJOek9jeDBkcDlOLTRvZ28tcE83VjFNV1R5RnlNTHhIdEtkZFlEZ0NfblJuenhzMmN2ZzNmU1hIRzBKd3lodDhjQmw4dGN4eEljcmcwZEc5eEpIUWFDWUpqSnI1bngwWDk5RkNYeExTMU8wZGN6THVpVWtWSnNIV3pFcy1USTRPSTR4SGhPRlAyWkxDRHlJdGp3b0ZLV3YweVlwdXRuUXRMMDNOSXFDN2NZbXc?oc=5",
-      "publishedAt": "2026-12-31T08:17:58.000Z",
-      "severity": "info",
-      "titleZh": "新年：洛朗·努涅斯 (Laurent Nuñez) 宣布为除夕夜动员“93,000”名执法人员",
-      "content": null
-    },
-    {
-      "title": "Tempête Éric : quels trains sont supprimés vers et depuis Paris ce vendredi 1er janvier ?",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORjdVeENmemFyM01WbXU5cFlvUlBILXZob0lWQlVUWWxjNnBBT3NrNzNqQUpsZkVSS1dIN0NSX205Q2Voa2p0enB1djBoV1Q3aWdxQVJEMlpDZjNQb212QW16d1VlQnhUdUxCZ3E0dUtPX0NialNRMTVEaHFPMUhIZXZ1VTNhVkx5VUhyLXFBaE1QX2tQTjdZNWRHTnFGZjFpdnJfT3JSLVEtd0psVWE0dWR2LWRicGhyblBaZ2pQYlA1N3B3QUVqdjNQU2RNNUVoWnROVEVqVzNUXzBTRjU2OGFkVQ?oc=5",
-      "publishedAt": "2026-12-31T08:10:51.000Z",
-      "severity": "info",
-      "titleZh": "Tempête Éric：1 月 1 日星期五，哪些往返巴黎的火车被取消？",
-      "content": null
-    },
-    {
-      "title": "Que faire à Paris aujourd’hui ? Les meilleures sorties du Jeudi 31 décembre 2026",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEtUT2txUUhqejJwOFB2SVN6R21FVVVTR2I4SzdtZDdOOG5uazg3elF5RUEyckdna1NVODNvMHRiQzh5UFBOODBuelZsSTlWQ256MGtOVmlWOFJzR0MyMG9hV2tVLWg4aUJ1YmR6cDZfNmt4MEVWbFdDVTRVYldrTVZmemNUWGZBaXpWTEpwM2NybkQ3SV9JVUVxUldyRTBTY29qekFGUnV3ZlV1Rl9qdFZVeUNWS3NY?oc=5",
-      "publishedAt": "2026-12-31T08:10:50.000Z",
-      "severity": "info",
-      "titleZh": "今天在巴黎可以做什么？ 2026 年 12 月 31 日星期四最佳发布",
-      "content": null
-    },
-    {
-      "title": "Un journaliste menacé pour un pari sur la guerre, loin du contrôle de Washington",
-      "source": "Social Mag",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSjUwY054LUl5TXlvbjhlQ3V1SXBtcEhjYkNDbmlRd2xRRVA0UmF6V1RiaXBDU05mZ2pWTlFGWUllVnF6U3ZtRGMzSGtFNnpENzh4Ukp1RnItU1gzaV90UGN1TE5fakMwdHVmQlpvSXpmNURnMzJGbTB0dU40dEFRRHhYaTRBT3VYNGU0cVdMS2JuY0JmaGRDT0Z5aHFXQQ?oc=5",
-      "publishedAt": "2026-12-31T08:00:00.000Z",
-      "severity": "info",
-      "titleZh": "一名记者威胁要对远离华盛顿控制的战争下注",
-      "content": null
-    },
-    {
-      "title": "Vœux d'Emmanuel Macron : «Le président doit porter son bilan, beaucoup de choses ont été bien faites», revendique Sylvain Maillard",
-      "source": "Europe 1",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQam9GaF9qRTF3VFlKRHpsRjNRN09nWFFGYW4tUkFoY1plSEc2YWUwNWdRQWJIRGZBZVVDUEFkeGVOMENPRFk0ajNhbExtYUM5NnE1ZGNseGVWSGlvb0tWVnNPR2Vya2U1SUVhcEJ5blpHN1diVExrVkJZSWdIbnBscE9yTzAxeHNELWFQM1NuWWtDdVFNTjU0NF9pWFV3eHdHQXlRNDFpUHpCUXV3QjcydVhrcmF0cnp5bXM2TmI1cGU1Ujk1aVNXLTI4X0NZUWJHUzFYZTNhQlczZ2pmMWY2NkZBX1BQQ0JRZzJiZkhOaldENkFRTTMwVw?oc=5",
-      "publishedAt": "2026-12-31T07:59:30.000Z",
-      "severity": "info",
-      "titleZh": "埃马纽埃尔·马克龙的愿望：“总统必须进行盘点，很多事情都做得很好”，西尔万·梅拉德声称",
+      "titleZh": "巴黎：周一起禁止在高中和大学附近举行聚会",
       "content": null
     },
     {
       "title": "Pass Navigo 2027 : les nouveaux tarifs en vigueur dès ce 1er janvier",
       "source": "Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWg5OV9CRXBkb0dfMHl3MlpVQmVVUmdCT0V3MEFyZEJESS1Qbm5DZkJMQVc3a1VSQ2gzS1MzcE15MmdEM3A2Y1NrX09ldzA4NldWWTFNLXRNckxPQ0s3WG5SZzBrUG9aRTZWQ05nQjZjOXVxRUZVdVhTQXQzX0Zqa1ZyNGV1YmFDbEN6clNXd25VNUppdHJxaWlJQVhYc3hLWm9pWThNSmt5ejVfenVseXRqeUhuZ0M4NFU3ZVF3Rk9CTnN2SWpCR2pB?oc=5",
-      "publishedAt": "2026-12-31T07:57:25.000Z",
+      "publishedAt": "2026-12-31T17:44:12.000Z",
       "severity": "info",
       "titleZh": "Navigo Pass 2027：新价格自 1 月 1 日起生效",
       "content": null
     },
     {
-      "title": "Réveillon du Nouvel An : Laurent Nuñez annonce un « gros dispositif » pour ce soir, avec le déploiement de 93 000 policiers et gendarmes",
-      "source": "Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYXNidUpOLTd1SHMyNmdlWExlRXE2OU5uZVVObGFUMGNRWG5iVllxdjhEdmJrWUkyUkQxNkVNY05ZLTdjZVhULWotLUtUMVZFWGxRR25nNTg4MzZpOVMtcjFLYlNOTjVIcml4dzhkUnFSRnQxRURSWnh2QTRUYXg1Wi03RkMzRHBDZHFOREM0YUF1ay14azFNcWJicFUxSlF1NlVISkZYTDJzcVI4Q1puM3kyYUtJTlNGYkNXdHdLU2V3Q1JZQnp2RmM2cUJEM0xtdkx2THZQaWtDbHdVOTFvcFlDT3hXZkRVUUR3VUpLX3pkZVprUzY0MHZ3a21TUmNDRFlwcGZadWd2UlBObzBEYzU4SU9rLUVrMTN6OHU5N2l6NnBzRDUycmptQWxTVHd0TTA1bmV2V29Pck9fVzQ0?oc=5",
-      "publishedAt": "2026-12-31T07:56:33.000Z",
+      "title": "Paris : la préfecture de police annonce l’interdiction des rassemblements près de lycées et sites universitaires dès lundi",
+      "source": "Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdEQ1M1UxLTJzWmo0M2FLZW1KSXlBM1hrbHVFS2V2TzRNcHRIbTRzQ2NUWi16RG4yUlFHUG5oMDA0VFdfcGtTYUJOd203cnlwTU9LY2xlR09ocktmREFqQU9LUmdiNGU2Q29tYk54UnlQeEVJRXBfcWFkSDVBZVpaQzk5OGdJcTdnUzNnQ21rYzdHdTFnNmZxLWIzeXRiS3hmVmIxVW1JaWZfR1lHTFAtc2FqZ3U0bFFURlpqM1lVQS1PdEhnUld1OGh1T2tVc0tyWnZ5cDI1STdEX0RhU1ZoNkFUYml0UC1QTnRyRlVnVTVjSVhXZzhkaG9RMGhVTzA?oc=5",
+      "publishedAt": "2026-12-31T17:43:20.000Z",
       "severity": "info",
-      "titleZh": "新年前夜：洛朗·努涅斯今晚宣布一项“大计划”，部署 93,000 名警察和宪兵",
+      "titleZh": "巴黎：警察总部宣布从周一开始禁止高中和大学附近的集会",
       "content": null
     },
     {
-      "title": "Tempête Éric : Paris et l'Île-de-France en vigilance jaune vendredi 1er janvier",
+      "title": "\"50 auteurs et 50 autrices, beaucoup d'ouvrages féministes\" : \"EnDirect2laBibliothèque\", 100 livres lus en 2026 pour éveiller les jeunes et les hommes",
+      "source": "France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNOUthNlFhZGpzT1FnaTJVNGpoY3g4UVQ3b054b3U0VTV6cWhOT2FrNWtpb016TmNRU3k2MWFNUXRuWjRwei1uYnNpTk1ZSzNScldTWklPcHEyZmI4ZHFmX1NDakg2Zk9oSjRJQWpJTkF6THFhNnlGLUdSUnhtWkFjMFBtdTBEanh1S25xdkFfU2F5dVh6WXMzazloYUJWeUs2U2UzWGFFamZESDlsVmtWSUIyTGJYUXU5SlV2R3dqWDdfTGJSbV9IY1pPNFJSMkhCbVJGS1FXVkNpSzMyamF6em1XWVNNQWRVMnZiaTdxUUt6XzJ5bkM2b01TczR0RkNET2NTakJRZm5oWFNrRVYtNk4ta1VhcGhMMzR0bm5acDZuWHRhQ3ZUa2FBV0hnRmFUYmpCbmRBdGs1Z19Fc0FCMA?oc=5",
+      "publishedAt": "2026-12-31T17:32:26.000Z",
+      "severity": "info",
+      "titleZh": "“50 位作家，许多女权主义作品”：“EnDirect2laBibliothèque”，2026 年阅读 100 本书，以唤醒年轻人和男性",
+      "content": null
+    },
+    {
+      "title": "Free2move quitte Paris le 31 janvier 2027 : trajets, crédits et remboursement",
+      "source": "Stéphane Larue News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFc0aXMxanBvZ1gxNjhSN1l5X3phY1ZkV2RVQm1NYU50NlFmZUg0Z3RKbEdQeGMxMmthY0hXN2dkWEYtN0JKWTR2RkdjeWdfQTlRTDVIRmNESnBvaGF6ZFJoZlhmZjlNZDYwSm5HdDRrc3d2UVJ3eXVDamo2eUM0RHNTbUc5bHZIQXhReV9RUnF4V3h3VndpNWZiZVZNeWxzVUlB?oc=5",
+      "publishedAt": "2026-12-31T17:32:17.000Z",
+      "severity": "info",
+      "titleZh": "Free2move 将于 2027 年 1 月 31 日离开巴黎：旅程、积分和报销",
+      "content": null
+    },
+    {
+      "title": "93 000 policiers et gendarmes mobilisés pour le réveillon du Nouvel An",
+      "source": "www.prudencia.media",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnhJQ29NRWVqdXhDYjhza0JrN2xQU25QV1J6UGRkUHhxOGppQklHczlOVWxhYzJ0WGZuZ3NQSHR4Y2xnQlVlZnpQbVgyYzVzMUxuUm41UXNIN2oxZnJiMzJscTlnMHhoVXk4YmQwZ0k3WmJ5dUI3bXNqVXFMWFFtNFNIRmx6V2JLeGdwX3BDeTJtdFdEcnJDVmdsSkhiSkZTQk44THpyUlZKTjFBRWZ6eGt5NzFXaUk?oc=5",
+      "publishedAt": "2026-12-31T17:15:32.000Z",
+      "severity": "info",
+      "titleZh": "93,000名警察和宪兵出动迎接新年前夜",
+      "content": null
+    },
+    {
+      "title": "Paris : le détail des transports ouverts toute la nuit du Nouvel An 2027",
       "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOENDNXpuS3hNT2Rab3hNV0h0R0FFeXFZSE5WaVRFcU0tSElPUW9nX1Eyd3BQV3M3TFV5YUZiNVZhMXJaaDc0V3NQVkNBRUxpU2RIWVZqWE9nNFZSbHVhWVJjT254OGhvYUpSZEJGQVJ6VWFBT09yZzJkXy1CLXQtWlZybTB2RTNSTXdpWGJzbFRtSnFtUkdsbThKaXZrMGNEWUJ2WkpwdTNodmprZGRrUml6WUY5X2tfSERHVTdfZjFEbTY0X1BfNWFnRmxxeWcxNU9heG5wNXo?oc=5",
-      "publishedAt": "2026-12-31T07:54:45.000Z",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTW5TMWVrV3YtSlNlN0lBSTR5M1h0eTFTcGRGc080T0dQNjg3RXc0cFB3R1NKcU5WYWVfN3J4NksxZThGMHJYb0hIUmdPRm51d3preVpkSURna1BYZEY2azVnWVQzZjJyeFBVdWpmVXFZT2VSOXdrMlVsSWJTbXdUODNwWGRBQ1NKQ3dJb0ZGc0VIVS05eUh0a1RBR2EyckY5bUJla0pTM3BjaGFvNnB1Ui0yMHNzdkZCQUJCcG9VV0F0NXA1cXZLS01qbnV3UQ?oc=5",
+      "publishedAt": "2026-12-31T17:10:04.000Z",
       "severity": "info",
-      "titleZh": "埃里克风暴：巴黎和法兰西岛于 1 月 1 日星期五进入黄色警报",
+      "titleZh": "巴黎：2027 年除夕夜交通详情",
       "content": null
     },
     {
-      "title": "Dispositif policier pour le Nouvel An : «Une violence s'est installée, un vivre-ensemble a disparu», regrette Sylvain Maillard",
-      "source": "Europe 1",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM3FlZFVnN0JmNDFHVTk2dk5xMUVWdEZJWWdFQ1FiVmZIZ2hnVHpGaGZ0cUoydEhabFdqUTA0T1Q0UU94ck53RDdNS3Zoa00zTjh0US1FZUwxOGRzeGZGSjhKZk5aYVQ0SVhiUUlicDhfTmE4UWRCNG1uR2JUczJwaGc3Vk9oeXd0c0ZNRGhNMElkNHlXMEFmTTZlMGlDbFc1UV9JTzVTT2w1TjJORmtuVENlSTdGam1uYzRZZUFaRkpWOUFoWGNfd2hqbkRaMFNFck1pZ216UGRyWW1aYUVXazZfY2l4N2FnczJqc3JBdjdzUQ?oc=5",
-      "publishedAt": "2026-12-31T07:46:00.000Z",
-      "severity": "high",
-      "titleZh": "警察系统新年：“暴力已经蔓延，同居已经消失”，西尔万·梅拉德遗憾地说",
+      "title": "Voici les 12 romans étrangers de 2026 à ne surtout pas manquer",
+      "source": "Le Nouvel Obs",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0NFd0tPTk5Pdlg3NHdRNzhZR1BKaDFWWFBhbW9Ca3hkRUtXaVdwOUctNWFXaTZZbEpxQzdZbW9hNXNVWVJtZkYwcUlGYlVJRWVsQXdHR0VkdDl6RDZQbTdublRvVjBFaU5xd010bXNDX0JSTnNlQU42OUpvZEpzR25LTkQ2bTNKZlZBSFkyN2JlNWdOcUV6RXRsQmg5NUlPWjRqbE4wQy1pY0R2N1pLeThUWWgySkRSWFV2SC1n?oc=5",
+      "publishedAt": "2026-12-31T17:00:18.000Z",
+      "severity": "info",
+      "titleZh": "2026年不可错过的12本外国小说",
       "content": null
     },
     {
-      "title": "Comment inscrire son enfant au casting de « Prodiges » sur France 2 ?",
+      "title": "Assurances : qu’est-ce que la garantie émeutes, qui entre en vigueur au 1er janvier 2027 ?",
+      "source": "Libération",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRHNVUzc3Sms1d09YWnIxdkFhbm9iLUYzWEVTZFNNNUpOSVpzbFdyempfVDRpcjBGakdRbVFXTWFoWGVHd2xaWDhCdkhkV0w5RmJ6eUxhZWRNYjR2c3JsNXQtMmNzLVZQNTNZUnlGTjZvcGJxcUVRWEdIUVBxb0RVRi1ESW1fZzI5WldrQkJMWnRvZVNfRzZwMEthb0N1VHNFUWRmRFA5V0ZVYkxXM3FMNHVpTW10c09iRnhGY2hmZGVsRVM3TF94VGtzRS0xLVlQVHZHTzVoUVZXek05QVZodkpHU3ZQVGRJYmFPZQ?oc=5",
+      "publishedAt": "2026-12-31T16:54:47.000Z",
+      "severity": "info",
+      "titleZh": "保险：2027年1月1日生效的防暴保障是什么？",
+      "content": null
+    },
+    {
+      "title": "Tempête Eric : de nombreuses perturbations en vue dans les transports pour le jour de l'An",
+      "source": "Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZUJQMjljLWJneWs2MWJFSjZVLVh1bXl3aDdYTmNpeGVHeWhoeVdmZmk1a2JaQUF4SlI0SzhVSDRzRVFEX2tUbXFrQzJqclR0US1HQVRVM2F1OG9NTW5xOEpHMnZ0Rnh2aWo1MzBXRTdfTllBaF85TlJnOWdZdEdDRXdDbFhkUFZQU1ZiRldoVHVESFRYM1Bnc0IwVmRnODdNWFdscUt1MS1lZENkMTZKWk1XYUlRYnRxb1dob0ZYWmxiLTdoQVpFMEN2czdGTTlydnEwVGtvY0VzRmNGVkN2TjBSUEtackRlY09XR2JR?oc=5",
+      "publishedAt": "2026-12-31T16:24:25.000Z",
+      "severity": "info",
+      "titleZh": "风暴埃里克：预计元旦期间交通将出现严重中断",
+      "content": null
+    },
+    {
+      "title": "Russia-Ukraine New Year truce appears to hold",
+      "source": "New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZUxHVG00Nkk5eHpmVTJVTU0xbmxnS1FsU3p0UGxIbXZGeXpGN0F2cF9rQVBLdXVyeC1vb0d3anVpOXhuVjlxeTJJWDdNd2taYkF4T3ozaHVfZV9GYzZYbG5nLTBlNTZTOEZyWm1LYVpDdWJUZ1d2UENqWXB0U0F3RkxidzBUY1M1YThYY1BqWFNpYzQ?oc=5",
+      "publishedAt": "2026-12-31T16:15:08.000Z",
+      "severity": "info",
+      "titleZh": "俄罗斯和乌克兰新年休战似乎仍有效",
+      "content": null
+    },
+    {
+      "title": "Turkey urges US to lift sanctions quickly",
+      "source": "New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVdTSDZtM1ZhSmRiV2xRUXF3VkV2SFhxS2tzTEg2YW43M01jQnVFSzZUMkp1cmFqbjUtX0YtQ244OGxubmdqQmZ1YjVlMEFOVS10YU02S2lvbzFQS2s1LWFpNy1wVEhGbWxSaG1DQkxYdFcyWEtSN1c0SWQzQTIySG5DRl9Yck1sbXlnRjB3?oc=5",
+      "publishedAt": "2026-12-31T16:15:01.000Z",
+      "severity": "info",
+      "titleZh": "土耳其敦促美国尽快解除制裁",
+      "content": null
+    },
+    {
+      "title": "Que faire à Paris aujourd’hui ? Les meilleures sorties du Jeudi 31 décembre 2026",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEtUT2txUUhqejJwOFB2SVN6R21FVVVTR2I4SzdtZDdOOG5uazg3elF5RUEyckdna1NVODNvMHRiQzh5UFBOODBuelZsSTlWQ256MGtOVmlWOFJzR0MyMG9hV2tVLWg4aUJ1YmR6cDZfNmt4MEVWbFdDVTRVYldrTVZmemNUWGZBaXpWTEpwM2NybkQ3SV9JVUVxUldyRTBTY29qekFGUnV3ZlV1Rl9qdFZVeUNWS3NY?oc=5",
+      "publishedAt": "2026-12-31T16:07:37.000Z",
+      "severity": "info",
+      "titleZh": "今天在巴黎可以做什么？ 2026 年 12 月 31 日星期四最佳发布",
+      "content": null
+    },
+    {
+      "title": "Neymar devient père pour la cinquième fois avec la naissance de Mariah",
       "source": "Mediaterranee",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbGx6YzBsMzRBSFd4UXBjWDJ4N1A0VVdtbmhaTTJpTXowQ2h4RUtxRnZKR3g0NFhHUDItSmhmR0x5a2thVFAxSnREQW8xOEJBRF80V1Y2MDdoTnFnNDhHU09vNWRaNVg3UkZvcDEzcFdFU3ptQUhjN0VXOHNWeHYtS0FUY2JqanlZZEM1V1B1UWhsejZMX1ZpZF9MNzhDZDVET0xxVk5KY2lCZw?oc=5",
-      "publishedAt": "2026-12-31T07:44:09.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSXF0RHh5VDJDRTI0MlpzUm9IMEV5TzlORTNrUFdIRmZNRHZBU25uNXgtMVRPVVB1c2hmcmlDMnJmNEZlaGtQNjg5alFGeWpxUjVVWmEwbk52SnlFZThuOWdKa3hUVi1pRmFHbkw3YUdJNWtQbllXMTF5TGMwc3NVQi1QNVRkYlZGa0hMeVo5UU5PZkE5SERxUkZDanlRbGRvajNoUDV6b1pfZU9uUzgzM1BORQ?oc=5",
+      "publishedAt": "2026-12-31T16:01:35.000Z",
       "severity": "info",
-      "titleZh": "如何为您的孩子报名参加《法国2》《神童》选角？",
+      "titleZh": "随着玛丽亚的出生，内马尔第五次成为父亲",
       "content": null
     },
     {
-      "title": "Réveillon du Nouvel An : 93 000 policiers et gendarmes mobilisés en France ce jeudi soir, annonce Laurent Nuñez",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRzZFbFZTWUFRRlM0dE1SZ214YnRvSWpJRFk4eTlmUEktenllY2J3dHFhVzRsTk4yUzR4RVhQNWVZV1RSR215LTRlRlhTOU5JME9FakdsckJGbmpySU5UbnRjTUVkRkVfVjEwVjRzYVR6YVVZQVhZb0tjRUJJNVVoR2xVWHZMYXZ5TzRqaERlTlJieVpGeFFtMDFaZkpsTG13ODhXX2o5SWRKbWloRUVVdkVseWtuS2hGQ0lDTmVyRUJzampEVXB0Y25CWlM1eWxyLXdkVmxwamJvMFBBaVNkV1R5ZV85bGxSX3huSG42UGRKZkd0?oc=5",
-      "publishedAt": "2026-12-31T07:40:59.000Z",
+      "title": "La garantie « émeutes », le dispositif pour indemniser les collectivités et commerçants, entre en vigueur ce 1er janvier 2027",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVXZDQ0ZiT0NJTjU1aHFtZFRHazNpYlVEdHZ5SWtwcVpmYU16RDJXUG5uYS1SWVoteWNmVUNpR3VJeE1nUldOczJjUlhVc2VRZk50VWRiZGl4UUtUX25ZWXBlemxhM0FBXzZPSFJwWHZ4NHVsVDA4R3VNOXhqeDE4WlpnT1JPeWdsRkphSjBWeXdXS1JzM1RsSjdNbF9Xa3RCeEZ3ZC12NU84bXRfYmlWN01WYXlnQmFEaXUwZWVFaW0ya1ZHc3BNWFdKNDNyZzFFVnFPMGVoUFVWQlBwOFpKSmxnZU9FX09Lel9xM0thTWxDN3pzYTg0RTkwVHlYWVRualBPTWFsSVBXbFYxTWFUdnlqWXRIVE9XNUtIOUkzTzlBMXVNQU9MYThRNA?oc=5",
+      "publishedAt": "2026-12-31T15:52:30.000Z",
       "severity": "info",
-      "titleZh": "新年前夜：洛朗·努涅斯 (Laurent Nuñez) 宣布，本周四晚上法国将动员 93,000 名警察和宪兵",
+      "titleZh": "“骚乱”保障，即补偿社区和贸易商的制度，将于 2027 年 1 月 1 日生效",
+      "content": null
+    },
+    {
+      "title": "Les États-Unis interdisent les paris sur la guerre et la mort",
+      "source": "Next.ink",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3RDMi0yR3VsY19HdXBubWthR091cGM2QnRza3dZTmJycnhzOUhSWHpVeTJjZmhrWGxsN3UtbzhxTnBQNDNNQ05rYXBJUXh0MGFsaDMxaHdNMnZybS1vcDg1QUpBSkNDanE4LWNsc25JbjFGMEYyV0h2bjB0Q2ZnOGNWNmpEc2FoNWN1a1ZLTQ?oc=5",
+      "publishedAt": "2026-12-31T15:44:52.000Z",
+      "severity": "info",
+      "titleZh": "美国禁止对战争和死亡进行投注",
+      "content": null
+    },
+    {
+      "title": "« On a appelé notre première fille “Soline” » : Max et Axel, un amour né dans la lutte contre les mégabassines",
+      "source": "Reporterre, le média de l'écologie",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVJuNEdRVUg0cXN3VUNwY1g4NDlXcGhoRDNGdDJXdEFSYkVoTnphQlFHSjRKZ2hFQkQ2TXB1d0VvbjBiQncyU3g4RGVFS2RVclAwcXZoZS03ek8xanJsbUpXTEw2ckFDM2d4Z2Q4S1h2MW5ZVTZ4SEpZbk5fZm8xdGVhNFhmZ1hBQVJEaXBmMnc3cFFxZ1B0aUpUbU51X1lWWmdTZ19FS01qZHoyN1E5dw?oc=5",
+      "publishedAt": "2026-12-31T15:43:00.000Z",
+      "severity": "info",
+      "titleZh": "“我们将我们的第一个女儿命名为“Soline””：麦克斯和阿克塞尔，在与巨型盆地的斗争中诞生的爱情",
+      "content": null
+    },
+    {
+      "title": "Agenda mensuel économique international du vendredi 1 janvier 2027 au dimanche 31 janvier 2027",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HTjhaUWNhdmlMU1pWcTZtOXZ5OWJ1QUhXSEhKeDBvaGNtODFtQnBPLWtnU0ZLR0J6bWdVbmZYQmVXS1N4aVkzRGJNVXpkUnlsaUtISGdaX2VPbjdONWNNenVR?oc=5",
+      "publishedAt": "2026-12-31T15:38:03.000Z",
+      "severity": "info",
+      "titleZh": "2027年1月1日星期五至2027年1月31日星期日每月国际经济议程",
+      "content": null
+    },
+    {
+      "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : l'agenda de l'année",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeGtnT19IejdqNm1qMjFrejhZZG1Pd3AzaVN3bWV0U3dHZDRIX1BUVFp1dFFJUmVhWFkwX3dTTkxhWnRfYmJJSHlRRnFvSjNtbjZUMWRfeTd1ZU5FVl9xc1dyQ1k2QVJWaF9kYUpyTkZmaHJuWUlzRnZUZk5nS2JZdVhrbWl2QVhoWGtIaEZadVY3bDByT3dfMUxtRGtkek1nWHhqOEZfSVR4MGxIR2tXU01uYllMdUZnMGF5VlUtTUZwQmU4RXN2SFc2cXMzLTRJSUpDSmdJUFlRWW1MdmxzVTV3RGt0c01WOHpxcDhzUQ?oc=5",
+      "publishedAt": "2026-12-31T15:33:29.000Z",
+      "severity": "info",
+      "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：今年的议程",
+      "content": null
+    },
+    {
+      "title": "Politique, terrorisme, crash d'avion : ces grands procès et décisions attendus en 2027 à Paris et en Île-de-France",
+      "source": "France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONTQ2bVVuTVFUeExWRTQxUHNzZWZiV1hZTlgyc1VxREtHZ1VmX19MbjltVkJXZ0ZaY1JacnNwWW54cVNYUzYxcU9KNUdJT1c5XzJaZ1hOYTVyUDNyMjFhd2pYM01GUzUteURibDg3N1V4VHY3UjJMWkswVHBmR1FaNkwxS1FSamowdFY3SG9nVUxNSUo2c3lSbG5ubDdMbzFkRVFpVDVLcUk3cTJneURZNk51Rk5GeDF1ZHNqS3l4WlhybWxqTm5TeDZOWFl2aW5nNXdtaW8tczdKN2hLSXI4Wjl0QjNRSG15S3ZxUlkxOHhiUDdsUGJWNi1IdGlwcG9tc191SVF2bjllQXVPRFREbjh6Slc1Zw?oc=5",
+      "publishedAt": "2026-12-31T15:31:59.000Z",
+      "severity": "info",
+      "titleZh": "政治、恐怖主义、空难：这些重大审判和决定预计将于 2027 年在巴黎和法兰西岛进行",
+      "content": null
+    },
+    {
+      "title": "Grève TER Marseille-Nice : au moins 11 trains supprimés le 31 décembre",
+      "source": "Mediaterranee",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNakItYnRxaUcwNmg1RFdMeXhSSEc0RG1KQUNGS2VJMFFQWndHMDM5RklqYjZ3ZjFINVMyLXhiNzhYNGJqNlFVcmxQVHZPeHBzSGk4YkxHRnZCZ0hQeWdOMVRNRXZiWW9BTFA5eHZXcU5CMWJheGZGSFh0My1tQXZUUDI5b0dYVFgzLWoydU82XzJsNHZ4cm16bnVVUzFGQU5CY1VyN0dwR3NQZGpaN3RZejBtdDM4RHBueVZsRWtTNFV2Zw?oc=5",
+      "publishedAt": "2026-12-31T15:14:05.000Z",
+      "severity": "medium",
+      "titleZh": "马赛-尼斯 TER 罢工：12 月 31 日至少 11 趟列车取消",
+      "content": null
+    },
+    {
+      "title": "\"Intimidations permanentes\" : à l'Opéra de Paris, de profondes dissensions entre les syndicats",
+      "source": "Radio France",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcU5Lbi11b1ZDQ2FyTlYzbFBpWURtd3R0aFo5QnZRYmNFZnBzUWRjNzI4YWlZVWRjNlpzclprNWhMcmM1Wjd6RWpuV2VPcWNqVXBRVFE2T25JdjkyVFJnYjdPenZlWXQxSExrQ3NVTlFRaFAwLUVCWE8ydHJNbUVhUFE4LWU0OUxPUm9rWnVfNnFPWFpaa0NEaEtVckFXVDQ3VUp1cDJiVjNfSU5uYkZ2X3FfWEhZQmFGMlhHV2p5LVllWTN4YVlZMmVKaW9RZXBuR3ZfWg?oc=5",
+      "publishedAt": "2026-12-31T14:50:03.000Z",
+      "severity": "info",
+      "titleZh": "“永久的恐吓”：巴黎歌剧院工会之间的深刻分歧",
+      "content": null
+    },
+    {
+      "title": "France deploys 93,000 police officers for a high-security New Year's Eve",
+      "source": "Le Temps",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3JFWXV6YXdLc1hfTUM2NUlvcGFjcVphTXRyZ1pOelVLaGhkNWIxS29aamQ4UlV5Z0NiQ1NtR3E2cGRfV3lWOXJKMjZqMXRFVmd3aVB4RTNJT2xOeFoxa28wdHlDXzFTWUhFWkhxU2ZhRTE1ekFuV1Q2MEdPNVp2QV9tU1I3VVZZZlNLeFFVWGZLeTI3MkF6UGNGcXl6VjBXY1FJRk1VZmhZN1VHa0JIVw?oc=5",
+      "publishedAt": "2026-12-31T14:44:22.000Z",
+      "severity": "info",
+      "titleZh": "法国部署93,000名警察以维持高度戒备的新年前夜",
+      "content": null
+    },
+    {
+      "title": "La France mobilise 93 000 policiers pour un réveillon de la Saint-Sylvestre sous haute sécurité",
+      "source": "Le Temps",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVGlSWHROTGRaOEk0Z0xPWUs3QmxkUFF6UXllOTQydGxKdVNuX1hKN2hvM3ZSbUdsV2VJcF9IaHVjaWVOb1hfU1dNRExHMzNzSERJSW9HMjVPVEd6bVBFblZQSmxHY3pOS3NhSVpKdEdBenNNX3pDaUJCV2hJVlZfNWdZSURGSkRLU0VMLVl5OGw5d1dfWjNzcEZfRzlkQWpnY280cGtwMWRkSldvREpndUtUSXBVUGpub3BFZEE0RVNTX0haTmUtTE5waw?oc=5",
+      "publishedAt": "2026-12-31T14:44:22.000Z",
+      "severity": "info",
+      "titleZh": "法国出动9.3万名警察在高度戒备下过新年",
+      "content": null
+    },
+    {
+      "title": "«La moindre dégradation et la moindre violence donneront lieu à un traitement immédiat» Laurent Nuñez prévient les fauteurs de troubles avant le réveillon",
+      "source": "Gentside",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRFdWR19CVWd2cERlemlPY0ZfUU9WaXl5bTJoSG5tNk1ET1VxWjlfQnJuTWc4LTE5NTVBbWRlUWowNjFWWk1ILUlEbTZQck9UVkN6R005cjBzSF84aXlYcExnYkhHeGxmRUdSNVhJRUV3RnZZR1V0UVdrOUVCXzZoaV90c0tzVTdwLUpzMjkyMnM0N1F0YzhGbkluTkpYdEhQb0VCRUZGamo4ZTI3eTg4UVZMUXVpQjRncVlMWGpNU1NWNjdUSmxrXzNrMTFGNF8zRE1Kbg?oc=5",
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "severity": "high",
+      "titleZh": "洛朗·努涅斯在新年前夜警告麻烦制造者：“最轻微的退化和最轻微的暴力都会导致立即治疗”",
       "content": null
     },
     {
       "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées",
       "source": "Ville de Paris",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
-      "publishedAt": "2026-12-31T07:40:02.000Z",
+      "publishedAt": "2026-12-31T13:44:11.000Z",
       "severity": "info",
       "titleZh": "12 月 31 日在香榭丽舍大街观看烟花",
       "content": null
     },
     {
-      "title": "Europe: pourquoi le virage politique de l’UE plaide contre les bilatérales III",
-      "source": "Le Temps",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTN2SFRtNWlxNEd0enE1Vm9USjJINlZpYXM5aTlqUGZnRFBCSnl3M1NXUzJzR2M2MG5Day1iR0VnWHMzaDU5MnJYQmRPM2hkQ1Z2NzYyVUxWd01rUWZVVG9UT3JmRFF2bENyY25LSWtxM1ZQbEhycDhleGdFS1A5S2ZMOWQzQjlabmY5em5jUFZ5cFBpbm5mQWEyNWpDNXdibkRrUjZsbnVxYUNKbmc?oc=5",
-      "publishedAt": "2026-12-31T07:34:00.000Z",
+      "title": "France deploys 93,000 police officers in tightening of New Year's Eve security",
+      "source": "Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVZfeXd5VlJlNFhRSWNZc2RRZnZVR1BMN0VfOGVmNEY4MVdibGoyYUZUSWdGVVVJeFRTS1FPQzhKdVpOalVuRDQwZmNNY1hfNFp1LWdwV1A5Y0FUaEpqQU5KdVc3bml0b3F0cDh6ell2eG4zTkdSbm1BX28xVlV2b2ZZc2JST1dzcWZFWmpWTDJnTXVac001RlJFRdIBmgFBVV95cUxOblJTTWdvVU44UWJnMHhrV2ZPTlJKTEhLNE9FdUpBLUY1eW5IRmpZWmsxWjBvSzZYUFN1ZzRjT19Xb01aM3htS0lhMmNLcjhuMGlIWWxEOVBHSGZ0V2FBQVpGZmVBd1h0Tm1ucmtVRGR4bEV5NDRGTkN0ZDlaZ291eXQ0ZmIyZHhFWVBCLWNYUi1HaW5sSFhOUXR3?oc=5",
+      "publishedAt": "2026-12-31T13:42:00.000Z",
       "severity": "info",
-      "titleZh": "欧洲：为何欧盟的政治转变不利于双边关系 III",
+      "titleZh": "法国部署93,000名警察加强除夕安全",
       "content": null
     },
     {
-      "title": "Taxes émeutes : «Il est essentiel que les casseurs payent», assure Sylvain Maillard",
-      "source": "CNews",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN042Zko1bnBMb0dHTjgxT1ZQd25Sbmc1UktCWE54N1FtWGtDRFUzNlNRbTFPWlZWVi00SDZoQXhheEZTaDk5S0ZWUUNfeXNSbjVNeFJVdFhNel81ZWdFb3h6T1hJb0lKWVJ6dkpaNHRPX0NYczU4V3VsU1ZJVExWRDNvMlk1MTVXZXZJSzdhbVI3N3otQklrWV80MGhESnBDSG5xLWRHOFVZWUhKbWRuWkw0b3ZzQQ?oc=5",
-      "publishedAt": "2026-12-31T07:24:06.000Z",
+      "title": "Fact check: Claims about Welsh church fire use old photos, including from France",
+      "source": "London Evening Standard",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXpsRDlYUERIVDkzeEdqUXI4eFZNMTF3aG4zSzNHNl83Q3hjQklwaERxYWFveUZ5VVlmMXRkZV9relpmdzBFWTAzYURrX2FkRGgtMnBYbnhBSzBXZ3FLdEFCUVhzOXZGX3VfZXpGSC1lNkJsSEFsRDlEcUF4eWlOTC1aSmJxNndkUW9McjRR?oc=5",
+      "publishedAt": "2026-12-31T13:40:17.000Z",
       "severity": "info",
-      "titleZh": "防暴税：“暴徒必须缴纳税款，”西尔万·梅拉德保证道",
+      "titleZh": "事实核查：有关威尔士教堂火灾的说法使用了旧照片，包括来自法国的照片",
+      "content": null
+    },
+    {
+      "title": "L'ex-préfet de police de Paris Didier Lallement nommé expert d'une commission sur les émeutes, Laurent Nuñez défend un profil \"particulièrement qualifié\"",
+      "source": "BFM",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNb3VkMW5sanJ3UXBjd0hkaVV5SE5ZVTNIeXFZVDBxMmM5bTNkRHF2X0VmbG5zVDUyTXkxYXFnaEZLcTJuZm1RWDdrYXl6M3JWa0ItOU9JdTl6RHBnaEpKWjhuai1YczBXVUQ0ZGx5bXVwSW9XVUFHTW1YU3JaRWViX3FfNkV3Y283M3NPMnV5OHEtTldPNExad2d5SEpSa2JwMURqSURQeTBQTkdZY1Jael9mYjQ4ZjVMcDJIMDFVeHZHX0RlQktZYXNvS1g0M3ZwSEVucllUdGxMeEk0c1N3dExnQ01uSFB0ZjhEWHRfSnQ4eWxDQmNhanRfR0hTRWNHdjRWMEFkVFJaeUV3WFYzNnZ1anNOSDFYcGRKNmZsQ3FxOWRwRVlVSHg0QXBfNFNTbkE?oc=5",
+      "publishedAt": "2026-12-31T13:34:56.000Z",
+      "severity": "info",
+      "titleZh": "前巴黎警察局长迪迪埃·拉莱门特（Didier Lallement）被任命为骚乱委员会专家，洛朗·努涅斯（Laurent Nuñez）捍卫“特别合格”的个人资料",
+      "content": null
+    },
+    {
+      "title": "Désormais, France Travail peut suspendre les allocations des chômeurs sur de simples soupçons : ce que change l’entrée en vigueur de la loi “anti-fraude”",
+      "source": "Le Nouvel Obs",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORDYwYTN3S2ZNT0VKTU1jRGE4SnN6c2tydjBpV25xaVhTUUxMT3JEdlp3cGhTaFpBMHhfZlVtZHY0elJRdndQTTRuMmtXQ1lneUNRZUw5eVFLbzRaSGpWeF9ENHRZYlBTd2I0YjdSQnhRdnFUQi1RZFFEYTg0MzM1WDBrbm93d25QNmtPeG94Q09sVDRIMklJVE9OWGI0RE9XYjZSem10Y1p4NzRJVzl4QWNmeU5iTHFYVVFIYmxGRjlWMUhZcGlIeGs0ZXREeWVPRXdmV1l2RFZzM2x5VU03VHJxTGJxVzZvUDdZRUlnUFQ1WE5OTHk4VTZIbk9tQm9VX2NLaFBaUzlVUjQzTjRpUldPbHpyLUlpZVBsSUFRdHVQamxPYTBrV2ExOVpydw?oc=5",
+      "publishedAt": "2026-12-31T13:33:02.000Z",
+      "severity": "info",
+      "titleZh": "即日起，法国劳工局可因简单怀疑而暂停失业救济金：“反欺诈”法的生效改变了什么",
+      "content": null
+    },
+    {
+      "title": "Réveillon du nouvel an: 10.500 personnes mobilisées à Paris pour sécuriser les festivités",
+      "source": "Orange Actualités",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeWNoOW1yR2NpVHdxSUMtNGFjeFFYeHB0SFRYR1RZQ2dIemR1ZExPeGFwMnNZSGJ1cEZKMTBZUWtXVW5TY3A3ZTVJeHR3emhQaDExVk5ZeE9BT2N6S0VFcEliTzRPU3RkdkpGTWRhZmtaTjJYaTlZazFFcWxaTlM3dWY0R0d2bmtvNW5LVmJkSHVCNVRjXzgtZGxKT1Fna2J5b1JCdHF2ejZrNzlpN1hnSkhuY0tPUGphYzlRYk44TFVCOG9id09DVHkxNVhHdTFfNGpmd2lRVkNJcnRQR2c?oc=5",
+      "publishedAt": "2026-12-31T13:22:37.000Z",
+      "severity": "info",
+      "titleZh": "新年前夜：巴黎动员 10,500 人确保庆祝活动",
+      "content": null
+    },
+    {
+      "title": "Violences du 17 octobre à Lyon : Grégory Doucet sera auditionné au Sénat le 7 janvier",
+      "source": "Lyon Mag",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXRXUGJmdXJRUFRjbG9ZRUtYM0xLR1dGLVVqNFBKakJJejJTWVpfS00wUzdlQzJibHE2UnYydHZ3anNhUFN2RlhQOF9PX3E0VUktS0dQVzZBN0FwMU96NFBjZXkyNVQ0azFGOUY3THNuQm5UTzF1bHpEcjB4eDM2eU5Xd0xoSlcwVU44Z0wxaF84M28wczlodU1lYTE4QnB3d25aMVN0aWs1MVR0ZmpIQw?oc=5",
+      "publishedAt": "2026-12-31T13:00:00.000Z",
+      "severity": "high",
+      "titleZh": "里昂 10 月 17 日暴力事件：格雷戈里·杜塞 (Grégory Doucet) 将于 1 月 7 日在参议院接受听证",
+      "content": null
+    },
+    {
+      "title": "Didier Lallement named to riot commission, drawing Mélenchon’s protest",
+      "source": "Periskopi",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTJlbktYRVloUnhUckU0RmhyanVTQjgzdGFWNzhQOEg2bjVxZmFyTXlXMEVwb2EtTkppaVFiX0loWEZEMmp4QXlBbE9sYW5HSURoQUdmeE9XaVV2aXZ5enRnbThiS1A1MjdfNl9PRUpCSlNOVXZMbEd0R1hMMlE4bkNUTl9pWmF3ekt3NnM3TXhyZ1Rwb1QxMzFEUGZVOXM?oc=5",
+      "publishedAt": "2026-12-31T12:54:09.000Z",
+      "severity": "medium",
+      "titleZh": "迪迪埃·拉门特（Didier Lallement）被任命为防暴委员会成员，引起梅朗雄的抗议",
+      "content": null
+    },
+    {
+      "title": "Polisario supporters protest 2027 Dakar Rally route through Sahara",
+      "source": "Yabiladi.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVktSHJBWl9uelFHU3FybjRCbUxaWEZ1Ny16TVdCQ1NQU0ZROEpadUQ2Nm5XYlp2VmpJWFpTVC1wSXNUTnE2WHhYMFY1SVNvZlh1Rkt4N0t1MXZsLUc5QzJSSVNhRC1ZUlQ2ZGhReE9IaDVtYnpUT0x4MWxCdXRhSm4tYWNWbHhsN1BTUDlnaUV4MmRtMDNn?oc=5",
+      "publishedAt": "2026-12-31T12:44:41.000Z",
+      "severity": "medium",
+      "titleZh": "波利萨里奥支持者抗议2027年达喀尔拉力赛路线穿越撒哈拉",
+      "content": null
+    },
+    {
+      "title": "Socialist Group That Praised October 7 Is Behind New York’s Pro-Cuba Protest and Its Leaders Are Getting Paid",
+      "source": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pMEtmVnZoajA3YnhJU2hOek1YRXZNaER5cXZNaEszV01aRmFaWkRSNW9JTHkzTkFLNnRn?oc=5",
+      "publishedAt": "2026-12-31T12:34:24.000Z",
+      "severity": "medium",
+      "titleZh": "纽约支持古巴抗议活动的幕后黑手是一个赞扬 10 月 7 日的社会主义组织，其领导人正在获得报酬",
+      "content": null
+    },
+    {
+      "title": "Mohammad Sadeghi Ahangar: How Tehran Cultivates Monarchist Activism Against Iran’s Resistance",
+      "source": "National Council of Resistance of Iran - NCRI",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUVd0RXI1YXVfbzZzZFdhU2Q4T0pMNExFaUdBY0x0REw4RXNpcjFHcktoVmZZeVQ1SmsycEVJOEY2a01uQXNkNVRyeDNNSmdxQVotUWxlMXR1X0tOU2JLeHExaXpJWXM5R0YwQ19TOU81VllRZ0RzazlNMjBoN0N0U25TZmVNOHZ1R1V2QlZMRU1FM1o5SFVMOFJweWxQc2lVNG9EZTRLWVAtX3hZVTVmbXhRZ0FocFNFZGJIRHNUZE43dFBXdGtkNlRtTFpTczByY3hLeV9qSkg?oc=5",
+      "publishedAt": "2026-12-31T12:31:18.000Z",
+      "severity": "info",
+      "titleZh": "穆罕默德·萨德吉·阿汉加尔：德黑兰如何培养君主主义激进主义来对抗伊朗的抵抗",
       "content": null
     }
   ]
