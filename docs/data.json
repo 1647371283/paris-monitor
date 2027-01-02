@@ -1,10 +1,38 @@
 {
   "success": true,
-  "today": "2027-01-01",
-  "updatedAt": "2027-01-01T21:48:49.856Z",
+  "today": "2027-01-02",
+  "updatedAt": "2027-01-02T02:38:40.867Z",
   "events": [
     {
-      "date": "2027-01-02",
+      "date": "2027-01-04",
+      "articles": [
+        {
+          "title": "Paris : les rassemblements interdits à proximité de 35 établissements scolaires et universitaires dès lundi",
+          "source": "CNews",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdmU4aEpEYm9tMzBack1KVktwUEstaXd3RGphYXFLVzAxdDVKNzRIYlRmZXZtcDY4Q2RtVXNZek1PRFU1d052UWYzSkZwaFdIeEJ0MkZ3ZnI2TVZVUEJLQVNkbExfTmVFaXo2c2lBdUcxVVJDTURqZEplaGRaWGJNOWtqTGZEZEN0T05kamZxWGU0T3A3R1ZxWEkxR01oTzlCLWNoZ1ZfTXozdTZ5cGRrdldGeDdWeXFp?oc=5",
+          "publishedAt": "2027-01-01T17:08:46.000Z",
+          "severity": "info",
+          "titleZh": "巴黎：周一起禁止近35所学校和大学举行集会",
+          "content": null
+        },
+        {
+          "title": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
+          "source": "Europe 1",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONG1Nci1RQVRaelJmaHRZUU9RSmh6N1lsclFDOS1IV2ZlNlNHamNINlFfZTNZQVo5STBkOFZHUEdwZ0ppUG1MM2J5T1VTSVlOOGlMWkJVbXZhSmR0OHB4LWUtUEtCdkxWd3ZVdVZaWHpTUWx0a1pSQU1Bc2Z5OUNWU2hURVI0UDFyaGlqQUQ1UW9UeFlnWmV6bXh4YjVobElaU2VDLTlSUTAweFh0amZOX3daaWNBTVlUOEZJUk5XblhVLWhBQUVIalExMWl6QXdTLURhaHpYTmlkQ0xMcjVCd3FiSW5nUWc?oc=5",
+          "publishedAt": "2027-01-01T16:28:00.000Z",
+          "severity": "info",
+          "titleZh": "巴黎：警察总部从周一开始禁止在高中和大学附近举行集会",
+          "content": null
+        }
+      ],
+      "places": [],
+      "districts": [],
+      "articleCount": 2,
+      "clashCount": 0,
+      "status": "recent"
+    },
+    {
+      "date": "2027-01-09",
       "articles": [
         {
           "title": "Tempête Eric. Retour à la normale pour les trains de la SNCF ce samedi matin",
@@ -32,83 +60,53 @@
       "status": "recent"
     },
     {
-      "date": "2027-01-04",
-      "articles": [
-        {
-          "title": "Paris : les rassemblements interdits à proximité de 35 établissements scolaires et universitaires dès lundi",
-          "source": "CNews",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdmU4aEpEYm9tMzBack1KVktwUEstaXd3RGphYXFLVzAxdDVKNzRIYlRmZXZtcDY4Q2RtVXNZek1PRFU1d052UWYzSkZwaFdIeEJ0MkZ3ZnI2TVZVUEJLQVNkbExfTmVFaXo2c2lBdUcxVVJDTURqZEplaGRaWGJNOWtqTGZEZEN0T05kamZxWGU0T3A3R1ZxWEkxR01oTzlCLWNoZ1ZfTXozdTZ5cGRrdldGeDdWeXFp?oc=5",
-          "publishedAt": "2027-01-01T17:08:46.000Z",
-          "severity": "info",
-          "titleZh": "巴黎：周一起禁止近35所学校和大学举行集会",
-          "content": null
-        },
-        {
-          "title": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
-          "source": "Europe 1",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONG1Nci1RQVRaelJmaHRZUU9RSmh6N1lsclFDOS1IV2ZlNlNHamNINlFfZTNZQVo5STBkOFZHUEdwZ0ppUG1MM2J5T1VTSVlOOGlMWkJVbXZhSmR0OHB4LWUtUEtCdkxWd3ZVdVZaWHpTUWx0a1pSQU1Bc2Z5OUNWU2hURVI0UDFyaGlqQUQ1UW9UeFlnWmV6bXh4YjVobElaU2VDLTlSUTAweFh0amZOX3daaWNBTVlUOEZJUk5XblhVLWhBQUVIalExMWl6QXdTLURhaHpYTmlkQ0xMcjVCd3FiSW5nUWc?oc=5",
-          "publishedAt": "2027-01-01T16:28:00.000Z",
-          "severity": "info",
-          "titleZh": "巴黎：警察总部从周一开始禁止在高中和大学附近举行集会",
-          "content": null
-        },
-        {
-          "title": "Paris : la préfecture de police durcit interdit tout rassemblement aux abords des lycées et universités dès lundi",
-          "source": "Corse Matin",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSk11b3BoVFZlUXhQY0l0VjA5WHEzelNnMDF2QTBLYkdVdWVIVDNHNUY1U2ZoQ0c0NExZdjZCczJNUzk5bUd5SzdMZWNyR1MybndIYy15NFlKckJrZlExWG5mWGx4WkdmWVk3LS0zLU5PTVg5MW9Ja0VnSmJmVElacWY2VEo3Z1FUVjJWS1NhQ19IQXppUkdfMmh4NE9veXRkWEpPXzA0ekJnTWJmdTJkMVBUSnEtSEpVT1BCamRtTHR3WG9RMW9SanpkdDkyTkI5WndWc2VfbkJFVDFyTnZGV2NZMVVlRWNDWXEya1NUeC1zSk1adTE2UkpoWHp5UQ?oc=5",
-          "publishedAt": "2027-01-01T16:13:14.000Z",
-          "severity": "info",
-          "titleZh": "巴黎：警察总部从周一开始加强对高中和大学附近所有集会的禁令",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 3,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-09-28",
-      "articles": [
-        {
-          "title": "RATP : la grève illimitée de la CGT débute le 28 septembre",
-          "source": "horticulture-abadie-pyrenees.com",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnczQzZPOHZYbjE4Yi13MnlDLVNvM2pQOFlYcnBBZUFheTNBeUlGdnUxWnNKQ3NuQXh5TFVrRFlKSzhrZy1IM2lEc1lUMmRmSDg1QVFwLVFUZWJmbjExSkVaWDRtWnliNnc3Z0N5c2FaZzJUR3pFa2UzR2RuQjAxWWo2NEZILTNvTXJiYkxZaDI?oc=5",
-          "publishedAt": "2027-01-01T07:06:46.000Z",
-          "severity": "medium",
-          "titleZh": "RATP：无限期CGT罢工将于9月28日开始",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
-      "date": "2027-12-31",
-      "articles": [
-        {
-          "title": "Que faire à Paris aujourd’hui, jeudi 31 décembre 2026 ? Nos idées de sorties",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1JtSDlPYThKeDFHU1ZVVDJKRG1jRHl4UkZ2V1dTVk5XYVBobXkzQUF1WFlQWXZtMDcxR3RCV2NzbTlHMG55WXZabmJPYy00ZEczWkUzbTRJMGVnaEdocHRndzZvNzA5bUlpWVdCVGowdU5fdTYzVUZCdDNXOWhyTl9xbEVlMmhxN1k1SDdrd21fd09sb1AyTEduUTRWMzN3OXRfQUg4bEdxV2wwNzlqNmFKTjZMa0VVc3pHWjFQZDZaYjhoeUFfUE5ZczNNdHc?oc=5",
-          "publishedAt": "2027-01-01T10:35:06.000Z",
-          "severity": "info",
-          "titleZh": "2026 年 12 月 31 日星期四，今天在巴黎可以做什么？我们的郊游想法",
-          "content": null
-        }
-      ],
-      "places": [],
-      "districts": [],
-      "articleCount": 1,
-      "clashCount": 0,
-      "status": "recent"
-    },
-    {
       "date": "unknown",
       "articles": [
+        {
+          "title": "Assurances : qu’est-ce que la garantie émeutes, qui entre en vigueur au 1er janvier 2027 ?",
+          "source": "Libération",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRHNVUzc3Sms1d09YWnIxdkFhbm9iLUYzWEVTZFNNNUpOSVpzbFdyempfVDRpcjBGakdRbVFXTWFoWGVHd2xaWDhCdkhkV0w5RmJ6eUxhZWRNYjR2c3JsNXQtMmNzLVZQNTNZUnlGTjZvcGJxcUVRWEdIUVBxb0RVRi1ESW1fZzI5WldrQkJMWnRvZVNfRzZwMEthb0N1VHNFUWRmRFA5V0ZVYkxXM3FMNHVpTW10c09iRnhGY2hmZGVsRVM3TF94VGtzRS0xLVlQVHZHTzVoUVZXek05QVZodkpHU3ZQVGRJYmFPZQ?oc=5",
+          "publishedAt": "2027-01-02T01:55:17.000Z",
+          "severity": "info",
+          "titleZh": "保险：2027年1月1日生效的防暴保障是什么？",
+          "content": null
+        },
+        {
+          "title": "What's the Problem With Iran? The Death Toll Since 1979",
+          "source": "Live Trading News",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb1lkOFg1bEtIR3djd29UQ0ROd3piU0NGUVdYSVJndHh6NGlfZmZaV0NHVUxJUEZvejkyY21FNmNjNFlBblVLaEF5ck1YVDlhazV5ZlRqT2M5em14RE82LXdsZ2hZQVJrS2VMQWtmTnMxaFlZVWhhM3BnMDZ3NzFzSndfaUVnVVFXTnA0TUVR?oc=5",
+          "publishedAt": "2027-01-02T00:17:49.000Z",
+          "severity": "info",
+          "titleZh": "伊朗问题出在哪里？ 1979年以来的死亡人数",
+          "content": null
+        },
+        {
+          "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : les rendez-vous de l'année",
+          "source": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVkZTYzZwMmNLRDhUNlZFWTVtTjgxNEJRcVR6QjVZY3J6d1o3SFM4UkNnZm5tLWk3NzhROHRVelFpZTJJQ3Y5VHlIekx5aUFvTFlxQm1QRGJ2eDhhZjYxdGZmNDc3ZHdOZkp0ZEp2NFVlZlhUTkhQYjFHMmFaRzRfTFlmVlVnOGNJcTRnX0Y2UDlQelhqTF9iS0tJRFJ3THJyYTgySmxRdWItazZCOW54WnlGSGJaZHFyMmpUT2pPSEJ5dDQ0VjM4WU45OE90WDR5bVNyRHQ5NEt5MUdaRjNlUjIyRHBPdXNCbGpOb1pEMzlQd2FUMlM1UQ?oc=5",
+          "publishedAt": "2027-01-02T00:02:28.000Z",
+          "severity": "info",
+          "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：年度活动",
+          "content": null
+        },
+        {
+          "title": "PNL, prison : pourquoi Ademo a été relaxé en 2021 ; blessé pendant une interpellation puis poursuivi pour outrage ou rébellion : obtenir la relaxe et être indemnisé, ce que dit la loi",
+          "source": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenJPbkExLUhzQWd3QkwwdTVPbmpwaGRJWEJuNGhrNGQ5cFJqLTdSV1U4UzBHMWJVWTc4VHJlZGFTM1hjRjBWQTluQzVWaXBPMDlWYVZBemtOZFpEazRZRXR1ZGx6V3hsaE16MWpHZmJ0Q1dCQjVVTXZKV01qbWtHZk1PNVRRc2NydGhxZXFXbEtXZzB3TU5sLVlDcENJZjNPdWx6MWRONGpQd0dERFppbTJfcjRuTms2Sl95ZE5hdzZtOWJSMVAxb0JiSGlBYW9zVDhzX0lteWR1YURsdzlxVWtNWXZPdw?oc=5",
+          "publishedAt": "2027-01-01T23:45:00.000Z",
+          "severity": "info",
+          "titleZh": "PNL，监狱：阿德莫为何在 2021 年获释；在逮捕期间受伤，然后因藐视法庭或叛乱而被起诉：获得无罪释放并获得赔偿，法律规定",
+          "content": null
+        },
+        {
+          "title": "Iran jails French-Iranian dual national over January protests - rights group",
+          "source": "Iran International",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xSjctblZsbUtJRUhNa0dMWm0ydjdCWXAwd3VZckh5Y2tEbk03bzg0NThobGEwWnFEcjg4RWNLM3lBMDdFM1NMTzU2Snpia0p0UVE?oc=5",
+          "publishedAt": "2027-01-01T21:48:00.000Z",
+          "severity": "medium",
+          "titleZh": "伊朗因一月抗议而监禁法国-伊朗双重国籍人士 - 人权组织",
+          "content": null
+        },
         {
           "title": "Aucun TER ne circulera sur plusieurs lignes des Hauts-de-France, ce 1er janvier 2027 : une mesure \"en prévision du passage de la tempête Eric\"",
           "source": "France 3 Régions",
@@ -116,24 +114,6 @@
           "publishedAt": "2027-01-01T21:38:33.000Z",
           "severity": "info",
           "titleZh": "2027 年 1 月 1 日起，上法兰西省的多条线路将不再运行 TER：“为应��风暴埃里克的到来而采取的措施”",
-          "content": null
-        },
-        {
-          "title": "Assurances : qu’est-ce que la garantie émeutes, qui entre en vigueur au 1er janvier 2027 ?",
-          "source": "Libération",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRHNVUzc3Sms1d09YWnIxdkFhbm9iLUYzWEVTZFNNNUpOSVpzbFdyempfVDRpcjBGakdRbVFXTWFoWGVHd2xaWDhCdkhkV0w5RmJ6eUxhZWRNYjR2c3JsNXQtMmNzLVZQNTNZUnlGTjZvcGJxcUVRWEdIUVBxb0RVRi1ESW1fZzI5WldrQkJMWnRvZVNfRzZwMEthb0N1VHNFUWRmRFA5V0ZVYkxXM3FMNHVpTW10c09iRnhGY2hmZGVsRVM3TF94VGtzRS0xLVlQVHZHTzVoUVZXek05QVZodkpHU3ZQVGRJYmFPZQ?oc=5",
-          "publishedAt": "2027-01-01T21:25:13.000Z",
-          "severity": "info",
-          "titleZh": "保险：2027年1月1日生效的防暴保障是什么？",
-          "content": null
-        },
-        {
-          "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : les rendez-vous de l'année",
-          "source": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVkZTYzZwMmNLRDhUNlZFWTVtTjgxNEJRcVR6QjVZY3J6d1o3SFM4UkNnZm5tLWk3NzhROHRVelFpZTJJQ3Y5VHlIekx5aUFvTFlxQm1QRGJ2eDhhZjYxdGZmNDc3ZHdOZkp0ZEp2NFVlZlhUTkhQYjFHMmFaRzRfTFlmVlVnOGNJcTRnX0Y2UDlQelhqTF9iS0tJRFJ3THJyYTgySmxRdWItazZCOW54WnlGSGJaZHFyMmpUT2pPSEJ5dDQ0VjM4WU45OE90WDR5bVNyRHQ5NEt5MUdaRjNlUjIyRHBPdXNCbGpOb1pEMzlQd2FUMlM1UQ?oc=5",
-          "publishedAt": "2027-01-01T20:55:43.000Z",
-          "severity": "info",
-          "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：年度活动",
           "content": null
         },
         {
@@ -155,6 +135,24 @@
           "content": null
         },
         {
+          "title": "A year when people took to the streets",
+          "source": "United News Ph",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tS3dMU3R0endrYUhqVGc4N0tWSEsycHVId3JCd01JRGwySHhvUmtsUUw0NVMyaUlldnZDd3doeEZvRFJBWE00b0VDQjdGY0dNWTVpbWlULTBMTFZkSGtFRmdySU1zMmM?oc=5",
+          "publishedAt": "2027-01-01T17:08:40.000Z",
+          "severity": "info",
+          "titleZh": "人们走上街头的一年",
+          "content": null
+        },
+        {
+          "title": "Mobilisation lycéenne et étudiante : nouvelles interdictions de rassemblements non déclarés sur 35 sites, dès la rentrée",
+          "source": "France 3 Régions",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTkJBYTdoeXRENGVDNVZsamtkQ1ZLWWp5MTRldWJEbmRFcVJLLWZEdngxYzdJWTdUdlFiakpJXzItaXNwUGpvUm81bjlWWWxaLXEteUFoZ0tYM3AxTWROZGhySkxiMjhFQTQzWTJyQXlGSjR1dDJqRG1xcF9fQThPdlY1MFEtWFExQ0hYN3dlNXlmTXg3Z1V6T0tHUzU5Q0k4Zm5MQkZ2T19tblBzN1pnTE9rSFo3VGNwT1MwaHRWYXpWQW8xSnJ6eHVQQkw2WEo1Mzg3REV0elRfLW9FaTdtRThHT01sTXl1N3lkU1prb0gzR2k3NEdkOEdyUUxDYUYwd05ETnJvWE0xZzhBQ1JvczhYR2FOajJUS2xzSlo3Yw?oc=5",
+          "publishedAt": "2027-01-01T16:35:05.000Z",
+          "severity": "info",
+          "titleZh": "高中和学生动员：从学年开始，在 35 个地点禁止未经申报的集会",
+          "content": null
+        },
+        {
           "title": "2015 Festival Fall Video Falsely Linked to 2026 Paris Act...",
           "source": "X",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TUVhtbnJXa3pOV2Q0RU4zMDZ0NHJwZGpFc2ZsQVNWejJDWVpFZFJwTFFSSF9VN2ZRYVBxU1V6RWpWbGlqZFJyR3I3NDNQSEF6MHRfNU16Yw?oc=5",
@@ -170,6 +168,15 @@
           "publishedAt": "2027-01-01T16:11:00.000Z",
           "severity": "info",
           "titleZh": "从加沙的废墟到伊斯坦布尔的加拉塔大桥：世界无法将目光移开",
+          "content": null
+        },
+        {
+          "title": "\"J’y ai pris goût\" : comment cet ancien pompier de Paris a trouvé sa vocation en enseignant à des jeunes à Vendôme",
+          "source": "lanouvellerepublique.fr",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTmNjQTRORXFkQ3RPOTFpTmJsVEROMVB0YUZyUDFNb2hFbGQ5OGluYWhXellWWVFZeFZfUDBDaTNWMzJNSi0zVWpwc1dJajVod2J3UjI1eTVTWHdIeVRvcEpDa2NoVTFjM3c1cmlJdk9TTi14b2FIdjJFOW9LdUlVcENTM1RvZFlsaHBIb0V6dnJEQ05kVnJsSGpoelRsZzFZel9SMEdiUGV2d3d3UEExYnl3MFhRc1k4LXJjeFU4Vl9jZ282TjJTSFdwMmxGUllYc1FTMzRMdzR4Rm5DTVI5aHh3UkM1a3JzRlh2LVo0OXFQLTVoWUE?oc=5",
+          "publishedAt": "2027-01-01T15:55:14.000Z",
+          "severity": "info",
+          "titleZh": "“我尝到了其中的滋味”：这位前巴黎消防员如何通过在旺多姆教年轻人找到自己的职业",
           "content": null
         },
         {
@@ -200,12 +207,21 @@
           "content": null
         },
         {
-          "title": "Europe's New Year's Eve firework thugs",
+          "title": "Strikes in France in January 2027 and how they may impact you",
+          "source": "The Connexion",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXM4VzdXSndKa29DQ2FXcXA4Q0JxSmJMM2c4eHhvQ0dTMlpua0JMSmVLdzJqVUxZVGt6ejczbnYxVWdMTU5PX1JlR2d4YXhkTHExcTB1N3A5M3ZpSkk0M3VDSVNYWE1GQXVERXpNQ255aUVMYlJyRnVBUkRVRTM5Q3ItSkR4azVuMTY1ay1hbzRYck9VUHRUcFdydmR0WUQ3MXdPakRIUTg?oc=5",
+          "publishedAt": "2027-01-01T14:19:03.000Z",
+          "severity": "medium",
+          "titleZh": "2027 年 1 月法国的罢工及其对您的影响",
+          "content": null
+        },
+        {
+          "title": "Europe's New Year's Eve firework thugs: Yobs leave people injured and clash with cops",
           "source": "Daily Mail",
           "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQVNXUUNPS2ROVG9Dd3JfY0FsS3dZR2ZwS0EweTVLeU1yT0VfUGk1MHlWLUNNSlBIT251TEpTZ0tfVEl2RzRZSTBPTUt1eG56UUtxSl9INmRtYWFZZjNYLThYWTdxR0ltMWpzX3RlUy03TlBVS05Yc1I0UVNNTnBPb0FDeGhUU2Z6VWNJb2s3a01rSnNMWDl3SHNpZUxaNlg5djZJQTVzalo4SC15SjRvM05jNVdrVHotRkwwU1lQVm1iYkZlV0k2YU81M3ZMcWtmRTFFMjR5eEEzNTc4clFFUE5tM2JCMUtjdXdOUWRHajhRN0xNMW8xM2FuaHlDSWZ2RUhQYnF5STA4RWhLQXN6S29YQQ?oc=5",
           "publishedAt": "2027-01-01T14:17:31.000Z",
-          "severity": "info",
-          "titleZh": "欧洲跨年夜烟花暴徒",
+          "severity": "high",
+          "titleZh": "欧洲跨年夜烟花暴徒：歹徒致人受伤并与警察发生冲突",
           "content": null
         },
         {
@@ -223,7 +239,16 @@
           "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVVNCSzdwNVkya0VEWEdEaDF6TWEwQjFNeVh6OWp0Tlp4OVhYRFlaRUd3aXltSE1NbW9IekpRRWVLVFdKTDlSdkdHRTlyZXpHRVZ4UkQ3R28wempMSlRQWmVTWjRjdUxESzJSckxGRkU4aWJsclBFekI2d2tfRVd5aGt4QVM5elFtWmhvdmx4cjgwd0RZZFFqT2d5LW14bWlNTk5rSGwxdm9KZmR6SWhnNjdLZTNGMXpaQ3R0WC16Vlk4b0V6Zy1JTklSUDNqeXA4d1gzRjU1MkxFOVE4OHdNYXV2SzRic3AzN0ctdWVHNG5kODRCUlBJVnoxVHFBM0JXSVhiZUYzNEY2VDFD?oc=5",
           "publishedAt": "2027-01-01T12:00:08.000Z",
           "severity": "info",
-          "titleZh": "2017年总统选举候选人弗朗索瓦·菲永陷入“佩内洛普事件”：“没有人能阻止我成为候选人”",
+          "titleZh": "2017年总统选举候选人弗朗索��·菲永陷入“佩内洛普事件”：“没有人能阻止我成为候选人”",
+          "content": null
+        },
+        {
+          "title": "Gucci owner's boss sorry for calling top clients 'crazy people'",
+          "source": "https://www.irishsun.com/",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUhiNnAwS2xBZGV6NUpHdlZlZFgtWDgyMC1xZHRyV25zelpmU2VteG1sUGRpMTJHeUZkU3lvNWtsQzhRYUJyN1ZxNzRnZzd2RmducGtwZVZXODkyNVhEVUFLRW5pMXJ3UU9HWmxYNldZeFpWdkNsck5majR3Q0YweUNBd3V6SnlFMnpSM3hiNm93Z0YzWnRaZ1NkODd1SVQxbmp3?oc=5",
+          "publishedAt": "2027-01-01T11:44:00.000Z",
+          "severity": "info",
+          "titleZh": "Gucci 老板老板为称顶级客户为“疯子”而感到抱歉",
           "content": null
         },
         {
@@ -233,6 +258,15 @@
           "publishedAt": "2027-01-01T10:52:30.000Z",
           "severity": "medium",
           "titleZh": "BCB 医疗主席在 CWAB 抗议后澄清球员受伤索赔，希望更好的管理",
+          "content": null
+        },
+        {
+          "title": "Istanbul : des dizaines de milliers de manifestants en soutien à Gaza",
+          "source": "Lepetitjournal.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWlp1cWtMZFdMTVliOGg0RU4zSFloRUlZQlVkSVZNVFpkbXVQMkt0Uk1yOWhBZmhHVGpFY2x6M05pZ1p4X2Fsc0NlWENvZDZQdlE4VGd4OHNnaDJNMVdfSDMxZDV1NG05b3ZuVnd6dVFhSFNTZW8wWEptTno2dUVTZmlWWHNFVXNzWGFFTFphNi1INDc0RGdPeGUybm9rRURSUUtLYU9GVExBYzg?oc=5",
+          "publishedAt": "2027-01-01T10:48:08.000Z",
+          "severity": "info",
+          "titleZh": "伊斯坦布尔：数万名示威者支持加沙",
           "content": null
         },
         {
@@ -251,6 +285,15 @@
           "publishedAt": "2027-01-01T10:15:27.000Z",
           "severity": "info",
           "titleZh": "香榭丽舍大街31日跨年夜",
+          "content": null
+        },
+        {
+          "title": "Réveillon du Nouvel An : une école endommagée par un incendie en Alsace, un CRS blessé à Nice",
+          "source": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcUNPRkdnVW5jLWE3R3pkWFNNQTRBdXdTZG4zeks5Tk9tMFFFcUdyRkE2SmVKV2FDTmRBV0FRSFVscFhMdHNNQ3BsMWQyRUhmRkwxUUYxSjd4cm5vQXFUMmNPLUpWbW11MWdGTnJoalF5MWpTc1FSYzFwWmV4U01pTHZMdDZxS05JMERVbHVLOWk5UndtV1Q4MTNpbF9pT3pqYnNlUzQ2LVNWTnNvM1d4bGk4VWlXUTNPMTE1OUZuc0FJdjN5T1ljUW9SbHZQbFlyOElNblM3aVI0bnpnRkVBWXMyVVJabExDS0hmaHIxSElNOHFMUFk4VVpNQlotSkRO?oc=5",
+          "publishedAt": "2027-01-01T10:06:18.000Z",
+          "severity": "info",
+          "titleZh": "除夕夜：阿尔萨斯一所学校因火灾受损，尼斯一名 CRS 受伤",
           "content": null
         },
         {
@@ -342,84 +385,69 @@
           "severity": "info",
           "titleZh": "马克龙如何通过“闯入”赢得2017年总统大选",
           "content": null
-        },
-        {
-          "title": "Fact Check: Did Pro-Palestinian Activist Fall to His Death While Trying to Raise Palestinian Flag at Paris Monument? Is the Viral Claim Real or Fake? – WATCH VIDEO",
-          "source": "The Sunday Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQY3l0Nnh5RzZUUE1XdW9yUk5pTDNfVm1YOWFNcjY5bU5JY2RMa1U4TjN1WVJ5YTlSaUxObENHTE9kVHFWOGUwRzMwa0w1LVNrN2RCMzlFT1cwTkluZ19idktHRkxSS3RZelZocjQ4aGVuRVlIcVJXcHk0NloxbWlBellxcnF5c0Vlbkx4SHI1aS13cENEQlcwdHE0aFVSRHdjcTFmM1VhZDl6Unlqd0ZRdUJSZEJNZ0pXcmd0U3lETWwwWTBXRS1vQ3JuMFNHeFJtVkFrWGI0bDZBeEh6NndYX3BTaUxwYkdDNjdZSVlsalpnTUtIMllDZzlyQ3UtSXJUTVlMV29NZHpvUTQ1WVh6NkVQTG5CYUoxTTZFTGtjWGEtVmNBdDNWbExoZw?oc=5",
-          "publishedAt": "2027-01-01T07:58:59.000Z",
-          "severity": "info",
-          "titleZh": "事实核查：亲巴勒斯坦活动人士在巴黎纪念碑试图升起巴勒斯坦国旗时是否摔死？病毒式传播的说法是真是假？ – 观看视频",
-          "content": null
-        },
-        {
-          "title": "Invités politiques du 1er janvier 2027 sur RTL, CNEWS, BFM et LCI",
-          "source": "Politique Matin",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tNjBGZURfX0RQUGp5ZW5jcEdMRGdtaU9hU3MxM1k3NFdNbFZaVXV0dkNYNDllSV9ZV1Mtd0FobHlaREsxc0lNY0VUaXNhT2UyWEZnS2hmTS1GSU5hSmU3X2l6NHpDZnR2RDlZekM4eE1qV0k?oc=5",
-          "publishedAt": "2027-01-01T07:54:07.000Z",
-          "severity": "info",
-          "titleZh": "自 2027 年 1 月 1 日起 RTL、CNEWS、BFM 和 LCI 上的政治嘉宾",
-          "content": null
-        },
-        {
-          "title": "Éric Coquerel sur LCI le 1er janvier 2027 : il veut protéger les budgets de cybersécurité",
-          "source": "Politique Matin",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjh5QWhuSHNsbGxYSW1Nc0N3d2IzXzZkaS1YUHdzYURtaUpsRkJsckF4VllXelhNSllGZzQ3WGV6TFhhOXR6NEZQcW9kdGlNMkxYOHloZW96VndudENneHpTdTVjZHdfX3VEZTBCb3NXLW1hYzBSYlUwa084MTdBZUMtcmduR21nX0lpR01n?oc=5",
-          "publishedAt": "2027-01-01T07:51:59.000Z",
-          "severity": "info",
-          "titleZh": "Éric Coquerel 于 2027 年 1 月 1 日谈 LCI：他希望保护网络安全预算",
-          "content": null
-        },
-        {
-          "title": "Le leader du mouvement lycéen Nathanaël Combary visé par des menaces de mort, trois enquêtes ouvertes à Paris",
-          "source": "Nice-Matin",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTjZHYkJoa3FYcVhnd0RGTm1wR0FfdGhNZXV4WVpSdk1pX3E5RDdtT0Y0c2N2V21vcFRRcnAyZkxmdmpBdXBmaDNUOWJkb3Zra1ZfTjBERHhYWmhRQkU1RHhGNTdCSFh3YUxWbHlhR19ELWp5aWRmVE1fNTNrUGFuY0FBOEFLWW1aRWpjSm9vaUZzd3FBMXRzb1ZCYldkajlHZkRCWERLemZEWUxlQjZwN19Mcm1uQWdlNWJQaVdJeVVsWEZsY2YxLXV4djhYMExLUVFOM3hQUURwQXM3MU05VkZ3eEEycVVIRHBWcA?oc=5",
-          "publishedAt": "2027-01-01T07:44:00.000Z",
-          "severity": "info",
-          "titleZh": "高中运动领导人纳撒纳尔·库巴里 (Nathanaël Combary) 受到死亡威胁，巴黎启��三项调查",
-          "content": null
-        },
-        {
-          "title": "« On vivait un enfer » : à Paris, le gérant d’un salon de coiffure bientôt jugé pour traite d’êtres humains et harcèlement sexuel",
-          "source": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZ1hNdDJpcTJETG40OGJaMUVjRmpRLUFtOE9Bb0ZzWG5yYjhnQVdwSkM3R2RLaXJXM2FNbFBwX09jQ09SSnJRcVRCQm1VVDI1dFRSY2hNQXppdWpJOTNPOEdneTFOYUtCNTBwSTlaMUFyMXNkM1FPQnYxNVlBOTJFdHI3bmhmUUhvTWFuWk1qU0pnR2twUDQxejlvaDNUS2RaU1dhMzE4TjNRa29mRTNycHB5WEp5Ty0xMkhJLW1SYkdxTUY4b0hjdm1YeXNvMEh2V1BySGNVdC0xNDVfcWxIalRnejJYU2lCMS1CUjJQZUFCalZ4ZFZpLUZBb2dQNEdmOVY5TnlSOUJ6THVkcEN3TUJqS2ZGNkdNVHNITVl0TjhvU2M?oc=5",
-          "publishedAt": "2027-01-01T07:05:00.000Z",
-          "severity": "info",
-          "titleZh": "“我们正在经历地狱”：在巴黎，一家美发沙龙的经理即将因人口贩卖和性骚扰而受到审判",
-          "content": null
-        },
-        {
-          "title": "Vidéos : Le Havre, une minute pour tout comprendre : Grève des agents, la fin de la crise des poubelles",
-          "source": "Paris Normandie",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYXNhMWNQTzBnUDE0SGFzZjJaUlBFSjFpeGZYWm1MejdhLW5wU0laUFlWMllBTnVqZGY1LVdMNXF1T1pwdnRyOUtzcEQxS3cxVXcyTzVxT3gzci1BMkEySGJ1UFRDclU1T1lRLW1mWnZLbzZ2dTRxd3NWMjc3bVhpcC1nNDJXTkp4dVRrT1luWVhBRUJBSk5KRHMtNmM4SzFydThFeXhPVG02c29rb0ZoVVpVZURmVVR5aGFNY0NnY0J2U0JXYTFsOGFYazJWbnlUMkM3dVdvRFNzRThyZnhrVnR5dkR6QjlsRTRVX2FrWnV4MHc5SFNieUpZMl9lVVNISEhSYVVweGEyUVRpRFN4MklyVzcxS1E?oc=5",
-          "publishedAt": "2027-01-01T06:57:07.000Z",
-          "severity": "medium",
-          "titleZh": "视频：勒阿弗尔，一分钟了解一切：特工罢工，垃圾危机的结束",
-          "content": null
-        },
-        {
-          "title": "Nouvel An : le feu de joie vire au drame... \"Un effet de blast\" fait au moins 23 blessés, dont 6 graves",
-          "source": "L'Indépendant",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOGhvR3UzaFRCc25DWm5PMHZ2MmtpdUdSQXVJZTVrd1p3dS01OUQ3YWdpbzd4Qm5zMnVUajl3TVRZUzhhZzVXWmhrMF9NZmdHZ2VZUDR0T09fN1dLSG9rMVlYWWxCOUNwR3IxYlo4ZE0xb0JyZ2lnc2tucy1CSzNMLTNLN2h6SGJyVDNYV3VQOFdhaUluUmx3NzdHMk90Z2xRb2ljMVFMZ1o3UTlNeHlubkR2LVFrd2ZyblM4ZWV5Z0ZYbHlxLUYxUGhYVjNCWGxDTFI0VjY2ajVqeFRfa0JZSQ?oc=5",
-          "publishedAt": "2027-01-01T06:55:00.000Z",
-          "severity": "info",
-          "titleZh": "新年：篝火酿成悲剧……“爆炸效应”造成至少23人受伤，其中6人重伤",
-          "content": null
         }
       ],
       "places": [
+        "民族广场 Nation",
         "香榭丽舍 Champs-Élysées"
       ],
       "districts": [
         1,
-        8
+        8,
+        11,
+        12
       ],
-      "articleCount": 33,
-      "clashCount": 3,
+      "articleCount": 36,
+      "clashCount": 4,
       "status": "unknown"
     }
   ],
   "latest": [
+    {
+      "title": "Assurances : qu’est-ce que la garantie émeutes, qui entre en vigueur au 1er janvier 2027 ?",
+      "source": "Libération",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRHNVUzc3Sms1d09YWnIxdkFhbm9iLUYzWEVTZFNNNUpOSVpzbFdyempfVDRpcjBGakdRbVFXTWFoWGVHd2xaWDhCdkhkV0w5RmJ6eUxhZWRNYjR2c3JsNXQtMmNzLVZQNTNZUnlGTjZvcGJxcUVRWEdIUVBxb0RVRi1ESW1fZzI5WldrQkJMWnRvZVNfRzZwMEthb0N1VHNFUWRmRFA5V0ZVYkxXM3FMNHVpTW10c09iRnhGY2hmZGVsRVM3TF94VGtzRS0xLVlQVHZHTzVoUVZXek05QVZodkpHU3ZQVGRJYmFPZQ?oc=5",
+      "publishedAt": "2027-01-02T01:55:17.000Z",
+      "severity": "info",
+      "titleZh": "保险：2027年1月1日生效的防暴保障是什么？",
+      "content": null
+    },
+    {
+      "title": "What's the Problem With Iran? The Death Toll Since 1979",
+      "source": "Live Trading News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb1lkOFg1bEtIR3djd29UQ0ROd3piU0NGUVdYSVJndHh6NGlfZmZaV0NHVUxJUEZvejkyY21FNmNjNFlBblVLaEF5ck1YVDlhazV5ZlRqT2M5em14RE82LXdsZ2hZQVJrS2VMQWtmTnMxaFlZVWhhM3BnMDZ3NzFzSndfaUVnVVFXTnA0TUVR?oc=5",
+      "publishedAt": "2027-01-02T00:17:49.000Z",
+      "severity": "info",
+      "titleZh": "伊朗问题出在哪里？ 1979年以来的死亡人数",
+      "content": null
+    },
+    {
+      "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : les rendez-vous de l'année",
+      "source": "Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVkZTYzZwMmNLRDhUNlZFWTVtTjgxNEJRcVR6QjVZY3J6d1o3SFM4UkNnZm5tLWk3NzhROHRVelFpZTJJQ3Y5VHlIekx5aUFvTFlxQm1QRGJ2eDhhZjYxdGZmNDc3ZHdOZkp0ZEp2NFVlZlhUTkhQYjFHMmFaRzRfTFlmVlVnOGNJcTRnX0Y2UDlQelhqTF9iS0tJRFJ3THJyYTgySmxRdWItazZCOW54WnlGSGJaZHFyMmpUT2pPSEJ5dDQ0VjM4WU45OE90WDR5bVNyRHQ5NEt5MUdaRjNlUjIyRHBPdXNCbGpOb1pEMzlQd2FUMlM1UQ?oc=5",
+      "publishedAt": "2027-01-02T00:02:28.000Z",
+      "severity": "info",
+      "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：年度活动",
+      "content": null
+    },
+    {
+      "title": "PNL, prison : pourquoi Ademo a été relaxé en 2021 ; blessé pendant une interpellation puis poursuivi pour outrage ou rébellion : obtenir la relaxe et être indemnisé, ce que dit la loi",
+      "source": "Hassan KOHEN",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenJPbkExLUhzQWd3QkwwdTVPbmpwaGRJWEJuNGhrNGQ5cFJqLTdSV1U4UzBHMWJVWTc4VHJlZGFTM1hjRjBWQTluQzVWaXBPMDlWYVZBemtOZFpEazRZRXR1ZGx6V3hsaE16MWpHZmJ0Q1dCQjVVTXZKV01qbWtHZk1PNVRRc2NydGhxZXFXbEtXZzB3TU5sLVlDcENJZjNPdWx6MWRONGpQd0dERFppbTJfcjRuTms2Sl95ZE5hdzZtOWJSMVAxb0JiSGlBYW9zVDhzX0lteWR1YURsdzlxVWtNWXZPdw?oc=5",
+      "publishedAt": "2027-01-01T23:45:00.000Z",
+      "severity": "info",
+      "titleZh": "PNL，监狱：阿德莫为何在 2021 年获释；在逮捕期间受伤，然后因藐视法庭或叛乱而被起诉：获得无罪释放并获得赔偿，法律规定",
+      "content": null
+    },
+    {
+      "title": "Iran jails French-Iranian dual national over January protests - rights group",
+      "source": "Iran International",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xSjctblZsbUtJRUhNa0dMWm0ydjdCWXAwd3VZckh5Y2tEbk03bzg0NThobGEwWnFEcjg4RWNLM3lBMDdFM1NMTzU2Snpia0p0UVE?oc=5",
+      "publishedAt": "2027-01-01T21:48:00.000Z",
+      "severity": "medium",
+      "titleZh": "伊朗因一月抗议而监禁法国-伊朗双重国籍人士 - 人权组织",
+      "content": null
+    },
     {
       "title": "Aucun TER ne circulera sur plusieurs lignes des Hauts-de-France, ce 1er janvier 2027 : une mesure \"en prévision du passage de la tempête Eric\"",
       "source": "France 3 Régions",
@@ -427,24 +455,6 @@
       "publishedAt": "2027-01-01T21:38:33.000Z",
       "severity": "info",
       "titleZh": "2027 年 1 月 1 日起，上法兰西省的多条线路将不再运行 TER：“为应��风暴埃里克的到来而采取的措施”",
-      "content": null
-    },
-    {
-      "title": "Assurances : qu’est-ce que la garantie émeutes, qui entre en vigueur au 1er janvier 2027 ?",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRHNVUzc3Sms1d09YWnIxdkFhbm9iLUYzWEVTZFNNNUpOSVpzbFdyempfVDRpcjBGakdRbVFXTWFoWGVHd2xaWDhCdkhkV0w5RmJ6eUxhZWRNYjR2c3JsNXQtMmNzLVZQNTNZUnlGTjZvcGJxcUVRWEdIUVBxb0RVRi1ESW1fZzI5WldrQkJMWnRvZVNfRzZwMEthb0N1VHNFUWRmRFA5V0ZVYkxXM3FMNHVpTW10c09iRnhGY2hmZGVsRVM3TF94VGtzRS0xLVlQVHZHTzVoUVZXek05QVZodkpHU3ZQVGRJYmFPZQ?oc=5",
-      "publishedAt": "2027-01-01T21:25:13.000Z",
-      "severity": "info",
-      "titleZh": "保险：2027年1月1日生效的防暴保障是什么？",
-      "content": null
-    },
-    {
-      "title": "Ouvertures et grands événements attendus en 2027 à Paris et en Île-de-France : les rendez-vous de l'année",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVkZTYzZwMmNLRDhUNlZFWTVtTjgxNEJRcVR6QjVZY3J6d1o3SFM4UkNnZm5tLWk3NzhROHRVelFpZTJJQ3Y5VHlIekx5aUFvTFlxQm1QRGJ2eDhhZjYxdGZmNDc3ZHdOZkp0ZEp2NFVlZlhUTkhQYjFHMmFaRzRfTFlmVlVnOGNJcTRnX0Y2UDlQelhqTF9iS0tJRFJ3THJyYTgySmxRdWItazZCOW54WnlGSGJaZHFyMmpUT2pPSEJ5dDQ0VjM4WU45OE90WDR5bVNyRHQ5NEt5MUdaRjNlUjIyRHBPdXNCbGpOb1pEMzlQd2FUMlM1UQ?oc=5",
-      "publishedAt": "2027-01-01T20:55:43.000Z",
-      "severity": "info",
-      "titleZh": "预计 2027 年在巴黎和法兰西岛举行的开幕活动和重大活动：年度活动",
       "content": null
     },
     {
@@ -484,6 +494,24 @@
       "content": null
     },
     {
+      "title": "A year when people took to the streets",
+      "source": "United News Ph",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tS3dMU3R0endrYUhqVGc4N0tWSEsycHVId3JCd01JRGwySHhvUmtsUUw0NVMyaUlldnZDd3doeEZvRFJBWE00b0VDQjdGY0dNWTVpbWlULTBMTFZkSGtFRmdySU1zMmM?oc=5",
+      "publishedAt": "2027-01-01T17:08:40.000Z",
+      "severity": "info",
+      "titleZh": "人们走上街头的一年",
+      "content": null
+    },
+    {
+      "title": "Mobilisation lycéenne et étudiante : nouvelles interdictions de rassemblements non déclarés sur 35 sites, dès la rentrée",
+      "source": "France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTkJBYTdoeXRENGVDNVZsamtkQ1ZLWWp5MTRldWJEbmRFcVJLLWZEdngxYzdJWTdUdlFiakpJXzItaXNwUGpvUm81bjlWWWxaLXEteUFoZ0tYM3AxTWROZGhySkxiMjhFQTQzWTJyQXlGSjR1dDJqRG1xcF9fQThPdlY1MFEtWFExQ0hYN3dlNXlmTXg3Z1V6T0tHUzU5Q0k4Zm5MQkZ2T19tblBzN1pnTE9rSFo3VGNwT1MwaHRWYXpWQW8xSnJ6eHVQQkw2WEo1Mzg3REV0elRfLW9FaTdtRThHT01sTXl1N3lkU1prb0gzR2k3NEdkOEdyUUxDYUYwd05ETnJvWE0xZzhBQ1JvczhYR2FOajJUS2xzSlo3Yw?oc=5",
+      "publishedAt": "2027-01-01T16:35:05.000Z",
+      "severity": "info",
+      "titleZh": "高中和学生动员：从学年开始，在 35 个地点禁止未经申报的集会",
+      "content": null
+    },
+    {
       "title": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
       "source": "Europe 1",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONG1Nci1RQVRaelJmaHRZUU9RSmh6N1lsclFDOS1IV2ZlNlNHamNINlFfZTNZQVo5STBkOFZHUEdwZ0ppUG1MM2J5T1VTSVlOOGlMWkJVbXZhSmR0OHB4LWUtUEtCdkxWd3ZVdVZaWHpTUWx0a1pSQU1Bc2Z5OUNWU2hURVI0UDFyaGlqQUQ1UW9UeFlnWmV6bXh4YjVobElaU2VDLTlSUTAweFh0amZOX3daaWNBTVlUOEZJUk5XblhVLWhBQUVIalExMWl6QXdTLURhaHpYTmlkQ0xMcjVCd3FiSW5nUWc?oc=5",
@@ -511,21 +539,21 @@
       "content": null
     },
     {
-      "title": "Paris : la préfecture de police durcit interdit tout rassemblement aux abords des lycées et universités dès lundi",
-      "source": "Corse Matin",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSk11b3BoVFZlUXhQY0l0VjA5WHEzelNnMDF2QTBLYkdVdWVIVDNHNUY1U2ZoQ0c0NExZdjZCczJNUzk5bUd5SzdMZWNyR1MybndIYy15NFlKckJrZlExWG5mWGx4WkdmWVk3LS0zLU5PTVg5MW9Ja0VnSmJmVElacWY2VEo3Z1FUVjJWS1NhQ19IQXppUkdfMmh4NE9veXRkWEpPXzA0ekJnTWJmdTJkMVBUSnEtSEpVT1BCamRtTHR3WG9RMW9SanpkdDkyTkI5WndWc2VfbkJFVDFyTnZGV2NZMVVlRWNDWXEya1NUeC1zSk1adTE2UkpoWHp5UQ?oc=5",
-      "publishedAt": "2027-01-01T16:13:14.000Z",
-      "severity": "info",
-      "titleZh": "巴黎：警察总部从周一开始加强对高中和大学附近所有集会的禁令",
-      "content": null
-    },
-    {
       "title": "From Gaza’s rubble to Istanbul’s Galata Bridge: The world cannot look away",
       "source": "Middle East Monitor",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcVh4WTAtZXQ4OXVvaDJwZUNaOU0zaVdJcDlFOUswTDdyLVk1eERqMXJpTGRNVFdXOWxCT2tRenBybEJoMDZ4SEtRUWtZV0N3ekk2UzhmWGtXRk5pNGg1d1FzaEZrLTZ5dnJqTHJnOW03TGpLekloYkhibmxWRmtLM2xHS2xuTWFGbENtd3U3a0ZHRHBPRzFFbVFPbGlqZ2FGTU9SYmc0bVZUTkZXbUFDcGRGck92d9IBuwFBVV95cUxQUEY4R2JQdWhIZGZ1MTQyRWNIX2dBbVJHdFl3MVV4R250N2ZpWlJoakNsY1YteXVza0Fva2FLbjFrQ0UzV0ljWl9IZUV5LWlaeEZsd0M5eW1aTUxuNjZ3NDc2MTNiN2VUY0RjQW5OanAzVThwejYwU0hxYUdlQ2wtVWZHWjNDWEFsQ0JGNlhnUTMxUHFjcFZoZzRtb2RzdUNJU25KcnRuRWFrczVaU2d3bEFIQ3dQVl9lRFVv?oc=5",
       "publishedAt": "2027-01-01T16:11:00.000Z",
       "severity": "info",
       "titleZh": "从加沙的废墟到伊斯坦布尔的加拉塔大桥：世界无法将目光移开",
+      "content": null
+    },
+    {
+      "title": "\"J’y ai pris goût\" : comment cet ancien pompier de Paris a trouvé sa vocation en enseignant à des jeunes à Vendôme",
+      "source": "lanouvellerepublique.fr",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTmNjQTRORXFkQ3RPOTFpTmJsVEROMVB0YUZyUDFNb2hFbGQ5OGluYWhXellWWVFZeFZfUDBDaTNWMzJNSi0zVWpwc1dJajVod2J3UjI1eTVTWHdIeVRvcEpDa2NoVTFjM3c1cmlJdk9TTi14b2FIdjJFOW9LdUlVcENTM1RvZFlsaHBIb0V6dnJEQ05kVnJsSGpoelRsZzFZel9SMEdiUGV2d3d3UEExYnl3MFhRc1k4LXJjeFU4Vl9jZ282TjJTSFdwMmxGUllYc1FTMzRMdzR4Rm5DTVI5aHh3UkM1a3JzRlh2LVo0OXFQLTVoWUE?oc=5",
+      "publishedAt": "2027-01-01T15:55:14.000Z",
+      "severity": "info",
+      "titleZh": "“我尝到了其中的滋味”：这位前巴黎消防员如何通过在旺多姆教年轻人找到自己的职业",
       "content": null
     },
     {
@@ -556,12 +584,21 @@
       "content": null
     },
     {
-      "title": "Europe's New Year's Eve firework thugs",
+      "title": "Strikes in France in January 2027 and how they may impact you",
+      "source": "The Connexion",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXM4VzdXSndKa29DQ2FXcXA4Q0JxSmJMM2c4eHhvQ0dTMlpua0JMSmVLdzJqVUxZVGt6ejczbnYxVWdMTU5PX1JlR2d4YXhkTHExcTB1N3A5M3ZpSkk0M3VDSVNYWE1GQXVERXpNQ255aUVMYlJyRnVBUkRVRTM5Q3ItSkR4azVuMTY1ay1hbzRYck9VUHRUcFdydmR0WUQ3MXdPakRIUTg?oc=5",
+      "publishedAt": "2027-01-01T14:19:03.000Z",
+      "severity": "medium",
+      "titleZh": "2027 年 1 月法国的罢工及其对您的影响",
+      "content": null
+    },
+    {
+      "title": "Europe's New Year's Eve firework thugs: Yobs leave people injured and clash with cops",
       "source": "Daily Mail",
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQVNXUUNPS2ROVG9Dd3JfY0FsS3dZR2ZwS0EweTVLeU1yT0VfUGk1MHlWLUNNSlBIT251TEpTZ0tfVEl2RzRZSTBPTUt1eG56UUtxSl9INmRtYWFZZjNYLThYWTdxR0ltMWpzX3RlUy03TlBVS05Yc1I0UVNNTnBPb0FDeGhUU2Z6VWNJb2s3a01rSnNMWDl3SHNpZUxaNlg5djZJQTVzalo4SC15SjRvM05jNVdrVHotRkwwU1lQVm1iYkZlV0k2YU81M3ZMcWtmRTFFMjR5eEEzNTc4clFFUE5tM2JCMUtjdXdOUWRHajhRN0xNMW8xM2FuaHlDSWZ2RUhQYnF5STA4RWhLQXN6S29YQQ?oc=5",
       "publishedAt": "2027-01-01T14:17:31.000Z",
-      "severity": "info",
-      "titleZh": "欧洲跨年夜烟花暴徒",
+      "severity": "high",
+      "titleZh": "欧洲跨年夜烟花暴徒：歹徒致人受伤并与警察发生冲突",
       "content": null
     },
     {
@@ -579,7 +616,16 @@
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVVNCSzdwNVkya0VEWEdEaDF6TWEwQjFNeVh6OWp0Tlp4OVhYRFlaRUd3aXltSE1NbW9IekpRRWVLVFdKTDlSdkdHRTlyZXpHRVZ4UkQ3R28wempMSlRQWmVTWjRjdUxESzJSckxGRkU4aWJsclBFekI2d2tfRVd5aGt4QVM5elFtWmhvdmx4cjgwd0RZZFFqT2d5LW14bWlNTk5rSGwxdm9KZmR6SWhnNjdLZTNGMXpaQ3R0WC16Vlk4b0V6Zy1JTklSUDNqeXA4d1gzRjU1MkxFOVE4OHdNYXV2SzRic3AzN0ctdWVHNG5kODRCUlBJVnoxVHFBM0JXSVhiZUYzNEY2VDFD?oc=5",
       "publishedAt": "2027-01-01T12:00:08.000Z",
       "severity": "info",
-      "titleZh": "2017年总统选举候选人弗朗索瓦·菲永陷入“佩内洛普事件”：“没有人能阻止我成为候选人”",
+      "titleZh": "2017年总统选举候选人弗朗索��·菲永陷入“佩内洛普事件”：“没有人能阻止我成为候选人”",
+      "content": null
+    },
+    {
+      "title": "Gucci owner's boss sorry for calling top clients 'crazy people'",
+      "source": "https://www.irishsun.com/",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUhiNnAwS2xBZGV6NUpHdlZlZFgtWDgyMC1xZHRyV25zelpmU2VteG1sUGRpMTJHeUZkU3lvNWtsQzhRYUJyN1ZxNzRnZzd2RmducGtwZVZXODkyNVhEVUFLRW5pMXJ3UU9HWmxYNldZeFpWdkNsck5majR3Q0YweUNBd3V6SnlFMnpSM3hiNm93Z0YzWnRaZ1NkODd1SVQxbmp3?oc=5",
+      "publishedAt": "2027-01-01T11:44:00.000Z",
+      "severity": "info",
+      "titleZh": "Gucci 老板老板为称顶级客户为“疯子”而感到抱歉",
       "content": null
     },
     {
@@ -592,6 +638,15 @@
       "content": null
     },
     {
+      "title": "Istanbul : des dizaines de milliers de manifestants en soutien à Gaza",
+      "source": "Lepetitjournal.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWlp1cWtMZFdMTVliOGg0RU4zSFloRUlZQlVkSVZNVFpkbXVQMkt0Uk1yOWhBZmhHVGpFY2x6M05pZ1p4X2Fsc0NlWENvZDZQdlE4VGd4OHNnaDJNMVdfSDMxZDV1NG05b3ZuVnd6dVFhSFNTZW8wWEptTno2dUVTZmlWWHNFVXNzWGFFTFphNi1INDc0RGdPeGUybm9rRURSUUtLYU9GVExBYzg?oc=5",
+      "publishedAt": "2027-01-01T10:48:08.000Z",
+      "severity": "info",
+      "titleZh": "伊斯坦布尔：数万名示威者支持加沙",
+      "content": null
+    },
+    {
       "title": "Hundreds detained as New Year's celebrations turn violent across Europe (VIDEOS)",
       "source": "https://www.irishsun.com/",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR1F0cENZTUYzLVRPeFZZS3lHQ0xjbmNnUVhVSm1iU1lFNWY2bTZIUE1jY0ZheU05eTZBbTVfbks4YkF0OWRWNi1iSy1zRkp2NFd5RUl2M0RqX2tRaXBib1RXaGw2SzZJX0o5anRqVFJMOXd1aEZWV2FHSUFVdzBYSXFFSGtvVzJSYmFCRUdxRTJGQjNPcWxBUmpPd2MzYVdpVUtrSmZLSWx1V0JxdW8wNk8yNHduNVk?oc=5",
@@ -601,21 +656,21 @@
       "content": null
     },
     {
-      "title": "Que faire à Paris aujourd’hui, jeudi 31 décembre 2026 ? Nos idées de sorties",
-      "source": "Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1JtSDlPYThKeDFHU1ZVVDJKRG1jRHl4UkZ2V1dTVk5XYVBobXkzQUF1WFlQWXZtMDcxR3RCV2NzbTlHMG55WXZabmJPYy00ZEczWkUzbTRJMGVnaEdocHRndzZvNzA5bUlpWVdCVGowdU5fdTYzVUZCdDNXOWhyTl9xbEVlMmhxN1k1SDdrd21fd09sb1AyTEduUTRWMzN3OXRfQUg4bEdxV2wwNzlqNmFKTjZMa0VVc3pHWjFQZDZaYjhoeUFfUE5ZczNNdHc?oc=5",
-      "publishedAt": "2027-01-01T10:35:06.000Z",
-      "severity": "info",
-      "titleZh": "2026 年 12 月 31 日星期四，今天在巴黎可以做什么？我们的郊游想法",
-      "content": null
-    },
-    {
       "title": "Réveillon du 31 sur les Champs Elysées",
       "source": "Le Parisien",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYkd2Qlg4VkttbXQwSUVPVGpGcGt0OGVIVVo2cDUwNDI0b0VnX21JTzVEM1NqOVhWdFJHWWFkVEQ4ZkxWM0lXeW93Sm15b08tVVdxVkpzYkczNmJ1YnZFN21lbUpBYVlUU2JFZW04SFR6N05mOUVnN2E3bkRGRDBrRmJCQQ?oc=5",
       "publishedAt": "2027-01-01T10:15:27.000Z",
       "severity": "info",
       "titleZh": "香榭丽舍大街31日跨年夜",
+      "content": null
+    },
+    {
+      "title": "Réveillon du Nouvel An : une école endommagée par un incendie en Alsace, un CRS blessé à Nice",
+      "source": "Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcUNPRkdnVW5jLWE3R3pkWFNNQTRBdXdTZG4zeks5Tk9tMFFFcUdyRkE2SmVKV2FDTmRBV0FRSFVscFhMdHNNQ3BsMWQyRUhmRkwxUUYxSjd4cm5vQXFUMmNPLUpWbW11MWdGTnJoalF5MWpTc1FSYzFwWmV4U01pTHZMdDZxS05JMERVbHVLOWk5UndtV1Q4MTNpbF9pT3pqYnNlUzQ2LVNWTnNvM1d4bGk4VWlXUTNPMTE1OUZuc0FJdjN5T1ljUW9SbHZQbFlyOElNblM3aVI0bnpnRkVBWXMyVVJabExDS0hmaHIxSElNOHFMUFk4VVpNQlotSkRO?oc=5",
+      "publishedAt": "2027-01-01T10:06:18.000Z",
+      "severity": "info",
+      "titleZh": "除夕夜：阿尔萨斯一所学校因火灾受损，尼斯一名 CRS 受伤",
       "content": null
     },
     {
@@ -706,78 +761,6 @@
       "publishedAt": "2027-01-01T08:30:20.000Z",
       "severity": "info",
       "titleZh": "马克龙如何通过“闯入”赢得2017年总统大选",
-      "content": null
-    },
-    {
-      "title": "Fact Check: Did Pro-Palestinian Activist Fall to His Death While Trying to Raise Palestinian Flag at Paris Monument? Is the Viral Claim Real or Fake? – WATCH VIDEO",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQY3l0Nnh5RzZUUE1XdW9yUk5pTDNfVm1YOWFNcjY5bU5JY2RMa1U4TjN1WVJ5YTlSaUxObENHTE9kVHFWOGUwRzMwa0w1LVNrN2RCMzlFT1cwTkluZ19idktHRkxSS3RZelZocjQ4aGVuRVlIcVJXcHk0NloxbWlBellxcnF5c0Vlbkx4SHI1aS13cENEQlcwdHE0aFVSRHdjcTFmM1VhZDl6Unlqd0ZRdUJSZEJNZ0pXcmd0U3lETWwwWTBXRS1vQ3JuMFNHeFJtVkFrWGI0bDZBeEh6NndYX3BTaUxwYkdDNjdZSVlsalpnTUtIMllDZzlyQ3UtSXJUTVlMV29NZHpvUTQ1WVh6NkVQTG5CYUoxTTZFTGtjWGEtVmNBdDNWbExoZw?oc=5",
-      "publishedAt": "2027-01-01T07:58:59.000Z",
-      "severity": "info",
-      "titleZh": "事实核查：亲巴勒斯坦活动人士在巴黎纪念碑试图升起巴勒斯坦国旗时是否摔死？病毒式传播的说法是真是假？ – 观看视频",
-      "content": null
-    },
-    {
-      "title": "Invités politiques du 1er janvier 2027 sur RTL, CNEWS, BFM et LCI",
-      "source": "Politique Matin",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tNjBGZURfX0RQUGp5ZW5jcEdMRGdtaU9hU3MxM1k3NFdNbFZaVXV0dkNYNDllSV9ZV1Mtd0FobHlaREsxc0lNY0VUaXNhT2UyWEZnS2hmTS1GSU5hSmU3X2l6NHpDZnR2RDlZekM4eE1qV0k?oc=5",
-      "publishedAt": "2027-01-01T07:54:07.000Z",
-      "severity": "info",
-      "titleZh": "自 2027 年 1 月 1 日起 RTL、CNEWS、BFM 和 LCI 上的政治嘉宾",
-      "content": null
-    },
-    {
-      "title": "Éric Coquerel sur LCI le 1er janvier 2027 : il veut protéger les budgets de cybersécurité",
-      "source": "Politique Matin",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjh5QWhuSHNsbGxYSW1Nc0N3d2IzXzZkaS1YUHdzYURtaUpsRkJsckF4VllXelhNSllGZzQ3WGV6TFhhOXR6NEZQcW9kdGlNMkxYOHloZW96VndudENneHpTdTVjZHdfX3VEZTBCb3NXLW1hYzBSYlUwa084MTdBZUMtcmduR21nX0lpR01n?oc=5",
-      "publishedAt": "2027-01-01T07:51:59.000Z",
-      "severity": "info",
-      "titleZh": "Éric Coquerel 于 2027 年 1 月 1 日谈 LCI：他希望保护网络安全预算",
-      "content": null
-    },
-    {
-      "title": "Le leader du mouvement lycéen Nathanaël Combary visé par des menaces de mort, trois enquêtes ouvertes à Paris",
-      "source": "Nice-Matin",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTjZHYkJoa3FYcVhnd0RGTm1wR0FfdGhNZXV4WVpSdk1pX3E5RDdtT0Y0c2N2V21vcFRRcnAyZkxmdmpBdXBmaDNUOWJkb3Zra1ZfTjBERHhYWmhRQkU1RHhGNTdCSFh3YUxWbHlhR19ELWp5aWRmVE1fNTNrUGFuY0FBOEFLWW1aRWpjSm9vaUZzd3FBMXRzb1ZCYldkajlHZkRCWERLemZEWUxlQjZwN19Mcm1uQWdlNWJQaVdJeVVsWEZsY2YxLXV4djhYMExLUVFOM3hQUURwQXM3MU05VkZ3eEEycVVIRHBWcA?oc=5",
-      "publishedAt": "2027-01-01T07:44:00.000Z",
-      "severity": "info",
-      "titleZh": "高中运动领导人纳撒纳尔·库巴里 (Nathanaël Combary) 受到死亡威胁，巴黎启��三项调查",
-      "content": null
-    },
-    {
-      "title": "RATP : la grève illimitée de la CGT débute le 28 septembre",
-      "source": "horticulture-abadie-pyrenees.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnczQzZPOHZYbjE4Yi13MnlDLVNvM2pQOFlYcnBBZUFheTNBeUlGdnUxWnNKQ3NuQXh5TFVrRFlKSzhrZy1IM2lEc1lUMmRmSDg1QVFwLVFUZWJmbjExSkVaWDRtWnliNnc3Z0N5c2FaZzJUR3pFa2UzR2RuQjAxWWo2NEZILTNvTXJiYkxZaDI?oc=5",
-      "publishedAt": "2027-01-01T07:06:46.000Z",
-      "severity": "medium",
-      "titleZh": "RATP：无限期CGT罢工将于9月28日开始",
-      "content": null
-    },
-    {
-      "title": "« On vivait un enfer » : à Paris, le gérant d’un salon de coiffure bientôt jugé pour traite d’êtres humains et harcèlement sexuel",
-      "source": "Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZ1hNdDJpcTJETG40OGJaMUVjRmpRLUFtOE9Bb0ZzWG5yYjhnQVdwSkM3R2RLaXJXM2FNbFBwX09jQ09SSnJRcVRCQm1VVDI1dFRSY2hNQXppdWpJOTNPOEdneTFOYUtCNTBwSTlaMUFyMXNkM1FPQnYxNVlBOTJFdHI3bmhmUUhvTWFuWk1qU0pnR2twUDQxejlvaDNUS2RaU1dhMzE4TjNRa29mRTNycHB5WEp5Ty0xMkhJLW1SYkdxTUY4b0hjdm1YeXNvMEh2V1BySGNVdC0xNDVfcWxIalRnejJYU2lCMS1CUjJQZUFCalZ4ZFZpLUZBb2dQNEdmOVY5TnlSOUJ6THVkcEN3TUJqS2ZGNkdNVHNITVl0TjhvU2M?oc=5",
-      "publishedAt": "2027-01-01T07:05:00.000Z",
-      "severity": "info",
-      "titleZh": "“我们正在经历地狱”：在巴黎，一家美发沙龙的经理即将因人口贩卖和性骚扰而受到审判",
-      "content": null
-    },
-    {
-      "title": "Vidéos : Le Havre, une minute pour tout comprendre : Grève des agents, la fin de la crise des poubelles",
-      "source": "Paris Normandie",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYXNhMWNQTzBnUDE0SGFzZjJaUlBFSjFpeGZYWm1MejdhLW5wU0laUFlWMllBTnVqZGY1LVdMNXF1T1pwdnRyOUtzcEQxS3cxVXcyTzVxT3gzci1BMkEySGJ1UFRDclU1T1lRLW1mWnZLbzZ2dTRxd3NWMjc3bVhpcC1nNDJXTkp4dVRrT1luWVhBRUJBSk5KRHMtNmM4SzFydThFeXhPVG02c29rb0ZoVVpVZURmVVR5aGFNY0NnY0J2U0JXYTFsOGFYazJWbnlUMkM3dVdvRFNzRThyZnhrVnR5dkR6QjlsRTRVX2FrWnV4MHc5SFNieUpZMl9lVVNISEhSYVVweGEyUVRpRFN4MklyVzcxS1E?oc=5",
-      "publishedAt": "2027-01-01T06:57:07.000Z",
-      "severity": "medium",
-      "titleZh": "视频：勒阿弗尔，一分钟了解一切：特工罢工，垃圾危机的结束",
-      "content": null
-    },
-    {
-      "title": "Nouvel An : le feu de joie vire au drame... \"Un effet de blast\" fait au moins 23 blessés, dont 6 graves",
-      "source": "L'Indépendant",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOGhvR3UzaFRCc25DWm5PMHZ2MmtpdUdSQXVJZTVrd1p3dS01OUQ3YWdpbzd4Qm5zMnVUajl3TVRZUzhhZzVXWmhrMF9NZmdHZ2VZUDR0T09fN1dLSG9rMVlYWWxCOUNwR3IxYlo4ZE0xb0JyZ2lnc2tucy1CSzNMLTNLN2h6SGJyVDNYV3VQOFdhaUluUmx3NzdHMk90Z2xRb2ljMVFMZ1o3UTlNeHlubkR2LVFrd2ZyblM4ZWV5Z0ZYbHlxLUYxUGhYVjNCWGxDTFI0VjY2ajVqeFRfa0JZSQ?oc=5",
-      "publishedAt": "2027-01-01T06:55:00.000Z",
-      "severity": "info",
-      "titleZh": "新年：篝火酿成悲剧……“爆炸效应”造成至少23人受伤，其中6人重伤",
       "content": null
     }
   ]
